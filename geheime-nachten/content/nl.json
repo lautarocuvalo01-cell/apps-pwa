@@ -1,0 +1,4299 @@
+{
+  "data": {
+    "lang": "nl-NL",
+    "marca": "Geheime Nachten",
+    "mono": "GN",
+    "ui": {
+      "juego": "Kaartspel voor koppels · 18+",
+      "idioma": "Taal",
+      "portada_lema": "Een nacht om elkaar opnieuw te ontdekken.",
+      "empezar": "Begin de nacht",
+      "empezar_sub": "Een begeleide nacht die langzaam opbouwt. Jullie bepalen het tempo.",
+      "seguir_noche": "Ga verder waar jullie gebleven waren",
+      "libre": "Kies een set",
+      "libre_sub": "Voor als jullie al weten waar jullie zin in hebben.",
+      "como": "Zo spelen jullie",
+      "imprimir": "Kaarten om te printen",
+      "imprimir_sub": "Alle kaarten ({n}) · 9 per pagina, klaar om uit te knippen",
+      "imprimir_btn": "Kaarten printen",
+      "imprimir_ayuda": "Het printvenster gaat open. Kies je printer en knip langs de stippellijn.",
+      "paso": "Stap {n} van 4",
+      "siguiente": "Volgende",
+      "atras": "Terug",
+      "nombres_tit": "Wie spelen er vannacht?",
+      "nombres_sub": "Zo weet de app wie er aan de beurt is. Een bijnaam mag ook.",
+      "nombre1_ph": "Jouw naam",
+      "nombre2_ph": "Naam van je partner",
+      "nombre1_def": "Speler 1",
+      "nombre2_def": "Speler 2",
+      "ambiente_tit": "Zorg voor sfeer",
+      "ambiente_sub": "Niets hiervan is verplicht, maar het maakt een wereld van verschil.",
+      "ambiente": [
+        "Gedempt licht of een paar kaarsjes",
+        "Zachte muziek op de achtergrond",
+        "Iets lekkers te drinken",
+        "Telefoons op stil",
+        "Nergens heen hoeven"
+      ],
+      "pacto_tit": "Eerst een afspraak",
+      "pacto": [
+        "Jullie bepalen de grenzen. Elke kaart mag je overslaan, zonder uitleg.",
+        "Alleen een volmondig ja telt. Twijfelt een van jullie, dan is het nee.",
+        "Wat in het spel gebeurt, blijft in het spel."
+      ],
+      "palabra_tit": "Jullie stopwoord",
+      "palabra_sub": "Zegt een van jullie het, dan stopt alles, zonder vragen. Kies er een of bedenk jullie eigen woord.",
+      "palabras": [
+        "Ananas",
+        "Rood licht",
+        "Pauze"
+      ],
+      "palabra_ph": "Jullie eigen woord",
+      "pacto_ok": "Afgesproken",
+      "etapa_de": "Fase {n} van {total}",
+      "empezar_etapa": "Beginnen",
+      "cartas_etapa": "Kaarten in deze fase: {n}",
+      "turno_uno": "{a} is aan de beurt",
+      "turno_dos": "Jullie samen",
+      "turno_turnos": "{a} begint, daarna {b}",
+      "toca": "Tik op de kaart om hem om te draaien",
+      "hecho": "Klaar, volgende",
+      "pasar": "Overslaan",
+      "pasada": "Geen uitleg nodig. Hier is een andere.",
+      "timer_iniciar": "Start {t}",
+      "timer_pausa": "Pauze",
+      "timer_seguir": "Verder",
+      "timer_fin": "Tijd!",
+      "recordatorio": "Stopwoord: {p}",
+      "intensidad": "Intensiteit",
+      "placer": "Genot",
+      "dificultad": "Moeilijkheid",
+      "check_tit": "Hoe gaat het met jullie?",
+      "check_sub": "Jullie hebben “{etapa}” afgerond. Kijk elkaar even aan voordat jullie kiezen.",
+      "subir": "Een tandje erbij",
+      "subir_sub": "Door naar “{siguiente}”",
+      "otra": "Nog eentje zoals deze",
+      "otra_sub": "Nog even niet verder",
+      "bajar": "Een tandje terug",
+      "bajar_sub": "Terug naar iets rustigers",
+      "terminar": "Genoeg voor vannacht",
+      "terminar_sub": "Door naar het nagenieten",
+      "fin_tit": "Welterusten",
+      "fin_sub": "Gespeelde kaarten: {n}. Jullie kwamen tot “{etapa}”.",
+      "fin_frase": "Wat in het spel gebeurde, blijft in het spel.",
+      "otra_noche": "Speel nog een nacht",
+      "inicio": "Terug naar het begin",
+      "salir": "Stoppen",
+      "salir_tit": "De nacht hier afsluiten?",
+      "salir_si": "Ja, door naar het nagenieten",
+      "salir_no": "Verder spelen",
+      "mazos_tit": "De sets",
+      "mazos_sub": "Kies er een en schud. Geen volgorde, geen extra regels.",
+      "n_cartas": "{n} kaarten",
+      "mezclar": "Schudden",
+      "anterior": "Vorige",
+      "volver": "Terug",
+      "carta_de": "Kaart {n} van {total}",
+      "instalar": "Altijd binnen handbereik: tik op je iPhone op Deel en daarna op “Zet op beginscherm”. Open op Android het menu ⋮ en kies “Toevoegen aan startscherm”.",
+      "reglas": [
+        [
+          "h",
+          "De begeleide nacht"
+        ],
+        [
+          "p",
+          "De beste manier om de eerste keer te spelen. De app begint met luchtige vragen en voert de temperatuur langzaam op, fase na fase. Na elke fase vraagt de app hoe het met jullie gaat: jullie kunnen een tandje bijzetten, blijven waar jullie zijn, gas terugnemen of stoppen."
+        ],
+        [
+          "h",
+          "Beurten"
+        ],
+        [
+          "p",
+          "Op elke kaart staat wie er aan de beurt is. Sommige zijn voor een van jullie, andere voor jullie samen en weer andere beantwoorden jullie om de beurt."
+        ],
+        [
+          "h",
+          "Een kaart overslaan"
+        ],
+        [
+          "p",
+          "Is een kaart niets voor jullie? Tik op “Overslaan” en jullie krijgen een andere. Uitleg is niet nodig."
+        ],
+        [
+          "h",
+          "De 3 gouden regels"
+        ],
+        [
+          "n",
+          "I"
+        ],
+        [
+          "p",
+          "Jullie bepalen de grenzen. Altijd."
+        ],
+        [
+          "n",
+          "II"
+        ],
+        [
+          "p",
+          "Alleen een volmondig ja telt. Twijfelt een van jullie, dan is het nee. Het stopwoord zet alles stil."
+        ],
+        [
+          "n",
+          "III"
+        ],
+        [
+          "p",
+          "Wat in het spel gebeurt, blijft in het spel. Geen oordeel en achteraf geen verwijten."
+        ],
+        [
+          "h",
+          "Met uitgeprinte kaarten"
+        ],
+        [
+          "p",
+          "Print je kaarten, knip ze uit en verdeel ze per set."
+        ],
+        [
+          "h",
+          "Hulp nodig?"
+        ]
+      ],
+      "noche_tit": "Jullie nacht, op jullie manier",
+      "tiempo_tit": "Hoeveel tijd hebben jullie?",
+      "tiempos": [
+        [
+          "Even",
+          "Zo’n 30 minuten"
+        ],
+        [
+          "Een uur",
+          "Zonder op de klok te kijken"
+        ],
+        [
+          "De hele nacht",
+          "Geen enkele haast"
+        ]
+      ],
+      "afuera_tit": "Liever iets overslaan?",
+      "afuera_sub": "Wat jullie aanvinken, komt vannacht niet voorbij.",
+      "afuera": {
+        "oral": "Orale seks",
+        "roles": "Rollenspel",
+        "accesorios": "IJs en spiegels",
+        "exigentes": "Lastige posities"
+      },
+      "nada_afuera": "Niets, kom maar op",
+      "extras_tit": "Extra sets",
+      "extras_sub": "Voor als jullie verder willen gaan.",
+      "bloqueado": "Vergrendeld",
+      "desbloqueado": "Ontgrendeld",
+      "codigo_tit": "“{mazo}” ontgrendelen",
+      "codigo_sub": "Al gekocht? Je code staat in de e-mail van je aankoop.",
+      "codigo_ph": "Je code",
+      "codigo_ok": "Ontgrendelen",
+      "codigo_mal": "Die code werkt niet. Controleer of je hem goed hebt getypt, zonder spaties.",
+      "comprar": "Ik heb hem nog niet",
+      "comprar_pronto": "Binnenkort kun je hem hier direct kopen.",
+      "cerrar": "Sluiten",
+      "desbloquear_btn": "Ontgrendelen · {precio}",
+      "pago_seguro": "Veilig betalen met Apple Pay, Google Pay of creditcard. De set gaat open zodra je hebt betaald.",
+      "ya_lo_tengo": "Ik heb hem al gekocht",
+      "ya_lo_tengo_txt": "Vernieuw je aankopen of open de ontgrendellink van je bestelling.",
+      "desbloqueado_toast": "Set ontgrendeld. Veel plezier!",
+      "vista_previa": "Zo ziet een kaart eruit",
+      "mazo_extra": "Extra set",
+      "fin_upsell_tit": "Zin in een heel andere nacht?",
+      "fin_upsell_sub": "“{mazo}” heeft 30 nieuwe kaarten voor de volgende keer.",
+      "ver_mazo": "Bekijk de set",
+      "codigo_invalido_link": "Deze ontgrendellink is niet geldig. Stuur ons een bericht, dan lossen we het op.",
+      "pdf_app_tit": "SPEEL HET OOK IN DE APP",
+      "pdf_app_sub": "Scan de code met je telefoon en “{mazo}” gaat vanzelf open in jullie app.",
+      "up_tit": "Wat jullie nog niet durfden te spelen",
+      "up_sub": "Kaarten die niet in jullie spel zitten. In een minuut ontgrendeld.",
+      "incluye": "Een paar kaarten uit deze set",
+      "y_mas": "en nog {n}",
+      "combo_tit": "Alle {n} sets samen",
+      "combo_sub": "Alle extra sets in één keer, voordeliger dan los.",
+      "combo_btn": "Alle {n} ontgrendelen · {precio}",
+      "hasta_off": "tot −{n}%",
+      "off_badge": "−{n}%",
+      "ya_compraste": "Al gekocht? Vernieuw je aankopen om je set te openen.",
+      "noche_n": "Nacht {n}",
+      "juega_1": "Je speelt op één telefoon, met z’n tweeën.",
+      "juega_2": "Printen hoeft niet: geef de telefoon door en draai elke kaart om.",
+      "juega_3": "Liever op papier? Alle kaarten staan klaar om te printen.",
+      "pdf_btn": "Downloaden om te printen",
+      "pdf_sub": "{n} kaarten · 9 per A4",
+      "fav_si": "Bewaren bij favorieten",
+      "fav_no": "Verwijderen uit favorieten",
+      "favs_tit": "Favorieten",
+      "favs_sub": "De kaarten die jullie met een hartje hebben gemarkeerd.",
+      "sorpresa": "Verrassingsmodus",
+      "sorpresa_sub": "Willekeurige kaarten die jullie nog niet hebben gespeeld.",
+      "ctrl_otra": "Nog eentje",
+      "ctrl_bajar": "Rustiger",
+      "ctrl_terminar": "Stoppen",
+      "toast_otra": "Er komt nog een kaart bij",
+      "toast_bajar": "We gaan terug naar iets rustigers"
+    },
+    "etapas": {
+      "hielo": {
+        "nombre": "Het ijs breken",
+        "sub": "Begin met een lach.",
+        "intro": "Makkelijke vragen en een beetje spel om in de stemming te komen. Hier bloost nog niemand."
+      },
+      "complicidad": {
+        "nombre": "Verbondenheid",
+        "sub": "Ook praten is aanraken.",
+        "intro": "Herinneringen, verlangens en dingen die nooit gezegd zijn. Geen haast: luister echt naar elkaar."
+      },
+      "confesiones": {
+        "nombre": "Bekentenissen",
+        "sub": "Wat jullie nooit durfden te zeggen.",
+        "intro": "De vragen worden intiemer. Antwoord eerlijk, ook al word je er een beetje rood van."
+      },
+      "caricias": {
+        "nombre": "Strelingen",
+        "sub": "Langzaam, huid op huid.",
+        "intro": "Nu doen jullie lichamen mee, maar zonder haast. Langzaam is beter."
+      },
+      "tension": {
+        "nombre": "Spanning",
+        "sub": "Kijken, beroeren, inhouden.",
+        "intro": "Uitdagingen om elkaar te prikkelen zonder verder te gaan. De lol zit in het wachten."
+      },
+      "fuego": {
+        "nombre": "Langzaam vuur",
+        "sub": "Handen, mond en geen haast.",
+        "intro": "Het verlangen is er al. Met deze kaarten geven jullie elkaar om de beurt genot: rustig, met de tijd en terwijl jullie praten."
+      },
+      "sinfrenos": {
+        "nombre": "Zonder remmen",
+        "sub": "Als wachten niet meer hoeft.",
+        "intro": "Spellen met ritme, rollen en overgave. Denk aan jullie stopwoord."
+      },
+      "posiciones": {
+        "nombre": "Posities",
+        "sub": "Elk met een eigen score voor genot en moeilijkheid.",
+        "intro": "Van de eenvoudigste tot de gedurfdste. Probeer de posities waar jullie zin in hebben."
+      },
+      "cierre": {
+        "nombre": "Nagenieten",
+        "sub": "Samen langzaam landen.",
+        "intro": "De nacht eindigt zoals hij begon: met praten. Deze kaarten draaien om zorgen voor elkaar."
+      }
+    },
+    "cartas": {
+      "h01": {
+        "t": "DE EERSTE INDRUK",
+        "b": "Vertel je partner wat je als allereerste dacht toen jullie elkaar leerden kennen. Zonder filter.",
+        "n": "Lachen mag."
+      },
+      "h02": {
+        "t": "DRIE WOORDEN",
+        "b": "Beschrijf je partner in drie woorden. Daarna is je partner aan de beurt om jou te beschrijven.",
+        "n": null
+      },
+      "h03": {
+        "t": "WAAR OF NIET WAAR",
+        "b": "Vertel twee dingen over jezelf die je partner nog niet weet: één is waar, één is verzonnen. Je partner moet raden welke welke is.",
+        "n": null
+      },
+      "h04": {
+        "t": "DE SOUNDTRACK",
+        "b": "Kies het nummer dat je vannacht op de achtergrond wilt horen. Zet het nu op.",
+        "n": null
+      },
+      "h05": {
+        "t": "DE RAMPDATE",
+        "b": "Wat was jullie meest rampzalige of grappigste date? Vertel het verhaal samen, ieder met een eigen versie.",
+        "n": null
+      },
+      "h06": {
+        "t": "HET GEHEIME WAPEN",
+        "b": "Wat doet je partner waardoor je helemaal smelt, zelfs zonder het zelf door te hebben?",
+        "n": "Een gebaar, een blik, een woord."
+      },
+      "h07": {
+        "t": "HET NIEUWE COMPLIMENT",
+        "b": "Geef je partner een compliment dat je nog nooit hebt gegeven.",
+        "n": "Kijk je partner daarbij in de ogen."
+      },
+      "h08": {
+        "t": "DE TOOST",
+        "b": "Hef jullie glazen. Jullie brengen allebei een toost uit op iets wat je heerlijk vindt aan de ander.",
+        "n": null
+      },
+      "h09": {
+        "t": "NIET LACHEN",
+        "b": "Kijk elkaar 30 seconden in de ogen zonder iets te zeggen. Wie het eerst lacht, geeft de ander een kus.",
+        "n": null
+      },
+      "h10": {
+        "t": "DE EERSTE KUS",
+        "b": "Geef je partner een kus, waar dan ook, behalve op de mond. Kies daarna waar de volgende komt.",
+        "n": null
+      },
+      "m1-01": {
+        "t": "DE EERSTE VONK",
+        "b": "Vertel je partner het precieze moment waarop je merkte dat je als een blok viel. Wat je zag, wat je dacht en wat je in je lichaam voelde.",
+        "n": null
+      },
+      "m1-02": {
+        "t": "KAART VAN HET GENOT",
+        "b": "Noem drie plekken op je lichaam waar je het heerlijk vindt om aangeraakt te worden, en waar je misschien nog nooit hardop om hebt gevraagd.",
+        "n": null
+      },
+      "m1-03": {
+        "t": "GEHEIME FANTASIE",
+        "b": "Vertel een fantasie die je nog nooit aan iemand hebt verteld. Jullie hoeven die vannacht niet waar te maken: alleen al hardop uitspreken is intimiteit.",
+        "n": null
+      },
+      "m1-04": {
+        "t": "WAT MIJ OPWINDT",
+        "b": "Noem drie dingen aan je partner die je opwinden, lichamelijk of niet.",
+        "n": "Kijk je partner in de ogen terwijl je praat."
+      },
+      "m1-05": {
+        "t": "HETE HERINNERING",
+        "b": "Kies samen jullie mooiste intieme moment en vertel het tot in detail: waar het was, hoe het ging en wat het zo bijzonder maakte.",
+        "n": null
+      },
+      "m1-06": {
+        "t": "JA, NEE, MISSCHIEN",
+        "b": "Noem allebei één ding dat je altijd al wilde proberen, één ding dat je niet aanspreekt en één ding waar je nieuwsgierig naar bent.",
+        "n": "Zonder oordeel."
+      },
+      "m1-07": {
+        "t": "BEKENTENIS",
+        "b": "Beken iets wat je deze week over je partner dacht en nog niet hebt gezegd.",
+        "n": null
+      },
+      "m1-08": {
+        "t": "DE PERFECTE NACHT",
+        "b": "Beschrijf hoe een perfecte nacht samen zou beginnen, stap voor stap, vanaf het moment dat jullie binnenkomen.",
+        "n": null
+      },
+      "m1-09": {
+        "t": "VERBODEN COMPLIMENT",
+        "b": "Noem één heel concreet ding dat je heerlijk vindt aan hoe je partner je aanraakt of zoent.",
+        "n": "Sla geen details over."
+      },
+      "m1-10": {
+        "t": "WAT JE NOG NIET WEET",
+        "b": "Verklap een voorkeur of een verlangen waar je partner waarschijnlijk nog niets van weet.",
+        "n": null
+      },
+      "m1-11": {
+        "t": "STOPWOORD",
+        "b": "Kies samen een stopwoord voor vannacht en praat erover wat het betekent om tijdens het spel goed voor elkaar te zorgen.",
+        "n": null
+      },
+      "m1-12": {
+        "t": "LICHAAM IN WOORDEN",
+        "b": "Beschrijf het lichaam van je partner hardop, alsof je het vertelt aan iemand die het nooit heeft gezien.",
+        "n": "Vol bewondering."
+      },
+      "m1-13": {
+        "t": "NIEUW RITUEEL",
+        "b": "Welke aanraking of welk gebaar van je partner zouden jullie graag een vaste gewoonte maken?",
+        "n": null
+      },
+      "m1-14": {
+        "t": "ZONDER SCHAAMTE",
+        "b": "Kijk je partner in de ogen en maak deze zin af: “Ik verlang zo naar je dat…”",
+        "n": null
+      },
+      "m1-15": {
+        "t": "TOESTEMMING",
+        "b": "Vertel je partner wat er vannacht met jou mag. Vraag daarna wat jij mag.",
+        "n": null
+      },
+      "m2-01": {
+        "t": "ADEM",
+        "b": "Zonder te zoenen: breng je lippen naar de hals, het oor of de schouder van je partner en adem heel langzaam uit, 30 seconden lang. Geen aanraking, alleen de warmte van je adem.",
+        "n": "Ga daarna naar een andere plek."
+      },
+      "m2-02": {
+        "t": "VIJF CENTIMETER",
+        "b": "Breng jullie gezichten tot op vijf centimeter van elkaar. Houd die afstand twee minuten vol, zonder te zoenen of elkaar aan te raken. Alleen adem en blikken.",
+        "n": "Wie het eerst toegeeft, verliest."
+      },
+      "m2-03": {
+        "t": "GEEF EEN CIJFER!",
+        "b": "De een noemt iets intiems. De ander antwoordt met een cijfer van 1 tot 10: hoeveel zin heb je erin? Bij een 7 of hoger is het tijd om te bespreken wanneer.",
+        "n": null
+      },
+      "m2-04": {
+        "t": "ONZICHTBAAR SPOOR",
+        "b": "Zonder aanraking teken je met je vinger in de lucht de route die je over het lichaam van je partner zou willen afleggen. Je partner volgt die met de ogen en zegt bij elk punt hardop wat dat oproept.",
+        "n": null
+      },
+      "m2-05": {
+        "t": "DE HELE RUG",
+        "b": "Je partner ligt op de buik. Glijd met je vingertoppen over de hele rug, zonder druk, alsof je tekent. Van de schouders tot aan de taille.",
+        "n": "Langzaam, zonder één plekje over te slaan."
+      },
+      "m2-06": {
+        "t": "STOELSPEL",
+        "b": "Je partner zit en jij staat ervoor. Niet op schoot gaan zitten en niet op de mond zoenen: verleid je partner drie minuten lang met alleen nabijheid, aanrakingen van hals en oren, en woorden.",
+        "n": null
+      },
+      "m2-07": {
+        "t": "LIVEVERSLAG",
+        "b": "Je partner sluit de ogen en vertelt hardop wat er te voelen is terwijl jij aanraakt. Live en tot in detail. Laat je leiden door wat je hoort.",
+        "n": null
+      },
+      "m2-08": {
+        "t": "HOGER MAG NIET",
+        "b": "Begin bij de voeten van je partner en ga met je handen langzaam omhoog tot aan de knieën. Geen centimeter hoger. Doe dit drie keer.",
+        "n": "De regel dat hoger niet mag, hoort bij het spel."
+      },
+      "m2-09": {
+        "t": "VERBODEN ZONE",
+        "b": "Kies allebei één plek op het lichaam van de ander die 15 minuten verboden terrein is. Weten dat je daar niet mag aanraken, verandert alles.",
+        "n": null
+      },
+      "m2-10": {
+        "t": "TEMPERATUUR",
+        "b": "Verken met open en met gesloten hand verschillende plekken van je partner: hals, rug, buik, handen. Waar is het het warmst?",
+        "n": "Bespreek samen de verschillen."
+      },
+      "m2-11": {
+        "t": "OGEN DICHT",
+        "b": "Je partner sluit de ogen. Jij doet precies één ding: wat je maar wilt, waar je maar wilt. Je partner moet precies raden wat het was.",
+        "n": null
+      },
+      "m2-12": {
+        "t": "SLOWMOTION",
+        "b": "Sta stevig in elkaars armen en beweeg alsof jullie dansen, maar dan in slowmotion. Zonder muziek: alleen het lichaam van de ander als leidraad.",
+        "n": "Drie minuten lang."
+      },
+      "m2-13": {
+        "t": "NUL AFSTAND",
+        "b": "Helemaal tegen elkaar aan, lichaam tegen lichaam, zonder te bewegen, twee minuten lang. Dit is geen troostende knuffel: jullie zijn er helemaal voor elkaar.",
+        "n": "Probeer in hetzelfde ritme te ademen."
+      },
+      "m2-14": {
+        "t": "JOKER VAN DE ZINTUIGEN",
+        "b": "Je partner kiest een zintuig: zicht, gehoor, tast of reuk. Jij krijgt drie minuten om juist dat zintuig zo creatief mogelijk te prikkelen.",
+        "n": null
+      },
+      "m2-15": {
+        "t": "DE GROTE TOESTEMMING",
+        "b": "Vertel elkaar allebei één ding dat de ander vannacht mag doen zonder het eerst te vragen.",
+        "n": "Geldt tot zonsopgang."
+      },
+      "m3-01": {
+        "t": "3 MINUTEN",
+        "b": "Precies drie minuten orale seks, zonder pauze. Jij verandert niet van techniek of plek. Je partner stuurt niet met de handen.",
+        "n": "Wissel daarna om."
+      },
+      "m3-02": {
+        "t": "ALLEEN LIPPEN",
+        "b": "Orale seks zonder handen: alleen mond, tong en adem. Je handen rusten losjes op de heupen van je partner. Vijf minuten zonder de regel te breken.",
+        "n": null
+      },
+      "m3-03": {
+        "t": "DE G-SPOT",
+        "b": "Prikkel vier minuten lang met je handen alleen de G-spot of de prostaat van je partner. Verder nergens. Laat je partner je onderweg sturen: harder, zachter, langzamer.",
+        "n": null
+      },
+      "m3-04": {
+        "t": "CLITORIS",
+        "b": "Prikkel vijf minuten lang met je handen de clitoris van je partner en volg de aanwijzingen precies op. Niet improviseren.",
+        "n": null
+      },
+      "m3-05": {
+        "t": "TEPELS",
+        "b": "Tien minuten alleen voor de tepels van je partner: tong, lippen en lichte druk van je vingers. Niet lager gaan, niet afdwalen.",
+        "n": "Het geheim: wissel druk en temperatuur af."
+      },
+      "m3-06": {
+        "t": "PERINEUM",
+        "b": "Prikkel het perineum van je partner van buitenaf, de plek tussen de geslachtsdelen en de anus, met zachte, cirkelende druk. Bij een man versterkt het alles; bij een vrouw prikkelt het de G-spot van buitenaf.",
+        "n": null
+      },
+      "m3-07": {
+        "t": "HEUPEN",
+        "b": "Seks waarbij alles draait om de beweging van de heupen. Vijf minuten zonder van positie te wisselen: speel met ritme, diepte en hoek.",
+        "n": null
+      },
+      "m3-08": {
+        "t": "BAAS VAN HET RITME",
+        "b": "Tijdens de seks bepaalt wie onder of vooraan ligt het hele ritme met de heupen. Wie boven of achter is, volgt alleen.",
+        "n": "Nooit de controle terugnemen."
+      },
+      "m3-09": {
+        "t": "DUBBEL RITME",
+        "b": "Prikkel tijdens de seks ook de clitoris met de hand. Breng beide ritmes op één lijn. Het doel: samen klaarkomen.",
+        "n": "Blijf de hele tijd praten."
+      },
+      "m3-10": {
+        "t": "GOUDEN MINUUT",
+        "b": "Zestig seconden maximale intensiteit, zonder grenzen, alles geven. Daarna zestig seconden volledige pauze, zonder elkaar aan te raken.",
+        "n": "Herhaal dit drie keer."
+      },
+      "m3-11": {
+        "t": "AFTELLEN",
+        "b": "Jullie hebben 15 minuten om allebei een orgasme te krijgen. Lukt het niet, dan begint het opnieuw. Lukt het wel, dan kiest wie het eerst klaarkwam de volgende kaart.",
+        "n": null
+      },
+      "m3-12": {
+        "t": "20 MINUTEN",
+        "b": "Twintig minuten orale seks om de beurt: vijf minuten de een, vijf minuten de ander, en weer van voren af aan. De timer is de enige regel.",
+        "n": "Eerder stoppen mag niet."
+      },
+      "m3-13": {
+        "t": "ZWERVEND IJS",
+        "b": "Laat midden in het vrijen een ijsblokje over de rug, de hals en de borst van je partner glijden. Het contrast tussen warm en koud verandert alles.",
+        "n": null
+      },
+      "m3-14": {
+        "t": "WARME MOND",
+        "b": "Neem voor de orale seks een slok ijskoud of lauw water, maar verbrand je niet. De temperatuur van je mond verandert het gevoel compleet.",
+        "n": "Wissel tussendoor af."
+      },
+      "m3-15": {
+        "t": "HOTEL",
+        "b": "Jullie zitten in een hotel in een stad waar niemand jullie kent, en jullie hebben alleen deze nacht. Speel de scène 15 minuten. Op een andere plek durft het lichaam meer.",
+        "n": null
+      },
+      "m3-16": {
+        "t": "BAAS EN SECRETARESSE",
+        "b": "De een heeft de macht over de ander. Improviseer alles: de opdrachten, het verzet, het onderhandelen.",
+        "n": "Geen tijdslimiet. Verkleden mag."
+      },
+      "m3-17": {
+        "t": "ONVERVULD VERLANGEN",
+        "b": "Vertel allebei iets waar je ooit naar verlangde en wat nooit is gebeurd. Deze kaart is de toestemming om het nu te laten gebeuren.",
+        "n": null
+      },
+      "m3-18": {
+        "t": "OVERGAVE",
+        "b": "Je hebt 15 minuten om je partner de meest complete ervaring te geven die je kunt. Geen kaarten, geen klok in zicht, geen onderbrekingen.",
+        "n": "Alleen geven."
+      },
+      "m3-19": {
+        "t": "SPIEGEL",
+        "b": "Zoek een spiegel en ga ervoor verder, in welke positie jullie maar willen, maar kijk de hele tijd naar jullie spiegelbeeld.",
+        "n": null
+      },
+      "m4-01": {
+        "t": "MISSIONARIS",
+        "b": "Wie ontvangt, ligt op de rug met de benen licht gespreid. Wie binnendringt, ligt erbovenop en steunt op de armen.",
+        "n": "Een kussen onder de heupen verbetert de hoek."
+      },
+      "m4-02": {
+        "t": "WINDMOLEN",
+        "b": "Ga met het gezicht naar elkaar toe liggen en sla de benen om elkaars middel, tot jullie heupen elkaar raken.",
+        "n": "Langzame, diepe bewegingen."
+      },
+      "m4-03": {
+        "t": "OP SCHOOT",
+        "b": "Wie ontvangt, zit bij de ander op schoot, met het gezicht naar elkaar toe. Een stevige stoel helpt om allebei goed te zitten.",
+        "n": "Liefst een stoel zonder armleuningen."
+      },
+      "m4-04": {
+        "t": "AMAZONE",
+        "b": "Wie binnendringt, ligt op de rug. Wie ontvangt, zit erbovenop met gebogen knieën, zoals bij paardrijden. Ideaal voor de G-spot.",
+        "n": "Wie boven zit, bepaalt het ritme."
+      },
+      "m4-05": {
+        "t": "HONDJESHOUDING",
+        "b": "Wie ontvangt, zit op handen en knieën. Wie binnendringt, knielt erachter en bepaalt de diepte.",
+        "n": "Een vrije hand kan ook de clitoris prikkelen."
+      },
+      "m4-06": {
+        "t": "KATAPULT",
+        "b": "Wie ontvangt, ligt op de rug met de benen omhoog. Wie binnendringt, knielt en houdt de benen vast.",
+        "n": "Begin langzaam: deze gaat heel diep."
+      },
+      "m4-07": {
+        "t": "WAAIER",
+        "b": "Wie ontvangt, leunt met de armen op een hoger vlak, zoals een tafel, en maakt de rug licht hol. Wie binnendringt, staat erachter.",
+        "n": "Zoek een hoogte die voor jullie allebei prettig is."
+      },
+      "m4-08": {
+        "t": "TOVERBERG",
+        "b": "Wie ontvangt, knielt en omarmt een paar kussens. De ander knielt erachter en legt de borst tegen die rug.",
+        "n": "De kussens zijn essentieel: ze verdelen het gewicht."
+      },
+      "m4-09": {
+        "t": "HOGE VLUCHT",
+        "b": "Wie binnendringt, staat en draagt de ander, die armen en benen om het middel slaat.",
+        "n": "Leun tegen een muur. Kort, maar intens."
+      },
+      "m4-10": {
+        "t": "P-SPOT",
+        "b": "Ideaal voor de P-spot, met prostaatmassage. Wie ontvangt, ligt op de rug en de ander zit er comfortabel tegenover.",
+        "n": "Glijmiddel en veel praten."
+      },
+      "m4-11": {
+        "t": "69",
+        "b": "De een ligt op de rug, de ander er omgekeerd bovenop, ieders mond ter hoogte van de schoot van de ander. Tegelijk geven en krijgen.",
+        "n": "Probeer het de eerste keer op jullie zij."
+      },
+      "m4-12": {
+        "t": "KURKENTREKKER",
+        "b": "Wie oraal verwend wordt, staat. De ander zit ervoor op de grond, op de hielen. Oogcontact hoort bij het spel.",
+        "n": "Laat je handen ook elders hun werk doen."
+      },
+      "m4-13": {
+        "t": "TROON VAN DE KONINGIN",
+        "b": "Wie oraal verwend wordt, gaat op het gezicht zitten van de ander, die op de rug ligt, zonder het volle gewicht te laten rusten.",
+        "n": "Steun op je knieën voor je evenwicht."
+      },
+      "m4-14": {
+        "t": "ZEEMEERMIN",
+        "b": "Wie oraal verwend wordt, ligt op de rug met de heupen op de rand van het bed. De ander zit of knielt ervoor.",
+        "n": "De rand van het bed is jullie beste vriend."
+      },
+      "m4-15": {
+        "t": "FLUIT",
+        "b": "Wie oraal verwend wordt, ligt op de rug. De ander ligt op de buik tussen de benen, met gebogen knieën.",
+        "n": "Een kussen onder de heupen helpt."
+      },
+      "m4-16": {
+        "t": "SCHAAR",
+        "b": "Ga met het gezicht naar elkaar toe liggen, de benen in elkaar gevlochten; wie binnendringt, ligt een stukje hoger. Breng het ritme van jullie heupen op één lijn.",
+        "n": "De wrijving is ideaal om de clitoris te prikkelen."
+      },
+      "z01": {
+        "t": "ZORGEN VOOR ELKAAR",
+        "b": "Een glas water, een deken, iets lekkers. Vraag je partner wat er nu nodig is, en geef dat.",
+        "n": null
+      },
+      "z02": {
+        "t": "HET MOOISTE VAN VANNACHT",
+        "b": "Vertel allebei wat je vannacht het fijnst vond.",
+        "n": "Tot in detail: zo geniet je er twee keer van."
+      },
+      "z03": {
+        "t": "VOOR DE VOLGENDE KEER",
+        "b": "Vertel elkaar één ding dat jullie graag nog eens zouden doen en één ding dat jullie de volgende keer willen proberen.",
+        "n": null
+      },
+      "z04": {
+        "t": "DE LANGE KNUFFEL",
+        "b": "Houd elkaar een hele minuut vast, zonder te praten. Adem samen en laat de nacht even bezinken.",
+        "n": null
+      },
+      "w01": {
+        "t": "IN DE GANG. NU.",
+        "b": "Duw me tegen de muur. Eén hand in mijn nek, met de andere trek je mijn slipje naar beneden. Het jurkje blijft aan.",
+        "n": null
+      },
+      "w02": {
+        "t": "10 MINUTEN",
+        "b": "Zet de serie op pauze. Jij op je rug, ik bovenop. Ik berijd je langzaam en jij mag niet bewegen. Wie het eerst kreunt, verliest.",
+        "n": null
+      },
+      "w03": {
+        "t": "5 MINUTEN",
+        "b": "Bind mijn handen boven mijn hoofd. Ik kan niet bewegen. Jij bepaalt waar, hoe hard en hoe lang je me neukt. Ik mag alleen zeggen: meer.",
+        "n": null
+      },
+      "w04": {
+        "t": "3 MINUTEN GEBLINDDOEKT",
+        "b": "Je moet 3 minuten geblinddoekt en stil blijven liggen terwijl ik je lul zuig.",
+        "n": null
+      },
+      "w05": {
+        "t": "TOT DE RAMEN BESLAAN",
+        "b": "Parkeer waar het donker is. Kruip naar achteren. Ik ga op je zitten en ik stop pas als je klaarkomt.",
+        "n": null
+      },
+      "w06": {
+        "t": "45 SECONDEN",
+        "b": "Ga op me zitten met mij in je en beweeg 45 seconden. Klaarkomen is verboden.",
+        "n": null
+      },
+      "w07": {
+        "t": "STAAND",
+        "b": "Neuk me staand en til een van mijn benen op.",
+        "n": null
+      },
+      "w08": {
+        "t": "2 MINUTEN",
+        "b": "Masturbeer 2 minuten lang op mijn gezicht.",
+        "n": null
+      },
+      "h11": {
+        "t": "DE SUPERKRACHT",
+        "b": "Als je partner in het dagelijks leven een geheime superkracht had, welke zou dat zijn? Leg uit waarom, met een echt voorbeeld.",
+        "n": null
+      },
+      "h12": {
+        "t": "BLIND TEKENEN",
+        "b": "Teken allebei met je ogen dicht in één minuut het gezicht van de ander op papier. Laat daarna het resultaat zien.",
+        "n": "De lelijkste tekening wint."
+      },
+      "h13": {
+        "t": "DE FILM",
+        "b": "Als jullie liefdesverhaal een film was, wat zou de titel zijn en wie zou jou spelen?",
+        "n": null
+      },
+      "h14": {
+        "t": "DAT SCHATTIGE TREKJE",
+        "b": "Doe een gewoonte of typisch gebaar van je partner na. Je partner moet raden welke het is.",
+        "n": "Met liefde, maar zonder genade."
+      },
+      "h15": {
+        "t": "DE REIS",
+        "b": "Kies een plek op de wereld om samen een weekend naartoe te ontsnappen en beschrijf de eerste dag, van de ochtend tot de avond.",
+        "n": null
+      },
+      "h16": {
+        "t": "PROOST",
+        "b": "Zeg tegelijk, op drie, welk lichaamsdeel van de ander jullie het mooist vinden. Hetzelfde antwoord? Dubbele kus.",
+        "n": null
+      },
+      "h17": {
+        "t": "HET GEHEIME TIKJE",
+        "b": "Beken een eigenaardigheid van jezelf die je partner nog niet heeft ontdekt, of die hij of zij doet alsof niet te zien.",
+        "n": null
+      },
+      "h18": {
+        "t": "HET LIEDJE IN JE OOR",
+        "b": "Neurie of fluister een stukje van een liedje in het oor van je partner dat je aan hem of haar doet denken. Je partner moet raden welk liedje het is.",
+        "n": null
+      },
+      "m1-16": {
+        "t": "DE DAG DAT IK VERLIEFD WERD",
+        "b": "Vertel over een doodgewone dag waarop je voelde dat je meer van je partner hield dan ooit. Wat deed je partner en waarom raakte het je?",
+        "n": null
+      },
+      "m1-17": {
+        "t": "DE HANDEN",
+        "b": "Pak elkaars handen vast en blijf een minuut stil, terwijl je alleen naar de handen van de ander kijkt. Vertel daarna allebei wat je hebt ontdekt.",
+        "n": null
+      },
+      "m1-18": {
+        "t": "WAT ME RUST GEEFT",
+        "b": "Vertel je partner iets wat hij of zij doet dat je rust geeft, hoe klein ook.",
+        "n": "Kleine dingen tellen ook."
+      },
+      "m1-19": {
+        "t": "HET EERSTE BERICHT",
+        "b": "Probeer samen het eerste bericht dat jullie elkaar stuurden, of jullie eerste lange gesprek, terug te halen. Wie weet er het meest van?",
+        "n": null
+      },
+      "m1-20": {
+        "t": "EEN KLEINE BELOFTE",
+        "b": "Beloof je partner iets kleins en concreets voor deze week. Iets wat je hoe dan ook kunt waarmaken.",
+        "n": null
+      },
+      "m1-21": {
+        "t": "HET BEELD IN JE HOOFD",
+        "b": "Beschrijf een beeld van je partner dat je in je hoofd hebt bewaard en nooit hebt verteld. Waar was het, wat droeg je partner, hoe keek hij of zij naar je?",
+        "n": null
+      },
+      "m1-22": {
+        "t": "MIJN LICHAAM ZEGT",
+        "b": "Welk deel van je lichaam vraagt deze week om extra aandacht: je rug, je voeten, je hoofd, je huid? Je partner noteert het.",
+        "n": "Kan later worden ingelost."
+      },
+      "m1-23": {
+        "t": "HET LIJSTJE VAN DRIE",
+        "b": "Maak samen een lijstje van drie dingen die jullie als stel nog voor het eind van het jaar willen doen. Eén ervan moet gewaagd zijn.",
+        "n": null
+      },
+      "m1-24": {
+        "t": "WAT IK BEWONDER",
+        "b": "Vertel je partner wat je bewondert aan hoe hij of zij in het leven staat, met een concreet voorbeeld.",
+        "n": null
+      },
+      "m1-25": {
+        "t": "DE THERMOMETER",
+        "b": "Hoeveel verlangen voelde je deze week naar je partner, op een schaal van 1 tot 10? Vertel welk moment het hoogste cijfer kreeg.",
+        "n": null
+      },
+      "m1-26": {
+        "t": "VOORHOOFD AAN VOORHOOFD",
+        "b": "Leg twee minuten je voorhoofden tegen elkaar, met je ogen dicht. Adem alleen en voel het gewicht van het hoofd van de ander.",
+        "n": null
+      },
+      "m1-27": {
+        "t": "DE EERSTE KEER SAMEN",
+        "b": "Vertel wat je dacht en voelde de eerste keer dat jullie intiem waren. Wat je nooit hardop hebt gezegd.",
+        "n": null
+      },
+      "m1-28": {
+        "t": "DE ANGST",
+        "b": "Is er iets intiems wat je eng vindt of waar je je voor schaamt om te vragen? Zeg het nu. Je partner mag alleen antwoorden: ‘dank je dat je het me vertelt’.",
+        "n": "Niet discussiëren, alleen luisteren."
+      },
+      "m1-29": {
+        "t": "DE DROOM",
+        "b": "Vertel over een erotische droom die je hebt gehad, met of zonder je partner. Met alle details die je durft.",
+        "n": null
+      },
+      "m1-30": {
+        "t": "WAT IK HET MEEST MIS",
+        "b": "Wat deden jullie in het begin van jullie relatie dat je nu mist? Wat is er nodig om het weer te doen?",
+        "n": null
+      },
+      "m1-31": {
+        "t": "HET PRECIEZE MOMENT",
+        "b": "Vertel over het precieze moment, op een nacht samen, waarop je het meeste verlangen voelde. Wat deed je partner om dat op te roepen?",
+        "n": null
+      },
+      "m1-32": {
+        "t": "BEGEERD WORDEN",
+        "b": "Wanneer voelde je je het meest begeerd door je partner? En wat heb je nodig om dat vaker te voelen?",
+        "n": null
+      },
+      "m1-33": {
+        "t": "HET WOORD",
+        "b": "Welk woord zou je je partner in het heetst van het moment graag in je oor horen fluisteren? Zeg het eerst zelf, eens horen hoe het klinkt.",
+        "n": null
+      },
+      "m1-34": {
+        "t": "DE EERSTE FANTASIE",
+        "b": "Wat is de eerste fantasie die je je kunt herinneren? Is die er nog of is hij veranderd?",
+        "n": null
+      },
+      "m1-35": {
+        "t": "WAT IK NIET ZEI",
+        "b": "Vertel iets wat je in bed heerlijk vond en wat je toen uit schaamte niet hebt gezegd.",
+        "n": "Beter laat dan nooit."
+      },
+      "m1-36": {
+        "t": "DE PLEK",
+        "b": "Op welke plek buitenshuis heb je ooit over je partner gefantaseerd? Beschrijf de scène.",
+        "n": null
+      },
+      "m1-37": {
+        "t": "JE EIGEN LICHAAM",
+        "b": "Van welk deel van je lichaam vind je het moeilijk om te houden? Je partner kijkt je aan en zegt wat hij of zij van dat deel vindt.",
+        "n": "Met tederheid."
+      },
+      "m1-38": {
+        "t": "DE VERBINDING",
+        "b": "Waardoor voel je je het meest verbonden met je partner: praten, aanraken, samen lachen of seks? Waarom?",
+        "n": null
+      },
+      "m1-39": {
+        "t": "DE GRENS",
+        "b": "Noem één ding dat je vandaag echt niet wilt doen. Je partner respecteert het zonder om uitleg te vragen.",
+        "n": "Nee zeggen is ook intimiteit."
+      },
+      "m1-40": {
+        "t": "DE GEDACHTE VAN VANDAAG",
+        "b": "Beken wanneer je overdag voor het laatst op een seksuele manier aan je partner dacht. Waar was je en wat stelde je je voor?",
+        "n": null
+      },
+      "m1-41": {
+        "t": "WAT JE ME LEERDE",
+        "b": "Wat heb je dankzij je partner over je eigen genot ontdekt?",
+        "n": null
+      },
+      "m1-42": {
+        "t": "DE OPEN BRIEF",
+        "b": "Als je één ding aan jullie seksleven kon veranderen, zonder iemand te kwetsen, wat zou dat zijn?",
+        "n": "Liefdevol gezegd, rustig aangehoord."
+      },
+      "m1-43": {
+        "t": "HET RITME",
+        "b": "Hou je van langzaam en lang, of snel en intens? Hangt het van de dag af? Vertel wanneer je wat hebt.",
+        "n": null
+      },
+      "m1-44": {
+        "t": "DE ONZEKERHEID",
+        "b": "Waardoor twijfel je in bed aan jezelf? Je partner antwoordt met drie dingen die hij of zij in jou ziet en heerlijk vindt.",
+        "n": null
+      },
+      "m1-45": {
+        "t": "HET GEHEIM VAN DE SPIEGEL",
+        "b": "Heb je ooit in de spiegel gekeken en gedacht: ‘vandaag zou ik mezelf willen’? Vertel je partner wanneer dat was en wat je aanhad.",
+        "n": null
+      },
+      "m1-46": {
+        "t": "DE VERBODEN VRAAG",
+        "b": "Stel je partner de intieme vraag die je nooit durfde te stellen. Je partner mag passen, maar niet liegen.",
+        "n": null
+      },
+      "m2-16": {
+        "t": "HET HAAR",
+        "b": "Je partner legt het hoofd op je schoot. Streel twee minuten lang met je vingertoppen het haar en de hoofdhuid.",
+        "n": "Langzaam, van het voorhoofd naar de nek."
+      },
+      "m2-17": {
+        "t": "ELKAARS HANDEN",
+        "b": "Masseer drie minuten de handen van je partner: elke vinger, de handpalm, de pols. Zonder haast.",
+        "n": null
+      },
+      "m2-18": {
+        "t": "DE HALS",
+        "b": "Ga met alleen je lippen over de hals van je partner, zonder te zoenen: net rakend. Van het oor naar het sleutelbeen, aan beide kanten.",
+        "n": null
+      },
+      "m2-19": {
+        "t": "DE VOETEN",
+        "b": "Je partner gaat liggen en jij masseert drie minuten de voeten. Stevige druk onder de voet, zacht tussen de tenen.",
+        "n": "Met crème of olie, als je die hebt."
+      },
+      "m2-20": {
+        "t": "DE VEER",
+        "b": "Ga met iets zachts – een veer, een sjaal of de punt van je haar – over de armen en rug van je partner, die de ogen dicht heeft.",
+        "n": null
+      },
+      "m2-21": {
+        "t": "LETTERS OP DE RUG",
+        "b": "Schrijf met je vinger een woord op de rug van je partner. Je partner moet het raden. Goed geraden? Dan kiest je partner waar je een kus krijgt.",
+        "n": null
+      },
+      "m2-22": {
+        "t": "LEPELTJE LIGGEN",
+        "b": "Ga op je zij liggen, de een achter de ander. Wie achter ligt, streelt drie minuten de buik, armen en borst van wie voor ligt, zonder lager te gaan.",
+        "n": null
+      },
+      "m2-23": {
+        "t": "HET GEZICHT",
+        "b": "Je partner sluit de ogen. Ga met je vingertoppen over het gezicht alsof je het uit je hoofd leert: wenkbrauwen, oogleden, lippen, kin.",
+        "n": null
+      },
+      "m2-24": {
+        "t": "DE SCHOUDERMASSAGE",
+        "b": "Vier minuten massage van de schouders en de nek van je partner. Vraag twee keer of het harder of zachter mag.",
+        "n": null
+      },
+      "m2-25": {
+        "t": "DE GETELDE KUSSEN",
+        "b": "Geef je partner tien langzame kussen op tien verschillende plekken. Tel ze hardop. De tiende plek kiest je partner.",
+        "n": null
+      },
+      "m2-26": {
+        "t": "ALLEEN VINGERTOPPEN",
+        "b": "Allebei de ogen dicht. Verken twee minuten het gezicht en de armen van de ander, alleen met je vingertoppen, zonder te praten.",
+        "n": null
+      },
+      "m2-27": {
+        "t": "WARME ADEM",
+        "b": "Beweeg je half geopende lippen op een centimeter van de huid van je partner, van de pols naar de schouder, en adem warme lucht uit. Niet aanraken.",
+        "n": null
+      },
+      "m2-28": {
+        "t": "DE ONDERRUG",
+        "b": "Masseer de onderrug van je partner drie minuten met open handpalmen, in langzame cirkels.",
+        "n": "Daar zit de spanning van de dag."
+      },
+      "m2-29": {
+        "t": "DE KAART MET JE LIPPEN",
+        "b": "Kus langzaam de drie plekken die je partner als favoriet heeft genoemd. Nog niet genoemd? Dan nu.",
+        "n": null
+      },
+      "m2-30": {
+        "t": "HUID OP HUID",
+        "b": "Trek allebei je bovenstuk uit en omhels elkaar twee minuten zonder te bewegen. Voel alleen de warmte van de ander.",
+        "n": null
+      },
+      "m2-31": {
+        "t": "HET GEFLUISTER",
+        "b": "Fluister twee minuten lang in het oor van je partner wat je zou doen als er geen regels waren. Zonder aanraken.",
+        "n": "Je partner mag niets terugzeggen."
+      },
+      "m2-32": {
+        "t": "HET KLEDINGSTUK",
+        "b": "Trek je partner één kledingstuk uit, welk je maar wilt, zo langzaam als je kunt. Zonder te zoenen.",
+        "n": null
+      },
+      "m2-33": {
+        "t": "DE STILLE KUS",
+        "b": "Zoen een hele minuut zonder je lippen of handen te bewegen. Alleen het contact.",
+        "n": "Moeilijker dan het lijkt."
+      },
+      "m2-34": {
+        "t": "HANDEN OP DE RUG",
+        "b": "Je partner houdt de handen op de rug en mag ze niet gebruiken. Jij hebt drie minuten om je partner te kussen waar je maar wilt, behalve op de mond.",
+        "n": null
+      },
+      "m2-35": {
+        "t": "HET BEVEL",
+        "b": "Geef je partner een eenvoudig, sensueel bevel: kom dichterbij, draai je om, kijk me aan. Je partner moet het langzaam uitvoeren.",
+        "n": null
+      },
+      "m2-36": {
+        "t": "DE LANGE BLIK",
+        "b": "Kijk elkaar twee minuten in de ogen, op een handbreedte afstand. Je mag elkaars handen aanraken, verder niets.",
+        "n": null
+      },
+      "m2-37": {
+        "t": "DE KORTE STRIPTEASE",
+        "b": "Een minuut striptease voor je partner, met of zonder muziek. Je hoeft niet af te maken: alleen uitdagen.",
+        "n": "Lachen mag."
+      },
+      "m2-38": {
+        "t": "BIJNA ER",
+        "b": "Kus je partner langzaam van de mond naar beneden. Als je er bijna bent, ga je weer omhoog. Twee keer.",
+        "n": null
+      },
+      "m2-39": {
+        "t": "HETE WAARHEID",
+        "b": "Stel een ja-of-neevraag over wat je partner vannacht wil. Voor elk ‘ja’ trek jij een kledingstuk uit.",
+        "n": null
+      },
+      "m2-40": {
+        "t": "GEBLINDDOEKT",
+        "b": "Blinddoek je partner met een sjaal. Drie minuten kussen en strelen op plekken die je partner niet verwacht.",
+        "n": "Vraag eerst of het goed voelt."
+      },
+      "m2-41": {
+        "t": "HET CADEAU",
+        "b": "Kies een deel van het lichaam van je partner en geef het een hele minuut al je aandacht, alsof het een cadeau is. Je partner mag niet bewegen.",
+        "n": null
+      },
+      "m2-42": {
+        "t": "DE HANDENSPIEGEL",
+        "b": "De een streelt langzaam het eigen lichaam. De ander moet elke beweging precies nadoen op het lichaam van de een.",
+        "n": null
+      },
+      "m2-43": {
+        "t": "OVER DE KLEREN",
+        "b": "Twee minuten strelen over de kleren heen, waar je maar wilt. Je hand eronder steken is verboden.",
+        "n": "Stof kan ook opwinden."
+      },
+      "m2-44": {
+        "t": "HET BERICHTJE",
+        "b": "Stuur je partner een berichtje met wat je hierna wilt laten gebeuren. Je partner moet het hardop voorlezen.",
+        "n": null
+      },
+      "m2-45": {
+        "t": "DICHT TEGEN ELKAAR",
+        "b": "Zet een langzaam nummer op en dans dicht tegen je partner aan, heupen tegen elkaar. Handen gebruiken mag niet.",
+        "n": null
+      },
+      "m2-46": {
+        "t": "IJS IN JE MOND",
+        "b": "Neem een ijsblokje in je mond en kus de hals, de borst en de navel van je partner. Koud en warm.",
+        "n": null
+      },
+      "m2-47": {
+        "t": "DE GEFLUISTERDE BELOFTE",
+        "b": "Fluister je partner toe wat je als eerste gaat doen als deze fase voorbij is. En dan: waarmaken.",
+        "n": null
+      },
+      "m3-20": {
+        "t": "DE OLIE",
+        "b": "Vijf minuten massage met olie over het hele lichaam van je partner. Eerst de rug, dan de voorkant. Niet meteen naar het voor de hand liggende.",
+        "n": "Het einde bepaalt je partner."
+      },
+      "m3-21": {
+        "t": "DE DIJEN",
+        "b": "Drie minuten kussen en strelen aan de binnenkant van de dijen van je partner. Zonder het midden te bereiken.",
+        "n": "Het wachten hoort bij het genot."
+      },
+      "m3-22": {
+        "t": "DE LEIDENDE HAND",
+        "b": "Je partner pakt je hand en leidt die over het eigen lichaam, om je precies te laten zien hoe hij of zij aangeraakt wil worden. Vier minuten. Jij leert alleen.",
+        "n": null
+      },
+      "m3-23": {
+        "t": "KIJK NAAR ME",
+        "b": "Raak jezelf vijf minuten aan terwijl je partner toekijkt. Je partner kijkt alleen, zonder aan te raken.",
+        "n": "Het is een cadeau, geen examen."
+      },
+      "m3-24": {
+        "t": "DE TRAGE TONG",
+        "b": "Drie minuten heel langzame orale seks: platte tong, lange bewegingen, niet versnellen, ook niet als je partner erom vraagt.",
+        "n": null
+      },
+      "m3-25": {
+        "t": "HET ALFABET",
+        "b": "Teken met je tong of je vingers letters van het alfabet op de gevoeligste plek van je partner. Laat het weten als je de favoriete letter hebt gevonden.",
+        "n": "Gebruik de winnende letter tot het eind."
+      },
+      "m3-26": {
+        "t": "TWEE PLEKKEN",
+        "b": "Stimuleer je partner op twee plekken tegelijk, met beide handen, vier minuten lang. Laat je partner zeggen welke combinatie het lekkerst is.",
+        "n": null
+      },
+      "m3-27": {
+        "t": "OP HET RANDJE",
+        "b": "Breng je partner met je handen of mond bijna tot een orgasme en stop dan. Herhaal dat drie keer. De vierde keer stop je niet.",
+        "n": "Vraag het bij elke ronde."
+      },
+      "m3-28": {
+        "t": "HET GEKREUN",
+        "b": "Drie minuten intiem strelen. De regel: wie ontvangt, zegt hardop wat hij of zij voelt. Niets inslikken.",
+        "n": null
+      },
+      "m3-29": {
+        "t": "ALLEEN DE LIPPEN",
+        "b": "Twee minuten orale seks met alleen je lippen, zonder tong. Daarna twee minuten alleen met je tong. Je partner kiest de winnaar.",
+        "n": null
+      },
+      "m3-30": {
+        "t": "HET HELE LICHAAM",
+        "b": "Kus je partner van top tot teen, zonder één stukje over te slaan. Vijf minuten. Het intieme deel geldt niet als binnenweg.",
+        "n": null
+      },
+      "m3-31": {
+        "t": "GEKRUISTE HANDEN",
+        "b": "Streel elkaar tegelijk, tegenover elkaar, drie minuten lang. Kijk elkaar de hele tijd in de ogen.",
+        "n": null
+      },
+      "m3-32": {
+        "t": "HET SPEELTJE",
+        "b": "Hebben jullie een speeltje? Gebruik het vier minuten bij je partner, volgens diens aanwijzingen. Geen speeltje? Gebruik je handen en zet het op het boodschappenlijstje voor de volgende keer.",
+        "n": null
+      },
+      "m3-33": {
+        "t": "DE DRUK",
+        "b": "Probeer met je hand drie verschillende soorten druk op het geslacht van je partner: heel zacht, gemiddeld en stevig. Je partner kiest waarmee je doorgaat.",
+        "n": null
+      },
+      "m3-34": {
+        "t": "HET NEURIËN",
+        "b": "Neurie tijdens het beffen of pijpen een liedje met je mond dicht. De trilling doet de rest. Drie minuten.",
+        "n": null
+      },
+      "m3-35": {
+        "t": "EEN BAD VAN KUSSEN",
+        "b": "Je partner ligt op de buik. Kus de hele rug, de billen en de achterkant van de benen, zonder haast.",
+        "n": null
+      },
+      "m3-36": {
+        "t": "DE ZANDLOPER",
+        "b": "Drie minuten heel langzaam intiem strelen. Elke minuut ga je iets sneller. De laatste op je maximum.",
+        "n": null
+      },
+      "m3-37": {
+        "t": "DE ORALE ESTAFETTE",
+        "b": "De een geeft een minuut orale seks, dan wisselen jullie. Ga zo door tot iemand vraagt om niet te stoppen.",
+        "n": null
+      },
+      "m3-38": {
+        "t": "OGEN DICHT",
+        "b": "Je partner laat zich vier minuten met de ogen dicht aanraken. Jij wisselt handen, mond en adem af, zonder het aan te kondigen.",
+        "n": null
+      },
+      "m3-39": {
+        "t": "HET VERZOEK",
+        "b": "Je partner vraagt je hardop, in duidelijke woorden, wat je nu moet doen. Jij doet het precies zo.",
+        "n": "Te verlegen? Dan in je oor."
+      },
+      "m3-40": {
+        "t": "ZONDER HAAST",
+        "b": "Tien minuten seks in een supertraag tempo, alsof jullie alle tijd van de wereld hebben. Versnellen verboden.",
+        "n": "Adem samen."
+      },
+      "m3-41": {
+        "t": "DRIE STANDJES",
+        "b": "Vrij in drie verschillende standjes. Ieder kiest er één, het derde kiezen jullie samen.",
+        "n": null
+      },
+      "m3-42": {
+        "t": "DE ONBEKENDEN",
+        "b": "Jullie hebben elkaar net in een bar ontmoet. De een nodigt de ander mee naar huis. Speel de scène 15 minuten, met andere namen.",
+        "n": "Niemand mag uit zijn rol vallen."
+      },
+      "m3-43": {
+        "t": "MEER OF ZACHTER",
+        "b": "Telkens als de een tijdens de seks ‘meer’ zegt, verhoogt de ander de intensiteit. Bij ‘zachter’ gaat het omlaag. Alleen die twee woorden.",
+        "n": null
+      },
+      "m3-44": {
+        "t": "DE BAAS",
+        "b": "Deze kaart geeft jou de controle: jij bepaalt het standje, het ritme en wanneer het eindigt. Je partner mag alleen ja zeggen of het stopwoord.",
+        "n": null
+      },
+      "m3-45": {
+        "t": "BUITEN DE SLAAPKAMER",
+        "b": "Ga verder op een andere plek in huis: de keuken, de bank, de douche. Kies samen en ga meteen.",
+        "n": "Doe de gordijnen goed dicht."
+      },
+      "m3-46": {
+        "t": "GEEN GELUID",
+        "b": "Twee minuten seks in absolute stilte, alsof iemand jullie kan horen. Wie het eerst geluid maakt, kiest een zoete straf voor zichzelf.",
+        "n": null
+      },
+      "m3-47": {
+        "t": "DE MASSEUR",
+        "b": "De een is de masseur, de ander de klant die om een speciale behandeling vraagt. Improviseer van de massagetafel tot waar jullie uitkomen.",
+        "n": null
+      },
+      "m3-48": {
+        "t": "VIEZE WOORDJES",
+        "b": "Zeg tijdens de seks allebei hardop drie dingen die je heerlijk vindt als de ander ze bij je doet. Niets afzwakken.",
+        "n": null
+      },
+      "m3-49": {
+        "t": "GEBLINDDOEKT TOT HET EIND",
+        "b": "Wie ontvangt, is vijf minuten lang geblinddoekt tijdens de seks. Hij of zij weet niet wat er komt.",
+        "n": "Spreek vooraf het stopwoord nog even door."
+      },
+      "m3-50": {
+        "t": "DE VLUGGERTJE",
+        "b": "Jullie hebben vijf minuten, geen seconde meer, alsof er elk moment iemand thuiskomt. Alles mag, behalve helemaal uitkleden.",
+        "n": null
+      },
+      "m3-51": {
+        "t": "TWEE ORGASMES",
+        "b": "Het doel: wie ontvangt, komt vannacht twee keer klaar. De tweede keer met een andere techniek dan de eerste.",
+        "n": "Geen druk: de weg ernaartoe telt ook."
+      },
+      "m3-52": {
+        "t": "DE PAUZE HALVERWEGE",
+        "b": "Stop midden in de seks een minuut helemaal, zonder los te laten, alleen zoenend. Als de wekker gaat, ga je verder met nog meer zin dan eerst.",
+        "n": "De pauze laat de temperatuur stijgen."
+      },
+      "m3-53": {
+        "t": "DE LERAAR",
+        "b": "De een leert de ander stap voor stap hoe hij of zij genot geeft, alsof het de eerste les is. De leerling maakt aantekeningen met de handen.",
+        "n": null
+      },
+      "m3-54": {
+        "t": "WISSEL VAN DE MACHT",
+        "b": "Elke twee minuten wisselt wie de baas is. Wie de baas is, kiest standje en ritme. Ga door tot iemand zich overgeeft.",
+        "n": null
+      },
+      "m3-55": {
+        "t": "HET LICHT AAN",
+        "b": "Deze keer met het licht aan en elkaar de hele tijd aankijkend. Niet verstoppen.",
+        "n": "Lastig? Begin met gedimd licht."
+      },
+      "m3-56": {
+        "t": "TEGEN DE DEUR",
+        "b": "Staand, tegen een deur of muur, zo lang als je benen het volhouden. Daarna maken jullie het af in bed.",
+        "n": null
+      },
+      "m3-57": {
+        "t": "DE PRIJS",
+        "b": "Wie bij de vorige kaart als eerste klaarkwam, of wie door loting wordt gekozen, krijgt tien minuten die alleen om zijn of haar genot draaien.",
+        "n": "De ander vraagt niets terug."
+      },
+      "m3-58": {
+        "t": "DE KASTSPIEGEL",
+        "b": "Ga voor een grote spiegel staan en doe het terwijl je naar jullie spiegelbeeld kijkt, en kijk elkaar dáár in de ogen.",
+        "n": null
+      },
+      "m3-59": {
+        "t": "ALTIJD JA",
+        "b": "Tien minuten waarin het enige toegestane woord ‘ja’ is. Elk ja vraagt om meer. Het stopwoord blijft gelden.",
+        "n": null
+      },
+      "m3-60": {
+        "t": "DE FANTASIE VAN VANNACHT",
+        "b": "Kies een van de fantasieën die jullie bij Bekentenissen vertelden en breng die nu in bed, in de versie die jullie allebei goed vinden.",
+        "n": null
+      },
+      "m3-61": {
+        "t": "TOT HET EINDE",
+        "b": "Geen kaarten, geen regels, geen klok. Deze keer tot jullie allebei klaarkomen. Daarna: een lange knuffel.",
+        "n": null
+      },
+      "m4-17": {
+        "t": "LEPELTJE",
+        "b": "Op jullie zij, de een achter de ander. Wie penetreert, komt van achteren binnen en slaat een arm om de taille van de ander.",
+        "n": "Ideaal om het langzaam te doen en de hals te kussen."
+      },
+      "m4-18": {
+        "t": "DE LOTUS",
+        "b": "Wie penetreert, zit in kleermakerszit. Wie ontvangt, gaat er bovenop zitten, gezicht naar gezicht, met de benen om de ander heen.",
+        "n": "Heel intiem: kijk elkaar in de ogen."
+      },
+      "m4-19": {
+        "t": "OMGEKEERDE AMAZONE",
+        "b": "Wie penetreert, ligt op de rug. Wie ontvangt, zit er met de rug naartoe bovenop en bepaalt het ritme, met de handen op diens dijen.",
+        "n": "Wie onder ligt, heeft de handen vrij voor rug en billen."
+      },
+      "m4-20": {
+        "t": "HET AAMBEELD",
+        "b": "Wie ontvangt, ligt op de rug en trekt de knieën naar de borst. Wie penetreert, komt er van voren bovenop.",
+        "n": "Heel diep: begin langzaam."
+      },
+      "m4-21": {
+        "t": "DE STER",
+        "b": "Wie ontvangt, ligt op de rug met één been gestrekt en één gebogen. Wie penetreert, komt er zijdelings, schuin in.",
+        "n": "Comfortabel en lang vol te houden."
+      },
+      "m4-22": {
+        "t": "DE BEDRAND",
+        "b": "Wie ontvangt, ligt op de rug met de heupen op de rand van het bed en de benen op de schouders van de ander, die staat.",
+        "n": "De hoogte van het bed is cruciaal."
+      },
+      "m4-23": {
+        "t": "DE KIKKER",
+        "b": "Wie ontvangt, ligt op de buik met de benen een klein beetje gespreid. Wie penetreert, ligt erbovenop, steunend op de onderarmen.",
+        "n": "Een kussen onder de heupen verandert alles."
+      },
+      "m4-24": {
+        "t": "DE KRUIWAGEN",
+        "b": "Wie ontvangt, steunt met de handen op de grond. Wie penetreert, staat en houdt de benen van de ander op heuphoogte vast.",
+        "n": "Kort en grappig. Liefst op een kleed."
+      },
+      "m4-25": {
+        "t": "DE STOEL",
+        "b": "Wie penetreert, zit op een stevige stoel. Wie ontvangt, gaat er met de rug naartoe bovenop zitten, met de voeten op de grond.",
+        "n": "Wie achter zit, kan de hele voorkant strelen."
+      },
+      "m4-26": {
+        "t": "DE VLINDER",
+        "b": "Wie ontvangt, ligt op de rand van een tafel of het bed, met de heupen omhoog. Wie penetreert, staat en houdt de heupen vast.",
+        "n": "Leg er een handdoek of kussen onder."
+      },
+      "m4-27": {
+        "t": "DE BRUG",
+        "b": "Wie penetreert, ligt op de rug met gebogen knieën. Wie ontvangt, zit erbovenop met het gezicht naar de voeten en steunt met de handen naar achteren.",
+        "n": "Verander de hoek door je gewicht te verplaatsen."
+      },
+      "m4-28": {
+        "t": "DE OMHELZING",
+        "b": "Zittend op het bed, tegenover elkaar. Wie ontvangt, zit op de dijen van de ander en jullie houden elkaar stevig vast.",
+        "n": "Meer wrijving dan beweging: ideaal voor de clitoris."
+      },
+      "m4-29": {
+        "t": "DE BOOG",
+        "b": "Wie penetreert, knielt en zit op de hielen. Wie ontvangt, gaat er met de rug naartoe bovenop zitten en leunt achterover tegen de borst van de ander.",
+        "n": "De handen van wie achter zit, zijn vrij voor alles."
+      },
+      "m4-30": {
+        "t": "DE LIFT",
+        "b": "Staand zet wie ontvangt één voet op een stoel of op de bedrand. Wie penetreert, komt van voren binnen.",
+        "n": "Handig als het lengteverschil zo wordt gecompenseerd."
+      },
+      "m4-31": {
+        "t": "DE BANKKUS",
+        "b": "Wie oraal verwend wordt, zit op de rand van de bank met de benen gespreid. De ander knielt op een kussen op de grond.",
+        "n": "Comfort eerst: spaar je knieën."
+      },
+      "m4-32": {
+        "t": "STAANDE DOGGY",
+        "b": "Wie ontvangt, staat en buigt voorover, met de handen op het bed. Wie penetreert, staat erachter.",
+        "n": "Eén hand op de heup, de andere vrij om te strelen."
+      },
+      "m4-33": {
+        "t": "DE KAARS",
+        "b": "Wie ontvangt, ligt op de rug en legt beide gestrekte benen op één schouder van de ander, die knielt.",
+        "n": "Benen tegen elkaar geeft meer wrijving."
+      },
+      "m4-34": {
+        "t": "DE 69 OP JE ZIJ",
+        "b": "Op jullie zij, in tegengestelde richting, ieder met het hoofd ter hoogte van het geslacht van de ander. Gebruik de dij van de ander als kussen.",
+        "n": "Comfortabeler en langer vol te houden dan de klassieke 69."
+      },
+      "m4-35": {
+        "t": "DE ROMEINSE",
+        "b": "Wie penetreert, ligt op de rug. Wie ontvangt, zit er van voren bovenop en buigt voorover tot borst op borst.",
+        "n": "Zoenen, wrijven en korte bewegingen."
+      },
+      "m4-36": {
+        "t": "DE ACROBAAT",
+        "b": "Wie ontvangt, ligt op de rug en tilt de heupen op, met de handen in de onderrug. Wie penetreert, knielt en ondersteunt die.",
+        "n": "Alleen als jullie allebei energie hebben. Kort maar intens."
+      },
+      "z05": {
+        "t": "HET WOORD VAN VANNACHT",
+        "b": "Vat de nacht allebei samen in één woord. Leg daarna uit waarom je dat woord koos.",
+        "n": null
+      },
+      "z06": {
+        "t": "DE LAATSTE KNUFFEL",
+        "b": "Vraag je partner waar hij of zij nog een laatste kus wil voor het slapengaan, en geef die.",
+        "n": null
+      },
+      "z07": {
+        "t": "DANK JE VOOR",
+        "b": "Zeg tegen je partner ‘dank je voor…’ en maak de zin af met iets concreets van vannacht.",
+        "n": "Kijk je partner daarbij in de ogen."
+      },
+      "z08": {
+        "t": "DE VOLGENDE NACHT",
+        "b": "Kies nu al de dag van jullie volgende nacht en zet hem in je telefoon. Geef het afspraakje een geheime naam.",
+        "n": null
+      },
+      "z09": {
+        "t": "SAMEN ADEMEN",
+        "b": "Ga in elkaars armen liggen en adem twee minuten in hetzelfde ritme, zonder te praten. Laat je lichaam tot rust komen naast de ander.",
+        "n": null
+      }
+    },
+    "extras": {
+      "secretos": {
+        "nombre": "10.000 Geheimen",
+        "sub": "Vragen om elkaar tot in elk hoekje te leren kennen."
+      },
+      "sincensura": {
+        "nombre": "Ongecensureerde modus",
+        "sub": "Dezelfde nachten, zonder filter."
+      },
+      "afterdark": {
+        "nombre": "Set Lichten Uit",
+        "sub": "Kaarten voor als het licht uitgaat."
+      },
+      "sinlimites": {
+        "nombre": "Set Zonder Grenzen",
+        "sub": "Voor koppels die alles al hebben geprobeerd."
+      },
+      "kamasutra": {
+        "nombre": "De grote kamasutra",
+        "sub": "30 posities, stap voor stap uitgelegd."
+      },
+      "reto30": {
+        "nombre": "30-nachtenuitdaging",
+        "sub": "Eén kaart per nacht, een hele maand lang."
+      }
+    }
+  },
+  "estructura": {
+    "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+    "por_etapa": {
+      "corto": 3,
+      "hora": 5,
+      "noche": 8
+    },
+    "por_etapa_posiciones": {
+      "corto": 3,
+      "hora": 5,
+      "noche": 8
+    },
+    "etapas": [
+      {
+        "id": "hielo",
+        "papel": "marfil",
+        "cartas": [
+          "h04",
+          "h01",
+          "h02",
+          "h03",
+          "h05",
+          "h06",
+          "h08",
+          "h07",
+          "h09",
+          "h10",
+          "h11",
+          "h12",
+          "h13",
+          "h14",
+          "h15",
+          "h16",
+          "h17",
+          "h18"
+        ]
+      },
+      {
+        "id": "complicidad",
+        "papel": "marfil",
+        "cartas": [
+          "m1-01",
+          "m1-08",
+          "m1-05",
+          "m1-10",
+          "m1-06",
+          "m1-13",
+          "m1-11",
+          "m1-16",
+          "m1-17",
+          "m1-18",
+          "m1-19",
+          "m1-20",
+          "m1-21",
+          "m1-22",
+          "m1-23",
+          "m1-24",
+          "m1-25",
+          "m1-26"
+        ]
+      },
+      {
+        "id": "confesiones",
+        "papel": "champan",
+        "cartas": [
+          "m1-07",
+          "m1-02",
+          "m1-09",
+          "m1-04",
+          "m1-12",
+          "m1-03",
+          "m1-14",
+          "m1-15",
+          "m1-27",
+          "m1-28",
+          "m1-29",
+          "m1-30",
+          "m1-31",
+          "m1-32",
+          "m1-33",
+          "m1-34",
+          "m1-35",
+          "m1-36",
+          "m1-37",
+          "m1-38",
+          "m1-39",
+          "m1-40",
+          "m1-41",
+          "m1-42",
+          "m1-43",
+          "m1-44",
+          "m1-45",
+          "m1-46"
+        ]
+      },
+      {
+        "id": "caricias",
+        "papel": "rosa",
+        "cartas": [
+          "m2-13",
+          "m2-12",
+          "m2-01",
+          "m2-05",
+          "m2-10",
+          "m2-04",
+          "m2-07",
+          "m2-16",
+          "m2-17",
+          "m2-18",
+          "m2-19",
+          "m2-20",
+          "m2-21",
+          "m2-22",
+          "m2-23",
+          "m2-24",
+          "m2-25",
+          "m2-26",
+          "m2-27",
+          "m2-28",
+          "m2-29",
+          "m2-30"
+        ]
+      },
+      {
+        "id": "tension",
+        "papel": "vino",
+        "cartas": [
+          "m2-02",
+          "m2-03",
+          "m2-08",
+          "m2-11",
+          "m2-06",
+          "m2-14",
+          "m2-09",
+          "m2-15",
+          "w01",
+          "m2-31",
+          "m2-32",
+          "m2-33",
+          "m2-34",
+          "m2-35",
+          "m2-36",
+          "m2-37",
+          "m2-38",
+          "m2-39",
+          "m2-40",
+          "m2-41",
+          "m2-42",
+          "m2-43",
+          "m2-44",
+          "m2-45",
+          "m2-46",
+          "m2-47"
+        ]
+      },
+      {
+        "id": "fuego",
+        "papel": "granate",
+        "cartas": [
+          "m3-05",
+          "m3-13",
+          "m3-14",
+          "m3-06",
+          "m3-03",
+          "m3-04",
+          "m3-01",
+          "m3-02",
+          "m3-12",
+          "w04",
+          "m3-20",
+          "m3-21",
+          "m3-22",
+          "m3-23",
+          "m3-24",
+          "m3-25",
+          "m3-26",
+          "m3-27",
+          "m3-28",
+          "m3-29",
+          "m3-30",
+          "m3-31",
+          "m3-32",
+          "m3-33",
+          "m3-34",
+          "m3-35",
+          "m3-36",
+          "m3-37",
+          "m3-38",
+          "m3-39"
+        ]
+      },
+      {
+        "id": "sinfrenos",
+        "papel": "noche",
+        "cartas": [
+          "m3-15",
+          "m3-17",
+          "m3-07",
+          "m3-08",
+          "m3-19",
+          "m3-11",
+          "m3-18",
+          "m3-09",
+          "m3-10",
+          "m3-16",
+          "w02",
+          "w03",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "m3-40",
+          "m3-41",
+          "m3-42",
+          "m3-43",
+          "m3-44",
+          "m3-45",
+          "m3-46",
+          "m3-47",
+          "m3-48",
+          "m3-49",
+          "m3-50",
+          "m3-51",
+          "m3-52",
+          "m3-53",
+          "m3-54",
+          "m3-55",
+          "m3-56",
+          "m3-57",
+          "m3-58",
+          "m3-59",
+          "m3-60",
+          "m3-61"
+        ]
+      },
+      {
+        "id": "posiciones",
+        "papel": "noche",
+        "cartas": [
+          "m4-01",
+          "m4-07",
+          "m4-10",
+          "m4-12",
+          "m4-15",
+          "m4-08",
+          "m4-02",
+          "m4-04",
+          "m4-05",
+          "m4-06",
+          "m4-14",
+          "m4-16",
+          "m4-03",
+          "m4-11",
+          "m4-13",
+          "m4-09",
+          "m4-17",
+          "m4-18",
+          "m4-19",
+          "m4-20",
+          "m4-21",
+          "m4-22",
+          "m4-23",
+          "m4-24",
+          "m4-25",
+          "m4-26",
+          "m4-27",
+          "m4-28",
+          "m4-29",
+          "m4-30",
+          "m4-31",
+          "m4-32",
+          "m4-33",
+          "m4-34",
+          "m4-35",
+          "m4-36"
+        ]
+      },
+      {
+        "id": "cierre",
+        "papel": "marfil",
+        "cartas": [
+          "z01",
+          "z02",
+          "z03",
+          "z05",
+          "z06",
+          "z07",
+          "z08",
+          "z09",
+          "z04"
+        ]
+      }
+    ],
+    "meta": {
+      "h01": {
+        "q": "T"
+      },
+      "h02": {
+        "q": "T"
+      },
+      "h03": {
+        "q": "A"
+      },
+      "h04": {
+        "q": "A",
+        "fijo": "inicio"
+      },
+      "h05": {
+        "q": "D"
+      },
+      "h06": {
+        "q": "T"
+      },
+      "h07": {
+        "q": "A"
+      },
+      "h08": {
+        "q": "D"
+      },
+      "h09": {
+        "q": "D",
+        "s": 30
+      },
+      "h10": {
+        "q": "A",
+        "fijo": "fin"
+      },
+      "m1-01": {
+        "q": "T"
+      },
+      "m1-02": {
+        "q": "T"
+      },
+      "m1-03": {
+        "q": "A"
+      },
+      "m1-04": {
+        "q": "T"
+      },
+      "m1-05": {
+        "q": "D"
+      },
+      "m1-06": {
+        "q": "T"
+      },
+      "m1-07": {
+        "q": "A"
+      },
+      "m1-08": {
+        "q": "T"
+      },
+      "m1-09": {
+        "q": "T"
+      },
+      "m1-10": {
+        "q": "A"
+      },
+      "m1-11": {
+        "q": "D",
+        "libre": true
+      },
+      "m1-12": {
+        "q": "A"
+      },
+      "m1-13": {
+        "q": "D"
+      },
+      "m1-14": {
+        "q": "T"
+      },
+      "m1-15": {
+        "q": "T",
+        "fijo": "fin"
+      },
+      "m2-01": {
+        "q": "A",
+        "s": 30
+      },
+      "m2-02": {
+        "q": "D",
+        "s": 120
+      },
+      "m2-03": {
+        "q": "T"
+      },
+      "m2-04": {
+        "q": "A"
+      },
+      "m2-05": {
+        "q": "A"
+      },
+      "m2-06": {
+        "q": "A",
+        "s": 180
+      },
+      "m2-07": {
+        "q": "A"
+      },
+      "m2-08": {
+        "q": "A"
+      },
+      "m2-09": {
+        "q": "D",
+        "s": 900
+      },
+      "m2-10": {
+        "q": "A"
+      },
+      "m2-11": {
+        "q": "A"
+      },
+      "m2-12": {
+        "q": "D",
+        "s": 180
+      },
+      "m2-13": {
+        "q": "D",
+        "s": 120
+      },
+      "m2-14": {
+        "q": "A",
+        "s": 180
+      },
+      "m2-15": {
+        "q": "T",
+        "fijo": "fin"
+      },
+      "m3-01": {
+        "q": "A",
+        "s": 180,
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-02": {
+        "q": "A",
+        "s": 300,
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-03": {
+        "q": "A",
+        "s": 240,
+        "fl": 3
+      },
+      "m3-04": {
+        "q": "A",
+        "s": 300,
+        "fl": 3
+      },
+      "m3-05": {
+        "q": "A",
+        "s": 600,
+        "fl": 2
+      },
+      "m3-06": {
+        "q": "A",
+        "fl": 3
+      },
+      "m3-07": {
+        "q": "D",
+        "s": 300,
+        "fl": 3
+      },
+      "m3-08": {
+        "q": "D",
+        "fl": 3
+      },
+      "m3-09": {
+        "q": "D",
+        "fl": 4
+      },
+      "m3-10": {
+        "q": "D",
+        "s": 60,
+        "fl": 4
+      },
+      "m3-11": {
+        "q": "D",
+        "s": 900,
+        "fl": 3
+      },
+      "m3-12": {
+        "q": "T",
+        "s": 300,
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-13": {
+        "q": "A",
+        "fl": 3,
+        "tags": [
+          "accesorios"
+        ]
+      },
+      "m3-14": {
+        "q": "A",
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-15": {
+        "q": "D",
+        "s": 900,
+        "fl": 2,
+        "tags": [
+          "roles"
+        ]
+      },
+      "m3-16": {
+        "q": "D",
+        "fl": 4,
+        "tags": [
+          "roles"
+        ]
+      },
+      "m3-17": {
+        "q": "T",
+        "fl": 2
+      },
+      "m3-18": {
+        "q": "A",
+        "s": 900,
+        "fl": 3
+      },
+      "m3-19": {
+        "q": "D",
+        "fl": 3,
+        "tags": [
+          "accesorios"
+        ]
+      },
+      "m4-01": {
+        "q": "D",
+        "pl": 2,
+        "df": 1,
+        "il": 0
+      },
+      "m4-02": {
+        "q": "D",
+        "pl": 3,
+        "df": 2,
+        "il": 1
+      },
+      "m4-03": {
+        "q": "D",
+        "pl": 3,
+        "df": 3,
+        "il": 2,
+        "tags": [
+          "exigentes"
+        ]
+      },
+      "m4-04": {
+        "q": "D",
+        "pl": 3,
+        "df": 2,
+        "il": 3
+      },
+      "m4-05": {
+        "q": "D",
+        "pl": 3,
+        "df": 2,
+        "il": 4
+      },
+      "m4-06": {
+        "q": "D",
+        "pl": 3,
+        "df": 2,
+        "il": 5
+      },
+      "m4-07": {
+        "q": "D",
+        "pl": 2,
+        "df": 1,
+        "il": 6
+      },
+      "m4-08": {
+        "q": "D",
+        "pl": 2,
+        "df": 2,
+        "il": 7
+      },
+      "m4-09": {
+        "q": "D",
+        "pl": 3,
+        "df": 4,
+        "il": 8,
+        "tags": [
+          "exigentes"
+        ]
+      },
+      "m4-10": {
+        "q": "D",
+        "pl": 2,
+        "df": 1,
+        "il": 9
+      },
+      "m4-11": {
+        "q": "D",
+        "pl": 3,
+        "df": 3,
+        "il": 10,
+        "tags": [
+          "exigentes",
+          "oral"
+        ]
+      },
+      "m4-12": {
+        "q": "D",
+        "pl": 3,
+        "df": 1,
+        "il": 11,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m4-13": {
+        "q": "D",
+        "pl": 3,
+        "df": 3,
+        "il": 12,
+        "tags": [
+          "exigentes",
+          "oral"
+        ]
+      },
+      "m4-14": {
+        "q": "D",
+        "pl": 3,
+        "df": 2,
+        "il": 13,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m4-15": {
+        "q": "D",
+        "pl": 3,
+        "df": 1,
+        "il": 14,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m4-16": {
+        "q": "D",
+        "pl": 3,
+        "df": 2,
+        "il": 15
+      },
+      "z01": {
+        "q": "A",
+        "fijo": "inicio"
+      },
+      "z02": {
+        "q": "T"
+      },
+      "z03": {
+        "q": "T"
+      },
+      "z04": {
+        "q": "D",
+        "s": 60,
+        "fijo": "fin"
+      },
+      "w01": {
+        "q": "A"
+      },
+      "w02": {
+        "q": "D",
+        "s": 600,
+        "fl": 3
+      },
+      "w03": {
+        "q": "D",
+        "s": 300,
+        "fl": 3,
+        "tags": [
+          "accesorios"
+        ]
+      },
+      "w04": {
+        "q": "A",
+        "s": 180,
+        "fl": 3,
+        "tags": [
+          "oral",
+          "accesorios"
+        ]
+      },
+      "w05": {
+        "q": "D",
+        "fl": 3
+      },
+      "w06": {
+        "q": "D",
+        "s": 45,
+        "fl": 3
+      },
+      "w07": {
+        "q": "A",
+        "fl": 3
+      },
+      "w08": {
+        "q": "D",
+        "s": 120,
+        "fl": 4
+      },
+      "h11": {
+        "q": "T"
+      },
+      "h12": {
+        "q": "D",
+        "s": 60
+      },
+      "h13": {
+        "q": "T"
+      },
+      "h14": {
+        "q": "A"
+      },
+      "h15": {
+        "q": "T"
+      },
+      "h16": {
+        "q": "D"
+      },
+      "h17": {
+        "q": "T"
+      },
+      "h18": {
+        "q": "A"
+      },
+      "m1-16": {
+        "q": "T"
+      },
+      "m1-17": {
+        "q": "D"
+      },
+      "m1-18": {
+        "q": "T"
+      },
+      "m1-19": {
+        "q": "T"
+      },
+      "m1-20": {
+        "q": "A"
+      },
+      "m1-21": {
+        "q": "T"
+      },
+      "m1-22": {
+        "q": "T"
+      },
+      "m1-23": {
+        "q": "D"
+      },
+      "m1-24": {
+        "q": "T"
+      },
+      "m1-25": {
+        "q": "A"
+      },
+      "m1-26": {
+        "q": "D",
+        "s": 120
+      },
+      "m1-27": {
+        "q": "T"
+      },
+      "m1-28": {
+        "q": "T"
+      },
+      "m1-29": {
+        "q": "T"
+      },
+      "m1-30": {
+        "q": "T"
+      },
+      "m1-31": {
+        "q": "A"
+      },
+      "m1-32": {
+        "q": "T"
+      },
+      "m1-33": {
+        "q": "T"
+      },
+      "m1-34": {
+        "q": "T"
+      },
+      "m1-35": {
+        "q": "A"
+      },
+      "m1-36": {
+        "q": "T"
+      },
+      "m1-37": {
+        "q": "T"
+      },
+      "m1-38": {
+        "q": "T"
+      },
+      "m1-39": {
+        "q": "T"
+      },
+      "m1-40": {
+        "q": "T"
+      },
+      "m1-41": {
+        "q": "T"
+      },
+      "m1-42": {
+        "q": "T"
+      },
+      "m1-43": {
+        "q": "T"
+      },
+      "m1-44": {
+        "q": "T"
+      },
+      "m1-45": {
+        "q": "A"
+      },
+      "m1-46": {
+        "q": "T"
+      },
+      "m2-16": {
+        "q": "A",
+        "s": 120
+      },
+      "m2-17": {
+        "q": "A",
+        "s": 180
+      },
+      "m2-18": {
+        "q": "A"
+      },
+      "m2-19": {
+        "q": "A",
+        "s": 180
+      },
+      "m2-20": {
+        "q": "A"
+      },
+      "m2-21": {
+        "q": "A"
+      },
+      "m2-22": {
+        "q": "D",
+        "s": 180
+      },
+      "m2-23": {
+        "q": "A"
+      },
+      "m2-24": {
+        "q": "A",
+        "s": 240
+      },
+      "m2-25": {
+        "q": "A"
+      },
+      "m2-26": {
+        "q": "D",
+        "s": 120
+      },
+      "m2-27": {
+        "q": "A"
+      },
+      "m2-28": {
+        "q": "A",
+        "s": 180
+      },
+      "m2-29": {
+        "q": "A"
+      },
+      "m2-30": {
+        "q": "D",
+        "s": 120
+      },
+      "m2-31": {
+        "q": "A",
+        "s": 120
+      },
+      "m2-32": {
+        "q": "A"
+      },
+      "m2-33": {
+        "q": "D",
+        "s": 60
+      },
+      "m2-34": {
+        "q": "A",
+        "s": 180
+      },
+      "m2-35": {
+        "q": "A"
+      },
+      "m2-36": {
+        "q": "D",
+        "s": 120
+      },
+      "m2-37": {
+        "q": "A",
+        "s": 60
+      },
+      "m2-38": {
+        "q": "A"
+      },
+      "m2-39": {
+        "q": "T"
+      },
+      "m2-40": {
+        "q": "A",
+        "s": 180
+      },
+      "m2-41": {
+        "q": "A"
+      },
+      "m2-42": {
+        "q": "D"
+      },
+      "m2-43": {
+        "q": "A",
+        "s": 120
+      },
+      "m2-44": {
+        "q": "A"
+      },
+      "m2-45": {
+        "q": "A",
+        "s": 90
+      },
+      "m2-46": {
+        "q": "A",
+        "tags": [
+          "accesorios"
+        ]
+      },
+      "m2-47": {
+        "q": "A"
+      },
+      "m3-20": {
+        "q": "A",
+        "s": 300,
+        "fl": 2
+      },
+      "m3-21": {
+        "q": "A",
+        "s": 180,
+        "fl": 3
+      },
+      "m3-22": {
+        "q": "A",
+        "s": 240,
+        "fl": 3
+      },
+      "m3-23": {
+        "q": "A",
+        "s": 300,
+        "fl": 3
+      },
+      "m3-24": {
+        "q": "A",
+        "s": 180,
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-25": {
+        "q": "A",
+        "fl": 3
+      },
+      "m3-26": {
+        "q": "A",
+        "s": 240,
+        "fl": 3
+      },
+      "m3-27": {
+        "q": "A",
+        "fl": 3
+      },
+      "m3-28": {
+        "q": "T",
+        "s": 180,
+        "fl": 3
+      },
+      "m3-29": {
+        "q": "A",
+        "s": 120,
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-30": {
+        "q": "A",
+        "s": 300,
+        "fl": 2
+      },
+      "m3-31": {
+        "q": "D",
+        "s": 180,
+        "fl": 3
+      },
+      "m3-32": {
+        "q": "A",
+        "s": 240,
+        "fl": 3,
+        "tags": [
+          "accesorios"
+        ]
+      },
+      "m3-33": {
+        "q": "A",
+        "fl": 3
+      },
+      "m3-34": {
+        "q": "A",
+        "s": 180,
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-35": {
+        "q": "A",
+        "fl": 2
+      },
+      "m3-36": {
+        "q": "A",
+        "s": 180,
+        "fl": 3
+      },
+      "m3-37": {
+        "q": "D",
+        "fl": 3,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m3-38": {
+        "q": "A",
+        "s": 240,
+        "fl": 3
+      },
+      "m3-39": {
+        "q": "A",
+        "fl": 3
+      },
+      "m3-40": {
+        "q": "D",
+        "s": 600,
+        "fl": 3
+      },
+      "m3-41": {
+        "q": "D",
+        "fl": 3
+      },
+      "m3-42": {
+        "q": "D",
+        "s": 900,
+        "fl": 3,
+        "tags": [
+          "roles"
+        ]
+      },
+      "m3-43": {
+        "q": "D",
+        "fl": 4
+      },
+      "m3-44": {
+        "q": "A",
+        "fl": 3
+      },
+      "m3-45": {
+        "q": "D",
+        "fl": 3
+      },
+      "m3-46": {
+        "q": "D",
+        "s": 120,
+        "fl": 4
+      },
+      "m3-47": {
+        "q": "D",
+        "fl": 3,
+        "tags": [
+          "roles"
+        ]
+      },
+      "m3-48": {
+        "q": "D",
+        "fl": 4
+      },
+      "m3-49": {
+        "q": "D",
+        "s": 300,
+        "fl": 3,
+        "tags": [
+          "accesorios"
+        ]
+      },
+      "m3-50": {
+        "q": "D",
+        "fl": 3
+      },
+      "m3-51": {
+        "q": "D",
+        "fl": 4
+      },
+      "m3-52": {
+        "q": "D",
+        "s": 60,
+        "fl": 3
+      },
+      "m3-53": {
+        "q": "D",
+        "fl": 3,
+        "tags": [
+          "roles"
+        ]
+      },
+      "m3-54": {
+        "q": "D",
+        "fl": 4
+      },
+      "m3-55": {
+        "q": "D",
+        "fl": 3
+      },
+      "m3-56": {
+        "q": "D",
+        "fl": 4,
+        "tags": [
+          "exigentes"
+        ]
+      },
+      "m3-57": {
+        "q": "A",
+        "fl": 3
+      },
+      "m3-58": {
+        "q": "D",
+        "fl": 3,
+        "tags": [
+          "accesorios"
+        ]
+      },
+      "m3-59": {
+        "q": "D",
+        "s": 600,
+        "fl": 4
+      },
+      "m3-60": {
+        "q": "D",
+        "fl": 3
+      },
+      "m3-61": {
+        "q": "D",
+        "fl": 4
+      },
+      "m4-17": {
+        "q": "D",
+        "pl": 2,
+        "df": 1
+      },
+      "m4-18": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-19": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-20": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-21": {
+        "q": "D",
+        "pl": 2,
+        "df": 1
+      },
+      "m4-22": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-23": {
+        "q": "D",
+        "pl": 3,
+        "df": 1
+      },
+      "m4-24": {
+        "q": "D",
+        "pl": 3,
+        "df": 3,
+        "tags": [
+          "exigentes"
+        ]
+      },
+      "m4-25": {
+        "q": "D",
+        "pl": 2,
+        "df": 1
+      },
+      "m4-26": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-27": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-28": {
+        "q": "D",
+        "pl": 2,
+        "df": 1
+      },
+      "m4-29": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-30": {
+        "q": "D",
+        "pl": 3,
+        "df": 3,
+        "tags": [
+          "exigentes"
+        ]
+      },
+      "m4-31": {
+        "q": "D",
+        "pl": 3,
+        "df": 1,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m4-32": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-33": {
+        "q": "D",
+        "pl": 2,
+        "df": 1
+      },
+      "m4-34": {
+        "q": "D",
+        "pl": 3,
+        "df": 2,
+        "tags": [
+          "oral"
+        ]
+      },
+      "m4-35": {
+        "q": "D",
+        "pl": 3,
+        "df": 2
+      },
+      "m4-36": {
+        "q": "D",
+        "pl": 3,
+        "df": 3,
+        "tags": [
+          "exigentes"
+        ]
+      },
+      "z05": {
+        "q": "T"
+      },
+      "z06": {
+        "q": "A"
+      },
+      "z07": {
+        "q": "T"
+      },
+      "z08": {
+        "q": "D"
+      },
+      "z09": {
+        "q": "D",
+        "s": 120
+      }
+    },
+    "extras": [
+      {
+        "id": "secretos",
+        "papel": "champan",
+        "n": 30
+      },
+      {
+        "id": "sincensura",
+        "papel": "vino",
+        "n": 30
+      },
+      {
+        "id": "afterdark",
+        "papel": "noche",
+        "n": 30
+      },
+      {
+        "id": "sinlimites",
+        "papel": "granate",
+        "n": 30
+      },
+      {
+        "id": "kamasutra",
+        "papel": "esmeralda",
+        "n": 30
+      },
+      {
+        "id": "reto30",
+        "papel": "rosa",
+        "n": 30
+      },
+      {
+        "id": "duo-zonder-grenzen",
+        "papel": "granate",
+        "n": 60
+      }
+    ],
+    "codigos": {
+      "secretos": [
+        "bc77fb66b251519a883bfefa25266aa8ee44ddc7a175900baca8f49eb115c796"
+      ],
+      "sincensura": [
+        "d1b0cfde3db1a083e8aeaa81d7944351d008ba6cfc42c209845d94b2327f6dfe"
+      ],
+      "afterdark": [
+        "89bbd94b61c0baf5f1d05196c52fb69819b448df7e24db71e69539ed267bed5a"
+      ],
+      "sinlimites": [
+        "26d40d101a03108ffbd10d5d8a4abe32b116d91b5e5960dd540c812b2ca6ed93"
+      ],
+      "todo": [
+        "d32a0fe79b83fe1252596df1b685087469d7bdee483afce3feb0f68668872a41"
+      ]
+    },
+    "extras_visibles": false,
+    "por_etapa_cierre": {
+      "corto": 2,
+      "hora": 3,
+      "noche": 4
+    }
+  },
+  "extras": {
+    "secretos": {
+      "tit": "10.000 Geheimen",
+      "lema": "30 geheimen. 30 opdrachten.",
+      "jak": {
+        "p": [
+          "Elke kaart verbergt een geheim – het soort geheim dat koppels voor zichzelf houden.",
+          "Lees ze hardop voor, om de beurt en langzaam.",
+          "Dan volgt de opdracht: doe het nog vannacht, of prik er een datum voor.",
+          "Spreek eerst een stopwoord af. Valt dat woord, dan stopt alles meteen."
+        ],
+        "i": "Lees. Voel. En doe het op jullie manier."
+      },
+      "cartas": [
+        {
+          "t": "HOTEL|IN ONZE STAD",
+          "q": "We namen een hotelkamer op tien minuten van huis. We checkten apart in. En we ontmoetten elkaar aan de bar als twee vreemden.",
+          "d": "Plan deze maand jullie eigen avond als vreemden."
+        },
+        {
+          "t": "DE BRIEF",
+          "q": "Ik schreef hem een brief over alles wat ik wilde dat hij met me deed. Hij las hem hardop voor… en deed toen alles.",
+          "d": "Schrijf de jouwe nog vannacht."
+        },
+        {
+          "t": "DE SPIEGEL",
+          "q": "We hadden onszelf nooit van buitenaf gezien. De eerste keer kon ik mijn ogen niet van dat beeld afhouden. Nu hangt er een spiegel tegenover het bed.",
+          "d": "Zoek een spiegel."
+        },
+        {
+          "t": "DE WEG|NAAR HUIS",
+          "q": "Na een bruiloft fluisterde hij in mijn oor wat hij met me zou doen zodra we thuis waren. Het waren de langste twintig minuten van mijn leven.",
+          "d": "Fluister je partner een belofte in het oor. En laat hem of haar dan een uur wachten."
+        },
+        {
+          "t": "HET LIJSTJE",
+          "q": "We schreven allebei vijf dingen op waar we naar verlangden, maar die we nooit hadden durven toegeven. Drie kwamen overeen.",
+          "d": "Schrijf jullie lijstjes. Ruil ze. Omcirkel wat jullie gemeen hebben."
+        },
+        {
+          "t": "WEKKER",
+          "q": "Nog voor de wekker ging, maakte ze me langzaam wakker met haar lippen. Sindsdien krijg ik het niet meer uit mijn hoofd.",
+          "d": "Zet je wekker twintig minuten vroeger."
+        },
+        {
+          "t": "STOOM",
+          "q": "In de badkamer besloegen alle spiegels. Het water werd koud. We merkten het niet eens.",
+          "d": "Neem vannacht samen een douche. Zonder enige haast."
+        },
+        {
+          "t": "DE FOTO",
+          "q": "Om drie uur ’s middags stuurde ze me één foto. Alleen haar sleutelbeen. De rest van de dag kon ik me nergens meer op concentreren.",
+          "d": "Stuur morgen een prikkelende foto. Net genoeg."
+        },
+        {
+          "t": "ONDER|DE TAFEL",
+          "q": "Het hele diner lag zijn hand op mijn knie. Het dessert hebben we geen van beiden aangeraakt.",
+          "d": "Bij jullie volgende etentje buiten de deur: één hand, de hele avond."
+        },
+        {
+          "t": "DE EERSTE|BLINDDOEK",
+          "q": "De eerste keer dat hij me blinddoekte, voelde elke aanraking als de allereerste.",
+          "d": "Draag de blinddoek om de beurt."
+        },
+        {
+          "t": "ONS|NUMMER",
+          "q": "We hebben één nummer dat we niet meer kunnen opzetten als er anderen bij zijn. Raad maar waarom.",
+          "d": "Kies vannacht jullie eigen nummer."
+        },
+        {
+          "t": "SPRAAK-|BERICHT",
+          "q": "Hij was op reis. Ik stuurde hem een spraakbericht dat hij op de luchthaven echt niet kon afspelen.",
+          "d": "Neem er een op. Stuur het pas als je partner alleen is."
+        },
+        {
+          "t": "IEMAND|ANDERS",
+          "q": "Eén nacht lang werd ik iemand anders. Nieuwe naam, nieuwe stem, nieuwe regels. Hij vond het geweldig om me opnieuw te leren kennen.",
+          "d": "Stel je aan je partner voor als iemand anders."
+        },
+        {
+          "t": "DE KEUKEN",
+          "q": "Het eten brandde aan. Het was het helemaal waard.",
+          "d": "Begin ergens aan terwijl jullie koken."
+        },
+        {
+          "t": "NOG NIET",
+          "q": "De eerste keer zei ik nee. Hij heeft nooit aangedrongen. Een halfjaar later vroeg ik er zelf om.",
+          "d": "Vertel elkaar één “nog niet” – zonder enige druk."
+        },
+        {
+          "t": "DE KAARS",
+          "q": "Warme olie van een massagekaars, druppel voor druppel over mijn hele rug. Ik had nooit gedacht dat ik daar zo van zou genieten.",
+          "d": "Probeer een massagekaars – test de olie eerst op je pols."
+        },
+        {
+          "t": "HET BALKON",
+          "q": "Eerst kusten we alleen. Onder ons de lichtjes van de stad. Het gevoel dat iemand ons bijna kon zien, hield ons niet meer tegen.",
+          "d": "Vannacht op een nieuwe plek – privé, maar niet in jullie bed."
+        },
+        {
+          "t": "EEN WEEK|WACHTEN",
+          "q": "We spraken af: een week zonder seks. Alleen aanraken en plagen. Op de zevende dag hadden we de mooiste nacht van ons leven.",
+          "d": "Probeer het drie dagen. Alleen plagen."
+        },
+        {
+          "t": "IN HET|DONKER",
+          "q": "In het donker vertelde ik hem eindelijk mijn fantasie. Hij deed het lampje aan en zei: ‘Laat het me zien.’",
+          "d": "Licht uit. Vertel elkaar elk één fantasie."
+        },
+        {
+          "t": "ZIJN|DAS",
+          "q": "Zijn das om mijn pols. Los genoeg om me te bevrijden. Ik wilde niet.",
+          "d": "Kies iets zachts. Bind het losjes vast."
+        },
+        {
+          "t": "TWEE UUR|’S NACHTS",
+          "q": "Een vakantiehuisje voor het weekend. Om twee uur ’s nachts het privézwembad. Zonder zwemkleding. We hebben het er nog steeds over.",
+          "d": "Plan een weekendje weg met één geheime regel."
+        },
+        {
+          "t": "INSTRUCTIES",
+          "q": "Ze vertelde me precies waar, hoe snel en hoe hard ze het wilde. De beste seks van ons huwelijk – omdat ik het eindelijk wist.",
+          "d": "Vannacht geef jij de instructies. Hardop."
+        },
+        {
+          "t": "IJS",
+          "q": "Een ijsblokje. Zijn lippen. Dan weer ijs. Ik ben gestopt met tellen.",
+          "d": "Haal het ijsblokjesbakje tevoorschijn."
+        },
+        {
+          "t": "ZOGENAAMD|EEN MASSAGE",
+          "q": "Het begon als een echte massage. Na tien minuten waren we die massage allebei allang vergeten.",
+          "d": "Bied een echte massage aan. Eens zien hoelang die duurt."
+        },
+        {
+          "t": "DE EERSTE|BERICHTJES",
+          "q": "We lazen onze eerste berichtjes opnieuw, uit de tijd dat we elkaar leerden kennen. Daarna beleefden we onze eerste nacht opnieuw.",
+          "d": "Ga samen terug naar het begin."
+        },
+        {
+          "t": "NIETS|ERONDER",
+          "q": "Ik trok een jurk aan, met niets eronder. Midden op het feest vertelde ik het hem.",
+          "d": "Verstop een geheim onder je kleren. Verklap het op het juiste moment."
+        },
+        {
+          "t": "DE CONTROLE|UIT HANDEN",
+          "q": "Ik ben altijd degene die de touwtjes in handen heeft. Eén nacht gaf ik ze aan hem – helemaal. Ik heb me nooit zo vrij gevoeld.",
+          "d": "Wie meestal leidt, laat zich vannacht leiden."
+        },
+        {
+          "t": "21:00",
+          "q": "Om twaalf uur ’s middags stuurde hij: ‘Vanavond. 21:00. Wees er klaar voor.’ Meer niet. Het was de langste middag van mijn leven.",
+          "d": "Stuur een uitnodiging. Zonder details."
+        },
+        {
+          "t": "EINDELIJK|ALLEEN",
+          "q": "We waren altijd stil – de kinderen, de buren, de gewoonte. De eerste nacht dat we alleen waren, hielden we niets meer in.",
+          "d": "Houd vannacht geen enkel geluid in."
+        },
+        {
+          "t": "HET|DAGBOEK",
+          "q": "We houden een dagboek bij. Telkens als we iets nieuws proberen, schrijven we het op. Het is bijna vol.",
+          "d": "Begin vannacht jullie eigen dagboek. Eerste bladzijde: dit spel."
+        }
+      ]
+    },
+    "sincensura": {
+      "tit": "Ongecensureerde modus",
+      "lema": "Alle 3 de sets, tot op het randje.",
+      "jak": {
+        "p": [
+          "Deze set ontgrendelt de ongecensureerde kant van de sets Opwarming, Actie en Posities.",
+          "Speel hem apart, of schud elk deel door de set waar het bij hoort.",
+          "Trek samen een kaart, lees ze hardop voor en volg ze letterlijk.",
+          "Spreek eerst een stopwoord af. Valt dat woord, dan stopt alles meteen."
+        ],
+        "i": "Het spel dat jullie kennen. Alleen zonder rem."
+      },
+      "cartas": [
+        {
+          "t": "ZONDER HANDEN|10 MINUTEN",
+          "c": "Opwarming",
+          "p": [
+            "Precies tien minuten kussen en aanraken – zonder handen. Alleen lippen, huid en adem."
+          ],
+          "i": "Gebruik je je handen, dan kost dat je een kledingstuk."
+        },
+        {
+          "t": "NUL|CENTIMETER",
+          "c": "Opwarming",
+          "p": [
+            "Dichterbij. Nog dichterbij. Huid op huid, tussen jullie lippen alleen nog een zucht.",
+            "Kussen mag niet. Ophouden met aanraken ook niet."
+          ],
+          "i": "Wie het eerst kust, kleedt de ander uit."
+        },
+        {
+          "t": "UITKLEDEN|IN SLOW MOTION",
+          "c": "Opwarming",
+          "p": [
+            "Kleed elkaar uit, één stuk per keer – neem voor elk stuk een volle minuut.",
+            "Kus elke centimeter die bloot komt."
+          ],
+          "i": "Haasten mag niet."
+        },
+        {
+          "t": "FANTASIE|HARDOP",
+          "c": "Opwarming",
+          "p": [
+            "Vertel je partner tot in detail wat je vannacht precies met hem of haar gaat doen.",
+            "Tot je uitgesproken bent, mag je partner je niet aanraken."
+          ],
+          "i": "Neem je tijd."
+        },
+        {
+          "t": "KAART VAN|HET HELE LIJF",
+          "c": "Opwarming",
+          "p": [
+            "Je partner ligt doodstil. Kus van de enkels tot de hals en sla geen enkel plekje over…"
+          ],
+          "i": "…vooral die ertussen niet."
+        },
+        {
+          "t": "GENADELOOS|PLAGEN",
+          "c": "Opwarming",
+          "p": [
+            "Raak alles aan, behalve de plek waar je partner er het meest naar verlangt.",
+            "Vijf minuten."
+          ],
+          "i": "Begint je partner te smeken, doe er dan nog een minuut bij."
+        },
+        {
+          "t": "TRAGE|STRIPTEASE",
+          "c": "Opwarming",
+          "p": [
+            "Zet een nummer op. Kleed je langzaam uit voor je partner en kijk hem of haar in de ogen."
+          ],
+          "i": "Kijken mag. Aanraken niet."
+        },
+        {
+          "t": "HETE|ADEM",
+          "c": "Opwarming",
+          "p": [
+            "Vraag je partner de ogen te sluiten. Laat je adem langzaam over hals, borst, buik en dijen gaan – zonder ook maar één keer de huid te raken."
+          ],
+          "i": "Laat de spanning haar werk doen."
+        },
+        {
+          "t": "EERLIJK|ANTWOORD",
+          "c": "Opwarming",
+          "p": [
+            "Vraag het elkaar: “Wat wil je al lang eens proberen, maar durf je niet hardop te zeggen?”",
+            "Antwoord eerlijk."
+          ],
+          "i": "Beslis dan samen of het vannacht gebeurt."
+        },
+        {
+          "t": "SPOREN",
+          "c": "Opwarming",
+          "p": [
+            "Kies drie plekken op het lichaam van je partner. Kus elke plek zo lang en zo langzaam dat er een spoor achterblijft."
+          ],
+          "i": "Alleen op plekken die je kunt bedekken."
+        },
+        {
+          "t": "ORALE|MARATHON",
+          "c": "Actie",
+          "p": [
+            "Verwen elkaar om de beurt met je mond. Vijf minuten per persoon, drie rondes."
+          ],
+          "i": "Niemand mag klaarkomen voor het einde van de laatste ronde."
+        },
+        {
+          "t": "ZONDER PAUZE:|DUBBEL PLAGEN",
+          "c": "Actie",
+          "p": [
+            "Blijf tijdens het vrijen ook met je hand doorgaan – twee ritmes tegelijk."
+          ],
+          "i": "Stop geen seconde tot een van jullie het opgeeft."
+        },
+        {
+          "t": "AFTELLEN",
+          "c": "Actie",
+          "p": [
+            "Begin bij honderd. Elke stoot één getal, tel hardop af.",
+            "Verander bij elk tiental van tempo."
+          ],
+          "i": "Jullie moeten tot nul komen."
+        },
+        {
+          "t": "PRECIES|OP HET RANDJE",
+          "c": "Actie",
+          "p": [
+            "Breng je partner vijf keer tot vlak voor het hoogtepunt. Stop telkens net op tijd."
+          ],
+          "i": "De zesde keer… stop je niet."
+        },
+        {
+          "t": "ELKE MINUUT|EEN BEVEL",
+          "c": "Actie",
+          "p": [
+            "Zet een timer. Elke minuut geeft degene die onder ligt een nieuw bevel: sneller, langzamer, dieper, harder, stop."
+          ],
+          "i": "Volg het meteen op."
+        },
+        {
+          "t": "TWEEDE|RONDE",
+          "c": "Actie",
+          "p": [
+            "Neem na het eerste orgasme geen pauze van meer dan twee minuten. Handen, lippen, wat dan ook –"
+          ],
+          "i": "tot de tweede ronde."
+        },
+        {
+          "t": "ELKE|KAMER",
+          "c": "Actie",
+          "p": [
+            "Drie kamers. In elke kamer drie minuten."
+          ],
+          "i": "Tot jullie in alle drie geweest zijn, mag niemand klaarkomen."
+        },
+        {
+          "t": "VOL|ZICHT",
+          "c": "Actie",
+          "p": [
+            "Alle lichten aan. Geen deken, niets verstoppen, geen ogen dicht.",
+            "Vrij zo dat jullie elkaar de hele tijd zien."
+          ],
+          "i": "Kijk naar alles."
+        },
+        {
+          "t": "HOUD NIETS|IN",
+          "c": "Actie",
+          "p": [
+            "Vannacht houden jullie niets in. Elk geluid hardop. Elk woord dat in je opkomt – spreek het uit."
+          ],
+          "i": "Geef de muren iets om naar te luisteren."
+        },
+        {
+          "t": "HANDEN VAST,|VOLLE ACTIE",
+          "c": "Actie",
+          "p": [
+            "Bind de handen van een van jullie losjes boven het hoofd. De ander doet alles alleen –"
+          ],
+          "i": "en beslist over alles."
+        },
+        {
+          "t": "ONGECENSUREERDE|WAAIER",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, leunt met een holle rug tegen de rugleuning van een stoel.",
+            "Eén hand op de heup, de andere in het haar –"
+          ],
+          "i": "eerst zacht, dan minder zacht."
+        },
+        {
+          "t": "LOTUS,|DICHTER",
+          "c": "Posities",
+          "p": [
+            "Ga tegenover elkaar zitten en sla je benen om elkaar heen. Houd elkaar zo stevig vast dat er geen ruimte meer tussen jullie zit.",
+            "Alleen de heupen bewegen."
+          ],
+          "i": "Met de ogen open."
+        },
+        {
+          "t": "TEGEN|DE MUUR",
+          "c": "Posities",
+          "p": [
+            "Staand, tegen de muur; één been in de lucht, ondersteund.",
+            "Geen bed. Geen steun. Geen pauze."
+          ],
+          "i": "Houd je goed vast."
+        },
+        {
+          "t": "OP DE RAND|VAN HET BED",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, ligt helemaal op de rand van het bed, de benen op de schouders van de ander."
+          ],
+          "i": "Diep en langzaam… en dan helemaal niet meer langzaam."
+        },
+        {
+          "t": "OMGEKEERDE|AMAZONE",
+          "c": "Posities",
+          "p": [
+            "Bovenop, met je rug naar je partner. Wie onder ligt, kijkt alleen en houdt je heupen vast."
+          ],
+          "i": "Wie bovenop zit, bepaalt alle regels."
+        },
+        {
+          "t": "ONGECENSUREERDE|LEPELTJES",
+          "c": "Posities",
+          "p": [
+            "Ga op jullie zij liggen, de een achter de ander. Wie achter ligt, legt een hand tussen de benen van de ander en fluistert in het oor."
+          ],
+          "i": "Stop met geen van beide."
+        },
+        {
+          "t": "OP HANDEN|EN KNIEËN,|ZONDER FILTER",
+          "c": "Posities",
+          "p": [
+            "Op handen en knieën. Handen op de heupen, stevige greep.",
+            "Wie ontvangt, bepaalt het tempo –"
+          ],
+          "i": "en wanneer die wil, sneller."
+        },
+        {
+          "t": "DE TROON",
+          "c": "Posities",
+          "p": [
+            "Een van jullie gaat op een stoel zitten. De ander gaat schrijlings op zijn of haar schoot zitten, met het gezicht naar elkaar toe."
+          ],
+          "i": "De stoel beweegt niet. Al het andere wel."
+        },
+        {
+          "t": "HET|AANRECHT",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, zit op de rand van het aanrecht of een stevige tafel. De ander staat tussen de benen."
+          ],
+          "i": "Het eten kan wachten."
+        },
+        {
+          "t": "PLAT|EN DIEP",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, ligt op de buik met de benen tegen elkaar. De ander ligt er met het hele lichaam bovenop."
+          ],
+          "i": "Langzaam. Diep. Dicht."
+        }
+      ]
+    },
+    "afterdark": {
+      "tit": "Set Lichten Uit",
+      "lema": "30 fantasieën en scènes voor twee.",
+      "jak": {
+        "p": [
+          "Trek samen een kaart en lees de scène hardop voor.",
+          "Rekwisieten? Gebruik wat jullie in huis hebben.",
+          "Stap niet uit je rol tot een van jullie de scène stopt.",
+          "Spreek een verkeerslicht af: groen – doorgaan, oranje – rustiger aan, rood – alles stopt."
+        ],
+        "i": "Elke scène speelt zich af binnen de grenzen waar jullie allebei mee instemmen."
+      },
+      "cartas": [
+        {
+          "t": "DE VREEMDE|AAN DE BAR",
+          "c": "Scène",
+          "p": [
+            "Ontmoet elkaar in de keuken alsof jullie elkaar nog nooit gezien hebben. Een van jullie is er al, met een glas in de hand."
+          ],
+          "lab": "EERSTE ZIN",
+          "lt": "“Is deze plek nog vrij?”"
+        },
+        {
+          "t": "ROOM|SERVICE",
+          "c": "Scène",
+          "p": [
+            "Een van jullie is hotelgast. De ander klopt aan met een dienblad in de hand."
+          ],
+          "lab": "REKWISIETEN",
+          "lt": "Handdoek, badjas, wat er ook op het dienblad ligt.",
+          "i": "“Mag ik u nog iets brengen?”"
+        },
+        {
+          "t": "DANSLES",
+          "c": "Scène",
+          "p": [
+            "Zet een traag nummer op. Een van jullie geeft les, de ander zet telkens de verkeerde pasjes.",
+            "Elke fout moet verbeterd worden – van heel dichtbij."
+          ],
+          "i": "“Nee… zo.”"
+        },
+        {
+          "t": "DE SCHILDER|EN DE MUZE",
+          "c": "Fantasie",
+          "p": [
+            "Een van jullie poseert. De ander tekent – of doet alsof – en regisseert elk detail.",
+            "Kin omhoog. Bandje naar beneden. Nog een klein beetje…"
+          ],
+          "i": "Kunst vraagt tijd."
+        },
+        {
+          "t": "HET VERHOOR",
+          "c": "Dominantie",
+          "p": [
+            "Een van jullie is verdachte, de handen op de rug. De ander stelt de vragen.",
+            "Elke leugen kost een kledingstuk."
+          ],
+          "i": "“Vertel over gisteravond. Uur voor uur. Ik luister.”"
+        },
+        {
+          "t": "WELLNESS-|WEEKEND",
+          "c": "Scène",
+          "p": [
+            "Handdoek, olie, gedimd licht. Een van jullie is gast, de ander masseur met heel strenge regels."
+          ],
+          "i": "“Ontspan u maar. Ik zeg wel wanneer u zich mag omdraaien.”"
+        },
+        {
+          "t": "NA DE|WERKUREN",
+          "c": "Scène",
+          "p": [
+            "Het kantoor is leeg. Een van jullie is tot laat gebleven “om het rapport af te maken”."
+          ],
+          "lab": "REKWISIETEN",
+          "lt": "Overhemd, das, bril; de eettafel als bureau.",
+          "i": "“Doe de deur dicht.”"
+        },
+        {
+          "t": "VERKEERD|NUMMER",
+          "c": "Fantasie",
+          "p": [
+            "Stuur elkaar berichtjes vanuit verschillende kamers, als twee vreemden die zich in het nummer vergist hebben.",
+            "Flirt tot een van jullie de kamer binnenkomt."
+          ],
+          "i": "Stap in de berichtjes nooit uit je rol."
+        },
+        {
+          "t": "HET|UNIFORM",
+          "c": "Kostuum",
+          "p": [
+            "Stel met wat er voorhanden is een uniform samen: wit overhemd, pet, riem, badge.",
+            "Wie het draagt, heeft vannacht het bevel."
+          ],
+          "i": "Regel is regel."
+        },
+        {
+          "t": "GEMASKERD|BAL",
+          "c": "Kostuum",
+          "p": [
+            "Improviseer een masker – van kant, een sjaal, wat dan ook. Dim de lichten, zet trage muziek op.",
+            "Jullie kennen elkaar niet."
+          ],
+          "i": "Jullie weten alleen dat jullie elkaar willen leren kennen."
+        },
+        {
+          "t": "JA, MENEER.|JA, MEVROUW.",
+          "c": "Dominantie",
+          "p": [
+            "Tien minuten lang mag een van jullie alleen antwoorden met “Ja, meneer” of “Ja, mevrouw”.",
+            "Op elk verzoek “ja” – binnen jullie grenzen."
+          ],
+          "i": "Het stopwoord geldt ook hier."
+        },
+        {
+          "t": "DE STOEL",
+          "c": "Dominantie",
+          "p": [
+            "Een van jullie gaat zitten en mag niet bewegen. De ander plaagt, buigt zich dichtbij, laat zich zien…",
+            "…en beslist zelf over elke aanraking."
+          ],
+          "i": "De handen blijven op de stoel."
+        },
+        {
+          "t": "DRIE|REGELS",
+          "c": "Dominantie",
+          "p": [
+            "Wie leidt, geeft drie bevelen. De ander voert ze één voor één uit, zonder vragen."
+          ],
+          "i": "Wissel daarna van rol."
+        },
+        {
+          "t": "TOESTEMMING",
+          "c": "Dominantie",
+          "p": [
+            "Vannacht moet een van jullie overal toestemming voor vragen: voor een aanraking, een kus, voor het uitkleden."
+          ],
+          "i": "Vraag het netjes."
+        },
+        {
+          "t": "DE|FOTOGRAAF",
+          "c": "Fantasie",
+          "p": [
+            "Een van jullie is model. De ander leidt de shoot met een denkbeeldige camera.",
+            "Bij elke nieuwe pose gaat er een kledingstuk uit."
+          ],
+          "i": "“Perfect. Blijf zo.”"
+        },
+        {
+          "t": "DE BUREN|KLOPPEN AAN",
+          "c": "Scène",
+          "p": [
+            "Klop aan bij jullie eigen deur om iets te lenen. De ander doet open in wat hij of zij op dat moment aanheeft."
+          ],
+          "i": "Het gesprek duurt precies zo lang als jullie het volhouden."
+        },
+        {
+          "t": "DE|BODYGUARD",
+          "c": "Scène",
+          "p": [
+            "Een van jullie is vip. De ander is bodyguard en mag de grens niet over…",
+            "…tot het bevel komt."
+          ],
+          "i": "Bescherm koste wat het kost."
+        },
+        {
+          "t": "DRESS-|CODE",
+          "c": "Kostuum",
+          "p": [
+            "Jullie kiezen elk één kledingstuk dat de ander tot het einde van de nacht moet dragen. Niets anders."
+          ],
+          "i": "Klachten worden niet aanvaard."
+        },
+        {
+          "t": "STRIP-|POKER",
+          "c": "Spel",
+          "p": [
+            "Trek allebei een kaart. Wie de hoogste heeft, kiest: een kledingstuk of een bevel."
+          ],
+          "i": "Speel tot een van jullie van allebei niets meer over heeft."
+        },
+        {
+          "t": "ZIJDEN|BAND",
+          "c": "Dominantie",
+          "p": [
+            "Een sjaal of een das; polsen losjes vastgebonden – nooit strak, altijd makkelijk los te maken.",
+            "Wie vrij is, doet tien minuten wat hij of zij wil."
+          ],
+          "i": "Vraag vaak of alles goed is."
+        },
+        {
+          "t": "DE AUDITIE",
+          "c": "Scène",
+          "p": [
+            "Een van jullie zoekt een acteur voor een heel bijzondere rol. De ander moet die rol verdienen.",
+            "Binnen jullie grenzen mag alles."
+          ],
+          "i": "“Laat maar zien wat je kunt.”"
+        },
+        {
+          "t": "EERSTE DATE,|OPNIEUW",
+          "c": "Fantasie",
+          "p": [
+            "Speel jullie eerste date opnieuw, alsof jullie elkaar nog maar net leren kennen. Dezelfde vragen, dezelfde spanning."
+          ],
+          "i": "Alleen loopt het deze keer anders af."
+        },
+        {
+          "t": "DE KAMER-|SLEUTEL",
+          "c": "Fantasie",
+          "p": [
+            "Jullie slaapkamer is nu een hotelkamer in een stad waar niemand jullie kent. Nieuwe namen. Nieuwe regels."
+          ],
+          "i": "Wat hier gebeurt, blijft hier."
+        },
+        {
+          "t": "HET|ONDERZOEK",
+          "c": "Scène",
+          "p": [
+            "Een wit overhemd doet dienst als doktersjas. Een van jullie speelt een heel grondige dokter. De ander beschrijft waar het “pijn doet”."
+          ],
+          "i": "“Dat bekijken we eens van dichtbij.”"
+        },
+        {
+          "t": "OP BEVEL",
+          "c": "Dominantie",
+          "p": [
+            "Een kwartier lang bedient een van jullie: een drankje, een massage, alles waar de ander om vraagt."
+          ],
+          "i": "Wie bediend wordt, geeft alleen bevelen."
+        },
+        {
+          "t": "DE SPION",
+          "c": "Spel",
+          "p": [
+            "Een van jullie verstopt een geheim op het eigen lichaam – een woord, een briefje, een lippenstiftkus. De ander moet het vinden –"
+          ],
+          "i": "alleen met handen en lippen."
+        },
+        {
+          "t": "STILLE|FILM",
+          "c": "Fantasie",
+          "p": [
+            "Praten mag niet. Speel de fantasie alleen met bewegingen."
+          ],
+          "i": "Raadt je partner ze, dan beleven jullie ze samen."
+        },
+        {
+          "t": "PRIVÉ-|SHOW",
+          "c": "Kostuum",
+          "p": [
+            "Een van jullie laat zien wat er in de kast hangt. De ander is klant en kiest wat aanblijft…"
+          ],
+          "i": "…en wat uitgaat."
+        },
+        {
+          "t": "PIKDONKER",
+          "c": "Fantasie",
+          "p": [
+            "Lichten uit. Telefoons weg. Wees iemand anders – nieuwe naam, nieuwe stem."
+          ],
+          "i": "Je partner moet de vreemde verleiden die jij nu bent."
+        },
+        {
+          "t": "ROLLEN|OMGEDRAAID",
+          "c": "Dominantie",
+          "p": [
+            "Wie vannacht leidde, gehoorzaamt nu. Wie gehoorzaamde, heeft nu het bevel."
+          ],
+          "i": "Hetzelfde spel. De macht is van eigenaar veranderd."
+        }
+      ]
+    },
+    "sinlimites": {
+      "tit": "Set Zonder Grenzen",
+      "lema": "30 kaarten. Geen filter.",
+      "jak": {
+        "p": [
+          "Schud de set en leg hem met de beeldzijde naar beneden.",
+          "Om de beurt trekt een van jullie een kaart en leest ze hardop voor.",
+          "Doe precies wat erop staat. Elk van jullie mag per nacht één kaart overslaan.",
+          "Spreek eerst een stopwoord af. Valt dat woord, dan stopt alles meteen."
+        ],
+        "i": "Voor volwassenen die allebei willen spelen. Eerst instemming. Altijd."
+      },
+      "cartas": [
+        {
+          "t": "VERBODEN|FLUISTEREN",
+          "c": "Bekentenis",
+          "p": [
+            "Buig je dicht naar je partner. Fluister in het oor wat hij of zij nu precies met je moet doen."
+          ],
+          "i": "Zonder schaamte. Zonder filter."
+        },
+        {
+          "t": "WENS|VOOR WENS",
+          "c": "Verlangen",
+          "p": [
+            "Elk van jullie noemt één concreet ding dat je vannacht wilt.",
+            "Beide wensen gaan in vervulling, de volgorde maakt niet uit."
+          ],
+          "i": "Zeg het zo dat er geen twijfel overblijft."
+        },
+        {
+          "t": "VERBODEN|WOORDEN",
+          "c": "Bekentenis",
+          "p": [
+            "Vertel hardop een fantasie die nog nooit iemand gehoord heeft.",
+            "Beslis dan samen: spelen jullie ze meteen…"
+          ],
+          "i": "…of bewaren jullie ze voor later."
+        },
+        {
+          "t": "IJS|EN VUUR",
+          "c": "Zintuigen",
+          "p": [
+            "Laat een ijsblokje langzaam van de hals naar de borst glijden. Volg dan dezelfde weg met warme lippen."
+          ],
+          "i": "Eerst kou. Dan vuur."
+        },
+        {
+          "t": "SMAKEN",
+          "c": "Zintuigen",
+          "p": [
+            "Iets zoets op de huid – honing, chocolade, slagroom. Haal het er langzaam af. Alleen met je lippen."
+          ],
+          "i": "Met een dessert maak je geen haast."
+        },
+        {
+          "t": "DWALENDE|KUS",
+          "c": "Overgave",
+          "p": [
+            "Kus het hele lichaam van je partner, centimeter voor centimeter, van boven naar beneden. Handen de hele tijd op je rug."
+          ],
+          "i": "Kies de langste weg naar beneden."
+        },
+        {
+          "t": "BLINDDOEK",
+          "c": "Zintuigen",
+          "p": [
+            "Een van jullie is geblinddoekt. De ander kiest drie plekken om aan te raken of te proeven, in willekeurige volgorde."
+          ],
+          "i": "Zonder waarschuwing."
+        },
+        {
+          "t": "OGEN DICHT,|HANDEN VAST",
+          "c": "Overgave",
+          "p": [
+            "Een van jullie is geblinddoekt, de polsen losjes vastgebonden met een kledingstuk.",
+            "Precies vijf minuten verwennen met de mond."
+          ],
+          "i": "Kijken mag niet. Iets terugdoen ook niet."
+        },
+        {
+          "t": "HANDEN VAST,|VRIJE VERLANGENS",
+          "c": "Overgave",
+          "p": [
+            "Je handen zijn vastgebonden met een kledingstuk. Vijf minuten lang beslist je partner hoe en waar je aangeraakt wordt."
+          ],
+          "i": "Jij hoeft alleen te voelen."
+        },
+        {
+          "t": "DUBBEL|PLAGEN",
+          "c": "Intensiteit",
+          "p": [
+            "Lippen en handen tegelijk. Verleg elke dertig seconden waar je je op richt."
+          ],
+          "i": "Laat je partner nooit weten wat er komt."
+        },
+        {
+          "t": "SPEL OP|HET RANDJE",
+          "c": "Onverzadigbaar",
+          "p": [
+            "Breng je partner met je lippen tot vlak voor het hoogtepunt… en stop net op tijd.",
+            "Wacht. Adem. Begin opnieuw. Drie keer."
+          ],
+          "i": "Pas dan mag je partner klaarkomen."
+        },
+        {
+          "t": "PRECIES|60 SECONDEN",
+          "c": "Intensiteit",
+          "p": [
+            "Elkaar tegelijk oraal verwennen – 69 – precies zestig seconden.",
+            "Eerder stoppen mag niet. Vertragen ook niet."
+          ],
+          "i": "Lukt het, tel dan hardop."
+        },
+        {
+          "t": "HEET|WATER",
+          "c": "Zintuigen",
+          "p": [
+            "Stap samen onder de douche. Verwen je partner onder het hete water met je mond, zonder enige haast."
+          ],
+          "i": "Laat het water de tijd bijhouden."
+        },
+        {
+          "t": "VOLLEDIGE|CONTROLE",
+          "c": "Controle",
+          "p": [
+            "Vijf minuten heeft een van jullie het bevel: positie, tempo, druk. De ander gehoorzaamt."
+          ],
+          "i": "Zonder vragen."
+        },
+        {
+          "t": "NIET JOUW|RITME",
+          "c": "Controle",
+          "p": [
+            "Tijdens het vrijen bepaalt degene die onder ligt het tempo – door met de vingers op de rug van de ander te tikken."
+          ],
+          "i": "Jullie mogen op elk moment wisselen."
+        },
+        {
+          "t": "ROLLEN|OMGEDRAAID",
+          "c": "Ontdekken",
+          "p": [
+            "Wie altijd bovenop ligt… vannacht niet. Draai in jullie favoriete positie de gewone rollen om."
+          ],
+          "i": "Kijk wat er verandert."
+        },
+        {
+          "t": "BLIND|IN POSITIE",
+          "c": "Ontdekken",
+          "p": [
+            "Kies een positie die jullie nog nooit geprobeerd hebben. Leg ze niet uit. Breng je partner er alleen met je handen in."
+          ],
+          "i": "Geen woord."
+        },
+        {
+          "t": "HET STILTE-|SPEL",
+          "c": "Durf",
+          "p": [
+            "Vrij in volstrekte stilte. Wie het eerst praat of een geluid maakt, zit de rest van de nacht op handen en knieën."
+          ],
+          "i": "Bijt op je lip."
+        },
+        {
+          "t": "ONAFGEBROKEN|BLIK",
+          "c": "Nabijheid",
+          "p": [
+            "Met open ogen. Van begin tot einde. Ogen dicht mag niet, wegkijken ook niet.",
+            "Wie het eerst wegkijkt, trekt de volgende kaart."
+          ],
+          "i": "Houd het vol."
+        },
+        {
+          "t": "EINDELOZE|KUS",
+          "c": "Nabijheid",
+          "p": [
+            "Tijdens het vrijen blijven jullie lippen verbonden. Tot het voorbij is, onderbreken jullie de kus niet."
+          ],
+          "i": "Adem elkaar in."
+        },
+        {
+          "t": "DE SPIEGEL",
+          "c": "Weerspiegeling",
+          "p": [
+            "Zoek een spiegel. Vrij ervoor en kijk naar jullie spiegelbeeld."
+          ],
+          "i": "Kijk niet weg."
+        },
+        {
+          "t": "ZEG HET|HARDOP",
+          "c": "Stem",
+          "p": [
+            "Zeg alles. Hardop en in detail: wat je voelt, waar en hoe sterk."
+          ],
+          "i": "Elk moment."
+        },
+        {
+          "t": "GEEF HET|RITME AAN",
+          "c": "Ritme",
+          "p": [
+            "Kies een nummer. Beweeg tijdens het vrijen op het ritme ervan.",
+            "Gaat het tempo omhoog, dan gaan jullie mee."
+          ],
+          "i": "Laat de muziek beslissen."
+        },
+        {
+          "t": "LANGZAAM|EN DIEP",
+          "c": "Ritme",
+          "p": [
+            "Vrij precies vijf minuten zo langzaam als het maar kan. Versnellen mag niet."
+          ],
+          "i": "Voel elke centimeter."
+        },
+        {
+          "t": "DUBBEL|TEMPO",
+          "c": "Intensiteit",
+          "p": [
+            "Begin langzaam. Precies twee minuten. Schakel dan zonder waarschuwing over op een intens tempo.",
+            "Wanneer, dat beslist wie ontvangt."
+          ],
+          "i": "Wees er klaar voor."
+        },
+        {
+          "t": "VERSNELLEND|RITME",
+          "c": "Ritme",
+          "p": [
+            "Begin heel langzaam. Elke minuut een beetje sneller. Bouw het op tot jullie allebei jullie hoogtepunt bereiken."
+          ],
+          "i": "Tot helemaal op het einde."
+        },
+        {
+          "t": "DRIE POSITIES,|ÉÉN DOEL",
+          "c": "Intensiteit",
+          "p": [
+            "Wissel elke negentig seconden van positie. Tussendoor geen pauze.",
+            "Stop niet tot een van jullie klaarkomt."
+          ],
+          "i": "Klaar. Af. Wisselen."
+        },
+        {
+          "t": "EEN ANDERE|PLEK",
+          "c": "Ontdekken",
+          "p": [
+            "Verlaat de slaapkamer. Woonkamer, keuken, douche, gang – welke plek dan ook, als jullie het er nog nooit gedaan hebben."
+          ],
+          "i": "Vannacht precies daar."
+        },
+        {
+          "t": "VERLENGING",
+          "c": "Rust",
+          "p": [
+            "Stop niet na het eerste orgasme. Nog vijf minuten zachte, trage aanrakingen – zonder op jacht te gaan naar een tweede."
+          ],
+          "i": "…tenzij het vanzelf komt."
+        },
+        {
+          "t": "LAATSTE|BEKENTENIS",
+          "c": "Rust",
+          "p": [
+            "Kruip na afloop dicht tegen elkaar aan. Vertel elkaar elk een fantasie die je de volgende keer wilt proberen."
+          ],
+          "i": "Hier begint het volgende spel."
+        }
+      ]
+    },
+    "duo-zonder-grenzen": {
+      "tit": "Duo Zonder Grenzen",
+      "lema": "Ongecensureerde modus + Set Zonder Grenzen",
+      "cartas": [
+        {
+          "t": "ZONDER HANDEN|10 MINUTEN",
+          "c": "Opwarming",
+          "p": [
+            "Precies tien minuten kussen en aanraken – zonder handen. Alleen lippen, huid en adem."
+          ],
+          "i": "Gebruik je je handen, dan kost dat je een kledingstuk."
+        },
+        {
+          "t": "NUL|CENTIMETER",
+          "c": "Opwarming",
+          "p": [
+            "Dichterbij. Nog dichterbij. Huid op huid, tussen jullie lippen alleen nog een zucht.",
+            "Kussen mag niet. Ophouden met aanraken ook niet."
+          ],
+          "i": "Wie het eerst kust, kleedt de ander uit."
+        },
+        {
+          "t": "UITKLEDEN|IN SLOW MOTION",
+          "c": "Opwarming",
+          "p": [
+            "Kleed elkaar uit, één stuk per keer – neem voor elk stuk een volle minuut.",
+            "Kus elke centimeter die bloot komt."
+          ],
+          "i": "Haasten mag niet."
+        },
+        {
+          "t": "FANTASIE|HARDOP",
+          "c": "Opwarming",
+          "p": [
+            "Vertel je partner tot in detail wat je vannacht precies met hem of haar gaat doen.",
+            "Tot je uitgesproken bent, mag je partner je niet aanraken."
+          ],
+          "i": "Neem je tijd."
+        },
+        {
+          "t": "KAART VAN|HET HELE LIJF",
+          "c": "Opwarming",
+          "p": [
+            "Je partner ligt doodstil. Kus van de enkels tot de hals en sla geen enkel plekje over…"
+          ],
+          "i": "…vooral die ertussen niet."
+        },
+        {
+          "t": "GENADELOOS|PLAGEN",
+          "c": "Opwarming",
+          "p": [
+            "Raak alles aan, behalve de plek waar je partner er het meest naar verlangt.",
+            "Vijf minuten."
+          ],
+          "i": "Begint je partner te smeken, doe er dan nog een minuut bij."
+        },
+        {
+          "t": "TRAGE|STRIPTEASE",
+          "c": "Opwarming",
+          "p": [
+            "Zet een nummer op. Kleed je langzaam uit voor je partner en kijk hem of haar in de ogen."
+          ],
+          "i": "Kijken mag. Aanraken niet."
+        },
+        {
+          "t": "HETE|ADEM",
+          "c": "Opwarming",
+          "p": [
+            "Vraag je partner de ogen te sluiten. Laat je adem langzaam over hals, borst, buik en dijen gaan – zonder ook maar één keer de huid te raken."
+          ],
+          "i": "Laat de spanning haar werk doen."
+        },
+        {
+          "t": "EERLIJK|ANTWOORD",
+          "c": "Opwarming",
+          "p": [
+            "Vraag het elkaar: “Wat wil je al lang eens proberen, maar durf je niet hardop te zeggen?”",
+            "Antwoord eerlijk."
+          ],
+          "i": "Beslis dan samen of het vannacht gebeurt."
+        },
+        {
+          "t": "SPOREN",
+          "c": "Opwarming",
+          "p": [
+            "Kies drie plekken op het lichaam van je partner. Kus elke plek zo lang en zo langzaam dat er een spoor achterblijft."
+          ],
+          "i": "Alleen op plekken die je kunt bedekken."
+        },
+        {
+          "t": "ORALE|MARATHON",
+          "c": "Actie",
+          "p": [
+            "Verwen elkaar om de beurt met je mond. Vijf minuten per persoon, drie rondes."
+          ],
+          "i": "Niemand mag klaarkomen voor het einde van de laatste ronde."
+        },
+        {
+          "t": "ZONDER PAUZE:|DUBBEL PLAGEN",
+          "c": "Actie",
+          "p": [
+            "Blijf tijdens het vrijen ook met je hand doorgaan – twee ritmes tegelijk."
+          ],
+          "i": "Stop geen seconde tot een van jullie het opgeeft."
+        },
+        {
+          "t": "AFTELLEN",
+          "c": "Actie",
+          "p": [
+            "Begin bij honderd. Elke stoot één getal, tel hardop af.",
+            "Verander bij elk tiental van tempo."
+          ],
+          "i": "Jullie moeten tot nul komen."
+        },
+        {
+          "t": "PRECIES|OP HET RANDJE",
+          "c": "Actie",
+          "p": [
+            "Breng je partner vijf keer tot vlak voor het hoogtepunt. Stop telkens net op tijd."
+          ],
+          "i": "De zesde keer… stop je niet."
+        },
+        {
+          "t": "ELKE MINUUT|EEN BEVEL",
+          "c": "Actie",
+          "p": [
+            "Zet een timer. Elke minuut geeft degene die onder ligt een nieuw bevel: sneller, langzamer, dieper, harder, stop."
+          ],
+          "i": "Volg het meteen op."
+        },
+        {
+          "t": "TWEEDE|RONDE",
+          "c": "Actie",
+          "p": [
+            "Neem na het eerste orgasme geen pauze van meer dan twee minuten. Handen, lippen, wat dan ook –"
+          ],
+          "i": "tot de tweede ronde."
+        },
+        {
+          "t": "ELKE|KAMER",
+          "c": "Actie",
+          "p": [
+            "Drie kamers. In elke kamer drie minuten."
+          ],
+          "i": "Tot jullie in alle drie geweest zijn, mag niemand klaarkomen."
+        },
+        {
+          "t": "VOL|ZICHT",
+          "c": "Actie",
+          "p": [
+            "Alle lichten aan. Geen deken, niets verstoppen, geen ogen dicht.",
+            "Vrij zo dat jullie elkaar de hele tijd zien."
+          ],
+          "i": "Kijk naar alles."
+        },
+        {
+          "t": "HOUD NIETS|IN",
+          "c": "Actie",
+          "p": [
+            "Vannacht houden jullie niets in. Elk geluid hardop. Elk woord dat in je opkomt – spreek het uit."
+          ],
+          "i": "Geef de muren iets om naar te luisteren."
+        },
+        {
+          "t": "HANDEN VAST,|VOLLE ACTIE",
+          "c": "Actie",
+          "p": [
+            "Bind de handen van een van jullie losjes boven het hoofd. De ander doet alles alleen –"
+          ],
+          "i": "en beslist over alles."
+        },
+        {
+          "t": "ONGECENSUREERDE|WAAIER",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, leunt met een holle rug tegen de rugleuning van een stoel.",
+            "Eén hand op de heup, de andere in het haar –"
+          ],
+          "i": "eerst zacht, dan minder zacht."
+        },
+        {
+          "t": "LOTUS,|DICHTER",
+          "c": "Posities",
+          "p": [
+            "Ga tegenover elkaar zitten en sla je benen om elkaar heen. Houd elkaar zo stevig vast dat er geen ruimte meer tussen jullie zit.",
+            "Alleen de heupen bewegen."
+          ],
+          "i": "Met de ogen open."
+        },
+        {
+          "t": "TEGEN|DE MUUR",
+          "c": "Posities",
+          "p": [
+            "Staand, tegen de muur; één been in de lucht, ondersteund.",
+            "Geen bed. Geen steun. Geen pauze."
+          ],
+          "i": "Houd je goed vast."
+        },
+        {
+          "t": "OP DE RAND|VAN HET BED",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, ligt helemaal op de rand van het bed, de benen op de schouders van de ander."
+          ],
+          "i": "Diep en langzaam… en dan helemaal niet meer langzaam."
+        },
+        {
+          "t": "OMGEKEERDE|AMAZONE",
+          "c": "Posities",
+          "p": [
+            "Bovenop, met je rug naar je partner. Wie onder ligt, kijkt alleen en houdt je heupen vast."
+          ],
+          "i": "Wie bovenop zit, bepaalt alle regels."
+        },
+        {
+          "t": "ONGECENSUREERDE|LEPELTJES",
+          "c": "Posities",
+          "p": [
+            "Ga op jullie zij liggen, de een achter de ander. Wie achter ligt, legt een hand tussen de benen van de ander en fluistert in het oor."
+          ],
+          "i": "Stop met geen van beide."
+        },
+        {
+          "t": "OP HANDEN|EN KNIEËN,|ZONDER FILTER",
+          "c": "Posities",
+          "p": [
+            "Op handen en knieën. Handen op de heupen, stevige greep.",
+            "Wie ontvangt, bepaalt het tempo –"
+          ],
+          "i": "en wanneer die wil, sneller."
+        },
+        {
+          "t": "DE TROON",
+          "c": "Posities",
+          "p": [
+            "Een van jullie gaat op een stoel zitten. De ander gaat schrijlings op zijn of haar schoot zitten, met het gezicht naar elkaar toe."
+          ],
+          "i": "De stoel beweegt niet. Al het andere wel."
+        },
+        {
+          "t": "HET|AANRECHT",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, zit op de rand van het aanrecht of een stevige tafel. De ander staat tussen de benen."
+          ],
+          "i": "Het eten kan wachten."
+        },
+        {
+          "t": "PLAT|EN DIEP",
+          "c": "Posities",
+          "p": [
+            "Wie ontvangt, ligt op de buik met de benen tegen elkaar. De ander ligt er met het hele lichaam bovenop."
+          ],
+          "i": "Langzaam. Diep. Dicht."
+        },
+        {
+          "t": "VERBODEN|FLUISTEREN",
+          "c": "Bekentenis",
+          "p": [
+            "Buig je dicht naar je partner. Fluister in het oor wat hij of zij nu precies met je moet doen."
+          ],
+          "i": "Zonder schaamte. Zonder filter."
+        },
+        {
+          "t": "WENS|VOOR WENS",
+          "c": "Verlangen",
+          "p": [
+            "Elk van jullie noemt één concreet ding dat je vannacht wilt.",
+            "Beide wensen gaan in vervulling, de volgorde maakt niet uit."
+          ],
+          "i": "Zeg het zo dat er geen twijfel overblijft."
+        },
+        {
+          "t": "VERBODEN|WOORDEN",
+          "c": "Bekentenis",
+          "p": [
+            "Vertel hardop een fantasie die nog nooit iemand gehoord heeft.",
+            "Beslis dan samen: spelen jullie ze meteen…"
+          ],
+          "i": "…of bewaren jullie ze voor later."
+        },
+        {
+          "t": "IJS|EN VUUR",
+          "c": "Zintuigen",
+          "p": [
+            "Laat een ijsblokje langzaam van de hals naar de borst glijden. Volg dan dezelfde weg met warme lippen."
+          ],
+          "i": "Eerst kou. Dan vuur."
+        },
+        {
+          "t": "SMAKEN",
+          "c": "Zintuigen",
+          "p": [
+            "Iets zoets op de huid – honing, chocolade, slagroom. Haal het er langzaam af. Alleen met je lippen."
+          ],
+          "i": "Met een dessert maak je geen haast."
+        },
+        {
+          "t": "DWALENDE|KUS",
+          "c": "Overgave",
+          "p": [
+            "Kus het hele lichaam van je partner, centimeter voor centimeter, van boven naar beneden. Handen de hele tijd op je rug."
+          ],
+          "i": "Kies de langste weg naar beneden."
+        },
+        {
+          "t": "BLINDDOEK",
+          "c": "Zintuigen",
+          "p": [
+            "Een van jullie is geblinddoekt. De ander kiest drie plekken om aan te raken of te proeven, in willekeurige volgorde."
+          ],
+          "i": "Zonder waarschuwing."
+        },
+        {
+          "t": "OGEN DICHT,|HANDEN VAST",
+          "c": "Overgave",
+          "p": [
+            "Een van jullie is geblinddoekt, de polsen losjes vastgebonden met een kledingstuk.",
+            "Precies vijf minuten verwennen met de mond."
+          ],
+          "i": "Kijken mag niet. Iets terugdoen ook niet."
+        },
+        {
+          "t": "HANDEN VAST,|VRIJE VERLANGENS",
+          "c": "Overgave",
+          "p": [
+            "Je handen zijn vastgebonden met een kledingstuk. Vijf minuten lang beslist je partner hoe en waar je aangeraakt wordt."
+          ],
+          "i": "Jij hoeft alleen te voelen."
+        },
+        {
+          "t": "DUBBEL|PLAGEN",
+          "c": "Intensiteit",
+          "p": [
+            "Lippen en handen tegelijk. Verleg elke dertig seconden waar je je op richt."
+          ],
+          "i": "Laat je partner nooit weten wat er komt."
+        },
+        {
+          "t": "SPEL OP|HET RANDJE",
+          "c": "Onverzadigbaar",
+          "p": [
+            "Breng je partner met je lippen tot vlak voor het hoogtepunt… en stop net op tijd.",
+            "Wacht. Adem. Begin opnieuw. Drie keer."
+          ],
+          "i": "Pas dan mag je partner klaarkomen."
+        },
+        {
+          "t": "PRECIES|60 SECONDEN",
+          "c": "Intensiteit",
+          "p": [
+            "Elkaar tegelijk oraal verwennen – 69 – precies zestig seconden.",
+            "Eerder stoppen mag niet. Vertragen ook niet."
+          ],
+          "i": "Lukt het, tel dan hardop."
+        },
+        {
+          "t": "HEET|WATER",
+          "c": "Zintuigen",
+          "p": [
+            "Stap samen onder de douche. Verwen je partner onder het hete water met je mond, zonder enige haast."
+          ],
+          "i": "Laat het water de tijd bijhouden."
+        },
+        {
+          "t": "VOLLEDIGE|CONTROLE",
+          "c": "Controle",
+          "p": [
+            "Vijf minuten heeft een van jullie het bevel: positie, tempo, druk. De ander gehoorzaamt."
+          ],
+          "i": "Zonder vragen."
+        },
+        {
+          "t": "NIET JOUW|RITME",
+          "c": "Controle",
+          "p": [
+            "Tijdens het vrijen bepaalt degene die onder ligt het tempo – door met de vingers op de rug van de ander te tikken."
+          ],
+          "i": "Jullie mogen op elk moment wisselen."
+        },
+        {
+          "t": "ROLLEN|OMGEDRAAID",
+          "c": "Ontdekken",
+          "p": [
+            "Wie altijd bovenop ligt… vannacht niet. Draai in jullie favoriete positie de gewone rollen om."
+          ],
+          "i": "Kijk wat er verandert."
+        },
+        {
+          "t": "BLIND|IN POSITIE",
+          "c": "Ontdekken",
+          "p": [
+            "Kies een positie die jullie nog nooit geprobeerd hebben. Leg ze niet uit. Breng je partner er alleen met je handen in."
+          ],
+          "i": "Geen woord."
+        },
+        {
+          "t": "HET STILTE-|SPEL",
+          "c": "Durf",
+          "p": [
+            "Vrij in volstrekte stilte. Wie het eerst praat of een geluid maakt, zit de rest van de nacht op handen en knieën."
+          ],
+          "i": "Bijt op je lip."
+        },
+        {
+          "t": "ONAFGEBROKEN|BLIK",
+          "c": "Nabijheid",
+          "p": [
+            "Met open ogen. Van begin tot einde. Ogen dicht mag niet, wegkijken ook niet.",
+            "Wie het eerst wegkijkt, trekt de volgende kaart."
+          ],
+          "i": "Houd het vol."
+        },
+        {
+          "t": "EINDELOZE|KUS",
+          "c": "Nabijheid",
+          "p": [
+            "Tijdens het vrijen blijven jullie lippen verbonden. Tot het voorbij is, onderbreken jullie de kus niet."
+          ],
+          "i": "Adem elkaar in."
+        },
+        {
+          "t": "DE SPIEGEL",
+          "c": "Weerspiegeling",
+          "p": [
+            "Zoek een spiegel. Vrij ervoor en kijk naar jullie spiegelbeeld."
+          ],
+          "i": "Kijk niet weg."
+        },
+        {
+          "t": "ZEG HET|HARDOP",
+          "c": "Stem",
+          "p": [
+            "Zeg alles. Hardop en in detail: wat je voelt, waar en hoe sterk."
+          ],
+          "i": "Elk moment."
+        },
+        {
+          "t": "GEEF HET|RITME AAN",
+          "c": "Ritme",
+          "p": [
+            "Kies een nummer. Beweeg tijdens het vrijen op het ritme ervan.",
+            "Gaat het tempo omhoog, dan gaan jullie mee."
+          ],
+          "i": "Laat de muziek beslissen."
+        },
+        {
+          "t": "LANGZAAM|EN DIEP",
+          "c": "Ritme",
+          "p": [
+            "Vrij precies vijf minuten zo langzaam als het maar kan. Versnellen mag niet."
+          ],
+          "i": "Voel elke centimeter."
+        },
+        {
+          "t": "DUBBEL|TEMPO",
+          "c": "Intensiteit",
+          "p": [
+            "Begin langzaam. Precies twee minuten. Schakel dan zonder waarschuwing over op een intens tempo.",
+            "Wanneer, dat beslist wie ontvangt."
+          ],
+          "i": "Wees er klaar voor."
+        },
+        {
+          "t": "VERSNELLEND|RITME",
+          "c": "Ritme",
+          "p": [
+            "Begin heel langzaam. Elke minuut een beetje sneller. Bouw het op tot jullie allebei jullie hoogtepunt bereiken."
+          ],
+          "i": "Tot helemaal op het einde."
+        },
+        {
+          "t": "DRIE POSITIES,|ÉÉN DOEL",
+          "c": "Intensiteit",
+          "p": [
+            "Wissel elke negentig seconden van positie. Tussendoor geen pauze.",
+            "Stop niet tot een van jullie klaarkomt."
+          ],
+          "i": "Klaar. Af. Wisselen."
+        },
+        {
+          "t": "EEN ANDERE|PLEK",
+          "c": "Ontdekken",
+          "p": [
+            "Verlaat de slaapkamer. Woonkamer, keuken, douche, gang – welke plek dan ook, als jullie het er nog nooit gedaan hebben."
+          ],
+          "i": "Vannacht precies daar."
+        },
+        {
+          "t": "VERLENGING",
+          "c": "Rust",
+          "p": [
+            "Stop niet na het eerste orgasme. Nog vijf minuten zachte, trage aanrakingen – zonder op jacht te gaan naar een tweede."
+          ],
+          "i": "…tenzij het vanzelf komt."
+        },
+        {
+          "t": "LAATSTE|BEKENTENIS",
+          "c": "Rust",
+          "p": [
+            "Kruip na afloop dicht tegen elkaar aan. Vertel elkaar elk een fantasie die je de volgende keer wilt proberen."
+          ],
+          "i": "Hier begint het volgende spel."
+        }
+      ]
+    }
+  },
+  "ilustraciones": [
+    "assets/p58.png",
+    "assets/p59.png",
+    "assets/p60.png",
+    "assets/p61.png",
+    "assets/p62.png",
+    "assets/p63.png",
+    "assets/p64.png",
+    "assets/p65.png",
+    "assets/p66.png",
+    "assets/p67.png",
+    "assets/p68.png",
+    "assets/p69.png",
+    "assets/p70.png",
+    "assets/p71.png",
+    "assets/p72.png",
+    "assets/p73.png"
+  ]
+}

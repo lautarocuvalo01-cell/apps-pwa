@@ -1,0 +1,75 @@
+{
+ "id": "pecado-nl",
+ "marca": "Geheime Nachten",
+ "idioma": "nl",
+ "locale": "nl-NL",
+ "sal": "pecado-nl-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/nl.json",
+ "mazos": [
+  {
+   "id": "secretos",
+   "nombre": "10.000 Geheimen",
+   "precio": "€ 5,90",
+   "tachado": "",
+   "link_pago": "https://buy.stripe.com/7sY5kCaiad0qdGhdM8c7u1i"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Ongecensureerde modus",
+   "precio": "€ 10,90",
+   "tachado": "€ 13,90",
+   "link_pago": "https://buy.stripe.com/cNiaEW2PIe4ueKl6jGc7u1j"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Set Lichten Uit",
+   "precio": "€ 5,90",
+   "tachado": "€ 7,90",
+   "link_pago": "https://buy.stripe.com/8x29AS0HAf8y45HgYkc7u1k"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Set Zonder Grenzen",
+   "precio": "€ 7,90",
+   "tachado": "€ 9,90",
+   "link_pago": "https://buy.stripe.com/eVqfZg61U3pQ45HbE0c7u1l"
+  },
+  {
+   "id": "duo-zonder-grenzen",
+   "nombre": "Duo Zonder Grenzen",
+   "precio": "€ 14,90",
+   "tachado": "€ 18,80",
+   "link_pago": "",
+   "incluye": [
+    "sincensura",
+    "sinlimites"
+   ]
+  }
+ ],
+ "ui": {
+  "emailTitle": "Vul je e-mailadres in",
+  "emailSub": "Gebruik het e-mailadres van je aankoop. Je gekochte sets gaan vanzelf open.",
+  "emailLabel": "E-mailadres",
+  "continue": "Open mijn sets",
+  "privacy": "We bewaren alleen een controlecode op dit apparaat. Je e-mailadres wordt niet verstuurd.",
+  "refresh": "Aankopen vernieuwen",
+  "change": "Ander e-mailadres",
+  "offline": "Je bent offline. Eerder geopende sets blijven beschikbaar.",
+  "error": "Je aankopen konden niet worden opgehaald. Probeer het opnieuw.",
+  "empty": "Nog geen aankopen gevonden. Heb je net betaald? Vernieuw je aankopen over een paar minuten.",
+  "pending": "Binnenkort beschikbaar",
+  "buy": "Ontgrendelen",
+  "open": "Spelen",
+  "shelf": "Jullie extra sets",
+  "install": "Zet op je beginscherm",
+  "ios": "Tik op het deelicoon en kies ‘Zet op beginscherm’.",
+  "installOther": "Open het browsermenu en kies ‘App installeren’ of ‘Toevoegen aan startscherm’.",
+  "close": "Sluiten",
+  "offer": "Speciaal voor jullie"
+ }
+}

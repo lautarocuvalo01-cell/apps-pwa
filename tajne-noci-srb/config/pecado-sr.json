@@ -31,7 +31,7 @@
    "n_txt": "52 sastanaka",
    "precio": "2.490 RSD",
    "tachado": "8.690 RSD",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/eVq14m61UgcC45H6jGc7v2G",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 poruka",
    "precio": "1.190 RSD",
    "tachado": "4.190 RSD",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/aFa6oGfCu9Oe45HgYkc7v2H",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 kupona",
    "precio": "1.190 RSD",
    "tachado": "4.190 RSD",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/7sYdR80HAe4u8lXeQcc7v2I",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

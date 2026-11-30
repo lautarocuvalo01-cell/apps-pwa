@@ -31,7 +31,7 @@
    "n_txt": "52 randevu",
    "precio": "999 TL",
    "tachado": "3.499 TL",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/aFadR8bme3pQ6dP5fCc7v29",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 mesaj",
    "precio": "399 TL",
    "tachado": "1.399 TL",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/5kQeVc4XQe4u59L9vSc7v2a",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 kupon",
    "precio": "399 TL",
    "tachado": "1.399 TL",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/7sY00iaia2lM7hTgYkc7v2b",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

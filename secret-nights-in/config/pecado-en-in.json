@@ -31,7 +31,7 @@
    "n_txt": "52 dates",
    "precio": "₹1,499",
    "tachado": "₹5,249",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/bJefZgeyq1hI0TvdM8c7v2c",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 messages",
    "precio": "₹749",
    "tachado": "₹2,599",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/eVq3cugGyf8yau5bE0c7v2d",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 coupons",
    "precio": "₹749",
    "tachado": "₹2,599",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/28E00i8a21hIdGhfUgc7v2e",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

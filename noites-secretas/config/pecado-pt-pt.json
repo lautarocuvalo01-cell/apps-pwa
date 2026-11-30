@@ -31,7 +31,7 @@
    "n_txt": "52 encontros",
    "precio": "24,90 €",
    "tachado": "86,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/6oU6oGfCu9Oe9q137uc7v2f",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 mensagens",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/6oU6oG8a2e4ugSt7nKc7v2g",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 vales",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/3cIaEWeyqd0q59LazWc7v2h",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

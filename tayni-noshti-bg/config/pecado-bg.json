@@ -31,7 +31,7 @@
    "n_txt": "52 срещи",
    "precio": "34,90 €",
    "tachado": "119,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/fZu3cu4XQ0dE9q1cI4c7v2P",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 съобщения",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/7sYcN4cqi5xY9q19vSc7v2Q",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 купона",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/6oUdR89e63pQau5gYkc7v2R",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

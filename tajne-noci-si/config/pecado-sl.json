@@ -31,7 +31,7 @@
    "n_txt": "52 zmenkov",
    "precio": "24,90 €",
    "tachado": "86,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/aFa14mcqi8Ka1XzgYkc7v2M",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 sporočil",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/eVq7sK8a21hI7hTazWc7v2N",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 kuponov",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/3cIcN4fCu9OefOp5fCc7v2O",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

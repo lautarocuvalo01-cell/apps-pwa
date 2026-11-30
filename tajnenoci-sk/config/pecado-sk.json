@@ -31,7 +31,7 @@
    "n_txt": "52 rande",
    "precio": "24,90 €",
    "tachado": "86,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/eVqfZgdumgcC9q16jGc7v2A",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 správ",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/9B63cu8a27G61Xz23qc7v2B",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 kupónov",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/3cI3cu8a2gcC31D4byc7v2C",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

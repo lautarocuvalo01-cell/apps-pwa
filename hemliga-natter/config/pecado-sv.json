@@ -31,7 +31,7 @@
    "n_txt": "52 dejter",
    "precio": "349 kr",
    "tachado": "1 199 kr",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/28E14m4XQ9Oeau59vSc7v2u",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 meddelanden",
    "precio": "99 kr",
    "tachado": "349 kr",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/9B64gy2PI1hIfOp8rOc7v2v",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 kuponger",
    "precio": "99 kr",
    "tachado": "349 kr",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/8x200ieyq4tU6dP9vSc7v2w",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

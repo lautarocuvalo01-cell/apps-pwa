@@ -31,7 +31,7 @@
    "n_txt": "52 appuntamenti",
    "precio": "34,90 €",
    "tachado": "119,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/9B67sKgGyd0qgSt4byc7v23",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 messaggi",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/aFaeVcbme3pQ8lX37uc7v24",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 buoni",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/7sYcN49e60dE0Tv8rOc7v25",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

@@ -31,7 +31,7 @@
    "n_txt": "52 randevú",
    "precio": "12 490 Ft",
    "tachado": "42 990 Ft",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/5kQ00i61UbWm8lX9vSc7v26",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "20 üzenet",
    "precio": "3 490 Ft",
    "tachado": "12 490 Ft",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/7sYdR89e68Ka6dP4byc7v27",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 kupon",
    "precio": "3 490 Ft",
    "tachado": "12 490 Ft",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/3cI5kC0HA8KaeKleQcc7v28",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

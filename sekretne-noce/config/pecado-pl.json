@@ -31,7 +31,7 @@
    "n_txt": "52 randek",
    "precio": "94,90 zł",
    "tachado": "329,90 zł",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/4gM9AS61U1hIeKleQcc7v1X",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 wiadomości",
    "precio": "42,90 zł",
    "tachado": "149,90 zł",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/5kQ9AS75Y9Oe31DfUgc7v1Y",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 kuponów",
    "precio": "42,90 zł",
    "tachado": "149,90 zł",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/6oUeVcbmee4u7hT4byc7v1Z",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

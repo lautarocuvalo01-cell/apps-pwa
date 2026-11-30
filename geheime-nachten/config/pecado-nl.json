@@ -30,7 +30,7 @@
    "n_txt": "52 dates",
    "precio": "€ 34,90",
    "tachado": "€ 119,90",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/bJebJ0fCuf8y6dP37uc7v1U",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -42,7 +42,7 @@
    "n_txt": "26 berichten",
    "precio": "€ 9,90",
    "tachado": "€ 34,90",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/5kQ3cufCud0q59L6jGc7v1V",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -54,7 +54,7 @@
    "n_txt": "24 bonnen",
    "precio": "€ 9,90",
    "tachado": "€ 34,90",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/6oU6oG8a2aSi31D23qc7v1W",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

@@ -31,7 +31,7 @@
    "n_txt": "52 întâlniri",
    "precio": "124,90 lei",
    "tachado": "434,90 lei",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/dRm8wO0HAf8y6dPdM8c7v2o",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 mesaje",
    "precio": "49,90 lei",
    "tachado": "174,90 lei",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/28E9AS8a2gcC31D0Zmc7v2p",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 cupoane",
    "precio": "49,90 lei",
    "tachado": "174,90 lei",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/8x29AS8a23pQ31DcI4c7v2q",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

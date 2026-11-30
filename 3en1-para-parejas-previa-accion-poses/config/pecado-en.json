@@ -31,7 +31,7 @@
    "n_txt": "52 dates",
    "precio": "$35",
    "tachado": "$119.90",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/aFa28q1LE7G6dGh37uc7v2i",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 messages",
    "precio": "$9.90",
    "tachado": "$34.90",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/bJe9AS9e6aSieKlazWc7v2j",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 coupons",
    "precio": "$7.90",
    "tachado": "$27.90",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/14A14m8a27G6eKl7nKc7v2k",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

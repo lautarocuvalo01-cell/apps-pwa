@@ -31,7 +31,7 @@
    "n_txt": "52 ραντεβού",
    "precio": "34,90 €",
    "tachado": "119,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/14A6oGcqi1hIeKl0Zmc7v2J",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -43,7 +43,7 @@
    "n_txt": "26 μηνύματα",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/9B64gycqid0q9q15fCc7v2K",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -55,7 +55,7 @@
    "n_txt": "24 κουπόνια",
    "precio": "9,90 €",
    "tachado": "34,90 €",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/14A8wOfCu7G68lX0Zmc7v2L",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

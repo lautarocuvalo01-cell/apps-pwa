@@ -1,0 +1,41 @@
+{
+ "id": "casos-it",
+ "tienda": "secret-case-files-it",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "it",
+ "sal": "casos-it-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "gvI3ntM_3uIz",
+  "pistas": "A_Kj8U7Qy7gc",
+  "kit": "6NyX-d-NAEBf",
+  "acertijos": "zBZLPHMy45Im",
+  "t2": "lRzvGw3xLBIg",
+  "combo": "mO_rLIELb0Nc"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Inserisci la tua email",
+  "emailSub": "Usa l’email dell’acquisto. I mazzi acquistati si sbloccano da soli.",
+  "emailLabel": "Email",
+  "continue": "Apri i miei mazzi",
+  "privacy": "Su questo dispositivo salviamo solo un codice di controllo. La tua email non viene inviata.",
+  "refresh": "Aggiorna acquisti",
+  "change": "Usa un’altra email",
+  "offline": "Sei offline. I mazzi aperti in precedenza restano disponibili.",
+  "error": "Non siamo riusciti a caricare i tuoi acquisti. Riprova.",
+  "empty": "Nessun acquisto trovato. Hai appena pagato? Aggiorna gli acquisti tra qualche minuto.",
+  "install": "Aggiungi alla schermata Home",
+  "ios": "Tocca l’icona di condivisione e scegli “Aggiungi alla schermata Home”.",
+  "installOther": "Apri il menu del browser e scegli “Installa app” o “Aggiungi a schermata Home”.",
+  "close": "Chiudi",
+  "skip": "Continua senza email"
+ }
+}

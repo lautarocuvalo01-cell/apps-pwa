@@ -1,0 +1,41 @@
+{
+ "id": "casos-de",
+ "tienda": "secret-case-files-de",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "de",
+ "sal": "casos-de-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "6oYJMUMTzRZj",
+  "pistas": "FKlxD0lqZXNw",
+  "kit": "LZkSHmL7vZPg",
+  "acertijos": "FUQW5S8jKNA3",
+  "t2": "x1e8FiYcDKfp",
+  "combo": "VhIucaSWNczj"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Gib deine E-Mail ein",
+  "emailSub": "Nutze die E-Mail deines Kaufs. Gekaufte Extras werden automatisch freigeschaltet.",
+  "emailLabel": "E-Mail",
+  "continue": "Meine Akten öffnen",
+  "privacy": "Auf diesem Gerät speichern wir nur einen Prüfcode. Deine E-Mail wird nirgendwohin gesendet.",
+  "refresh": "Käufe aktualisieren",
+  "change": "Andere E-Mail",
+  "offline": "Du bist offline. Bereits geöffnete Inhalte bleiben verfügbar.",
+  "error": "Deine Käufe konnten nicht geladen werden. Versuch es noch einmal.",
+  "empty": "Noch keine Käufe gefunden. Gerade bezahlt? Aktualisiere in ein paar Minuten.",
+  "install": "Zum Home-Bildschirm",
+  "ios": "Tippe auf das Teilen-Symbol und wähle „Zum Home-Bildschirm“.",
+  "installOther": "Öffne das Browsermenü und wähle „App installieren“ oder „Zum Startbildschirm hinzufügen“.",
+  "close": "Schließen",
+  "skip": "Weiter ohne E-Mail"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "casos-he",
+ "tienda": "secret-case-files-il",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "he",
+ "sal": "casos-he-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "fYo1Zejz6349",
+  "pistas": "xrAa0iOTbQ4P",
+  "kit": "xX1zYn1qD-w6",
+  "acertijos": "hbkja89iqGcO",
+  "t2": "aU6i_UhfPMBb",
+  "combo": "k1izUeBRXIFM"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "הקלידו את כתובת המייל",
+  "emailSub": "השתמשו במייל של הרכישה. התוספות שקניתם ייפתחו לבד.",
+  "emailLabel": "מייל",
+  "continue": "פתחו את התיקים שלי",
+  "privacy": "במכשיר הזה נשמר רק קוד אימות. המייל שלכם לא נשלח לשום מקום.",
+  "refresh": "רענון רכישות",
+  "change": "מייל אחר",
+  "offline": "אין חיבור. מה שכבר נפתח נשאר זמין.",
+  "error": "לא הצלחנו לטעון את הרכישות. נסו שוב.",
+  "empty": "עדיין לא נמצאו רכישות. שילמתם הרגע? רעננו בעוד כמה דקות.",
+  "install": "הוספה למסך הבית",
+  "ios": "הקישו על סמל השיתוף ובחרו „הוספה למסך הבית”.",
+  "installOther": "פתחו את תפריט הדפדפן ובחרו „התקנת אפליקציה” או „הוספה למסך הבית”.",
+  "close": "סגירה",
+  "skip": "המשך בלי מייל"
+ }
+}

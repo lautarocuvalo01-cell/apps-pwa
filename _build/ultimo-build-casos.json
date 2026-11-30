@@ -1,0 +1,388 @@
+[
+ {
+  "tienda": "titkos-aktak",
+  "carpeta": "ejfeli-klub",
+  "id": "casos-hu",
+  "sal": "casos-hu-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "tajne-spisy",
+  "carpeta": "tajne-spisy",
+  "id": "casos-cs",
+  "sal": "casos-cs-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "dosare-secrete",
+  "carpeta": "dosare-secrete",
+  "id": "casos-ro",
+  "sal": "casos-ro-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "casefiles-india",
+  "carpeta": "secret-case-files",
+  "id": "casos-en",
+  "sal": "casos-en-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "ficheiros-secretos",
+  "carpeta": "secret-case-files-pt",
+  "id": "casos-pt",
+  "sal": "casos-pt-pwa-v1-public-salt",
+  "mazos": [
+   "pistas",
+   "kit",
+   "acertijos"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "casefiles-gr",
+  "carpeta": "secret-case-files-gr",
+  "id": "casos-el",
+  "sal": "casos-el-pwa-v1-public-salt",
+  "mazos": [
+   "pistas",
+   "kit",
+   "acertijos"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "casefiles-no",
+  "carpeta": "secret-case-files-no",
+  "id": "casos-no",
+  "sal": "casos-no-pwa-v1-public-salt",
+  "mazos": [
+   "pistas",
+   "kit",
+   "acertijos"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "casefiles-rs",
+  "carpeta": "secret-case-files-rs",
+  "id": "casos-sr",
+  "sal": "casos-sr-pwa-v1-public-salt",
+  "mazos": [
+   "pistas",
+   "kit",
+   "acertijos"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "casefiles-fr",
+  "carpeta": "secret-case-files-fr",
+  "id": "casos-fr",
+  "sal": "casos-fr-pwa-v1-public-salt",
+  "mazos": [
+   "pistas",
+   "kit",
+   "acertijos"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "klub-polnocy",
+  "carpeta": "klub-polnocy",
+  "id": "casos-pl",
+  "sal": "casos-pl-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-bg",
+  "carpeta": "secret-case-files-bg",
+  "id": "casos-bg",
+  "sal": "casos-bg-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-hr",
+  "carpeta": "secret-case-files-hr",
+  "id": "casos-hr",
+  "sal": "casos-hr-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-tr",
+  "carpeta": "secret-case-files-tr",
+  "id": "casos-tr",
+  "sal": "casos-tr-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-sk",
+  "carpeta": "secret-case-files-sk",
+  "id": "casos-sk",
+  "sal": "casos-sk-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-si",
+  "carpeta": "secret-case-files-si",
+  "id": "casos-sl",
+  "sal": "casos-sl-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-nl",
+  "carpeta": "secret-case-files-nl",
+  "id": "casos-nl",
+  "sal": "casos-nl-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-de",
+  "carpeta": "secret-case-files-de",
+  "id": "casos-de",
+  "sal": "casos-de-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-it",
+  "carpeta": "secret-case-files-it",
+  "id": "casos-it",
+  "sal": "casos-it-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-ru",
+  "carpeta": "secret-case-files-ru",
+  "id": "casos-ru",
+  "sal": "casos-ru-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-fi",
+  "carpeta": "secret-case-files-fi",
+  "id": "casos-fi",
+  "sal": "casos-fi-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-lv2",
+  "carpeta": "secret-case-files-lv2",
+  "id": "casos-lv",
+  "sal": "casos-lv-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-lietuva",
+  "carpeta": "secret-case-files-lietuva",
+  "id": "casos-lt",
+  "sal": "casos-lt-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-ee",
+  "carpeta": "secret-case-files-ee",
+  "id": "casos-et",
+  "sal": "casos-et-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-sq",
+  "carpeta": "secret-case-files-sq",
+  "id": "casos-sq",
+  "sal": "casos-sq-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-sa",
+  "carpeta": "secret-case-files-sa",
+  "id": "casos-ar",
+  "sal": "casos-ar-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-il",
+  "carpeta": "secret-case-files-il",
+  "id": "casos-he",
+  "sal": "casos-he-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ },
+ {
+  "tienda": "secret-case-files-jp",
+  "carpeta": "secret-case-files-jp",
+  "id": "casos-ja",
+  "sal": "casos-ja-pwa-v1-public-salt",
+  "mazos": [
+   "vip",
+   "pistas",
+   "kit",
+   "acertijos",
+   "t2",
+   "combo"
+  ],
+  "familia": "casos"
+ }
+]

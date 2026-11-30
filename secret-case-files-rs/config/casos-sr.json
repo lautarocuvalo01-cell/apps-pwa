@@ -1,0 +1,35 @@
+{
+ "id": "casos-sr",
+ "tienda": "casefiles-rs",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "sr",
+ "sal": "casos-sr-pwa-v1-public-salt",
+ "llaves": {
+  "pistas": "U6yxiRZzlgq0",
+  "kit": "C2-YgcBfBfBM",
+  "acertijos": "DjFtJ90IKRtO"
+ },
+ "extras": [
+  "pistas",
+  "kit",
+  "acertijos"
+ ],
+ "ui": {
+  "emailTitle": "Upiši svoj imejl",
+  "emailSub": "Koristi imejl sa kupovine. Kupljeni špilovi se otvaraju sami.",
+  "emailLabel": "Imejl",
+  "continue": "Otvori moje špilove",
+  "privacy": "Na ovom uređaju čuvamo samo kontrolni kod. Tvoj imejl se nikud ne šalje.",
+  "refresh": "Osveži kupovine",
+  "change": "Drugi imejl",
+  "offline": "Nisi na mreži. Ranije otvoreni špilovi su i dalje tu.",
+  "error": "Kupovine nisu mogle da se učitaju. Pokušaj ponovo.",
+  "empty": "Još nismo pronašli kupovinu. Upravo si platio? Osveži kupovine za nekoliko minuta.",
+  "install": "Dodaj na početni ekran",
+  "ios": "Dodirni ikonu za deljenje i izaberi „Dodaj na početni ekran”.",
+  "installOther": "Otvori meni pregledača i izaberi „Instaliraj aplikaciju” ili „Dodaj na početni ekran”.",
+  "close": "Zatvori",
+  "skip": "Nastavi bez imejla"
+ }
+}

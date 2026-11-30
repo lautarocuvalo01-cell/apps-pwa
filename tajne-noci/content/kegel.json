@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "cs",
+ "titulo": "Plná Kontrola",
+ "subtitulo": "Kegelovy cviky pro muže: 21 dní k delší výdrži",
+ "promesa": "7 minut denně po dobu 21 dní: víc kontroly, aby noc trvala tak dlouho, jak budete chtít. Bez prášků, diskrétně, přímo z mobilu.",
+ "bullets": [
+  "Najdi správný sval za 2 minuty",
+  "Plán den po dni s řízenou stopkou",
+  "Technika dechu a pauzy na tu pravou chvíli"
+ ],
+ "intro": {
+  "encontrar": [
+   "Pohodlně se posaď nebo lehni, břicho a nohy uvolněné.",
+   "Představ si, že při močení zastavuješ proud: to je ten sval. Ber to jen jako vodítko, ne jako cvik.",
+   "Jemně stáhni na 2-3 sekundy a povol. Cítíš to uvnitř a dole, bez pohybu hýždí nebo nohou."
+  ],
+  "errores": [
+   "Zadržování dechu: dýchej celou dobu normálně.",
+   "Stahování břicha, hýždí nebo stehen místo pánevního dna.",
+   "Nepovolit úplně mezi opakováními.",
+   "Cvičit víc, než říká plán: víc neznamená líp."
+  ],
+  "seguridad": "Pokud cítíš bolest nebo nepohodlí, přestaň a poraď se s odborníkem. Tento program nenahrazuje lékařskou radu."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Základ",
+   "titulo": "Najdi sval",
+   "nota": "Nejdřív ho poznej: jemné stahy a klidný dech.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Základ",
+   "titulo": "Pomalý stah",
+   "nota": "Stáhni na 3 sekundy, povol na 3. Kvalita před kvantitou.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Základ",
+   "titulo": "Povolit se taky počítá",
+   "nota": "Úplné uvolnění je polovina cviku.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Základ",
+   "titulo": "Stálý rytmus",
+   "nota": "Stejné tempo v každém opakování, bez spěchu.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Základ",
+   "titulo": "Čtyři sekundy",
+   "nota": "O sekundu víc. Ramena a břicho volně.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Základ",
+   "titulo": "První rychlé",
+   "nota": "Krátké pulzy, které probudí rychlou reakci.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Základ",
+   "titulo": "Konec týdne",
+   "nota": "Pět sekund výdrže. Už víš, kde je kontrola.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Síla",
+   "titulo": "Déle",
+   "nota": "Šest sekund stahu. Při stahu dýchej.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Síla",
+   "titulo": "Výtah",
+   "nota": "Stoupej patro po patře a pomalu sjeď dolů.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Síla",
+   "titulo": "Rychlé série",
+   "nota": "Svižné pulzy: stáhnout a úplně povolit.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Síla",
+   "titulo": "Sedm sekund",
+   "nota": "Síla roste z pravidelnosti, ne z přidané námahy.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Síla",
+   "titulo": "Kombinace",
+   "nota": "Pomalé, rychlé a výtah v jedné sérii.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Síla",
+   "titulo": "Osm sekund",
+   "nota": "Vrchol této fáze. Pevně a bez zbytečného napětí.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Síla",
+   "titulo": "V polovině",
+   "nota": "Dva týdny za tebou: mnozí už cítí rozdíl.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontrola",
+   "titulo": "Vydrž",
+   "nota": "Deset sekund při normálním dýchání.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontrola",
+   "titulo": "Pauza a kontrola",
+   "nota": "Stáhni, vydrž a povol, kdy se rozhodneš ty.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontrola",
+   "titulo": "Dlouhý výtah",
+   "nota": "Dlouhé stoupání, pomalý a řízený sjezd.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontrola",
+   "titulo": "Výdrž",
+   "nota": "Delší výdrže, plné pauzy.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontrola",
+   "titulo": "Přesnost",
+   "nota": "Zapoj jen správný sval, nic jiného.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontrola",
+   "titulo": "Všechno dohromady",
+   "nota": "Pomalé, rychlé, výtah a výdrže.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontrola",
+   "titulo": "Plná kontrola",
+   "nota": "Plán je hotový. Drž 3 tréninky týdně.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "Dech 4-6",
+   "texto": "Nadechni se nosem na 4 sekundy a vydechni ústy na 6. Intenzita klesne a tempo máš zase v rukou ty."
+  },
+  {
+   "titulo": "Pauza a restart",
+   "texto": "Když cítíš, že se blížíš k hranici, na pár sekund se zastav, dýchej a pokračuj, až intenzita opadne. S praxí se ta hranice posouvá dál."
+  },
+  {
+   "titulo": "Kontrolní stah",
+   "texto": "V nejintenzivnější chvíli stáhni natrénovaný sval na 5-8 sekund a pomalu povol. Je to cvik z plánu přenesený do noci."
+  },
+  {
+   "titulo": "Denní návyk",
+   "texto": "Spoj trénink s něčím, co už děláš, třeba s čištěním zubů. Sedm minut, každý den, ve stejnou dobu."
+  }
+ ],
+ "ui": {
+  "empezar": "Začít",
+  "pausa": "Pauza",
+  "seguir": "Pokračovat",
+  "apretar": "Stáhnout",
+  "soltar": "Povolit",
+  "serie": "Série",
+  "de": "z",
+  "dia": "Den",
+  "completado": "Hotovo!",
+  "racha": "Série dní",
+  "proximo": "Další",
+  "hecho_hoy": "Dnes splněno",
+  "ver_tecnicas": "Zobrazit techniky",
+  "como_encontrar": "Jak najít sval"
+ }
+}

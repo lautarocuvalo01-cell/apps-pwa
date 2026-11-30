@@ -1,0 +1,3361 @@
+{
+ "data": {
+  "lang": "en",
+  "marca": "Secret Nights",
+  "mono": "SN",
+  "ui": {
+   "juego": "Card game for couples · 18+",
+   "idioma": "Language",
+   "portada_lema": "A night to rediscover each other.",
+   "empezar": "Start the night",
+   "empezar_sub": "A guided night that builds slowly. You two set the pace.",
+   "seguir_noche": "Pick up where you left off",
+   "libre": "Choose a deck",
+   "libre_sub": "For when you already know what you're in the mood for.",
+   "como": "How to play",
+   "imprimir": "Printable cards",
+   "imprimir_sub": "All cards ({n}) · 9 per page, ready to cut out",
+   "imprimir_btn": "Print the cards",
+   "imprimir_ayuda": "The print window will open. Choose your printer and cut along the dotted lines.",
+   "paso": "Step {n} of 4",
+   "siguiente": "Next",
+   "atras": "Back",
+   "nombres_tit": "Who's playing tonight?",
+   "nombres_sub": "So the app knows whose turn it is. Nicknames work too.",
+   "nombre1_ph": "Your name",
+   "nombre2_ph": "Your partner's name",
+   "nombre1_def": "Player 1",
+   "nombre2_def": "Player 2",
+   "ambiente_tit": "Set the mood",
+   "ambiente_sub": "None of this is required, but it makes all the difference.",
+   "ambiente": [
+    "Dim lights or a few candles",
+    "Soft music in the background",
+    "Something good to drink",
+    "Phones on silent",
+    "Nowhere else to be"
+   ],
+   "pacto_tit": "One deal before you start",
+   "pacto": [
+    "You set the limits. Any card can be skipped, no explanation needed.",
+    "Only an eager yes counts. If either of you hesitates, it's a no.",
+    "What happens in the game stays in the game."
+   ],
+   "palabra_tit": "Your safe word",
+   "palabra_sub": "If either of you says it, everything stops, no questions asked. Pick one or write your own.",
+   "palabras": [
+    "Pineapple",
+    "Red light",
+    "Time out"
+   ],
+   "palabra_ph": "Your own word",
+   "pacto_ok": "Deal",
+   "etapa_de": "Stage {n} of {total}",
+   "empezar_etapa": "Start",
+   "cartas_etapa": "{n} cards in this stage",
+   "turno_uno": "{a}'s turn",
+   "turno_dos": "You two, together",
+   "turno_turnos": "{a} goes first, then {b}",
+   "toca": "Tap the card to flip it",
+   "hecho": "Done, next one",
+   "pasar": "Skip",
+   "pasada": "No explanation needed. Here's another.",
+   "timer_iniciar": "Start {t}",
+   "timer_pausa": "Pause",
+   "timer_seguir": "Resume",
+   "timer_fin": "Time's up!",
+   "recordatorio": "Safe word: {p}",
+   "intensidad": "Intensity",
+   "placer": "Pleasure",
+   "dificultad": "Difficulty",
+   "check_tit": "How are you two doing?",
+   "check_sub": "You finished “{etapa}.” Take a second to look at each other before you choose.",
+   "subir": "Take it up a notch",
+   "subir_sub": "On to “{siguiente}”",
+   "otra": "One more like this",
+   "otra_sub": "Not ready to move on yet",
+   "bajar": "Take it down a notch",
+   "bajar_sub": "Back to something gentler",
+   "terminar": "Let's call it a night",
+   "terminar_sub": "On to the afterglow",
+   "fin_tit": "Good night",
+   "fin_sub": "You played {n} cards and made it all the way to “{etapa}.”",
+   "fin_frase": "What happened in the game stays in the game.",
+   "otra_noche": "Play another night",
+   "inicio": "Back to start",
+   "salir": "Exit",
+   "salir_tit": "End the night here?",
+   "salir_si": "Yes, go to the afterglow",
+   "salir_no": "Keep playing",
+   "mazos_tit": "The decks",
+   "mazos_sub": "Pick one and shuffle. No order, no extra rules.",
+   "n_cartas": "{n} cards",
+   "mezclar": "Shuffle",
+   "anterior": "Previous",
+   "volver": "Back",
+   "carta_de": "Card {n} of {total}",
+   "instalar": "Keep it one tap away: on iPhone, tap Share, then “Add to Home Screen.” On Android, open the ⋮ menu and choose “Add to Home screen.”",
+   "reglas": [
+    [
+     "h",
+     "The guided night"
+    ],
+    [
+     "p",
+     "It's the best way to play the first time. The app starts with light questions and slowly turns up the heat, stage by stage. After each one, it checks in on how you're doing: you can turn it up, stay where you are, slow down or call it a night."
+    ],
+    [
+     "h",
+     "Turns"
+    ],
+    [
+     "p",
+     "Every card says whose turn it is. Some are for one of you, some are for you both together, and some you answer taking turns."
+    ],
+    [
+     "h",
+     "Skipping a card"
+    ],
+    [
+     "p",
+     "If a card isn't for you, tap “Skip” and you'll get another one. No need to explain anything."
+    ],
+    [
+     "h",
+     "The 3 golden rules"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "You set the limits. Always."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Only an eager yes counts. If either of you hesitates, it's a no. The safe word stops everything."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "What happens in the game stays in the game. No judgment, and nothing thrown back at each other later."
+    ],
+    [
+     "h",
+     "Need help?"
+    ]
+   ],
+   "noche_tit": "Your night, your way",
+   "tiempo_tit": "How much time do you have?",
+   "tiempos": [
+    [
+     "A little while",
+     "About 30 minutes"
+    ],
+    [
+     "An hour",
+     "No clock-watching"
+    ],
+    [
+     "All night",
+     "No rush at all"
+    ]
+   ],
+   "afuera_tit": "Anything you'd rather leave out?",
+   "afuera_sub": "Whatever you check won't come up tonight.",
+   "afuera": {
+    "oral": "Oral sex",
+    "roles": "Role-play",
+    "accesorios": "Ice and mirrors",
+    "exigentes": "Advanced positions"
+   },
+   "nada_afuera": "Nothing, bring it all on",
+   "extras_tit": "Extra decks",
+   "extras_sub": "For when you want to go further.",
+   "bloqueado": "Locked",
+   "desbloqueado": "Unlocked",
+   "codigo_tit": "Unlock “{mazo}”",
+   "codigo_sub": "Already bought it? Your code is in your purchase email.",
+   "codigo_ph": "Your code",
+   "codigo_ok": "Unlock",
+   "codigo_mal": "That code didn't work. Make sure it's typed correctly, with no spaces.",
+   "comprar": "I don't have it yet",
+   "comprar_pronto": "Soon you'll be able to get it right here.",
+   "cerrar": "Close",
+   "desbloquear_btn": "Unlock · {precio}",
+   "pago_seguro": "Secure checkout with Apple Pay, Google Pay or card. The deck unlocks the moment you pay.",
+   "ya_lo_tengo": "I already bought it",
+   "ya_lo_tengo_txt": "Refresh your purchases or open the unlock link from your order.",
+   "desbloqueado_toast": "Deck unlocked. Let's play!",
+   "vista_previa": "Here's what a card looks like",
+   "mazo_extra": "Extra deck",
+   "fin_upsell_tit": "Up for a different kind of night?",
+   "fin_upsell_sub": "“{mazo}” brings 30 new cards for next time.",
+   "ver_mazo": "See the deck",
+   "codigo_invalido_link": "This unlock link isn't valid. Message us and we'll sort it out.",
+   "pdf_app_tit": "PLAY IT IN THE APP TOO",
+   "pdf_app_sub": "Scan the code with your phone and “{mazo}” unlocks right in your app.",
+   "up_tit": "What you haven't dared to play yet",
+   "up_sub": "Cards that aren't in your game. Unlock them in a minute.",
+   "incluye": "A few of the cards inside",
+   "y_mas": "and {n} more",
+   "combo_tit": "All {n} decks together",
+   "combo_sub": "Every extra deck at once, for less than buying them one by one.",
+   "combo_btn": "Unlock all {n} · {precio}",
+   "hasta_off": "up to {n}% off",
+   "off_badge": "−{n}%",
+   "ya_compraste": "Already bought it? Refresh your purchases to open your set.",
+   "noche_n": "Night {n}",
+   "juega_1": "You play on one phone, together.",
+   "juega_2": "No need to print anything: pass the phone back and forth and flip each card.",
+   "juega_3": "Prefer paper? All the cards are ready to print.",
+   "pdf_btn": "Download to print",
+   "pdf_sub": "{n} cards · 9 per A4 sheet",
+   "fav_si": "Save to favorites",
+   "fav_no": "Remove from favorites",
+   "favs_tit": "Favorites",
+   "favs_sub": "The cards you marked with a heart.",
+   "sorpresa": "Surprise mode",
+   "sorpresa_sub": "Random cards you haven't played yet.",
+   "ctrl_otra": "One more",
+   "ctrl_bajar": "Slow down",
+   "ctrl_terminar": "Finish",
+   "toast_otra": "One more card coming up",
+   "toast_bajar": "Back to something gentler"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Break the ice",
+    "sub": "Start off laughing.",
+    "intro": "Easy questions and a little play to get you in the mood. Nobody's blushing yet."
+   },
+   "complicidad": {
+    "nombre": "Connection",
+    "sub": "Talking is touching, too.",
+    "intro": "Memories, desires and things you've never said. No rush: really listen to each other."
+   },
+   "confesiones": {
+    "nombre": "Confessions",
+    "sub": "What you never dared to say.",
+    "intro": "The questions get more intimate. Answer honestly, even if it makes you blush a little."
+   },
+   "caricias": {
+    "nombre": "Touch",
+    "sub": "Slowly, skin to skin.",
+    "intro": "Now your bodies join in, but there's no hurry. Slower is better."
+   },
+   "tension": {
+    "nombre": "Tension",
+    "sub": "Look, brush, hold back.",
+    "intro": "Dares to tease each other without going all the way. The fun is in the waiting."
+   },
+   "fuego": {
+    "nombre": "Slow burn",
+    "sub": "Hands, mouths, no rush.",
+    "intro": "The desire is already there. These cards are about pleasuring one of you at a time, taking your time and talking it through."
+   },
+   "sinfrenos": {
+    "nombre": "No holding back",
+    "sub": "When there's no need to wait anymore.",
+    "intro": "Games of rhythm, role-play and surrender. Remember your safe word."
+   },
+   "posiciones": {
+    "nombre": "Positions",
+    "sub": "Each one with its own pleasure and difficulty.",
+    "intro": "They go from the simplest to the boldest. Try whichever ones you're in the mood for."
+   },
+   "cierre": {
+    "nombre": "Afterglow",
+    "sub": "Coming back down slowly, together.",
+    "intro": "The night ends the way it began: talking. These cards are about taking care of each other."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "FIRST IMPRESSIONS",
+    "b": "Tell your partner the very first thing you thought when you met them. No filter.",
+    "n": "Laughing is allowed."
+   },
+   "h02": {
+    "t": "THREE WORDS",
+    "b": "Describe your partner in three words. Then it's their turn to describe you.",
+    "n": null
+   },
+   "h03": {
+    "t": "TRUTH OR LIE",
+    "b": "Tell your partner two things about you they don't know: one true, one made up. They have to guess which is which.",
+    "n": null
+   },
+   "h04": {
+    "t": "THE SOUNDTRACK",
+    "b": "Pick the song you'd play as the soundtrack to tonight. Put it on now.",
+    "n": null
+   },
+   "h05": {
+    "t": "THE DISASTER DATE",
+    "b": "What was your most disastrous, or funniest, date together? Tell the story together, each of you with your own version.",
+    "n": null
+   },
+   "h06": {
+    "t": "THE SECRET WEAPON",
+    "b": "What does your partner do that completely disarms you, even if they don't realize it?",
+    "n": "A gesture, a look, a word."
+   },
+   "h07": {
+    "t": "THE NEW COMPLIMENT",
+    "b": "Give your partner a compliment you've never given them before.",
+    "n": "Looking them in the eye."
+   },
+   "h08": {
+    "t": "THE TOAST",
+    "b": "Raise your glasses. Each of you makes a toast to something you love about the other.",
+    "n": null
+   },
+   "h09": {
+    "t": "NO LAUGHING",
+    "b": "Look into each other's eyes for 30 seconds without talking. Whoever laughs first has to kiss the other.",
+    "n": null
+   },
+   "h10": {
+    "t": "THE FIRST KISS",
+    "b": "Kiss your partner anywhere except the lips. Then choose where the next one goes.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "THE FIRST SPARK",
+    "b": "Tell your partner the exact moment you realized you were into them. What you saw, what you thought and what you felt in your body.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "THE PLEASURE MAP",
+    "b": "Name three places on your body where you love being touched, and that you may never have asked for out loud.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "THE SECRET FANTASY",
+    "b": "Share a fantasy you've never told anyone. You don't have to live it out tonight: just saying it out loud is already intimacy.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "WHAT TURNS ME ON",
+    "b": "Name three things about your partner, physical or not, that turn you on.",
+    "n": "Look them in the eye while you talk."
+   },
+   "m1-05": {
+    "t": "THE HOT MEMORY",
+    "b": "Together, pick the best intimate moment you've ever shared and tell it in detail: where it was, how it happened and what made it special.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "YES, NO, MAYBE",
+    "b": "Each of you names one thing you've always wanted to try, one that doesn't do it for you and one you're curious about.",
+    "n": "No judgment."
+   },
+   "m1-07": {
+    "t": "THE CONFESSION",
+    "b": "Confess something you thought about your partner this week and didn't tell them.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "THE PERFECT NIGHT",
+    "b": "Describe how a perfect night between you two would begin, step by step, from the moment you walk through the door.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "THE FORBIDDEN COMPLIMENT",
+    "b": "Name something very specific you love about the way your partner touches or kisses you.",
+    "n": "Don't skip the details."
+   },
+   "m1-10": {
+    "t": "WHAT YOU DON'T KNOW ABOUT ME",
+    "b": "Share a turn-on or a desire your partner probably doesn't know about yet.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "THE SAFE WORD",
+    "b": "Choose a safe word together for tonight and talk about what taking care of each other means during the game.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "YOUR BODY IN WORDS",
+    "b": "Describe your partner's body out loud, as if you were telling someone who's never seen it.",
+    "n": "With all the admiration it deserves."
+   },
+   "m1-13": {
+    "t": "THE NEW RITUAL",
+    "b": "Which touch or gesture of your partner's would you two love to turn into a habit?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "ZERO SHYNESS",
+    "b": "Finish this sentence while looking into your partner's eyes: “I want you so much that…”",
+    "n": null
+   },
+   "m1-15": {
+    "t": "THE PERMISSION",
+    "b": "Tell your partner what they're allowed to do with you tonight. Then ask what permission they're giving you.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "THE BREATH",
+    "b": "No kissing: bring your lips close to your partner's neck, ear or shoulder and breathe out very slowly for 30 seconds. No touching, just the warmth of your breath.",
+    "n": "Then move to a new spot."
+   },
+   "m2-02": {
+    "t": "TWO INCHES",
+    "b": "Bring your faces two inches apart. Hold that distance for two minutes, no kissing, no touching. Just breath and eye contact.",
+    "n": "Whoever gives in first loses."
+   },
+   "m2-03": {
+    "t": "THE SCALE",
+    "b": "One of you names something intimate. The other answers with a number from 1 to 10, depending on how much they want it. At 7 or higher, it's time to talk about when.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "THE INVISIBLE TRAIL",
+    "b": "Without touching, trace in the air with your finger the path you'd love to take across your partner's body. Your partner follows it with their eyes and says what they feel at each point.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "THE WHOLE BACK",
+    "b": "Your partner lies face down. Run your fingertips over their whole back, with no pressure, as if you were drawing. From the shoulders down to the waist.",
+    "n": "Slowly, without skipping a single spot."
+   },
+   "m2-06": {
+    "t": "THE CHAIR CHALLENGE",
+    "b": "Your partner sits and you stand in front of them. No sitting on their lap and no kissing on the lips: seduce them for three minutes with nothing but closeness, touches on the neck and ears, and words.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "THE DESCRIPTION",
+    "b": "Your partner closes their eyes and describes out loud what they feel as you touch them. Live, in detail. Let what you hear guide you.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "THE SLOW CLIMB",
+    "b": "Start at your partner's feet and move your hands up, slowly, to the knees. Not an inch higher. Repeat three times.",
+    "n": "The no-going-higher rule is part of the game."
+   },
+   "m2-09": {
+    "t": "THE FORBIDDEN ZONE",
+    "b": "Each of you picks one spot on the other's body that's off-limits for 15 minutes. Knowing you can't touch there changes everything.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "THE TEMPERATURE",
+    "b": "With open and closed hands, explore different spots on your partner: neck, back, belly, hands. Where are they warmest?",
+    "n": "Compare notes on the differences."
+   },
+   "m2-11": {
+    "t": "BLIND GUESS",
+    "b": "Your partner closes their eyes. You do one single thing: whatever you want, wherever you want. They have to guess exactly what it was.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "SLOW MOTION",
+    "b": "Standing in a close embrace, move as if you were dancing, but in slow motion. No music: just each other's body to guide you.",
+    "n": "For three minutes."
+   },
+   "m2-13": {
+    "t": "ZERO DISTANCE",
+    "b": "Pressed together, body to body, without moving, for two minutes. It's not a comforting hug: it's being fully present for each other.",
+    "n": "Try to breathe in sync."
+   },
+   "m2-14": {
+    "t": "THE SENSES WILD CARD",
+    "b": "Your partner picks a sense: sight, hearing, touch or smell. You've got three minutes to tease it in the most creative way you can think of.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "THE GRAND PERMISSION",
+    "b": "Each of you tells the other one single thing they can do tonight without asking first.",
+    "n": "Good until sunrise."
+   },
+   "m3-01": {
+    "t": "THE 3 MINUTES",
+    "b": "Oral sex for exactly three minutes, no breaks. You don't change your technique or your spot. Your partner doesn't guide with their hands.",
+    "n": "When time's up, switch."
+   },
+   "m3-02": {
+    "t": "MOUTH ONLY",
+    "b": "Oral sex with no hands: just your mouth, tongue and breath. Your hands rest on your partner's hips, no pressure. Five minutes without breaking the rule.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "THE G-SPOT",
+    "b": "Use your hands to stimulate only your partner's G-spot or prostate, for four minutes. Nowhere else. Have them guide you as you go: more pressure, less, slower.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "THE CLITORIS",
+    "b": "Stimulate your partner's clitoris with your hands for five minutes, following their directions to the letter. No improvising.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "THE NIPPLES",
+    "b": "Ten minutes just for your partner's nipples: tongue, lips and gentle pressure from your fingers. No wandering lower, no distractions.",
+    "n": "The secret: vary the pressure and the temperature."
+   },
+   "m3-06": {
+    "t": "THE PERINEUM",
+    "b": "Stimulate your partner's perineum from the outside, the area between the genitals and the anus, with gentle, circular pressure. If they have a penis, it heightens everything; if they have a vulva, it wakes up the G-spot from the outside.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "THE HIPS",
+    "b": "Sex where everything revolves around the movement of the hips. Five minutes without changing position: play with rhythm, depth and angle.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "MASTER OF THE RHYTHM",
+    "b": "During sex, whoever's on the bottom or in back sets the whole rhythm with their hips. Whoever's on top or in front just follows along.",
+    "n": "No taking back control at any point."
+   },
+   "m3-09": {
+    "t": "THE DOUBLE RHYTHM",
+    "b": "During sex, add clitoral stimulation with your hands. Sync the two rhythms. The goal: to come together.",
+    "n": "Keep talking the whole time."
+   },
+   "m3-10": {
+    "t": "THE GOLDEN MINUTE",
+    "b": "Sixty seconds of maximum intensity, no limits, giving it everything. Then sixty seconds of total stillness, no touching.",
+    "n": "Repeat the cycle three times."
+   },
+   "m3-11": {
+    "t": "THE COUNTDOWN",
+    "b": "You have 15 minutes for both of you to reach orgasm. If you don't make it, start over from zero. If you do, whoever came first picks the next card.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "THE 20 MINUTES",
+    "b": "Twenty minutes of oral sex, taking turns: five for one of you, five for the other, then back to the start. The clock is the only rule.",
+    "n": "No stopping early."
+   },
+   "m3-13": {
+    "t": "ICE IN MOTION",
+    "b": "While you're in the middle of things, glide an ice cube down your partner's back, neck and chest. The contrast between hot and cold changes everything.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "THE TEMPERATURE KISS",
+    "b": "Before oral sex, take a sip of ice-cold or warm water (never hot enough to burn). The temperature of your mouth completely changes the sensation.",
+    "n": "Switch it up as you go."
+   },
+   "m3-15": {
+    "t": "THE HOTEL",
+    "b": "You're in a hotel, in a city where nobody knows you, and you only have tonight. Play out the scene for 15 minutes. The setting changes what your body lets itself do.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "THE POWER GAME",
+    "b": "One of you has authority over the other. Improvise everything: the orders, the resistance, the negotiation.",
+    "n": "No time limit. Costumes welcome."
+   },
+   "m3-17": {
+    "t": "THE WISH ON HOLD",
+    "b": "Each of you shares something you once wished for that never happened. This card is your permission to make it happen now.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "THE GIFT",
+    "b": "You have 15 minutes to give your partner the most complete experience you can. No cards, no clock in sight, no interruptions.",
+    "n": "Just give."
+   },
+   "m3-19": {
+    "t": "THE MIRROR",
+    "b": "Find a mirror and keep going in front of it, in any position you like, but watching your reflection the whole time.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "MISSIONARY",
+    "b": "The receiving partner lies on their back, legs slightly apart. The penetrating partner is on top, propped up on their arms.",
+    "n": "A pillow under the hips improves the angle."
+   },
+   "m4-02": {
+    "t": "THE WINDMILL",
+    "b": "Lying face to face, wrap your legs around each other's waist until your hips meet.",
+    "n": "Slow, deep movements."
+   },
+   "m4-03": {
+    "t": "THE AMAZON",
+    "b": "The receiving partner sits on top of the other, face to face. A sturdy chair helps you both stay seated.",
+    "n": "Pick a chair without armrests."
+   },
+   "m4-04": {
+    "t": "THE RIDER",
+    "b": "The penetrating partner lies on their back. The receiving partner sits on top, knees bent, as if riding. Great for the G-spot.",
+    "n": "The one on top sets the pace."
+   },
+   "m4-05": {
+    "t": "DOGGY STYLE",
+    "b": "The receiving partner gets on hands and knees. The penetrating partner kneels behind and controls the depth.",
+    "n": "A free hand can stimulate the clitoris."
+   },
+   "m4-06": {
+    "t": "THE CATAPULT",
+    "b": "The receiving partner lies on their back with their legs up in the air. The penetrating partner kneels and holds their legs.",
+    "n": "Start slow: it goes very deep."
+   },
+   "m4-07": {
+    "t": "THE FAN",
+    "b": "The receiving partner rests their arms on a high surface, like a table, and arches their back slightly. The penetrating partner stands behind.",
+    "n": "Find a height that works for both of you."
+   },
+   "m4-08": {
+    "t": "THE MAGIC MOUNTAIN",
+    "b": "The receiving partner kneels, hugging a few pillows. The other kneels behind and rests their chest against their partner's back.",
+    "n": "The pillows are key: they spread the weight."
+   },
+   "m4-09": {
+    "t": "HIGH FLIGHT",
+    "b": "The penetrating partner stands and holds the other, who wraps their legs and arms around their waist.",
+    "n": "Lean against a wall. Short, but intense."
+   },
+   "m4-10": {
+    "t": "THE DOUBLE P",
+    "b": "Perfect for the P-spot, with prostate massage. The receiving partner lies on their back and the other settles in facing them.",
+    "n": "Lube and lots of communication."
+   },
+   "m4-11": {
+    "t": "THE 69",
+    "b": "One of you lies on your back and the other gets on top facing the opposite way, each mouth level with the other's genitals. Giving and receiving at the same time.",
+    "n": "To start, try it lying on your sides."
+   },
+   "m4-12": {
+    "t": "THE CORKSCREW",
+    "b": "The one receiving oral stands. The other sits in front of them on the floor, resting on their heels. Eye contact is part of the game.",
+    "n": "Let your hands wander elsewhere."
+   },
+   "m4-13": {
+    "t": "THE QUEEN'S THRONE",
+    "b": "The one receiving oral sits on the other's face as they lie on their back, without putting their full weight down.",
+    "n": "Use your knees for balance."
+   },
+   "m4-14": {
+    "t": "THE MERMAID",
+    "b": "The one receiving oral lies on their back with their hips at the edge of the bed. The other sits or kneels in front.",
+    "n": "The edge of the bed is your best friend."
+   },
+   "m4-15": {
+    "t": "THE FLUTE PLAYER",
+    "b": "The one receiving oral lies on their back. The other lies face down between their legs, knees bent.",
+    "n": "A pillow under the hips helps."
+   },
+   "m4-16": {
+    "t": "THE SCISSORS",
+    "b": "Lying face to face with your legs intertwined, the penetrating partner slightly higher up. Sync the rhythm of your hips.",
+    "n": "The friction is great for clitoral stimulation."
+   },
+   "z01": {
+    "t": "AFTERCARE",
+    "b": "A glass of water, a blanket, a little treat. Ask your partner what they need right now, and give it to them.",
+    "n": null
+   },
+   "z02": {
+    "t": "THE BEST PART OF TONIGHT",
+    "b": "Each of you shares what you loved most about tonight.",
+    "n": "In detail: that way you get to enjoy it twice."
+   },
+   "z03": {
+    "t": "NEXT TIME",
+    "b": "Tell each other one thing you'd love to do again and one thing you'd like to try next time.",
+    "n": null
+   },
+   "z04": {
+    "t": "THE LONG HUG",
+    "b": "Hold each other for one full minute, without talking. Breathe together and let the night settle.",
+    "n": null
+   },
+   "w01": {
+    "t": "IN THE HALLWAY. NOW.",
+    "b": "Push me up against the wall. One hand on the back of my neck, the other pulling my panties down. Leave the dress on.",
+    "n": null
+   },
+   "w02": {
+    "t": "10 MINUTES",
+    "b": "Pause the show. You on your back, me on top. I ride you slowly and you're not allowed to move. Whoever moans first loses.",
+    "n": null
+   },
+   "w03": {
+    "t": "5 MINUTES",
+    "b": "Tie my hands above my head. I can't move. You decide where, how hard and how long you fuck me. All I'm allowed to say is: more.",
+    "n": null
+   },
+   "w04": {
+    "t": "3 MINUTES BLINDFOLDED",
+    "b": "You have to stay blindfolded for 3 minutes without moving while I suck your cock.",
+    "n": null
+   },
+   "w05": {
+    "t": "UNTIL THE WINDOWS FOG UP",
+    "b": "Park somewhere dark. Climb into the back seat. I sit on top of you and I don't stop until you come.",
+    "n": null
+   },
+   "w06": {
+    "t": "45 SECONDS",
+    "b": "Sit on top of me with my cock inside you and move for 45 seconds. No finishing.",
+    "n": null
+   },
+   "w07": {
+    "t": "STANDING UP",
+    "b": "Fuck me standing up and lift one of my legs.",
+    "n": null
+   },
+   "w08": {
+    "t": "2 MINUTES",
+    "b": "Masturbate on my face for 2 minutes.",
+    "n": null
+   },
+   "h11": {
+    "t": "THE SUPERPOWER",
+    "b": "If your partner had a secret everyday superpower, what would it be? Explain why with a real example.",
+    "n": null
+   },
+   "h12": {
+    "t": "THE BLIND DRAWING",
+    "b": "Each of you draws the other's face on paper with your eyes closed, in one minute. Then show each other the results.",
+    "n": "The ugliest drawing wins."
+   },
+   "h13": {
+    "t": "THE MOVIE",
+    "b": "If your love story were a movie, what would it be called, and who would play you?",
+    "n": null
+   },
+   "h14": {
+    "t": "THE ADORABLE HABIT",
+    "b": "Imitate one of your partner's habits or signature gestures. They have to guess what it is.",
+    "n": "With love, but no mercy."
+   },
+   "h15": {
+    "t": "THE GETAWAY",
+    "b": "Pick a place in the world for a weekend escape together and describe the first day, from morning to night.",
+    "n": null
+   },
+   "h16": {
+    "t": "CHEERS",
+    "b": "On the count of three, both say out loud the part of the other's body you like most. If you match, double kiss.",
+    "n": null
+   },
+   "h17": {
+    "t": "THE SECRET QUIRK",
+    "b": "Confess a quirk of yours that your partner hasn't discovered yet, or pretends not to notice.",
+    "n": null
+   },
+   "h18": {
+    "t": "THE SONG IN YOUR EAR",
+    "b": "Hum or whisper into your partner's ear part of a song that reminds you of them. They have to guess which one.",
+    "n": null
+   },
+   "m1-16": {
+    "t": "THE DAY I FELL FOR YOU",
+    "b": "Describe an ordinary day when you felt you loved your partner more than ever. What were they doing, and why did it move you?",
+    "n": null
+   },
+   "m1-17": {
+    "t": "HANDS",
+    "b": "Hold hands and stay silent for a minute, looking only at each other's hands. Then each of you says what you noticed.",
+    "n": null
+   },
+   "m1-18": {
+    "t": "WHAT CALMS ME",
+    "b": "Tell your partner one thing they do that gives you peace, however small.",
+    "n": "Small things count too."
+   },
+   "m1-19": {
+    "t": "THE FIRST MESSAGE",
+    "b": "Try to remember together the first message you sent each other, or your first long conversation. Who remembers more?",
+    "n": null
+   },
+   "m1-20": {
+    "t": "THE TINY PROMISE",
+    "b": "Promise your partner something small and concrete for this week. Something you can definitely keep.",
+    "n": null
+   },
+   "m1-21": {
+    "t": "THE MENTAL SNAPSHOT",
+    "b": "Describe an image of your partner you keep in your head and have never told them about. Where they were, what they were wearing, how they looked at you.",
+    "n": null
+   },
+   "m1-22": {
+    "t": "MY BODY IS TELLING ME",
+    "b": "Which part of your body is asking for more attention this week: back, feet, head, skin? Your partner takes note.",
+    "n": "It can be claimed later."
+   },
+   "m1-23": {
+    "t": "THE LIST OF THREE",
+    "b": "Make a list together of three things you want to do as a couple before the end of the year. One has to be daring.",
+    "n": null
+   },
+   "m1-24": {
+    "t": "WHAT I ADMIRE",
+    "b": "Tell your partner something you admire about the way they face life, with a concrete example.",
+    "n": null
+   },
+   "m1-25": {
+    "t": "THE THERMOMETER",
+    "b": "From 1 to 10, how much desire did you feel for your partner this week? Tell them which moment scored highest.",
+    "n": null
+   },
+   "m1-26": {
+    "t": "FOREHEAD TO FOREHEAD",
+    "b": "Rest your foreheads together, eyes closed, for two minutes. Just breathe and feel the weight of each other's head.",
+    "n": null
+   },
+   "m1-27": {
+    "t": "OUR FIRST TIME",
+    "b": "Share what you thought and felt the first time you two were intimate. The things you never said out loud.",
+    "n": null
+   },
+   "m1-28": {
+    "t": "THE FEAR",
+    "b": "Is there something intimate you're afraid or embarrassed to ask for? Say it now. Your partner can only answer \"thank you for telling me.\"",
+    "n": "No debating, just listening."
+   },
+   "m1-29": {
+    "t": "THE DREAM",
+    "b": "Describe an erotic dream you've had, with your partner or not. With as many details as you dare.",
+    "n": null
+   },
+   "m1-30": {
+    "t": "WHAT I MISS MOST",
+    "b": "What did you two do at the start of the relationship that you miss? What would it take to bring it back?",
+    "n": null
+   },
+   "m1-31": {
+    "t": "THE EXACT MOMENT",
+    "b": "Describe the exact moment, on a night together, when you felt the most desire. What did your partner do to spark it?",
+    "n": null
+   },
+   "m1-32": {
+    "t": "FEELING WANTED",
+    "b": "When did you feel most desired by your partner? And what do you need to feel that more often?",
+    "n": null
+   },
+   "m1-33": {
+    "t": "THE WORD",
+    "b": "What word would you love to hear your partner whisper in your ear in the heat of the moment? Say it to them first, to hear how it sounds.",
+    "n": null
+   },
+   "m1-34": {
+    "t": "THE FIRST FANTASY",
+    "b": "What's the first fantasy you remember ever having? Is it still there, or has it changed?",
+    "n": null
+   },
+   "m1-35": {
+    "t": "WHAT I NEVER SAID",
+    "b": "Share something you loved in bed but didn't mention at the time because you were shy.",
+    "n": "Better late than never."
+   },
+   "m1-36": {
+    "t": "THE PLACE",
+    "b": "Where, outside your home, have you ever fantasized about your partner? Describe the scene.",
+    "n": null
+   },
+   "m1-37": {
+    "t": "MY OWN BODY",
+    "b": "Which part of your body do you struggle to love? Your partner looks at you and tells you what they think of it.",
+    "n": "With tenderness."
+   },
+   "m1-38": {
+    "t": "THE CONNECTION",
+    "b": "What makes you feel most connected to your partner: talking, touching, laughing, or sex? Why?",
+    "n": null
+   },
+   "m1-39": {
+    "t": "THE LIMIT",
+    "b": "Name one thing you absolutely don't want to do tonight. Your partner respects it, no explanations needed.",
+    "n": "Saying no is intimacy too."
+   },
+   "m1-40": {
+    "t": "THOUGHT OF THE DAY",
+    "b": "Confess the last time you thought about your partner sexually during the day. Where were you, and what did you imagine?",
+    "n": null
+   },
+   "m1-41": {
+    "t": "WHAT YOU TAUGHT ME",
+    "b": "What have you discovered about your own pleasure thanks to your partner?",
+    "n": null
+   },
+   "m1-42": {
+    "t": "THE OPEN LETTER",
+    "b": "If you could change just one thing about your sex life, without hurting anyone's feelings, what would it be?",
+    "n": "Say it kindly, hear it calmly."
+   },
+   "m1-43": {
+    "t": "THE RHYTHM",
+    "b": "Do you prefer slow and long, or fast and intense? Does it depend on the day? Explain when you feel each one.",
+    "n": null
+   },
+   "m1-44": {
+    "t": "THE INSECURITY",
+    "b": "What makes you doubt yourself in bed? Your partner answers with three things they see in you and love.",
+    "n": null
+   },
+   "m1-45": {
+    "t": "THE MIRROR SECRET",
+    "b": "Have you ever looked in the mirror and thought \"I'd want me today\"? Tell your partner when it was and what you were wearing.",
+    "n": null
+   },
+   "m1-46": {
+    "t": "THE FORBIDDEN QUESTION",
+    "b": "Ask your partner the intimate question you've never dared to ask. They can pass, but they can't lie.",
+    "n": null
+   },
+   "m2-16": {
+    "t": "THE HAIR",
+    "b": "Your partner rests their head in your lap. For two minutes, stroke their hair and scalp with your fingertips.",
+    "n": "Slowly, from the forehead to the nape."
+   },
+   "m2-17": {
+    "t": "THEIR HANDS",
+    "b": "Massage your partner's hands for three minutes: every finger, the palm, the wrist. No rush.",
+    "n": null
+   },
+   "m2-18": {
+    "t": "THE NECK",
+    "b": "Trace your partner's neck with just your lips, without kissing: barely grazing. From ear to collarbone, on one side and then the other.",
+    "n": null
+   },
+   "m2-19": {
+    "t": "THE FEET",
+    "b": "Your partner lies back while you massage their feet for three minutes. Firm pressure on the soles, gentle between the toes.",
+    "n": "Lotion or oil, if you have some."
+   },
+   "m2-20": {
+    "t": "THE FEATHER",
+    "b": "With something soft, a feather, a scarf or the tips of your hair, trace your partner's arms and back while they keep their eyes closed.",
+    "n": null
+   },
+   "m2-21": {
+    "t": "LETTERS ON THE BACK",
+    "b": "Write a word on your partner's back with your finger. They have to guess it. If they get it right, they choose where you kiss them.",
+    "n": null
+   },
+   "m2-22": {
+    "t": "THE SPOONING HUG",
+    "b": "Lie on your sides, one behind the other. The one behind strokes the belly, arms and chest of the one in front, going no lower, for three minutes.",
+    "n": null
+   },
+   "m2-23": {
+    "t": "THE FACE",
+    "b": "Your partner closes their eyes. Trace their face with your fingertips as if memorizing it: brows, eyelids, lips, chin.",
+    "n": null
+   },
+   "m2-24": {
+    "t": "THE SHOULDER RUB",
+    "b": "Four minutes of massage on your partner's shoulders and neck. Ask twice whether they want it firmer or softer.",
+    "n": null
+   },
+   "m2-25": {
+    "t": "COUNTED KISSES",
+    "b": "Give your partner ten slow kisses in ten different places. Count them out loud. Your partner chooses where the tenth one goes.",
+    "n": null
+   },
+   "m2-26": {
+    "t": "FINGERTIPS ONLY",
+    "b": "Both of you close your eyes. Explore each other's face and arms with just your fingertips for two minutes, without speaking.",
+    "n": null
+   },
+   "m2-27": {
+    "t": "WARM BREATH",
+    "b": "Move your parted lips a centimeter from your partner's skin, from wrist to shoulder, breathing out warm air. No touching.",
+    "n": null
+   },
+   "m2-28": {
+    "t": "THE LOWER BACK",
+    "b": "Massage your partner's lower back with open palms, in slow circles, for three minutes.",
+    "n": "It's where the day's tension hides."
+   },
+   "m2-29": {
+    "t": "THE MAP OF LIPS",
+    "b": "Slowly kiss the three places your partner named as their favorites. If they haven't named them yet, they do it now.",
+    "n": null
+   },
+   "m2-30": {
+    "t": "SKIN TO SKIN",
+    "b": "Take off your tops and hold each other for two minutes without moving. Just feel each other's warmth.",
+    "n": null
+   },
+   "m2-31": {
+    "t": "THE WHISPER",
+    "b": "For two minutes, whisper in your partner's ear what you'd do to them if there were no rules. No touching.",
+    "n": "Your partner can't reply."
+   },
+   "m2-32": {
+    "t": "ONE PIECE",
+    "b": "Take off one piece of your partner's clothing, any one you like, as slowly as you can. No kissing.",
+    "n": null
+   },
+   "m2-33": {
+    "t": "THE STILL KISS",
+    "b": "Kiss for one whole minute without moving your lips or your hands. Just the contact.",
+    "n": "Harder than it sounds."
+   },
+   "m2-34": {
+    "t": "HANDS BEHIND",
+    "b": "Your partner puts their hands behind their back and can't use them. You have three minutes to kiss them anywhere you like, except the mouth.",
+    "n": null
+   },
+   "m2-35": {
+    "t": "THE COMMAND",
+    "b": "Give your partner a simple, sensual command: come closer, turn around, look at me. They have to obey slowly.",
+    "n": null
+   },
+   "m2-36": {
+    "t": "THE LONG GAZE",
+    "b": "Look into each other's eyes for two minutes, a hand's width apart. You can touch hands, nothing more.",
+    "n": null
+   },
+   "m2-37": {
+    "t": "THE SHORT STRIPTEASE",
+    "b": "A one-minute striptease for your partner, with or without music. No need to finish: just tease.",
+    "n": "Laughing is allowed."
+   },
+   "m2-38": {
+    "t": "ALMOST THERE",
+    "b": "Kiss your partner from the mouth downward, slowly. Just before you get there, head back up. Twice.",
+    "n": null
+   },
+   "m2-39": {
+    "t": "HOT TRUTH",
+    "b": "Ask a yes-or-no question about what your partner wants tonight. For every \"yes,\" you take off one piece of clothing.",
+    "n": null
+   },
+   "m2-40": {
+    "t": "BLINDFOLDED",
+    "b": "Cover your partner's eyes with a scarf. Three minutes of kisses and caresses in places they don't expect.",
+    "n": "Ask first if they're comfortable."
+   },
+   "m2-41": {
+    "t": "THE GIFT",
+    "b": "Choose one part of your partner's body and devote a full minute to it alone, as if it were a gift. Your partner can't move.",
+    "n": null
+   },
+   "m2-42": {
+    "t": "THE MIRROR OF HANDS",
+    "b": "One of you slowly caresses your own body. The other has to copy every movement exactly on their partner's body.",
+    "n": null
+   },
+   "m2-43": {
+    "t": "OVER THE CLOTHES",
+    "b": "Two minutes of caresses over the clothes, wherever you like. No hands underneath.",
+    "n": "Fabric can be hot too."
+   },
+   "m2-44": {
+    "t": "THE TEXT",
+    "b": "Text your partner what you want to happen next. They have to read it out loud.",
+    "n": null
+   },
+   "m2-45": {
+    "t": "THE CLOSE DANCE",
+    "b": "Put on a slow song and dance pressed against your partner, hips brushing. Nobody can use their hands.",
+    "n": null
+   },
+   "m2-46": {
+    "t": "ICE IN YOUR MOUTH",
+    "b": "Hold an ice cube in your mouth and kiss your partner's neck, chest and navel. Cold and heat.",
+    "n": null
+   },
+   "m2-47": {
+    "t": "THE WHISPERED PROMISE",
+    "b": "Whisper to your partner the first thing you'll do when this stage is over. Then keep your word.",
+    "n": null
+   },
+   "m3-20": {
+    "t": "THE OIL",
+    "b": "Five minutes of oil massage all over your partner's body. First the back, then the front. Don't go straight for the obvious.",
+    "n": "Your partner decides how it ends."
+   },
+   "m3-21": {
+    "t": "THE THIGHS",
+    "b": "Three minutes kissing and caressing your partner's inner thighs. Without reaching the center.",
+    "n": "The waiting is part of the pleasure."
+   },
+   "m3-22": {
+    "t": "THE GUIDING HAND",
+    "b": "Your partner takes your hand and guides it over their body, showing you exactly how they like to be touched. Four minutes. You just learn.",
+    "n": null
+   },
+   "m3-23": {
+    "t": "WATCH ME",
+    "b": "Touch yourself in front of your partner for five minutes. Your partner only watches, no touching.",
+    "n": "It's a gift, not a test."
+   },
+   "m3-24": {
+    "t": "THE SLOW TONGUE",
+    "b": "Very slow oral sex for three minutes: flat tongue, long strokes, no speeding up even if they beg.",
+    "n": null
+   },
+   "m3-25": {
+    "t": "THE ALPHABET",
+    "b": "With your tongue or your fingers, trace letters of the alphabet on your partner's most sensitive spot. They tell you when you hit their favorite letter.",
+    "n": "Use the winning letter until the end."
+   },
+   "m3-26": {
+    "t": "TWO PLACES",
+    "b": "Stimulate your partner in two places at once, with both hands, for four minutes. They tell you which combination they like best.",
+    "n": null
+   },
+   "m3-27": {
+    "t": "ON THE EDGE",
+    "b": "Bring your partner close to orgasm with your hands or mouth, then stop. Repeat three times. The fourth time, don't stop.",
+    "n": "Check in every round."
+   },
+   "m3-28": {
+    "t": "THE MOAN",
+    "b": "Three minutes of intimate caresses. The rule: whoever is receiving has to say out loud what they feel. Holding nothing back.",
+    "n": null
+   },
+   "m3-29": {
+    "t": "LIPS ONLY",
+    "b": "Two minutes of oral sex using only your lips, no tongue. Then two minutes using only your tongue. Your partner picks the winner.",
+    "n": null
+   },
+   "m3-30": {
+    "t": "THE WHOLE BODY",
+    "b": "Kiss your partner from head to toe without skipping a single stretch. Five minutes. The intimate parts don't count as a shortcut.",
+    "n": null
+   },
+   "m3-31": {
+    "t": "CROSSED HANDS",
+    "b": "Touch each other at the same time, face to face, for three minutes. Keep looking into each other's eyes the whole time.",
+    "n": null
+   },
+   "m3-32": {
+    "t": "THE TOY",
+    "b": "If you have a toy, use it on your partner for four minutes, following their directions. If not, use your hands and add one to the shopping list for next time.",
+    "n": null
+   },
+   "m3-33": {
+    "t": "THE PRESSURE",
+    "b": "Try three different pressures with your hand on your partner's sex: very soft, medium and firm. Your partner chooses which one you keep.",
+    "n": null
+   },
+   "m3-34": {
+    "t": "THE HUM",
+    "b": "During oral sex, hum a song with your mouth closed. The vibration does the rest. Three minutes.",
+    "n": null
+   },
+   "m3-35": {
+    "t": "A SHOWER OF KISSES",
+    "b": "Your partner lies face down. Kiss their whole back, their bottom and the backs of their legs, taking your time.",
+    "n": null
+   },
+   "m3-36": {
+    "t": "THE HOURGLASS",
+    "b": "Three minutes of very slow intimate caresses. Every minute, speed up a little. The last one, as fast as you can go.",
+    "n": null
+   },
+   "m3-37": {
+    "t": "ROUND OF MOUTHS",
+    "b": "One of you gives oral sex for a minute, then switch. Keep rotating until someone begs you not to stop.",
+    "n": null
+   },
+   "m3-38": {
+    "t": "EYES CLOSED",
+    "b": "Your partner lets you touch them with their eyes closed for four minutes. You alternate hands, mouth and breath without warning.",
+    "n": null
+   },
+   "m3-39": {
+    "t": "THE REQUEST",
+    "b": "Your partner asks you out loud, in plain words, what they want you to do to them now. You do it exactly that way.",
+    "n": "If they're shy, they can whisper it."
+   },
+   "m3-40": {
+    "t": "NO RUSH",
+    "b": "Ten minutes of sex at the slowest pace, as if you had all the time in the world. No speeding up.",
+    "n": "Breathe together."
+   },
+   "m3-41": {
+    "t": "THREE POSITIONS",
+    "b": "Make love moving through three different positions. Each of you picks one, and you choose the third together.",
+    "n": null
+   },
+   "m3-42": {
+    "t": "THE STRANGERS",
+    "b": "You've just met at a bar. One invites the other home. Act out the scene for 15 minutes, with different names.",
+    "n": "Nobody breaks character."
+   },
+   "m3-43": {
+    "t": "MORE OR SLOWER",
+    "b": "During sex, every time one of you says \"more,\" the other turns up the intensity. Every time they say \"slower,\" it eases off. Only those two words.",
+    "n": null
+   },
+   "m3-44": {
+    "t": "THE ONE IN CHARGE",
+    "b": "This card puts you in control: you choose the position, the pace and when it ends. Your partner can only say yes or the safe word.",
+    "n": null
+   },
+   "m3-45": {
+    "t": "OUT OF THE BEDROOM",
+    "b": "Carry on somewhere else in the house: the kitchen, the couch, the shower. Choose together and go now.",
+    "n": "Close the curtains properly."
+   },
+   "m3-46": {
+    "t": "NOT A SOUND",
+    "b": "Two minutes of sex in total silence, as if someone could hear you. The first one to make a sound picks a sweet punishment for themselves.",
+    "n": null
+   },
+   "m3-47": {
+    "t": "THE MASSEUR",
+    "b": "One is the massage therapist, the other a client asking for a special service. Improvise from the massage table to wherever it takes you.",
+    "n": null
+   },
+   "m3-48": {
+    "t": "DIRTY TALK",
+    "b": "During sex, each of you has to say out loud three things you love the other doing to you. No softening it.",
+    "n": null
+   },
+   "m3-49": {
+    "t": "BLINDFOLDED SEX",
+    "b": "Whoever is receiving wears a blindfold for five minutes of sex. They never know what's coming next.",
+    "n": "Agree on the safe word first."
+   },
+   "m3-50": {
+    "t": "THE QUICKIE",
+    "b": "You have five minutes, not one more, as if someone were about to walk in. Anything goes except getting fully undressed.",
+    "n": null
+   },
+   "m3-51": {
+    "t": "TWO ORGASMS",
+    "b": "The goal: whoever is receiving comes twice tonight. The second time, with a different technique than the first.",
+    "n": "No pressure: the journey counts too."
+   },
+   "m3-52": {
+    "t": "THE PAUSE",
+    "b": "In the middle of sex, stop completely for a minute, without pulling apart, just kissing. When the timer goes off, pick it back up hungrier than before.",
+    "n": "The pause turns up the heat."
+   },
+   "m3-53": {
+    "t": "THE TEACHER",
+    "b": "One of you teaches the other, step by step, how to pleasure them, as if it were their first lesson. The student takes notes with their hands.",
+    "n": null
+   },
+   "m3-54": {
+    "t": "CHANGE OF COMMAND",
+    "b": "Every two minutes, whoever's in charge switches. The one in charge picks the position and the pace. Keep going until someone gives in.",
+    "n": null
+   },
+   "m3-55": {
+    "t": "LIGHTS ON",
+    "b": "This time, with the lights on and looking at each other the whole time. No hiding.",
+    "n": "If it feels like too much, start with dim light."
+   },
+   "m3-56": {
+    "t": "AGAINST THE DOOR",
+    "b": "Standing, against a door or a wall, for as long as your legs hold out. Then finish in bed.",
+    "n": null
+   },
+   "m3-57": {
+    "t": "THE PRIZE",
+    "b": "Whoever came first on the last card, or whoever wins a coin toss, gets ten minutes devoted entirely to their pleasure.",
+    "n": "The other asks for nothing in return."
+   },
+   "m3-58": {
+    "t": "THE WARDROBE MIRROR",
+    "b": "Stand in front of a big mirror and do it watching your reflection, holding each other's gaze in the glass.",
+    "n": null
+   },
+   "m3-59": {
+    "t": "CONSTANT YES",
+    "b": "Ten minutes where the only word allowed is \"yes.\" Every yes asks for more. The safe word still applies.",
+    "n": null
+   },
+   "m3-60": {
+    "t": "TONIGHT'S FANTASY",
+    "b": "Choose one of the fantasies you shared in Confessions and bring it to bed now, in a version you're both happy with.",
+    "n": null
+   },
+   "m3-61": {
+    "t": "ALL THE WAY",
+    "b": "No cards, no rules, no clock. This time, until you both finish. Then a long cuddle.",
+    "n": null
+   },
+   "m4-17": {
+    "t": "SPOONING",
+    "b": "Lying on your sides, one behind the other. The penetrating partner enters from behind and wraps an arm around the other's waist.",
+    "n": "Perfect for going slow and kissing the neck."
+   },
+   "m4-18": {
+    "t": "THE LOTUS",
+    "b": "The penetrating partner sits cross-legged. The receiving partner sits on top, face to face, legs wrapped around them.",
+    "n": "Very intimate: look into each other's eyes."
+   },
+   "m4-19": {
+    "t": "REVERSE COWGIRL",
+    "b": "The penetrating partner lies on their back. The receiving partner sits on top, facing away, and sets the pace with hands on their thighs.",
+    "n": "The one below has their hands free for the back and bottom."
+   },
+   "m4-20": {
+    "t": "THE ANVIL",
+    "b": "The receiving partner lies on their back and pulls their knees to their chest. The penetrating partner settles on top, face to face.",
+    "n": "Very deep: start slowly."
+   },
+   "m4-21": {
+    "t": "THE STAR",
+    "b": "The receiving partner lies on their back, one leg straight and the other bent. The penetrating partner enters from the side, at a diagonal.",
+    "n": "Comfortable and easy to hold for a long time."
+   },
+   "m4-22": {
+    "t": "EDGE OF THE BED",
+    "b": "The receiving partner lies on their back with hips at the edge of the bed and legs over the shoulders of the other, who stays standing.",
+    "n": "The height of the bed is key."
+   },
+   "m4-23": {
+    "t": "THE FROG",
+    "b": "The receiving partner lies face down with legs slightly apart. The penetrating partner lies on top, propped on their forearms.",
+    "n": "A pillow under the hips changes everything."
+   },
+   "m4-24": {
+    "t": "THE WHEELBARROW",
+    "b": "The receiving partner puts their hands on the floor. The penetrating partner, standing, holds their legs at waist height.",
+    "n": "Short and fun. Best on a rug."
+   },
+   "m4-25": {
+    "t": "THE CHAIR",
+    "b": "The penetrating partner sits on a sturdy chair. The receiving partner sits on top, facing away, feet on the floor.",
+    "n": "The one behind can caress the whole front."
+   },
+   "m4-26": {
+    "t": "THE BUTTERFLY",
+    "b": "The receiving partner lies at the edge of a table or the bed, hips raised. The penetrating partner, standing, holds their hips.",
+    "n": "Put a towel or a cushion underneath."
+   },
+   "m4-27": {
+    "t": "THE BRIDGE",
+    "b": "The penetrating partner lies on their back with knees bent. The receiving partner sits on top facing their feet and leans back on their hands.",
+    "n": "Change the angle by shifting your weight."
+   },
+   "m4-28": {
+    "t": "THE EMBRACE",
+    "b": "Sitting on the bed, face to face. The receiving partner sits on the other's thighs and you hold each other tight.",
+    "n": "More grinding than thrusting: great for the clitoris."
+   },
+   "m4-29": {
+    "t": "THE ARCH",
+    "b": "The penetrating partner kneels, sitting back on their heels. The receiving partner sits on top, facing away, and leans back against their chest.",
+    "n": "The hands behind are free for everything."
+   },
+   "m4-30": {
+    "t": "THE ELEVATOR",
+    "b": "Standing, the receiving partner rests one foot on a chair or the edge of the bed. The penetrating partner enters from the front.",
+    "n": "It helps to even out any height difference."
+   },
+   "m4-31": {
+    "t": "THE COUCH KISS",
+    "b": "The partner receiving oral sits on the edge of the couch with legs apart. The other kneels on the floor on a cushion.",
+    "n": "Comfort first: look after those knees."
+   },
+   "m4-32": {
+    "t": "STANDING DOGGY",
+    "b": "The receiving partner stands and bends forward, hands on the bed. The penetrating partner stands behind.",
+    "n": "One hand on the hip, the other free to caress."
+   },
+   "m4-33": {
+    "t": "THE CANDLE",
+    "b": "The receiving partner lies on their back and rests both straight legs on one shoulder of the other, who kneels.",
+    "n": "Keeping the legs together increases the friction."
+   },
+   "m4-34": {
+    "t": "SIDEWAYS 69",
+    "b": "Lying on your sides, head to toe, each with your head level with the other's sex. Use each other's thigh as a pillow.",
+    "n": "Comfier and longer-lasting than the classic 69."
+   },
+   "m4-35": {
+    "t": "THE ROMAN",
+    "b": "The penetrating partner lies on their back. The receiving partner sits on top, facing them, and leans forward until chest meets chest.",
+    "n": "Kisses, friction and short movements."
+   },
+   "m4-36": {
+    "t": "THE ACROBAT",
+    "b": "The receiving partner lies on their back and lifts their hips, hands supporting their lower back. The penetrating partner kneels and holds them up.",
+    "n": "Only if you both have the energy. Short but intense."
+   },
+   "z05": {
+    "t": "TONIGHT'S WORD",
+    "b": "Each of you sums up the night in a single word. Then explain why you chose it.",
+    "n": null
+   },
+   "z06": {
+    "t": "THE LAST CUDDLE",
+    "b": "Ask your partner where they want one last kiss before sleep, and give it to them.",
+    "n": null
+   },
+   "z07": {
+    "t": "THANK YOU FOR",
+    "b": "Say to your partner \"thank you for…\" and finish with something specific from tonight.",
+    "n": "Looking them in the eye."
+   },
+   "z08": {
+    "t": "THE NEXT NIGHT",
+    "b": "Pick the date of your next night right now and put it in your phone. Give the event a secret name.",
+    "n": null
+   },
+   "z09": {
+    "t": "BREATHING TOGETHER",
+    "b": "Lie down in each other's arms and breathe in sync for two minutes, without talking. Let your bodies settle together.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10,000 Secrets",
+    "sub": "Questions to get to know each other inside and out."
+   },
+   "sincensura": {
+    "nombre": "Uncensored Mode",
+    "sub": "The same nights, no filter."
+   },
+   "afterdark": {
+    "nombre": "After Dark Deck",
+    "sub": "Cards for when the lights go out."
+   },
+   "sinlimites": {
+    "nombre": "No Limits Deck",
+    "sub": "For couples who've already tried it all."
+   },
+   "kamasutra": {
+    "nombre": "Kamasutra Supreme",
+    "sub": "30 positions explained step by step."
+   },
+   "reto30": {
+    "nombre": "The 30-Night Challenge",
+    "sub": "One card a night for a whole month."
+   }
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "por_etapa_posiciones": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11",
+     "m1-16",
+     "m1-17",
+     "m1-18",
+     "m1-19",
+     "m1-20",
+     "m1-21",
+     "m1-22",
+     "m1-23",
+     "m1-24",
+     "m1-25",
+     "m1-26"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15",
+     "m1-27",
+     "m1-28",
+     "m1-29",
+     "m1-30",
+     "m1-31",
+     "m1-32",
+     "m1-33",
+     "m1-34",
+     "m1-35",
+     "m1-36",
+     "m1-37",
+     "m1-38",
+     "m1-39",
+     "m1-40",
+     "m1-41",
+     "m1-42",
+     "m1-43",
+     "m1-44",
+     "m1-45",
+     "m1-46"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07",
+     "m2-16",
+     "m2-17",
+     "m2-18",
+     "m2-19",
+     "m2-20",
+     "m2-21",
+     "m2-22",
+     "m2-23",
+     "m2-24",
+     "m2-25",
+     "m2-26",
+     "m2-27",
+     "m2-28",
+     "m2-29",
+     "m2-30"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15",
+     "w01",
+     "m2-31",
+     "m2-32",
+     "m2-33",
+     "m2-34",
+     "m2-35",
+     "m2-36",
+     "m2-37",
+     "m2-38",
+     "m2-39",
+     "m2-40",
+     "m2-41",
+     "m2-42",
+     "m2-43",
+     "m2-44",
+     "m2-45",
+     "m2-46",
+     "m2-47"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12",
+     "w04",
+     "m3-20",
+     "m3-21",
+     "m3-22",
+     "m3-23",
+     "m3-24",
+     "m3-25",
+     "m3-26",
+     "m3-27",
+     "m3-28",
+     "m3-29",
+     "m3-30",
+     "m3-31",
+     "m3-32",
+     "m3-33",
+     "m3-34",
+     "m3-35",
+     "m3-36",
+     "m3-37",
+     "m3-38",
+     "m3-39"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16",
+     "w02",
+     "w03",
+     "w05",
+     "w06",
+     "w07",
+     "w08",
+     "m3-40",
+     "m3-41",
+     "m3-42",
+     "m3-43",
+     "m3-44",
+     "m3-45",
+     "m3-46",
+     "m3-47",
+     "m3-48",
+     "m3-49",
+     "m3-50",
+     "m3-51",
+     "m3-52",
+     "m3-53",
+     "m3-54",
+     "m3-55",
+     "m3-56",
+     "m3-57",
+     "m3-58",
+     "m3-59",
+     "m3-60",
+     "m3-61"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09",
+     "m4-17",
+     "m4-18",
+     "m4-19",
+     "m4-20",
+     "m4-21",
+     "m4-22",
+     "m4-23",
+     "m4-24",
+     "m4-25",
+     "m4-26",
+     "m4-27",
+     "m4-28",
+     "m4-29",
+     "m4-30",
+     "m4-31",
+     "m4-32",
+     "m4-33",
+     "m4-34",
+     "m4-35",
+     "m4-36"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z05",
+     "z06",
+     "z07",
+     "z08",
+     "z09",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   },
+   "w01": {
+    "q": "A"
+   },
+   "w02": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "w03": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "w04": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral",
+     "accesorios"
+    ]
+   },
+   "w05": {
+    "q": "D",
+    "fl": 3
+   },
+   "w06": {
+    "q": "D",
+    "s": 45,
+    "fl": 3
+   },
+   "w07": {
+    "q": "A",
+    "fl": 3
+   },
+   "w08": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "h11": {
+    "q": "T"
+   },
+   "h12": {
+    "q": "D",
+    "s": 60
+   },
+   "h13": {
+    "q": "T"
+   },
+   "h14": {
+    "q": "A"
+   },
+   "h15": {
+    "q": "T"
+   },
+   "h16": {
+    "q": "D"
+   },
+   "h17": {
+    "q": "T"
+   },
+   "h18": {
+    "q": "A"
+   },
+   "m1-16": {
+    "q": "T"
+   },
+   "m1-17": {
+    "q": "D"
+   },
+   "m1-18": {
+    "q": "T"
+   },
+   "m1-19": {
+    "q": "T"
+   },
+   "m1-20": {
+    "q": "A"
+   },
+   "m1-21": {
+    "q": "T"
+   },
+   "m1-22": {
+    "q": "T"
+   },
+   "m1-23": {
+    "q": "D"
+   },
+   "m1-24": {
+    "q": "T"
+   },
+   "m1-25": {
+    "q": "A"
+   },
+   "m1-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m1-27": {
+    "q": "T"
+   },
+   "m1-28": {
+    "q": "T"
+   },
+   "m1-29": {
+    "q": "T"
+   },
+   "m1-30": {
+    "q": "T"
+   },
+   "m1-31": {
+    "q": "A"
+   },
+   "m1-32": {
+    "q": "T"
+   },
+   "m1-33": {
+    "q": "T"
+   },
+   "m1-34": {
+    "q": "T"
+   },
+   "m1-35": {
+    "q": "A"
+   },
+   "m1-36": {
+    "q": "T"
+   },
+   "m1-37": {
+    "q": "T"
+   },
+   "m1-38": {
+    "q": "T"
+   },
+   "m1-39": {
+    "q": "T"
+   },
+   "m1-40": {
+    "q": "T"
+   },
+   "m1-41": {
+    "q": "T"
+   },
+   "m1-42": {
+    "q": "T"
+   },
+   "m1-43": {
+    "q": "T"
+   },
+   "m1-44": {
+    "q": "T"
+   },
+   "m1-45": {
+    "q": "A"
+   },
+   "m1-46": {
+    "q": "T"
+   },
+   "m2-16": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-17": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-18": {
+    "q": "A"
+   },
+   "m2-19": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-20": {
+    "q": "A"
+   },
+   "m2-21": {
+    "q": "A"
+   },
+   "m2-22": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-23": {
+    "q": "A"
+   },
+   "m2-24": {
+    "q": "A",
+    "s": 240
+   },
+   "m2-25": {
+    "q": "A"
+   },
+   "m2-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-27": {
+    "q": "A"
+   },
+   "m2-28": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-29": {
+    "q": "A"
+   },
+   "m2-30": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-31": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-32": {
+    "q": "A"
+   },
+   "m2-33": {
+    "q": "D",
+    "s": 60
+   },
+   "m2-34": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-35": {
+    "q": "A"
+   },
+   "m2-36": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-37": {
+    "q": "A",
+    "s": 60
+   },
+   "m2-38": {
+    "q": "A"
+   },
+   "m2-39": {
+    "q": "T"
+   },
+   "m2-40": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-41": {
+    "q": "A"
+   },
+   "m2-42": {
+    "q": "D"
+   },
+   "m2-43": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-44": {
+    "q": "A"
+   },
+   "m2-45": {
+    "q": "A",
+    "s": 90
+   },
+   "m2-46": {
+    "q": "A",
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m2-47": {
+    "q": "A"
+   },
+   "m3-20": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-21": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-22": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-23": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-24": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-25": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-26": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-27": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-28": {
+    "q": "T",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-29": {
+    "q": "A",
+    "s": 120,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-30": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-31": {
+    "q": "D",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-32": {
+    "q": "A",
+    "s": 240,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-33": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-34": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-35": {
+    "q": "A",
+    "fl": 2
+   },
+   "m3-36": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-37": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-38": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-39": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-40": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "m3-41": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-42": {
+    "q": "D",
+    "s": 900,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-43": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-44": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-45": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-46": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "m3-47": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-48": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-49": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-50": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-51": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-52": {
+    "q": "D",
+    "s": 60,
+    "fl": 3
+   },
+   "m3-53": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-54": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-55": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-56": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m3-57": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-58": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-59": {
+    "q": "D",
+    "s": 600,
+    "fl": 4
+   },
+   "m3-60": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-61": {
+    "q": "D",
+    "fl": 4
+   },
+   "m4-17": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-18": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-19": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-20": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-21": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-22": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-23": {
+    "q": "D",
+    "pl": 3,
+    "df": 1
+   },
+   "m4-24": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-25": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-26": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-27": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-28": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-29": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-30": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-31": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-32": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-33": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-34": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-35": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-36": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "z05": {
+    "q": "T"
+   },
+   "z06": {
+    "q": "A"
+   },
+   "z07": {
+    "q": "T"
+   },
+   "z08": {
+    "q": "D"
+   },
+   "z09": {
+    "q": "D",
+    "s": 120
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "1853d7c88a2e03dce67fee7859cb1dae7eb30c328fb8993a09e30f754d9de7ed"
+   ],
+   "sincensura": [
+    "921d8b4f74439988e728d607023d50fd452bdd4618e6e7050ee9283d3a035c12"
+   ],
+   "afterdark": [
+    "e0ea419eaf3c7f56227235ef459e964aa7d513db2d68d3711a53858b7604f76b"
+   ],
+   "sinlimites": [
+    "7dc5a122e811d9c291ed71361972d708bb88f962627114379bb665cc6cea4c30"
+   ],
+   "todo": [
+    "10b35277e7542571cc3ea0e6324290876f529a8fbdadeb52bd23a240d0e45e73"
+   ]
+  },
+  "extras_visibles": false,
+  "por_etapa_cierre": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  }
+ },
+ "extras": {
+  "sincensura": {
+   "tit": "Uncensored Mode",
+   "lema": "Your 3 decks, taken to the extreme.",
+   "jak": {
+    "p": [
+     "This deck unlocks the uncensored side of your Foreplay, Action and Poses decks.",
+     "Play it on its own, or shuffle each section into its original deck.",
+     "Draw, read out loud, and follow it to the letter.",
+     "Agree on a safe word first. When it’s said, everything stops."
+    ],
+    "i": "The same game you know. Nothing held back."
+   },
+   "cartas": [
+    {
+     "t": "THE 10 MINUTES,|NO HANDS",
+     "c": "Foreplay",
+     "p": [
+      "Ten full minutes of kissing and touching — without using your hands. Only mouths, skin and breath."
+     ],
+     "i": "Hands cost you one piece of clothing."
+    },
+    {
+     "t": "ZERO|CENTIMETERS",
+     "c": "Foreplay",
+     "p": [
+      "Get close. Closer. Skin against skin, lips a breath apart.",
+      "You can’t kiss. You can’t stop touching."
+     ],
+     "i": "First to kiss undresses the other."
+    },
+    {
+     "t": "UNDRESSING IN|SLOW MOTION",
+     "c": "Foreplay",
+     "p": [
+      "Undress each other one piece at a time — a full minute per piece.",
+      "Kiss every inch you uncover."
+     ],
+     "i": "No skipping ahead."
+    },
+    {
+     "t": "THE SPOKEN|FANTASY",
+     "c": "Foreplay",
+     "p": [
+      "Describe, in detail, exactly what you’ll do to them tonight.",
+      "They can’t touch you until you finish."
+     ],
+     "i": "Make it long."
+    },
+    {
+     "t": "THE WHOLE|BODY MAP",
+     "c": "Foreplay",
+     "p": [
+      "Your partner lies still. Kiss your way from their ankles to their neck without skipping a spot…"
+     ],
+     "i": "especially the ones in between."
+    },
+    {
+     "t": "TEASE WITHOUT|MERCY",
+     "c": "Foreplay",
+     "p": [
+      "Touch them everywhere except where they want it most. Five minutes."
+     ],
+     "i": "If they beg, add one more."
+    },
+    {
+     "t": "THE SLOW|STRIP",
+     "c": "Foreplay",
+     "p": [
+      "Put on a song. Undress for them, slowly, eyes locked."
+     ],
+     "i": "They can look, but not touch."
+    },
+    {
+     "t": "HOT BREATH",
+     "c": "Foreplay",
+     "p": [
+      "Blindfold them. Breathe slowly over their neck, chest, stomach and thighs — never touching skin."
+     ],
+     "i": "Let anticipation do the work."
+    },
+    {
+     "t": "THE HONEST|ANSWER",
+     "c": "Foreplay",
+     "p": [
+      "Ask each other: “What’s the one thing you’ve wanted to try but never asked for?”",
+      "Answer honestly."
+     ],
+     "i": "Then decide if it’s tonight."
+    },
+    {
+     "t": "MARKED",
+     "c": "Foreplay",
+     "p": [
+      "Choose three places on their body. Kiss each one slowly, long enough to leave a memory."
+     ],
+     "i": "Only where it can be hidden."
+    },
+    {
+     "t": "THE ORAL|MARATHON",
+     "c": "Action",
+     "p": [
+      "Take turns going down on each other. Five minutes each, three rounds."
+     ],
+     "i": "Nobody finishes before the last round."
+    },
+    {
+     "t": "DOUBLE|STIMULATION,|NONSTOP",
+     "c": "Action",
+     "p": [
+      "During penetration, add constant stimulation with your hand — both rhythms at once."
+     ],
+     "i": "Don’t stop for a second until one of you can’t take it."
+    },
+    {
+     "t": "THE|COUNTDOWN",
+     "c": "Action",
+     "p": [
+      "Start at one hundred. Count down out loud, one number per thrust. Change the speed every ten."
+     ],
+     "i": "Zero is not optional."
+    },
+    {
+     "t": "THE TOTAL|EDGE",
+     "c": "Action",
+     "p": [
+      "Bring them to the edge five times. Stop every time, right before.",
+      "The sixth time…"
+     ],
+     "i": "don’t stop."
+    },
+    {
+     "t": "ONE ORDER|PER MINUTE",
+     "c": "Action",
+     "p": [
+      "Set a timer. Every minute, the one below gives a new order: faster, slower, deeper, harder, stop."
+     ],
+     "i": "Obey instantly."
+    },
+    {
+     "t": "THE SECOND|ROUND",
+     "c": "Action",
+     "p": [
+      "After the first orgasm, never pause for more than two minutes. Hands, mouth, anything —"
+     ],
+     "i": "until round two."
+    },
+    {
+     "t": "EVERY ROOM",
+     "c": "Action",
+     "p": [
+      "Three rooms. Three minutes in each."
+     ],
+     "i": "Nobody finishes until you’ve made it through all three."
+    },
+    {
+     "t": "FULL VIEW",
+     "c": "Action",
+     "p": [
+      "Every light on. No covers, no hiding, no closed eyes.",
+      "Have sex in full view of each other."
+     ],
+     "i": "Look at everything."
+    },
+    {
+     "t": "THE LOUD ONE",
+     "c": "Action",
+     "p": [
+      "No holding back tonight. Every sound out loud. Every word you think, said."
+     ],
+     "i": "Let the walls wonder."
+    },
+    {
+     "t": "HANDS TIED,|FULL ACTION",
+     "c": "Action",
+     "p": [
+      "Loosely tie one partner’s hands above their head.",
+      "The other does all the work —"
+     ],
+     "i": "and makes every decision."
+    },
+    {
+     "t": "THE FAN,|UNCENSORED",
+     "c": "Poses",
+     "p": [
+      "The receiver leans over the back of a chair, back arched.",
+      "Add a hand on the hips and one in the hair —"
+     ],
+     "i": "gently, then less gently."
+    },
+    {
+     "t": "THE LOTUS,|TIGHTER",
+     "c": "Poses",
+     "p": [
+      "Sitting face to face, legs wrapped around each other.",
+      "Hold on so tight there’s no space left. Move only your hips."
+     ],
+     "i": "Eyes open."
+    },
+    {
+     "t": "AGAINST|THE WALL",
+     "c": "Poses",
+     "p": [
+      "Standing, against the wall, one leg lifted and held.",
+      "No bed. No support. No stopping."
+     ],
+     "i": "Hold on."
+    },
+    {
+     "t": "THE EDGE|OF THE BED",
+     "c": "Poses",
+     "p": [
+      "The receiver lies back at the very edge of the bed, legs on the other’s shoulders.",
+      "Deep and slow…"
+     ],
+     "i": "then not slow at all."
+    },
+    {
+     "t": "THE REVERSE|RIDE",
+     "c": "Poses",
+     "p": [
+      "On top, facing away. The one below only watches and holds the hips."
+     ],
+     "i": "The one on top sets every rule."
+    },
+    {
+     "t": "THE SPOON,|UNCENSORED",
+     "c": "Poses",
+     "p": [
+      "Lying on your sides, one behind the other. Add a hand between their legs and a whisper in their ear."
+     ],
+     "i": "Don’t stop either one."
+    },
+    {
+     "t": "ALL FOURS,|UNFILTERED",
+     "c": "Poses",
+     "p": [
+      "On all fours. Hands on the hips, a firm grip.",
+      "The one receiving sets the pace —"
+     ],
+     "i": "faster when they say so."
+    },
+    {
+     "t": "THE THRONE",
+     "c": "Poses",
+     "p": [
+      "One sits on a chair. The other straddles them, face to face.",
+      "The chair can’t move."
+     ],
+     "i": "Everything else can."
+    },
+    {
+     "t": "THE KITCHEN|COUNTER",
+     "c": "Poses",
+     "p": [
+      "The receiver sits on the edge of the counter or a sturdy table. The other stands between their legs."
+     ],
+     "i": "Dinner can wait."
+    },
+    {
+     "t": "FLAT AND DEEP",
+     "c": "Poses",
+     "p": [
+      "The receiver lies flat on their stomach, legs together. The other lies on top, full body contact."
+     ],
+     "i": "Slow. Deep. Tight."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "No Limits Deck",
+   "lema": "30 cards. Zero filter.",
+   "jak": {
+    "p": [
+     "Shuffle the deck and place it face down.",
+     "Take turns drawing a card and read it out loud.",
+     "Do exactly what it says. Each of you may pass one card per night.",
+     "Agree on a safe word first. When it’s said, everything stops."
+    ],
+    "i": "For adults who both want to play. Consent first. Always."
+   },
+   "cartas": [
+    {
+     "t": "THE FORBIDDEN|WHISPER",
+     "c": "Confession",
+     "p": [
+      "Lean in close. Whisper in their ear exactly what you want done to you next."
+     ],
+     "i": "No shame. No filter."
+    },
+    {
+     "t": "THREE WISHES",
+     "c": "Desire",
+     "p": [
+      "Each of you names one specific thing you want tonight.",
+      "Both wishes come true, in whatever order you choose."
+     ],
+     "i": "Say it like you mean it."
+    },
+    {
+     "t": "FORBIDDEN|WORDS",
+     "c": "Confession",
+     "p": [
+      "Say out loud a fantasy you’ve never told anyone.",
+      "Then decide together: act it out right now…"
+     ],
+     "i": "or save it for later."
+    },
+    {
+     "t": "ICE AND FIRE",
+     "c": "Sensation",
+     "p": [
+      "Run an ice cube slowly along their neck and down their chest.",
+      "Then follow the same path with your warm mouth."
+     ],
+     "i": "Cold. Then fire."
+    },
+    {
+     "t": "FLAVORS",
+     "c": "Sensation",
+     "p": [
+      "Something sweet — honey, chocolate, cream — spread on their skin.",
+      "Take it off slowly. With your mouth only."
+     ],
+     "i": "Don’t rush dessert."
+    },
+    {
+     "t": "THE TRAVELING|KISS",
+     "c": "Devotion",
+     "p": [
+      "Kiss every inch of their body, from top to bottom.",
+      "Hands behind your back the entire time."
+     ],
+     "i": "Take the long way down."
+    },
+    {
+     "t": "THE BLINDFOLD",
+     "c": "Sensation",
+     "p": [
+      "One of you wears a blindfold. The other picks three spots to touch or taste, in any order."
+     ],
+     "i": "Without warning."
+    },
+    {
+     "t": "BLINDFOLDED|HANDS",
+     "c": "Surrender",
+     "p": [
+      "One of you is blindfolded, wrists loosely tied with a piece of clothing.",
+      "Five full minutes of receiving oral."
+     ],
+     "i": "No peeking. No touching back."
+    },
+    {
+     "t": "TIED HANDS,|FREE DESIRE",
+     "c": "Surrender",
+     "p": [
+      "Your hands are tied with a piece of clothing.",
+      "For five minutes, they decide how and where you’re touched."
+     ],
+     "i": "You only get to feel."
+    },
+    {
+     "t": "DOUBLE|STIMULATION",
+     "c": "Intensity",
+     "p": [
+      "Mouth and hands at the same time.",
+      "Every thirty seconds, switch where the focus goes."
+     ],
+     "i": "Keep them guessing."
+    },
+    {
+     "t": "THE EDGE GAME",
+     "c": "Denial",
+     "p": [
+      "Take them to the edge with your mouth… and stop right before.",
+      "Wait. Breathe. Start again. Three times."
+     ],
+     "i": "Only then, let them fall."
+    },
+    {
+     "t": "60 SECONDS|FLAT",
+     "c": "Intensity",
+     "p": [
+      "Mutual oral — a 69 — for exactly sixty seconds.",
+      "No stopping early. No slowing down."
+     ],
+     "i": "Count it out loud if you can."
+    },
+    {
+     "t": "WARM WATER",
+     "c": "Sensation",
+     "p": [
+      "Step into the shower together.",
+      "Under the warm water, go down on them with no rush at all."
+     ],
+     "i": "Let the water keep time."
+    },
+    {
+     "t": "FULL CONTROL",
+     "c": "Control",
+     "p": [
+      "For five minutes, one of you gives the orders: the position, the pace, the pressure.",
+      "The other obeys."
+     ],
+     "i": "No questions."
+    },
+    {
+     "t": "THEIR RHYTHM,|NOT YOURS",
+     "c": "Control",
+     "p": [
+      "During penetration, the one underneath sets the pace — tapping it out on the other’s back."
+     ],
+     "i": "Change it whenever you want."
+    },
+    {
+     "t": "SWITCH|THE LEAD",
+     "c": "Exploration",
+     "p": [
+      "Whoever is always on top… isn’t tonight.",
+      "Flip your usual roles in your favorite position."
+     ],
+     "i": "See what changes."
+    },
+    {
+     "t": "BLIND|POSITION",
+     "c": "Exploration",
+     "p": [
+      "Choose a position you’ve never tried.",
+      "Don’t explain it. Guide them into it with your hands only."
+     ],
+     "i": "Not a single word."
+    },
+    {
+     "t": "THE SILENCE|GAME",
+     "c": "Dare",
+     "p": [
+      "Have sex without making a sound.",
+      "Whoever breaks the silence first gets on all fours for the rest of the night."
+     ],
+     "i": "Bite your lip."
+    },
+    {
+     "t": "THE UNBROKEN|STARE",
+     "c": "Connection",
+     "p": [
+      "Eyes open. The whole time. No closing, no looking away.",
+      "Whoever looks away first picks the next card."
+     ],
+     "i": "Hold it."
+    },
+    {
+     "t": "THE KISS THAT|NEVER BREAKS",
+     "c": "Connection",
+     "p": [
+      "During penetration, your mouths stay locked.",
+      "Don’t break the kiss until it’s over."
+     ],
+     "i": "Breathe into each other."
+    },
+    {
+     "t": "THE MIRROR",
+     "c": "Reflection",
+     "p": [
+      "Find a mirror. Have sex facing it, watching each other’s reflection."
+     ],
+     "i": "Don’t look away."
+    },
+    {
+     "t": "SAY IT|OUT LOUD",
+     "c": "Voice",
+     "p": [
+      "Narrate everything. Out loud, in detail: what you feel, where, and how much."
+     ],
+     "i": "Every single moment."
+    },
+    {
+     "t": "SET THE|RHYTHM",
+     "c": "Rhythm",
+     "p": [
+      "Pick a song. Move to its beat during penetration.",
+      "When the tempo rises, so do you."
+     ],
+     "i": "Let the music decide."
+    },
+    {
+     "t": "SLOW|AND DEEP",
+     "c": "Rhythm",
+     "p": [
+      "Five full minutes of penetration, as slowly as you possibly can.",
+      "No speeding up."
+     ],
+     "i": "Feel every inch."
+    },
+    {
+     "t": "DOUBLE SPEED",
+     "c": "Intensity",
+     "p": [
+      "Start slow. Two full minutes.",
+      "Then, without warning, switch to an intense pace. The one receiving decides when."
+     ],
+     "i": "Brace yourself."
+    },
+    {
+     "t": "BUILDING|RHYTHM",
+     "c": "Rhythm",
+     "p": [
+      "Start very slowly. Every minute, go a little faster.",
+      "Don’t stop climbing until you both reach the top."
+     ],
+     "i": "All the way."
+    },
+    {
+     "t": "THREE|POSITIONS,|ONE GOAL",
+     "c": "Intensity",
+     "p": [
+      "Change positions every ninety seconds. No stopping in between.",
+      "Keep going until one of you finishes."
+     ],
+     "i": "Ready. Set. Switch."
+    },
+    {
+     "t": "CHANGE THE|SCENERY",
+     "c": "Exploration",
+     "p": [
+      "Leave the bedroom.",
+      "Living room, kitchen, the shower, the hallway — anywhere you’ve never done it before."
+     ],
+     "i": "Tonight, it’s there."
+    },
+    {
+     "t": "EXTRA TIME",
+     "c": "Afterglow",
+     "p": [
+      "After the first orgasm, don’t stop.",
+      "Five more minutes of soft, slow touch — no goal of a second one."
+     ],
+     "i": "…unless it happens."
+    },
+    {
+     "t": "THE FINAL|CONFESSION",
+     "c": "Afterglow",
+     "p": [
+      "When it’s over, stay close.",
+      "Each of you confesses one fantasy you want to try next time."
+     ],
+     "i": "The next game starts here."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

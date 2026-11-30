@@ -1,0 +1,39 @@
+{
+ "id": "casos-lt",
+ "tienda": "secret-case-files-lietuva",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "lt",
+ "sal": "casos-lt-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "lLdnOmIBCwRc",
+  "pistas": "banbaRmtYGPi",
+  "kit": "yvvdEz8PmiXI",
+  "t2": "V1VGmOV1VjUq",
+  "combo": "lUzjBEEIhTZ4"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Įvesk savo el. paštą",
+  "emailSub": "Naudok pirkimo el. paštą. Nupirkti priedai atsirakins patys.",
+  "emailLabel": "El. paštas",
+  "continue": "Atidaryti mano bylas",
+  "privacy": "Šiame įrenginyje saugome tik patikros kodą. Tavo el. paštas niekur nesiunčiamas.",
+  "refresh": "Atnaujinti pirkinius",
+  "change": "Kitas el. paštas",
+  "offline": "Esi neprisijungęs. Anksčiau atidaryta lieka prieinama.",
+  "error": "Nepavyko įkelti pirkinių. Bandyk dar kartą.",
+  "empty": "Pirkinių dar nerasta. Ką tik sumokėjai? Atnaujink po kelių minučių.",
+  "install": "Pridėti prie pradžios ekrano",
+  "ios": "Paliesk bendrinimo piktogramą ir pasirink „Pridėti prie pradžios ekrano“.",
+  "installOther": "Atidaryk naršyklės meniu ir pasirink „Įdiegti programą“ arba „Pridėti prie pradžios ekrano“.",
+  "close": "Uždaryti",
+  "skip": "Tęsti be el. pašto"
+ }
+}

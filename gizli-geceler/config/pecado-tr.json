@@ -1,0 +1,69 @@
+{
+ "id": "pecado-tr",
+ "tienda": "gizli-geceler",
+ "marca": "Gizli Geceler",
+ "idioma": "tr",
+ "locale": "tr-TR",
+ "sal": "pecado-tr-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/tr.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Tam Kontrol",
+   "lema": "Erkekler için Kegel: daha uzun dayanmak için 21 gün",
+   "precio": "399 TL",
+   "tachado": "1.399 TL",
+   "link_pago": "https://buy.stripe.com/7sYaEW61U8Ka0TvgYkc7v1E",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Sansürsüz Mod",
+   "precio": "349 TL",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/9B66oG2PI2lMeKleQcc7u0h",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Sınırsız Deste",
+   "precio": "249 TL",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/8x25kC4XQ7G68lXgYkc7u0i",
+   "mock": "assets/mock-sinlimites.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "E-posta adresini gir",
+  "emailSub": "Satın alırken kullandığın e-postayı yaz. Aldığın desteler kendiliğinden açılır.",
+  "emailLabel": "E-posta",
+  "continue": "Destelerimi aç",
+  "privacy": "Bu cihazda yalnızca bir kontrol kodu saklıyoruz. E-postan hiçbir yere gönderilmez.",
+  "refresh": "Satın alımları yenile",
+  "change": "Başka e-posta",
+  "offline": "Çevrimdışısın. Daha önce açtığın desteler burada.",
+  "error": "Satın alımların yüklenemedi. Lütfen tekrar dene.",
+  "empty": "Henüz satın alım bulunamadı. Yeni mi ödedin? Birkaç dakika sonra yenile.",
+  "pending": "Çok yakında",
+  "buy": "Kilidi aç",
+  "open": "Oyna",
+  "shelf": "İkiniz için ek desteler",
+  "library": "Kütüphaneniz",
+  "install": "Ana ekrana ekle",
+  "ios": "Paylaş simgesine dokun ve ‘Ana Ekrana Ekle’yi seç.",
+  "installOther": "Tarayıcı menüsünü aç ve ‘Uygulamayı yükle’ ya da ‘Ana ekrana ekle’yi seç.",
+  "close": "Kapat",
+  "offer": "Size özel",
+  "programa": "Rehberli program",
+  "incluye": "İçerir"
+ }
+}

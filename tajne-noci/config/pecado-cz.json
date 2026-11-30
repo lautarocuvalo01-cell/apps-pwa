@@ -1,0 +1,102 @@
+{
+ "id": "pecado-cz",
+ "tienda": "tajne-noci",
+ "marca": "Tajné noci",
+ "idioma": "cz",
+ "locale": "cs-CZ",
+ "sal": "pecado-cz-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/cz.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Plná Kontrola",
+   "lema": "Kegelovy cviky pro muže: 21 dní k delší výdrži",
+   "precio": "249 Kč",
+   "tachado": "869 Kč",
+   "link_pago": "https://buy.stripe.com/dRmeVc3TMgcCeKldM8c7v1B",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 tajemství",
+   "precio": "159 Kč",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/00waEW4XQe4uau523qc7u0W",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Necenzurovaný režim",
+   "precio": "269 Kč",
+   "tachado": "339 Kč",
+   "off": 21,
+   "link_pago": "https://buy.stripe.com/8x2bJ0dum5xY1Xz6jGc7u0X",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Balíček Zhasnuto",
+   "precio": "159 Kč",
+   "tachado": "199 Kč",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/7sY00i2PI3pQ31D9vSc7u0Y",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Balíček Bez hranic",
+   "precio": "199 Kč",
+   "tachado": "249 Kč",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/8x214m9e66C2dGh5fCc7u0Z",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Všechny 4 balíčky dohromady",
+   "precio": "669 Kč",
+   "tachado": "786 Kč",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/6oUdR8dumf8y7hTfUgc7u10",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Zadejte svůj e-mail",
+  "emailSub": "Použijte e-mail z nákupu. Zakoupené balíčky se otevřou samy.",
+  "emailLabel": "E-mail",
+  "continue": "Otevřít moje balíčky",
+  "privacy": "V tomto zařízení ukládáme jen kontrolní kód. Váš e-mail se nikam neposílá.",
+  "refresh": "Obnovit nákupy",
+  "change": "Jiný e-mail",
+  "offline": "Jste offline. Dříve otevřené balíčky zůstávají k dispozici.",
+  "error": "Nákupy se nepodařilo načíst. Zkuste to znovu.",
+  "empty": "Zatím jsme nenašli žádný nákup. Právě jste platili? Obnovte nákupy za pár minut.",
+  "pending": "Již brzy",
+  "buy": "Odemknout",
+  "open": "Hrát",
+  "shelf": "Další balíčky pro vás dva",
+  "library": "Vaše knihovna",
+  "install": "Přidat na plochu",
+  "ios": "Klepněte na ikonu sdílení a zvolte „Přidat na plochu“.",
+  "installOther": "Otevřete nabídku prohlížeče a zvolte „Instalovat aplikaci“ nebo „Přidat na plochu“.",
+  "close": "Zavřít",
+  "offer": "Speciálně pro vás",
+  "programa": "Program s průvodcem",
+  "incluye": "Obsahuje"
+ }
+}

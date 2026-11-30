@@ -1,0 +1,87 @@
+{
+ "id": "pecado-it",
+ "tienda": "notti-segrete",
+ "marca": "Notti Segrete",
+ "idioma": "it",
+ "locale": "it-IT",
+ "sal": "pecado-it-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/it.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Controllo Totale",
+   "lema": "Kegel per uomini: 21 giorni per durare di più",
+   "precio": "9,90 US$",
+   "tachado": "34,90 US$",
+   "link_pago": "https://buy.stripe.com/28E9AS75Yf8yau5gYkc7v1C",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 Segreti",
+   "precio": "7,90 US$",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/aFa00i0HA6C20Tv37uc7u0b",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Modalità senza censure",
+   "precio": "6,90 US$",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/aFaeVcdum0dEfOp9vSc7u0c",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "After Dark",
+   "precio": "5,90 US$",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/eVqfZgcqif8yby9eQcc7u0d",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Deck senza limiti",
+   "precio": "4,90 US$",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/5kQ14m1LE3pQ6dP8rOc7u0e",
+   "mock": "assets/mock-sinlimites.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Inserisci la tua email",
+  "emailSub": "Usa l’email dell’acquisto. I mazzi acquistati si sbloccano da soli.",
+  "emailLabel": "Email",
+  "continue": "Apri i miei mazzi",
+  "privacy": "Su questo dispositivo salviamo solo un codice di controllo. La tua email non viene inviata.",
+  "refresh": "Aggiorna acquisti",
+  "change": "Usa un’altra email",
+  "offline": "Sei offline. I mazzi aperti in precedenza restano disponibili.",
+  "error": "Non siamo riusciti a caricare i tuoi acquisti. Riprova.",
+  "empty": "Nessun acquisto trovato. Hai appena pagato? Aggiorna gli acquisti tra qualche minuto.",
+  "pending": "In arrivo",
+  "buy": "Sblocca",
+  "open": "Gioca",
+  "shelf": "Mazzi extra per voi due",
+  "library": "La vostra libreria",
+  "install": "Aggiungi alla schermata Home",
+  "ios": "Tocca l’icona di condivisione e scegli “Aggiungi alla schermata Home”.",
+  "installOther": "Apri il menu del browser e scegli “Installa app” o “Aggiungi a schermata Home”.",
+  "close": "Chiudi",
+  "offer": "Solo per voi",
+  "programa": "Programma guidato",
+  "incluye": "Include"
+ }
+}

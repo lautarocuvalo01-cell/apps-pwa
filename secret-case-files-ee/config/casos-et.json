@@ -1,0 +1,39 @@
+{
+ "id": "casos-et",
+ "tienda": "secret-case-files-ee",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "et",
+ "sal": "casos-et-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "CHgJYbVyyMbQ",
+  "pistas": "PLONHiSiCqPF",
+  "kit": "mq0PXh5wV9sI",
+  "t2": "yvG8rgdpO0xv",
+  "combo": "VMijfJV72oH6"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Sisesta oma e-post",
+  "emailSub": "Kasuta ostul kasutatud e-posti. Ostetud lisad avanevad ise.",
+  "emailLabel": "E-post",
+  "continue": "Ava minu toimikud",
+  "privacy": "Selles seadmes hoiame ainult kontrollkoodi. Sinu e-posti ei saadeta kuhugi.",
+  "refresh": "Värskenda oste",
+  "change": "Muu e-post",
+  "offline": "Oled võrguühenduseta. Varem avatu jääb kättesaadavaks.",
+  "error": "Oste ei õnnestunud laadida. Proovi uuesti.",
+  "empty": "Oste veel ei leitud. Maksid just? Värskenda mõne minuti pärast.",
+  "install": "Lisa avakuvale",
+  "ios": "Puuduta jagamisikooni ja vali „Lisa avakuvale”.",
+  "installOther": "Ava brauseri menüü ja vali „Installi rakendus” või „Lisa avakuvale”.",
+  "close": "Sulge",
+  "skip": "Jätka ilma e-postita"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "casos-lv",
+ "tienda": "secret-case-files-lv2",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "lv",
+ "sal": "casos-lv-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "4_Z5XAbLuFpF",
+  "pistas": "lBnCCXBm0TGl",
+  "kit": "2CbkU7D_xqT2",
+  "acertijos": "kf5qTmTL5Hd5",
+  "t2": "IZ8vfG8-EZ_x",
+  "combo": "WNxi5pfBnYPQ"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Ievadi savu e-pastu",
+  "emailSub": "Izmanto pirkuma e-pastu. Nopirktie papildinājumi atvērsies paši.",
+  "emailLabel": "E-pasts",
+  "continue": "Atvērt manas lietas",
+  "privacy": "Šajā ierīcē glabājam tikai pārbaudes kodu. Tavs e-pasts netiek nekur sūtīts.",
+  "refresh": "Atjaunot pirkumus",
+  "change": "Cits e-pasts",
+  "offline": "Tu esi bezsaistē. Iepriekš atvērtais paliek pieejams.",
+  "error": "Neizdevās ielādēt pirkumus. Mēģini vēlreiz.",
+  "empty": "Pirkumi vēl nav atrasti. Tikko samaksāji? Atjauno pēc dažām minūtēm.",
+  "install": "Pievienot sākuma ekrānam",
+  "ios": "Pieskaries kopīgošanas ikonai un izvēlies “Pievienot sākuma ekrānam”.",
+  "installOther": "Atver pārlūka izvēlni un izvēlies “Instalēt lietotni” vai “Pievienot sākuma ekrānam”.",
+  "close": "Aizvērt",
+  "skip": "Turpināt bez e-pasta"
+ }
+}

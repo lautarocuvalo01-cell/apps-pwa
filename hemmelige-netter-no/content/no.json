@@ -1,0 +1,3780 @@
+{
+ "data": {
+  "lang": "nb",
+  "marca": "Hemmelige Netter",
+  "mono": "HN",
+  "ui": {
+   "juego": "Kortspill for par · 18+",
+   "idioma": "Språk",
+   "portada_lema": "En natt for å oppdage hverandre på nytt.",
+   "empezar": "Start natten",
+   "empezar_sub": "En guidet natt som bygger seg sakte opp. Dere bestemmer tempoet.",
+   "seguir_noche": "Fortsett der dere slapp",
+   "libre": "Velg et sett",
+   "libre_sub": "For når dere allerede vet hva dere har lyst på.",
+   "como": "Slik spiller dere",
+   "imprimir": "Kort til utskrift",
+   "imprimir_sub": "Alle kortene ({n}) · 9 per side, klare til å klippes ut",
+   "imprimir_btn": "Skriv ut kortene",
+   "imprimir_ayuda": "Utskriftsvinduet åpnes. Velg skriver og klipp langs den stiplede linjen.",
+   "paso": "Steg {n} av 4",
+   "siguiente": "Neste",
+   "atras": "Tilbake",
+   "nombres_tit": "Hvem spiller i natt?",
+   "nombres_sub": "Da vet appen hvem sin tur det er. Et kallenavn går også fint.",
+   "nombre1_ph": "Navnet ditt",
+   "nombre2_ph": "Partnerens navn",
+   "nombre1_def": "Spiller 1",
+   "nombre2_def": "Spiller 2",
+   "ambiente_tit": "Skap stemning",
+   "ambiente_sub": "Ingenting av dette er et krav, men det utgjør en stor forskjell.",
+   "ambiente": [
+    "Dempet lys eller noen stearinlys",
+    "Myk musikk i bakgrunnen",
+    "Noe godt å drikke",
+    "Telefonene på lydløs",
+    "Ingen steder dere må"
+   ],
+   "pacto_tit": "Først en avtale",
+   "pacto": [
+    "Dere bestemmer grensene. Hvilket som helst kort kan hoppes over, uten å forklare hvorfor.",
+    "Bare et helhjertet ja teller. Er en av dere i tvil, er svaret nei.",
+    "Det som skjer i spillet, blir i spillet."
+   ],
+   "palabra_tit": "Stoppordet deres",
+   "palabra_sub": "Sier en av dere det, stopper alt – uten spørsmål. Velg ett, eller finn på deres eget ord.",
+   "palabras": [
+    "Ananas",
+    "Rødt lys",
+    "Pause"
+   ],
+   "palabra_ph": "Deres eget ord",
+   "pacto_ok": "Avtalt",
+   "etapa_de": "Fase {n} av {total}",
+   "empezar_etapa": "Begynn",
+   "cartas_etapa": "Kort i denne fasen: {n}",
+   "turno_uno": "Din tur, {a}",
+   "turno_dos": "Dere begge",
+   "turno_turnos": "{a} begynner, så {b}",
+   "toca": "Trykk på kortet for å snu det",
+   "hecho": "Ferdig, neste",
+   "pasar": "Hopp over",
+   "pasada": "Ingen forklaring nødvendig. Her er et annet.",
+   "timer_iniciar": "Start {t}",
+   "timer_pausa": "Pause",
+   "timer_seguir": "Fortsett",
+   "timer_fin": "Tiden er ute!",
+   "recordatorio": "Stoppord: {p}",
+   "intensidad": "Intensitet",
+   "placer": "Nytelse",
+   "dificultad": "Vanskelighet",
+   "check_tit": "Hvordan har dere det?",
+   "check_sub": "Dere har fullført «{etapa}». Se hverandre i øynene et øyeblikk før dere velger.",
+   "subir": "Et hakk opp",
+   "subir_sub": "Videre til «{siguiente}»",
+   "otra": "Ett kort til som dette",
+   "otra_sub": "Ikke videre ennå",
+   "bajar": "Et hakk ned",
+   "bajar_sub": "Tilbake til noe roligere",
+   "terminar": "Nok for i natt",
+   "terminar_sub": "Videre til ettergløden",
+   "fin_tit": "God natt",
+   "fin_sub": "Spilte kort: {n}. Dere kom til «{etapa}».",
+   "fin_frase": "Det som skjedde i spillet, blir i spillet.",
+   "otra_noche": "Spill en natt til",
+   "inicio": "Tilbake til start",
+   "salir": "Stopp",
+   "salir_tit": "Skal natten slutte her?",
+   "salir_si": "Ja, videre til ettergløden",
+   "salir_no": "Spill videre",
+   "mazos_tit": "Settene",
+   "mazos_sub": "Velg ett og stokk. Ingen rekkefølge, ingen ekstra regler.",
+   "n_cartas": "{n} kort",
+   "mezclar": "Stokk",
+   "anterior": "Forrige",
+   "volver": "Tilbake",
+   "carta_de": "Kort {n} av {total}",
+   "instalar": "Alltid for hånden: Trykk på Del på iPhonen og deretter på «Legg til på Hjem-skjerm». På Android åpner du menyen ⋮ og velger «Legg til på startskjermen».",
+   "reglas": [
+    [
+     "h",
+     "Den guidede natten"
+    ],
+    [
+     "p",
+     "Den beste måten å spille på første gang. Appen begynner med lette spørsmål og skrur sakte opp temperaturen, fase for fase. Etter hver fase spør appen hvordan dere har det: Dere kan skru et hakk opp, bli der dere er, skru ned eller stoppe."
+    ],
+    [
+     "h",
+     "Hvem sin tur er det?"
+    ],
+    [
+     "p",
+     "På hvert kort står det hvem sin tur det er. Noen er til den ene av dere, andre til dere begge, og andre igjen svarer dere på etter tur."
+    ],
+    [
+     "h",
+     "Hopp over et kort"
+    ],
+    [
+     "p",
+     "Er et kort ikke noe for dere? Trykk på «Hopp over», så får dere et annet. Ingen forklaring nødvendig."
+    ],
+    [
+     "h",
+     "De 3 gylne reglene"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "Dere bestemmer grensene. Alltid."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Bare et helhjertet ja teller. Er en av dere i tvil, er svaret nei. Stoppordet stanser alt."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "Det som skjer i spillet, blir i spillet. Ingen dom og ingen bebreidelser etterpå."
+    ],
+    [
+     "h",
+     "Trenger du hjelp?"
+    ]
+   ],
+   "noche_tit": "Deres natt, på deres måte",
+   "tiempo_tit": "Hvor mye tid har dere?",
+   "tiempos": [
+    [
+     "Litt",
+     "Rundt 30 minutter"
+    ],
+    [
+     "En time",
+     "Uten å se på klokka"
+    ],
+    [
+     "Hele natten",
+     "Ingen hast i det hele tatt"
+    ]
+   ],
+   "afuera_tit": "Noe dere helst vil hoppe over?",
+   "afuera_sub": "Det dere krysser av, kommer ikke opp i natt.",
+   "afuera": {
+    "oral": "Oralsex",
+    "roles": "Rollespill",
+    "accesorios": "Is og speil",
+    "exigentes": "Krevende stillinger"
+   },
+   "nada_afuera": "Ingenting, bare kom an",
+   "extras_tit": "Ekstra kortstokker",
+   "extras_sub": "For når dere vil lenger.",
+   "bloqueado": "Låst",
+   "desbloqueado": "Låst opp",
+   "codigo_tit": "Lås opp «{mazo}»",
+   "codigo_sub": "Allerede kjøpt? Koden din står i e-posten fra kjøpet.",
+   "codigo_ph": "Koden din",
+   "codigo_ok": "Lås opp",
+   "codigo_mal": "Den koden virker ikke. Sjekk at du har skrevet den riktig, uten mellomrom.",
+   "comprar": "Jeg har det ikke ennå",
+   "comprar_pronto": "Snart kan du kjøpe det direkte her.",
+   "cerrar": "Lukk",
+   "desbloquear_btn": "Lås opp · {precio}",
+   "pago_seguro": "Sikker betaling med Apple Pay, Google Pay eller kort. Kortstokken låses opp så snart du har betalt.",
+   "ya_lo_tengo": "Jeg har allerede kjøpt det",
+   "ya_lo_tengo_txt": "Oppdater kjøpene eller åpne opplåsingslenken fra bestillingen.",
+   "desbloqueado_toast": "Kortstokken er låst opp. God fornøyelse!",
+   "vista_previa": "Slik ser et kort ut",
+   "mazo_extra": "Ekstra kortstokk",
+   "fin_upsell_tit": "Lyst på en helt annen natt?",
+   "fin_upsell_sub": "«{mazo}» har 30 nye kort til neste gang.",
+   "ver_mazo": "Se kortstokken",
+   "codigo_invalido_link": "Lenken for å låse opp er ikke gyldig. Skriv til oss, så ordner vi det.",
+   "pdf_app_tit": "SPILL DET OGSÅ I APPEN",
+   "pdf_app_sub": "Skann koden med telefonen, så åpnes «{mazo}» automatisk i appen deres.",
+   "up_tit": "Det dere ennå ikke har turt å spille",
+   "up_sub": "Kort som ikke er med i spillet deres. Låst opp på et minutt.",
+   "incluye": "Noen kort fra denne kortstokken",
+   "y_mas": "og {n} til",
+   "combo_tit": "Alle {n} kortstokkene samlet",
+   "combo_sub": "Alle ekstra kortstokker på én gang – billigere enn hver for seg.",
+   "combo_btn": "Lås opp alle {n} · {precio}",
+   "hasta_off": "opptil −{n} %",
+   "off_badge": "−{n} %",
+   "ya_compraste": "Allerede kjøpt? Oppdater kjøpene for å åpne settet.",
+   "noche_n": "Natt {n}",
+   "juega_1": "Dere spiller på én mobil, sammen.",
+   "juega_2": "Ingen utskrift nødvendig: Send mobilen mellom dere og snu kortene ett for ett.",
+   "juega_3": "Foretrekker dere papir? Alle kortene er klare til utskrift.",
+   "pdf_btn": "Last ned for utskrift",
+   "pdf_sub": "{n} kort · 9 per A4-ark",
+   "fav_si": "Lagre som favoritt",
+   "fav_no": "Fjern fra favoritter",
+   "favs_tit": "Favoritter",
+   "favs_sub": "Kortene dere har merket med hjertet.",
+   "sorpresa": "Overraskelsesmodus",
+   "sorpresa_sub": "Tilfeldige kort dere ikke har spilt ennå.",
+   "ctrl_otra": "Ett til",
+   "ctrl_bajar": "Ta det roligere",
+   "ctrl_terminar": "Avslutt",
+   "toast_otra": "Ett kort til på vei",
+   "toast_bajar": "Vi tar det litt roligere"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Bryt isen",
+    "sub": "Begynn med en latter.",
+    "intro": "Lette spørsmål og litt lek for å komme i stemning. Her rødmer ingen ennå."
+   },
+   "complicidad": {
+    "nombre": "Fortrolighet",
+    "sub": "Også ord kan berøre.",
+    "intro": "Minner, ønsker og ting som aldri er blitt sagt. Ingen hast: Lytt virkelig til hverandre."
+   },
+   "confesiones": {
+    "nombre": "Tilståelser",
+    "sub": "Det dere aldri har turt å si.",
+    "intro": "Spørsmålene blir mer intime. Svar ærlig, også selv om du blir litt rød i kinnene."
+   },
+   "caricias": {
+    "nombre": "Kjærtegn",
+    "sub": "Sakte, hud mot hud.",
+    "intro": "Nå er kroppene med, men uten hast. Sakte er bedre."
+   },
+   "tension": {
+    "nombre": "Spenning",
+    "sub": "Se, røre, holde igjen.",
+    "intro": "Utfordringer som pirrer uten å gå videre. Det morsomme ligger i ventingen."
+   },
+   "fuego": {
+    "nombre": "Langsom ild",
+    "sub": "Hender, munn og ingen hast.",
+    "intro": "Lysten er her allerede. Med disse kortene gir dere hverandre nytelse etter tur: rolig, med god tid og mens dere snakker sammen."
+   },
+   "sinfrenos": {
+    "nombre": "Uten bremser",
+    "sub": "Når dere ikke vil vente lenger.",
+    "intro": "Leker med rytme, roller og overgivelse. Husk stoppordet deres."
+   },
+   "posiciones": {
+    "nombre": "Stillinger",
+    "sub": "Hver med sine egne poeng for nytelse og vanskelighet.",
+    "intro": "Fra de enkleste til de mest dristige. Prøv stillingene dere har lyst på."
+   },
+   "cierre": {
+    "nombre": "Etterglød",
+    "sub": "Lande rolig sammen.",
+    "intro": "Natten slutter slik den begynte: med ord. Disse kortene handler om å ta vare på hverandre."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "DET FØRSTE INNTRYKKET",
+    "b": "Fortell partneren din hva du aller først tenkte da dere møttes. Helt ufiltrert.",
+    "n": "Det er lov å le."
+   },
+   "h02": {
+    "t": "TRE ORD",
+    "b": "Beskriv partneren din med tre ord. Etterpå er det partnerens tur til å beskrive deg.",
+    "n": null
+   },
+   "h03": {
+    "t": "SANT ELLER USANT",
+    "b": "Fortell to ting om deg selv som partneren din ikke vet ennå: Den ene er sann, den andre oppdiktet. Partneren din skal gjette hvilken som er hvilken.",
+    "n": null
+   },
+   "h04": {
+    "t": "LYDSPORET",
+    "b": "Velg sangen du vil høre i bakgrunnen i natt. Sett den på nå.",
+    "n": null
+   },
+   "h05": {
+    "t": "KATASTROFEDATEN",
+    "b": "Hva var den mest katastrofale eller morsomste daten deres? Fortell historien sammen, hver med deres egen versjon.",
+    "n": null
+   },
+   "h06": {
+    "t": "DET HEMMELIGE VÅPENET",
+    "b": "Hva gjør partneren din som får deg til å smelte helt – uten selv å merke det?",
+    "n": "En gest, et blikk, et ord."
+   },
+   "h07": {
+    "t": "DET NYE KOMPLIMENTET",
+    "b": "Gi partneren din et kompliment du aldri har gitt før.",
+    "n": "Se partneren din i øynene mens du gjør det."
+   },
+   "h08": {
+    "t": "SKÅLEN",
+    "b": "Løft glassene. Dere skåler begge for noe dere elsker ved den andre.",
+    "n": null
+   },
+   "h09": {
+    "t": "IKKE LE",
+    "b": "Se hverandre i øynene i 30 sekunder uten å si noe. Den som ler først, gir den andre et kyss.",
+    "n": null
+   },
+   "h10": {
+    "t": "DET FØRSTE KYSSET",
+    "b": "Gi partneren din et kyss hvor som helst, bare ikke på munnen. Velg så hvor det neste skal lande.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "DEN FØRSTE GNISTEN",
+    "b": "Beskriv for partneren din det nøyaktige øyeblikket da lysten blusset opp i deg for første gang: hva som skjedde rundt deg, hvilken tanke som dukket opp, og hva det gjorde med kroppen din.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "NYTELSENS KART",
+    "b": "Nevn tre steder på kroppen din der du elsker å bli berørt – også steder dere aldri har snakket om sammen.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "HEMMELIG FANTASI",
+    "b": "Fortell om en fantasi som ingen kjenner til ennå. Dere trenger ikke å gjøre den til virkelighet i natt: bare det å si den høyt er intimitet.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "DET SOM TENNER MEG",
+    "b": "Nevn tre ting ved partneren din som tenner deg – fysiske eller slett ikke fysiske.",
+    "n": "Se hverandre i øynene mens du gjør det."
+   },
+   "m1-05": {
+    "t": "HETT MINNE",
+    "b": "Velg det vakreste intime øyeblikket dere har hatt sammen, og beskriv det i detalj: hvor, hvordan, og hva som gjorde det så spesielt.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "JA, NEI, KANSKJE",
+    "b": "Nevn hver for dere én ting du alltid har hatt lyst til å prøve, én ting som ikke frister deg i det hele tatt, og én ting du er nysgjerrig på.",
+    "n": "Uten å dømme."
+   },
+   "m1-07": {
+    "t": "TILSTÅELSE",
+    "b": "Tilstå én tanke om partneren din som du har hatt denne uken, men ennå ikke har sagt høyt.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "DEN PERFEKTE NATTEN",
+    "b": "Beskriv hvordan den perfekte natten deres sammen ville begynt – steg for steg, fra øyeblikket dere går inn døren.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "FORBUDT KOMPLIMENT",
+    "b": "Fortell partneren din én helt konkret ting du elsker ved måten partneren din berører eller kysser deg på.",
+    "n": "I detalj."
+   },
+   "m1-10": {
+    "t": "DET DU IKKE VET ENNÅ",
+    "b": "Avslør noe du nyter eller har lyst på, som partneren din sannsynligvis ikke vet om ennå.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "STOPPORD",
+    "b": "Avtal sammen et stoppord for i natt, og snakk om hva det betyr å ta godt vare på hverandre underveis i spillet.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "KROPPEN I ORD",
+    "b": "Beskriv kroppen til partneren din høyt, slik at selv noen som aldri har sett den, kan se den for seg.",
+    "n": "Full av beundring."
+   },
+   "m1-13": {
+    "t": "NYTT RITUAL",
+    "b": "Hvilken berøring eller bevegelse fra partneren din skal fra nå av bli deres faste vane?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "UTEN SKAM",
+    "b": "Se partneren din i øynene, og fullfør denne setningen: «Det jeg aller helst vil at du skal gjøre med meg, er …»",
+    "n": null
+   },
+   "m1-15": {
+    "t": "SAMTYKKE",
+    "b": "Fortell partneren din hva som får skje med deg i natt. Spør så hva du får gjøre med partneren din.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "PUST",
+    "b": "Uten å kysse: før leppene dine helt inntil halsen, øret eller skulderen til partneren din, og bare pust – veldig sakte, i 30 sekunder. Ingen berøring: bare varmen fra pusten din.",
+    "n": "Bytt roller etterpå."
+   },
+   "m2-02": {
+    "t": "FEM CENTIMETER",
+    "b": "Før ansiktene deres 5 cm fra hverandre. Uten å kysse og uten å berøre hverandre holder dere den avstanden i 2 minutter. Bare pust og blikk.",
+    "n": "Den som gir seg først, har tapt."
+   },
+   "m2-03": {
+    "t": "GI ET TALL!",
+    "b": "Den ene nevner en intim handling. Den andre gir den et tall fra 1 til 10: hvor stor lyst har du? Ved 7 eller mer avtaler dere når dere skal prøve det.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "USYNLIG SPOR",
+    "b": "Uten berøring tegner den ene med en finger i luften en rute over kroppen til den andre. Den andre følger den med øynene og sier høyt ved hvert punkt hva den kjenner.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "HELE RYGGEN",
+    "b": "Partneren din ligger på magen. Uten trykk, som om du tegner, lar du fingertuppene gli over hele ryggen – fra skuldrene ned til midjen.",
+    "n": "Sakte, uten å hoppe over et eneste sted."
+   },
+   "m2-06": {
+    "t": "STOLLEKEN",
+    "b": "Den ene sitter, den andre står foran. Ingen får sette seg på fanget, og ingen kyss på munnen: 3 minutters forførelse bare med nærhet, berøringer av hals og ører – og ord.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "DIREKTEREPORTASJE",
+    "b": "Den ene lukker øynene og beskriver høyt hver fornemmelse mens den andre kjærtegner. Med en gang og i detalj. Den som kjærtegner, følger nøyaktig det som blir sagt.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "IKKE HØYERE",
+    "b": "Begynn ved føttene, og beveg hendene sakte opp til knærne. Ikke høyere. Gjør det tre ganger. At dere ikke får gå høyere opp, er en del av leken.",
+    "n": null
+   },
+   "m2-09": {
+    "t": "FORBUDT SONE",
+    "b": "Velg hver ett sted på kroppen til den andre som er forbudt område i 15 minutter. Å vite at det er forbudt, gir en helt annen spenning.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "TEMPERATUR",
+    "b": "Utforsk med åpen og med lukket hånd ulike deler av kroppen til partneren din: hals, rygg, mage, hender. Hvor er det varmest?",
+    "n": "Fortell hverandre etterpå hvilke forskjeller dere kjente."
+   },
+   "m2-11": {
+    "t": "LUKKEDE ØYNE",
+    "b": "Den ene lukker øynene. Den andre gjør nøyaktig én ting, fritt valgt og hvor som helst. Bare én. Den med lukkede øyne skal gjette nøyaktig hva det var.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "SAKTE FILM",
+    "b": "Hold tett rundt hverandre, og beveg dere som om dere danser – bare i sakte film. Uten musikk: dere følger bare hverandres kropper.",
+    "n": "3 minutter."
+   },
+   "m2-13": {
+    "t": "NULL AVSTAND",
+    "b": "Helt tett inntil hverandre, hud mot hud, uten å bevege dere, i 2 minutter. Det er ikke en trøstende klem: dere er der helt og fullt for hverandre.",
+    "n": "Finn samme rytme i pusten."
+   },
+   "m2-14": {
+    "t": "SANSENES JOKER",
+    "b": "Den ene velger en sans: syn, hørsel, følesans eller luktesans. Den andre får 3 minutter til å pirre akkurat den sansen så kreativt som mulig.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "DET STORE SAMTYKKET",
+    "b": "Settets siste kort. Si hver for dere én ting den andre får gjøre med deg i natt uten å spørre først.",
+    "n": "Gjelder hele natten."
+   },
+   "m3-01": {
+    "t": "3 MINUTTER",
+    "b": "Nøyaktig 3 minutter med oralsex uten pause. Den som gir, bytter verken teknikk eller sted. Den som får, styrer ikke med hendene.",
+    "n": "Bytt roller etterpå."
+   },
+   "m3-02": {
+    "t": "BARE LEPPER",
+    "b": "Oralsex uten hender: bare lepper, tunge og pust. Den som gir, lar hendene hvile løst på hoftene til den andre. 5 minutter uten å bryte regelen.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "G-PUNKTET",
+    "b": "Stimuler i 4 minutter med hånden bare G-punktet eller prostata. Ingenting annet. Den som får, sier hele tiden fra: hardere, mykere, saktere.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "KLITORIS",
+    "b": "Stimuler klitoris med hånden i 5 minutter. Den som får, gir den ene instruksjonen etter den andre. Du følger hver instruksjon nøyaktig, uten å improvisere.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "BRYSTVORTER",
+    "b": "10 minutter bare for brystvortene: tunge, lepper, lett trykk med fingrene. Det er forbudt å gå lenger ned eller å gjøre noe annet.",
+    "n": "Tips: veksle mellom trykk og temperatur."
+   },
+   "m3-06": {
+    "t": "PERINEUM",
+    "b": "Myk utvendig stimulering av perineum – området mellom kjønnsorganene og anus – med sirkulerende trykk. Hos en mann forsterker det nytelsen; hos en kvinne stimulerer det G-punktet utenfra.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "HOFTER",
+    "b": "Sex der alt handler om hoftebevegelsen. 5 minutter uten å bytte stilling. Lek med tempo, dybde og vinkel – bare med den ene bevegelsen.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "RYTMENS HERRE",
+    "b": "Under sex bestemmer den som ligger nederst eller foran, hele rytmen med hoftene. Den som er over eller bak, følger bare med.",
+    "n": "Ikke ta kontrollen. Aldri."
+   },
+   "m3-09": {
+    "t": "DOBBEL RYTME",
+    "b": "Stimuler klitoris med hånden samtidig under sex. Få de to rytmene til å gå i takt. Målet: å komme sammen.",
+    "n": "Snakk åpent sammen hele veien."
+   },
+   "m3-10": {
+    "t": "DET GYLNE MINUTTET",
+    "b": "60 sekunder med maksimal intensitet: ingen grenser, ingen rytme, gi alt. Så 60 sekunder total pause, uten å berøre hverandre.",
+    "n": "Gjenta det tre ganger."
+   },
+   "m3-11": {
+    "t": "NEDTELLING",
+    "b": "Dere har 15 minutter på at dere begge får orgasme. Lykkes det ikke, begynner dere på nytt. Lykkes det, velger den som kommer først, neste kort.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "20 MINUTTER",
+    "b": "20 minutter oralsex etter tur: 5 minutter den ene, 5 minutter den andre, og så på nytt. Den eneste regelen er tidtakeren.",
+    "n": "Det er forbudt å stoppe før tiden."
+   },
+   "m3-13": {
+    "t": "VANDRENDE IS",
+    "b": "Under sex eller oralsex vandrer en isbit over ryggen, halsen og brystet til den som får. Kontrasten mellom den varme huden og den kalde isen forandrer alt.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "VARM MUNN",
+    "b": "Drikk veldig kaldt eller veldig varmt vann før oralsex (men pass på at du ikke brenner deg). Temperaturen i munnen din forandrer følelsen fullstendig.",
+    "n": "Bytt temperatur underveis."
+   },
+   "m3-15": {
+    "t": "HOTELL",
+    "b": "Dere er på hotell i en fremmed by. Dere har bare denne ene natten, og ingen kjenner dere her. Spill scenen i 15 minutter. Et annet sted tør kroppen mer.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "SJEF OG SEKRETÆR",
+    "b": "Maktlek: den ene er sjefen til den andre. Improviser alt – ordrer, motstand, forhandling.",
+    "n": "Ingen tidsgrense, ingen tidtaker."
+   },
+   "m3-17": {
+    "t": "UOPPFYLT LYST",
+    "b": "Fortell hver for dere om noe du en gang har lengtet etter, og som aldri har skjedd. Dette kortet er tillatelsen til å la det skje nå.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "OVERGIVELSE",
+    "b": "Den ene har 15 minutter på å gi den andre den mest komplette opplevelsen. Ingen kort, ingen synlig klokke, ingen pause.",
+    "n": "Bare å gi."
+   },
+   "m3-19": {
+    "t": "SPEIL",
+    "b": "Finn et speil, og fortsett foran det. Stillingen er fri – men se på speilbildet deres hele tiden.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "MISJONÆR",
+    "b": "Den som mottar, ligger på ryggen med bena litt fra hverandre. Den som trenger inn, ligger over og støtter seg på armene.",
+    "n": "en pute under hoftene gir bedre vinkel."
+   },
+   "m4-02": {
+    "t": "VINDMØLLEN",
+    "b": "Legg dere med ansiktet mot hverandre, og slå bena rundt midjen til hverandre, slik at hoftene møtes.",
+    "n": "langsomme, dype bevegelser."
+   },
+   "m4-03": {
+    "t": "PÅ FANGET",
+    "b": "Den som mottar, sitter på fanget til den andre; en stol hjelper dere med å sitte ansikt til ansikt.",
+    "n": "velg en solid stol."
+   },
+   "m4-04": {
+    "t": "COWGIRL",
+    "b": "Den som trenger inn, ligger på ryggen. Den som mottar, sitter over med bøyde knær, som når man rir. Ideell for G-punktet.",
+    "n": "den som sitter over, bestemmer rytmen."
+   },
+   "m4-05": {
+    "t": "DOGGY STYLE",
+    "b": "Den som mottar, står på alle fire. Den som trenger inn, kneler bak og bestemmer dybden.",
+    "n": "en ledig hånd kan også stimulere klitoris."
+   },
+   "m4-06": {
+    "t": "KATAPULTEN",
+    "b": "Den som mottar, ligger på ryggen med bena i været. Den som trenger inn, kneler foran og holder rundt bena.",
+    "n": "start sakte – denne går veldig dypt."
+   },
+   "m4-07": {
+    "t": "VIFTEN",
+    "b": "Den som mottar, lener seg over en høyere flate – et bord eller en barkrakk – og svaier litt i ryggen. Den andre står bak, som i doggy style.",
+    "n": "finn en høyde som er behagelig for dere begge."
+   },
+   "m4-08": {
+    "t": "TRYLLEFJELLET",
+    "b": "Den som mottar, kneler og omfavner en stabel puter. Den som trenger inn, kneler bak med brystet mot ryggen til den andre.",
+    "n": "putene er avgjørende – de fordeler vekten."
+   },
+   "m4-09": {
+    "t": "HØYTFLYVENDE",
+    "b": "Den som trenger inn, står og bærer vekten til den andre, mens den som mottar, slår armer og ben rundt midjen til den andre.",
+    "n": "len dere mot veggen. Kort, men intenst."
+   },
+   "m4-10": {
+    "t": "P-PUNKTET",
+    "b": "Ideell for P-punktet med prostatamassasje. Den som mottar, ligger på ryggen; den andre sitter behagelig foran.",
+    "n": "glidemiddel – og fortsett å snakke sammen."
+   },
+   "m4-11": {
+    "t": "69",
+    "b": "Den ene ligger på ryggen, den andre på magen; begge med munnen ved fanget til den andre. Å gi og få på samme tid.",
+    "n": "prøv det første gang liggende på siden."
+   },
+   "m4-12": {
+    "t": "KORKETREKKEREN",
+    "b": "Den som får, står; den andre sitter foran på hælene på gulvet og skjemmer bort med munnen. Øyekontakt er en del av leken.",
+    "n": "hendene kan også jobbe andre steder."
+   },
+   "m4-13": {
+    "t": "DRONNINGENS TRONE",
+    "b": "Den som får, setter seg på ansiktet til den andre, mens den andre ligger på ryggen – men aldri med full vekt.",
+    "n": "støtt deg på knærne for å holde balansen."
+   },
+   "m4-14": {
+    "t": "HAVFRUEN",
+    "b": "Den som får, ligger på ryggen med hoftene helt ute på sengekanten. Den andre sitter eller kneler foran for lettere tilgang.",
+    "n": "sengekanten er din beste venn."
+   },
+   "m4-15": {
+    "t": "FLØYTEN",
+    "b": "Den som får, ligger på ryggen; den andre ligger på magen mellom bena med bøyde knær.",
+    "n": "en pute under hoftene hjelper enormt."
+   },
+   "m4-16": {
+    "t": "SAKSEN",
+    "b": "Legg dere ansikt til ansikt med bena flettet inn i hverandre; den som trenger inn, ligger litt høyere. Finn samme rytme i hoftene, og bruk friksjonen fra bena.",
+    "n": "ideell for å stimulere klitoris."
+   },
+   "z01": {
+    "t": "OMSORG",
+    "b": "Et glass vann, et pledd, noe godt. Spør partneren din hva som trengs akkurat nå – og gi det.",
+    "n": null
+   },
+   "z02": {
+    "t": "DET BESTE I NATT",
+    "b": "Fortell hver for dere hva dere nøt mest i natt.",
+    "n": "I detalj: Da nyter dere det to ganger."
+   },
+   "z03": {
+    "t": "TIL NESTE GANG",
+    "b": "Fortell hverandre én ting dere gjerne vil gjøre igjen, og én ting dere vil prøve neste gang.",
+    "n": null
+   },
+   "z04": {
+    "t": "DEN LANGE KLEMMEN",
+    "b": "Hold rundt hverandre i et helt minutt uten å snakke. Pust sammen, og la natten synke inn.",
+    "n": null
+   },
+   "w01": {
+    "t": "I GANGEN. NÅ.",
+    "b": "Press meg opp mot veggen. Den ene hånden i nakken min, med den andre drar du trusa mi ned. Kjolen får sitte på.",
+    "n": null
+   },
+   "w02": {
+    "t": "10 MINUTTER",
+    "b": "Sett serien på pause. Du på ryggen, jeg oppå. Jeg rir deg sakte, og du får ikke bevege deg. Den som stønner først, taper.",
+    "n": null
+   },
+   "w03": {
+    "t": "5 MINUTTER",
+    "b": "Bind hendene mine over hodet. Jeg kan ikke bevege meg. Du bestemmer hvor, hvor hardt og hvor lenge du knuller meg. Jeg får bare si: mer.",
+    "n": null
+   },
+   "w04": {
+    "t": "3 MINUTTER MED BIND FOR ØYNENE",
+    "b": "Du må ligge med bind for øynene i 3 minutter uten å bevege deg mens jeg suger pikken din.",
+    "n": null
+   },
+   "w05": {
+    "t": "TIL RUTENE DUGGER",
+    "b": "Parker et mørkt sted. Kryp bak i baksetet. Jeg setter meg på deg og stopper ikke før du kommer.",
+    "n": null
+   },
+   "w06": {
+    "t": "45 SEKUNDER",
+    "b": "Sett deg på meg med meg inni deg, og beveg deg i 45 sekunder. Ingen får komme.",
+    "n": null
+   },
+   "w07": {
+    "t": "STÅENDE",
+    "b": "Knull meg stående og løft opp det ene beinet mitt.",
+    "n": null
+   },
+   "w08": {
+    "t": "2 MINUTTER",
+    "b": "Masturber over ansiktet mitt i 2 minutter.",
+    "n": null
+   },
+   "h11": {
+    "t": "SUPERKRAFTEN",
+    "b": "Hvis partneren din hadde en hemmelig superkraft i hverdagen, hva skulle det vært? Forklar hvorfor med et ekte eksempel.",
+    "n": null
+   },
+   "h12": {
+    "t": "BLINDTEGNINGEN",
+    "b": "Tegn ansiktet til hverandre på et ark med lukkede øyne. Dere har ett minutt. Vis hverandre resultatet etterpå.",
+    "n": "Den styggeste tegningen vinner."
+   },
+   "h13": {
+    "t": "FILMEN",
+    "b": "Hvis kjærlighetshistorien deres var en film, hva skulle den hete – og hvem skulle spille deg?",
+    "n": null
+   },
+   "h14": {
+    "t": "DEN SØTE VANEN",
+    "b": "Etterlign en vane eller en typisk gest hos partneren din. Partneren din skal gjette hva det er.",
+    "n": "Kjærlig, men uten nåde."
+   },
+   "h15": {
+    "t": "REISEN",
+    "b": "Velg et sted i verden der dere to kan rømme bort en helg, og beskriv den første dagen fra morgen til kveld.",
+    "n": null
+   },
+   "h16": {
+    "t": "SKÅL",
+    "b": "Si samtidig, når dere har telt til tre, hvilken del av kroppen til den andre dere liker best. Er dere enige, blir det dobbelt kyss.",
+    "n": null
+   },
+   "h17": {
+    "t": "DEN HEMMELIGE MANIEN",
+    "b": "Innrøm en liten mani du har, som partneren din ikke har oppdaget ennå – eller later som ikke å se.",
+    "n": null
+   },
+   "h18": {
+    "t": "SANGEN I ØRET",
+    "b": "Nynn eller hvisk en bit av en sang som minner deg om partneren din, rett inn i øret. Partneren din skal gjette sangen.",
+    "n": null
+   },
+   "m1-16": {
+    "t": "DAGEN JEG BLE FORELSKET",
+    "b": "Fortell om en helt vanlig dag da du kjente at du elsket partneren din mer enn noen gang. Hva holdt partneren din på med, og hvorfor traff det deg?",
+    "n": null
+   },
+   "m1-17": {
+    "t": "HENDENE",
+    "b": "Hold hverandre i hendene og sitt i stillhet ett minutt, mens dere bare ser på hendene til den andre. Fortell så hva dere oppdaget.",
+    "n": null
+   },
+   "m1-18": {
+    "t": "DET SOM GIR MEG RO",
+    "b": "Fortell partneren din om noe den gjør som gir deg ro, uansett hvor lite det er.",
+    "n": "Det lille teller også."
+   },
+   "m1-19": {
+    "t": "DEN FØRSTE MELDINGEN",
+    "b": "Prøv sammen å huske den første meldingen dere sendte hverandre, eller den første lange samtalen. Hvem husker mest?",
+    "n": null
+   },
+   "m1-20": {
+    "t": "DET LILLE LØFTET",
+    "b": "Gi partneren din et lite, konkret løfte for denne uken. Noe du garantert kan holde.",
+    "n": null
+   },
+   "m1-21": {
+    "t": "DET INDRE BILDET",
+    "b": "Beskriv et bilde av partneren din som du har lagret i hodet og aldri har fortalt om. Hvor dere var, hva partneren din hadde på seg, hvordan blikket var.",
+    "n": null
+   },
+   "m1-22": {
+    "t": "KROPPEN SIER",
+    "b": "Hvilken del av kroppen din trenger mest oppmerksomhet denne uken: ryggen, føttene, hodet, huden? Partneren din noterer.",
+    "n": "Kan løses inn senere."
+   },
+   "m1-23": {
+    "t": "LISTEN PÅ TRE",
+    "b": "Lag sammen en liste over tre ting dere vil gjøre som par før året er omme. Én av dem må være dristig.",
+    "n": null
+   },
+   "m1-24": {
+    "t": "DET JEG BEUNDRER",
+    "b": "Fortell partneren din om noe du beundrer ved måten den andre møter livet på, med et konkret eksempel.",
+    "n": null
+   },
+   "m1-25": {
+    "t": "TERMOMETERET",
+    "b": "På en skala fra 1 til 10: Hvor mye begjær har du kjent for partneren din denne uken? Fortell hvilket øyeblikk som fikk høyest score.",
+    "n": null
+   },
+   "m1-26": {
+    "t": "PANNE MOT PANNE",
+    "b": "Len pannene mot hverandre med lukkede øyne i to minutter. Bare pust, og kjenn tyngden av hodet til den andre.",
+    "n": null
+   },
+   "m1-27": {
+    "t": "FØRSTE GANG SAMMEN",
+    "b": "Fortell hva du tenkte og følte første gang dere var intime sammen. Det du aldri har sagt høyt.",
+    "n": null
+   },
+   "m1-28": {
+    "t": "FRYKTEN",
+    "b": "Er det noe i det intime livet deres som du er redd for eller skammer deg over å be om? Si det nå. Partneren din kan bare svare «takk for at du fortalte meg det».",
+    "n": "Ingen diskusjon, bare lytting."
+   },
+   "m1-29": {
+    "t": "DRØMMEN",
+    "b": "Fortell om en erotisk drøm du har hatt, med partneren din eller ikke. Med så mange detaljer du tør.",
+    "n": null
+   },
+   "m1-30": {
+    "t": "DET JEG SAVNER MEST",
+    "b": "Hva gjorde dere i starten av forholdet som du savner? Hva skal til for at dere begynner med det igjen?",
+    "n": null
+   },
+   "m1-31": {
+    "t": "DET NØYAKTIGE ØYEBLIKKET",
+    "b": "Fortell om det nøyaktige øyeblikket en natt sammen da du kjente mest begjær. Hva gjorde partneren din for å vekke det?",
+    "n": null
+   },
+   "m1-32": {
+    "t": "Å BLI BEGJÆRT",
+    "b": "Når har du følt deg mest begjært av partneren din? Og hva trenger du for å føle det oftere?",
+    "n": null
+   },
+   "m1-33": {
+    "t": "ORDET",
+    "b": "Hvilket ord ville du elsket å høre partneren din hviske i øret ditt midt i det hele? Si det selv først, og hør hvordan det låter.",
+    "n": null
+   },
+   "m1-34": {
+    "t": "DEN FØRSTE FANTASIEN",
+    "b": "Hva er den første fantasien du husker at du hadde? Er den der fortsatt, eller har den forandret seg?",
+    "n": null
+   },
+   "m1-35": {
+    "t": "DET JEG IKKE SA",
+    "b": "Fortell om noe du elsket i senga, men som du ikke sa noe om den gangen fordi du var sjenert.",
+    "n": "Bedre sent enn aldri."
+   },
+   "m1-36": {
+    "t": "STEDET",
+    "b": "Hvilket sted utenfor hjemmet har du fantasert om partneren din? Beskriv scenen.",
+    "n": null
+   },
+   "m1-37": {
+    "t": "MIN EGEN KROPP",
+    "b": "Hvilken del av kroppen din synes du er vanskelig å være glad i? Partneren din ser på deg og forteller hva den andre synes om akkurat den delen.",
+    "n": "Med ømhet."
+   },
+   "m1-38": {
+    "t": "NÆRHETEN",
+    "b": "Hva får deg til å føle deg mest knyttet til partneren din: å snakke, å ta på hverandre, å le eller sex? Hvorfor?",
+    "n": null
+   },
+   "m1-39": {
+    "t": "GRENSEN",
+    "b": "Si én ting du ikke vil gjøre i kveld, uansett hva. Partneren din respekterer det uten å spørre hvorfor.",
+    "n": "Å si nei er også intimitet."
+   },
+   "m1-40": {
+    "t": "DAGENS TANKE",
+    "b": "Innrøm når du sist tenkte seksuelt på partneren din i løpet av dagen. Hvor du var, og hva du så for deg.",
+    "n": null
+   },
+   "m1-41": {
+    "t": "DET DU LÆRTE MEG",
+    "b": "Hva har du oppdaget om din egen nytelse takket være partneren din?",
+    "n": null
+   },
+   "m1-42": {
+    "t": "DET ÅPNE BREVET",
+    "b": "Hvis du kunne endre én eneste ting i det intime livet deres, uten å såre noen, hva skulle det vært?",
+    "n": "Sies med kjærlighet og høres med ro."
+   },
+   "m1-43": {
+    "t": "RYTMEN",
+    "b": "Foretrekker du sakte og lenge eller raskt og intenst? Kommer det an på dagen? Forklar når du har lyst på hva.",
+    "n": null
+   },
+   "m1-44": {
+    "t": "USIKKERHETEN",
+    "b": "Hva får deg til å tvile på deg selv i intime øyeblikk? Partneren din svarer med tre ting den andre ser i deg og elsker.",
+    "n": null
+   },
+   "m1-45": {
+    "t": "SPEILETS HEMMELIGHET",
+    "b": "Har du noen gang sett deg i speilet og tenkt «i dag begjærer jeg meg selv»? Fortell partneren din når det var, og hva du hadde på deg.",
+    "n": null
+   },
+   "m1-46": {
+    "t": "DET FORBUDTE SPØRSMÅLET",
+    "b": "Still partneren din det intime spørsmålet du aldri har turt å stille. Partneren din kan stå over, men ikke lyve.",
+    "n": null
+   },
+   "m2-16": {
+    "t": "HÅRET",
+    "b": "Partneren din legger hodet i fanget ditt. Stryk i to minutter over håret og hodebunnen med fingertuppene.",
+    "n": "Sakte, fra pannen til nakken."
+   },
+   "m2-17": {
+    "t": "HENDENE TIL DEN ANDRE",
+    "b": "Masser hendene til partneren din i tre minutter: hver finger, håndflaten, håndleddet. Uten hast.",
+    "n": null
+   },
+   "m2-18": {
+    "t": "HALSEN",
+    "b": "La bare leppene gli over halsen til partneren din uten å kysse – bare streif. Fra øret til kragebeinet, på begge sider.",
+    "n": null
+   },
+   "m2-19": {
+    "t": "FØTTENE",
+    "b": "Partneren din legger seg ned, og du masserer føttene i tre minutter. Fast trykk under foten, mykt mellom tærne.",
+    "n": "Krem eller olje, hvis dere har."
+   },
+   "m2-20": {
+    "t": "FJÆREN",
+    "b": "Med noe mykt – en fjær, et skjerf eller hårtuppene – stryker du over armene og ryggen til partneren din, som holder øynene lukket.",
+    "n": null
+   },
+   "m2-21": {
+    "t": "BOKSTAVER PÅ RYGGEN",
+    "b": "Skriv et ord med fingeren på ryggen til partneren din. Partneren din skal gjette ordet. Gjetter den andre riktig, får den andre velge hvor du kysser.",
+    "n": null
+   },
+   "m2-22": {
+    "t": "SKJEKOSEN",
+    "b": "Legg dere på siden, den ene bak den andre. Den som ligger bak, stryker over magen, armene og brystet til den som ligger foran – ikke lenger ned – i tre minutter.",
+    "n": null
+   },
+   "m2-23": {
+    "t": "ANSIKTET",
+    "b": "Partneren din lukker øynene. La fingertuppene vandre over ansiktet som om du skulle lære det utenat: øyenbryn, øyelokk, lepper, hake.",
+    "n": null
+   },
+   "m2-24": {
+    "t": "SKULDERMASSASJEN",
+    "b": "Fire minutter med massasje av skuldrene og nakken til partneren din. Spør to ganger om det skal være hardere eller mykere.",
+    "n": null
+   },
+   "m2-25": {
+    "t": "DE TELTE KYSSENE",
+    "b": "Gi partneren din ti langsomme kyss på ti forskjellige steder. Tell dem høyt. Det tiende velger partneren din.",
+    "n": null
+   },
+   "m2-26": {
+    "t": "BARE FINGERTUPPENE",
+    "b": "Lukk øynene begge to. Utforsk ansiktet og armene til den andre bare med fingertuppene i to minutter, uten å snakke.",
+    "n": null
+   },
+   "m2-27": {
+    "t": "DEN VARME LUFTEN",
+    "b": "Før de halvåpne leppene dine en centimeter over huden til partneren din, fra håndleddet til skulderen, mens du puster ut varm luft. Uten berøring.",
+    "n": null
+   },
+   "m2-28": {
+    "t": "KORSRYGGEN",
+    "b": "Masser korsryggen til partneren din med åpne håndflater i langsomme sirkler i tre minutter.",
+    "n": "Det er her dagens spenninger sitter."
+   },
+   "m2-29": {
+    "t": "KARTET MED LEPPENE",
+    "b": "Kyss sakte de tre stedene partneren din har nevnt som favoritter. Har ikke partneren din nevnt dem ennå, så si dem nå.",
+    "n": null
+   },
+   "m2-30": {
+    "t": "HUD MOT HUD",
+    "b": "Ta av overdelen og hold rundt hverandre i to minutter uten å bevege dere. Bare kjenn varmen fra den andre.",
+    "n": null
+   },
+   "m2-31": {
+    "t": "HVISKINGEN",
+    "b": "Hvisk i to minutter inn i øret til partneren din hva du ville gjort hvis det ikke fantes regler. Uten å ta på.",
+    "n": "Partneren din får ikke svare."
+   },
+   "m2-32": {
+    "t": "PLAGGET",
+    "b": "Ta av partneren din ett plagg, hvilket du vil, så sakte du bare klarer. Uten å kysse.",
+    "n": null
+   },
+   "m2-33": {
+    "t": "DET STILLE KYSSET",
+    "b": "Kyss hverandre et helt minutt uten å bevege lepper eller hender. Bare berøringen.",
+    "n": "Vanskeligere enn det høres ut."
+   },
+   "m2-34": {
+    "t": "HENDENE BAK RYGGEN",
+    "b": "Partneren din legger hendene bak ryggen og får ikke bruke dem. Du har tre minutter på å kysse partneren din hvor du vil – unntatt på munnen.",
+    "n": null
+   },
+   "m2-35": {
+    "t": "ORDREN",
+    "b": "Gi partneren din en enkel, sensuell ordre: kom nærmere, snu deg, se på meg. Den skal utføres sakte.",
+    "n": null
+   },
+   "m2-36": {
+    "t": "DET LANGE BLIKKET",
+    "b": "Se hverandre i øynene i to minutter, en håndsbredd fra hverandre. Dere kan holde hverandre i hendene, ikke noe mer.",
+    "n": null
+   },
+   "m2-37": {
+    "t": "DEN KORTE STRIPTEASEN",
+    "b": "Ett minutts striptease for partneren din, med eller uten musikk. Du trenger ikke å fullføre: bare friste.",
+    "n": "Lov å le."
+   },
+   "m2-38": {
+    "t": "VEIEN UTEN MÅL",
+    "b": "Kyss partneren din fra munnen og nedover, sakte. Rett før du kommer frem, snur du og går opp igjen. To ganger.",
+    "n": null
+   },
+   "m2-39": {
+    "t": "HET SANNHET",
+    "b": "Still et ja-eller-nei-spørsmål om hva partneren din har lyst på i kveld. For hvert «ja» tar du av deg et plagg.",
+    "n": null
+   },
+   "m2-40": {
+    "t": "BIND FOR ØYNENE",
+    "b": "Knyt et skjerf for øynene til partneren din. Tre minutter med kyss og kjærtegn på steder den andre ikke venter.",
+    "n": "Spør først om det føles trygt."
+   },
+   "m2-41": {
+    "t": "GAVEN",
+    "b": "Velg en del av kroppen til partneren din og gi den et helt minutt, som om den var en gave. Partneren din får ikke bevege seg.",
+    "n": null
+   },
+   "m2-42": {
+    "t": "HENDENES SPEIL",
+    "b": "Den ene stryker sakte over sin egen kropp. Den andre skal kopiere hver bevegelse nøyaktig på kroppen til partneren sin.",
+    "n": null
+   },
+   "m2-43": {
+    "t": "UTENPÅ KLÆRNE",
+    "b": "To minutter med kjærtegn utenpå klærne, der dere vil. Forbudt å stikke hånden inn under.",
+    "n": "Stoff kan også varme."
+   },
+   "m2-44": {
+    "t": "MELDINGEN",
+    "b": "Send en melding til mobilen til partneren din om hva du vil skal skje etterpå. Partneren din må lese den høyt.",
+    "n": null
+   },
+   "m2-45": {
+    "t": "DEN TETTE DANSEN",
+    "b": "Sett på en rolig sang og dans tett inntil partneren din, med hoftene som streifer hverandre. Ingen får bruke hendene.",
+    "n": null
+   },
+   "m2-46": {
+    "t": "ISBITEN I MUNNEN",
+    "b": "Hold en isbit i munnen og kyss halsen, brystet og navlen til partneren din. Kulde og varme.",
+    "n": null
+   },
+   "m2-47": {
+    "t": "DET HVISKEDE LØFTET",
+    "b": "Hvisk til partneren din hva du skal gjøre først når denne etappen er over. Og hold så ord.",
+    "n": null
+   },
+   "m3-20": {
+    "t": "OLJEN",
+    "b": "Fem minutter med oljemassasje over hele kroppen til partneren din. Først ryggen, så forsiden. Uten å gå rett på det åpenbare.",
+    "n": "Partneren din bestemmer slutten."
+   },
+   "m3-21": {
+    "t": "LÅRENE",
+    "b": "Kyss og kjærtegn innsiden av lårene til partneren din i tre minutter. Uten å nå inn til midten.",
+    "n": "Ventingen er en del av nytelsen."
+   },
+   "m3-22": {
+    "t": "DEN VEILEDENDE HÅNDEN",
+    "b": "Partneren din tar hånden din og leder den over kroppen sin, og viser deg nøyaktig hvordan den andre liker å bli tatt på. Fire minutter. Du bare lærer.",
+    "n": null
+   },
+   "m3-23": {
+    "t": "SE PÅ MEG",
+    "b": "Ta på deg selv foran partneren din i fem minutter. Partneren din bare ser på, uten å røre.",
+    "n": "Det er en gave, ikke en eksamen."
+   },
+   "m3-24": {
+    "t": "DEN LANGSOMME TUNGEN",
+    "b": "Veldig langsom oralsex i tre minutter: flat tunge, lange bevegelser, ingen fart – heller ikke om partneren din ber om det.",
+    "n": null
+   },
+   "m3-25": {
+    "t": "ALFABETET",
+    "b": "Tegn alfabetets bokstaver med tungen eller fingrene på det mest følsomme stedet til partneren din. Si fra når du finner favorittbokstaven.",
+    "n": "Bruk vinnerbokstaven helt til slutt."
+   },
+   "m3-26": {
+    "t": "TO STEDER",
+    "b": "Stimuler partneren din to steder samtidig, med begge hender, i fire minutter. La partneren din si hvilken kombinasjon som er best.",
+    "n": null
+   },
+   "m3-27": {
+    "t": "PÅ KANTEN",
+    "b": "Ta partneren din med hendene eller munnen helt til randen av orgasme, og stopp. Gjenta tre ganger. Fjerde gang stopper du ikke.",
+    "n": "Spør hver gang."
+   },
+   "m3-28": {
+    "t": "STØNNET",
+    "b": "Tre minutter med intime kjærtegn. Regelen: Den som mottar, må si høyt hva den kjenner. Uten å holde noe tilbake.",
+    "n": null
+   },
+   "m3-29": {
+    "t": "BARE LEPPENE",
+    "b": "To minutter med oralsex bare med leppene, uten tunge. Deretter to minutter bare med tungen. Partneren din kårer vinneren.",
+    "n": null
+   },
+   "m3-30": {
+    "t": "HELE KROPPEN",
+    "b": "Kyss partneren din fra føttene til hodet uten å hoppe over noe. Fem minutter. Det intime teller ikke som snarvei.",
+    "n": null
+   },
+   "m3-31": {
+    "t": "KRYSSEDE HENDER",
+    "b": "Kjærtegn hverandre samtidig, ansikt til ansikt, i tre minutter. Se hverandre i øynene hele tiden.",
+    "n": null
+   },
+   "m3-32": {
+    "t": "LEKETØYET",
+    "b": "Har dere et sexleketøy, bruk det på partneren din i fire minutter etter den andres instruksjoner. Har dere ikke det, bruk hendene og skriv kjøpet på listen til neste gang.",
+    "n": null
+   },
+   "m3-33": {
+    "t": "TRYKKET",
+    "b": "Prøv tre forskjellige trykk med hånden mot kjønnet til partneren din: veldig mykt, middels og fast. Partneren din velger hvilket du fortsetter med.",
+    "n": null
+   },
+   "m3-34": {
+    "t": "NYNNINGEN",
+    "b": "Nynn på en sang med lukket munn under oralsex. Vibrasjonene gjør resten. Tre minutter.",
+    "n": null
+   },
+   "m3-35": {
+    "t": "KYSSEBADET",
+    "b": "Partneren din ligger på magen. Kyss hele ryggen, rumpa og baksiden av bena, uten hast.",
+    "n": null
+   },
+   "m3-36": {
+    "t": "TIMEGLASSET",
+    "b": "Tre minutter med veldig langsomme intime kjærtegn. For hvert minutt øker du tempoet litt. Det siste minuttet gir du alt.",
+    "n": null
+   },
+   "m3-37": {
+    "t": "MUNNER PÅ RUNDGANG",
+    "b": "Den ene gir oralsex i ett minutt, så bytter dere. Fortsett på rundgang til noen ber den andre om ikke å stoppe.",
+    "n": null
+   },
+   "m3-38": {
+    "t": "I BLINDE",
+    "b": "Partneren din lar seg berøre med lukkede øyne i fire minutter. Du veksler mellom hender, munn og pust uten forvarsel.",
+    "n": null
+   },
+   "m3-39": {
+    "t": "ØNSKET",
+    "b": "Partneren din sier høyt, med tydelige ord, hva du skal gjøre nå. Og du gjør det nøyaktig slik.",
+    "n": "Er partneren din sjenert, kan det hviskes i øret."
+   },
+   "m3-40": {
+    "t": "UTEN HAST",
+    "b": "Ti minutter med sex i ekstremt langsomt tempo, som om dere hadde all verdens tid. Forbudt å øke tempoet.",
+    "n": "Pust sammen."
+   },
+   "m3-41": {
+    "t": "TRE STILLINGER",
+    "b": "Elsk med hverandre gjennom tre forskjellige stillinger. Dere velger én hver, og den tredje velger dere sammen.",
+    "n": null
+   },
+   "m3-42": {
+    "t": "DE FREMMEDE",
+    "b": "Dere har nettopp møttes på en bar. Den ene inviterer den andre med hjem. Spill scenen i 15 minutter, med andre navn.",
+    "n": "Ingen får gå ut av rollen."
+   },
+   "m3-43": {
+    "t": "MER ELLER SAKTE",
+    "b": "Under sex: Hver gang den ene sier «mer», øker den andre intensiteten. Hver gang den ene sier «sakte», roer den andre ned. Bare de to ordene.",
+    "n": null
+   },
+   "m3-44": {
+    "t": "DEN SOM BESTEMMER",
+    "b": "Dette kortet gir deg kontrollen: Du bestemmer stillingen, rytmen og når det er slutt. Partneren din kan bare si ja eller stoppordet deres.",
+    "n": null
+   },
+   "m3-45": {
+    "t": "UT AV SOVEROMMET",
+    "b": "Fortsett et annet sted i hjemmet: kjøkkenet, sofaen, dusjen. Velg sammen og gå dit nå.",
+    "n": "Trekk for gardinene ordentlig."
+   },
+   "m3-46": {
+    "t": "INGEN LYD",
+    "b": "To minutter med sex i total stillhet, som om noen kunne høre dere. Den første som lager lyd, velger en søt straff til seg selv.",
+    "n": null
+   },
+   "m3-47": {
+    "t": "MASSØREN",
+    "b": "Den ene er massør, den andre en kunde som ber om en spesialbehandling. Improviser fra benken og så langt dere kommer.",
+    "n": null
+   },
+   "m3-48": {
+    "t": "DE SKITNE ORDENE",
+    "b": "Under sex skal dere begge si høyt tre ting dere elsker at den andre gjør med dere. Uten å pakke det inn.",
+    "n": null
+   },
+   "m3-49": {
+    "t": "MED BIND FOR ØYNENE",
+    "b": "Den som mottar, har bind for øynene under fem minutter med sex og vet aldri hva som kommer.",
+    "n": "Gå gjennom stoppordet på forhånd."
+   },
+   "m3-50": {
+    "t": "KVIKKIEN",
+    "b": "Dere har fem minutter, ikke ett til, som om noen var på vei hjem. Alt er lov, bortsett fra å kle av seg helt.",
+    "n": null
+   },
+   "m3-51": {
+    "t": "TO ORGASMER",
+    "b": "Målet: at den som mottar, kommer to ganger i natt. Andre gang med en annen teknikk enn den første.",
+    "n": "Uten press: Veien dit teller også."
+   },
+   "m3-52": {
+    "t": "PAUSEN MIDT I",
+    "b": "Midt i det hele stopper dere helt i ett minutt, uten å slippe hverandre – dere bare kysser. Når tiden er ute, fortsetter dere med enda mer lyst.",
+    "n": "Pausen øker temperaturen."
+   },
+   "m3-53": {
+    "t": "LÆREREN",
+    "b": "Den ene lærer den andre trinn for trinn hvordan den skal gi nytelse, som om det var første time. Eleven noterer med hendene.",
+    "n": null
+   },
+   "m3-54": {
+    "t": "SKIFTENDE KOMMANDO",
+    "b": "Annethvert minutt bytter dere på hvem som bestemmer. Den som bestemmer, velger stilling og rytme. Fortsett til noen gir seg.",
+    "n": null
+   },
+   "m3-55": {
+    "t": "LYSET PÅ",
+    "b": "Denne gangen med lyset på og øyekontakt hele tiden. Ikke noe gjemming.",
+    "n": "Er det vanskelig, start med dempet lys."
+   },
+   "m3-56": {
+    "t": "MOT DØRA",
+    "b": "Stående, mot en dør eller en vegg, så lenge bena holder. Etterpå avslutter dere i senga.",
+    "n": null
+   },
+   "m3-57": {
+    "t": "PREMIEN",
+    "b": "Den som kom først på forrige kort – eller den dere trekker lodd om – får ti minutter som bare handler om sin egen nytelse.",
+    "n": "Den andre ber ikke om noe tilbake."
+   },
+   "m3-58": {
+    "t": "GARDEROBESPEILET",
+    "b": "Still dere foran et stort speil og gjør det mens dere ser på dere selv – og slipp ikke øyekontakten i speilbildet.",
+    "n": null
+   },
+   "m3-59": {
+    "t": "DET KONSTANTE JA-ET",
+    "b": "Ti minutter der det eneste tillatte ordet er «ja». Hvert ja ber om mer. Stoppordet gjelder fortsatt.",
+    "n": null
+   },
+   "m3-60": {
+    "t": "KVELDENS FANTASI",
+    "b": "Velg en av fantasiene dere fortalte om under Tilståelser, og ta den med til senga nå, i en versjon dere begge er komfortable med.",
+    "n": null
+   },
+   "m3-61": {
+    "t": "HELT TIL SLUTT",
+    "b": "Ingen kort, ingen regler, ingen klokke. Denne gangen til dere begge er ferdige. Etterpå en lang klem.",
+    "n": null
+   },
+   "m4-17": {
+    "t": "SKJEEN",
+    "b": "Ligg på siden, den ene bak den andre. Den som trenger inn, gjør det bakfra og holder rundt den andre rundt midjen.",
+    "n": "Perfekt for å ta det sakte og kysse nakken."
+   },
+   "m4-18": {
+    "t": "LOTUS",
+    "b": "Den som trenger inn, sitter med bena i kryss. Den som mottar, setter seg oppå, ansikt til ansikt, med bena rundt den andre.",
+    "n": "Svært intimt: Se hverandre i øynene."
+   },
+   "m4-19": {
+    "t": "OMVENDT COWGIRL",
+    "b": "Den som trenger inn, ligger på ryggen. Den som mottar, setter seg oppå med ryggen til og styrer rytmen med hendene på lårene til den andre.",
+    "n": "Den som ligger under, har hendene fri til ryggen og rumpa."
+   },
+   "m4-20": {
+    "t": "AMBOLTEN",
+    "b": "Den som mottar, ligger på ryggen og trekker knærne mot brystet. Den som trenger inn, legger seg over, ansikt til ansikt.",
+    "n": "Veldig dypt: Start sakte."
+   },
+   "m4-21": {
+    "t": "STJERNEN",
+    "b": "Den som mottar, ligger på ryggen med det ene beinet strakt og det andre bøyd. Den som trenger inn, kommer inn fra siden, på skrå.",
+    "n": "Behagelig og lett å holde lenge."
+   },
+   "m4-22": {
+    "t": "SENGEKANTEN",
+    "b": "Den som mottar, ligger på ryggen med hoftene ved sengekanten og bena på skuldrene til den andre, som står.",
+    "n": "Høyden på senga er avgjørende."
+   },
+   "m4-23": {
+    "t": "FROSKEN",
+    "b": "Den som mottar, ligger på magen med bena litt fra hverandre. Den som trenger inn, ligger over og støtter seg på underarmene.",
+    "n": "En pute under hoftene forandrer alt."
+   },
+   "m4-24": {
+    "t": "TRILLEBÅREN",
+    "b": "Den som mottar, støtter hendene mot gulvet. Den som trenger inn, står og holder bena til den andre i høyde med midjen sin.",
+    "n": "Kort og morsom. Best på et teppe."
+   },
+   "m4-25": {
+    "t": "STOLEN",
+    "b": "Den som trenger inn, sitter på en stødig stol. Den som mottar, setter seg oppå med ryggen til og føttene i gulvet.",
+    "n": "Den som sitter bak, kan kjærtegne hele forsiden."
+   },
+   "m4-26": {
+    "t": "SOMMERFUGLEN",
+    "b": "Den som mottar, ligger ved kanten av et bord eller senga med hoftene løftet. Den som trenger inn, står og holder rundt hoftene til den andre.",
+    "n": "Legg et håndkle eller en pute under."
+   },
+   "m4-27": {
+    "t": "BROEN",
+    "b": "Den som trenger inn, ligger på ryggen med bøyde knær. Den som mottar, setter seg oppå, vendt mot føttene til den andre, og støtter hendene bakover.",
+    "n": "Endre vinkelen ved å flytte vekten."
+   },
+   "m4-28": {
+    "t": "OMFAVNELSEN",
+    "b": "Dere sitter i senga, ansikt til ansikt. Den som mottar, setter seg på lårene til den andre, og dere holder godt rundt hverandre.",
+    "n": "Mer friksjon enn bevegelse: perfekt for klitoris."
+   },
+   "m4-29": {
+    "t": "BUEN",
+    "b": "Den som trenger inn, sitter på knærne med rumpa mot hælene. Den som mottar, setter seg oppå med ryggen til og lener seg bakover mot brystet til den andre.",
+    "n": "Hendene bak er fri til alt."
+   },
+   "m4-30": {
+    "t": "HEISEN",
+    "b": "Stående: Den som mottar, setter den ene foten på en stol eller sengekanten. Den som trenger inn, kommer inn forfra.",
+    "n": "Det hjelper å jevne ut høydeforskjellen."
+   },
+   "m4-31": {
+    "t": "SOFAKYSSET",
+    "b": "Den som får oralsex, sitter ytterst på sofaen med bena fra hverandre. Den andre kneler på gulvet på en pute.",
+    "n": "Komfort først: Skån knærne."
+   },
+   "m4-32": {
+    "t": "STÅENDE BAKFRA",
+    "b": "Den som mottar, står og bøyer seg fremover med hendene på senga. Den som trenger inn, står bak.",
+    "n": "Én hånd på hoften, den andre fri til å kjærtegne."
+   },
+   "m4-33": {
+    "t": "LYSET",
+    "b": "Den som mottar, ligger på ryggen og legger begge strake bein mot den ene skulderen til den andre, som sitter på knærne.",
+    "n": "Samlede bein gir mer friksjon."
+   },
+   "m4-34": {
+    "t": "69 PÅ SIDEN",
+    "b": "Ligg på siden hver deres vei, med hodet ved kjønnet til den andre. Bruk låret til den andre som pute.",
+    "n": "Mer behagelig og langvarig enn den klassiske 69."
+   },
+   "m4-35": {
+    "t": "ROMERINNEN",
+    "b": "Den som trenger inn, ligger på ryggen. Den som mottar, setter seg oppå, ansikt til ansikt, og lener seg frem til brystene møtes.",
+    "n": "Kyss, friksjon og korte bevegelser."
+   },
+   "m4-36": {
+    "t": "AKROBATEN",
+    "b": "Den som mottar, ligger på ryggen og løfter hoftene med hendene mot korsryggen. Den som trenger inn, sitter på knærne og holder den andre oppe.",
+    "n": "Bare hvis dere begge har energi. Kort, men intens."
+   },
+   "z05": {
+    "t": "DAGENS ORD",
+    "b": "Oppsummer natten med ett eneste ord hver. Forklar så hvorfor dere valgte det.",
+    "n": null
+   },
+   "z06": {
+    "t": "DEN SISTE KOSEN",
+    "b": "Spør partneren din hvor den andre vil ha et siste kyss før dere sovner – og gi det.",
+    "n": null
+   },
+   "z07": {
+    "t": "TAKK FOR",
+    "b": "Si «takk for …» til partneren din, og avslutt med noe konkret fra i natt.",
+    "n": "Mens du ser partneren din i øynene."
+   },
+   "z08": {
+    "t": "NESTE NATT",
+    "b": "Velg allerede nå dagen for neste natt deres, og skriv den inn i mobilen. Gi hendelsen et hemmelig navn.",
+    "n": null
+   },
+   "z09": {
+    "t": "PUST SAMMEN",
+    "b": "Legg dere tett omslynget og pust i samme rytme i to minutter, uten å snakke. La kroppen roe seg ned ved siden av den andre.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10 000 Hemmeligheter",
+    "sub": "Spørsmål som lar dere bli kjent med hverandre helt inn i krokene."
+   },
+   "sincensura": {
+    "nombre": "Usensurert",
+    "sub": "De samme nettene, uten filter."
+   },
+   "afterdark": {
+    "nombre": "Kortstokken Lyset Av",
+    "sub": "Kort til når lyset går av."
+   },
+   "sinlimites": {
+    "nombre": "Kortstokken Uten Grenser",
+    "sub": "For par som allerede har prøvd alt."
+   },
+   "kamasutra": {
+    "nombre": "Den Ultimate Kamasutra",
+    "sub": "30 stillinger forklart steg for steg."
+   },
+   "reto30": {
+    "nombre": "30 netters utfordring",
+    "sub": "Ett kort hver natt i en hel måned."
+   }
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "por_etapa_posiciones": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11",
+     "m1-16",
+     "m1-17",
+     "m1-18",
+     "m1-19",
+     "m1-20",
+     "m1-21",
+     "m1-22",
+     "m1-23",
+     "m1-24",
+     "m1-25",
+     "m1-26"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15",
+     "m1-27",
+     "m1-28",
+     "m1-29",
+     "m1-30",
+     "m1-31",
+     "m1-32",
+     "m1-33",
+     "m1-34",
+     "m1-35",
+     "m1-36",
+     "m1-37",
+     "m1-38",
+     "m1-39",
+     "m1-40",
+     "m1-41",
+     "m1-42",
+     "m1-43",
+     "m1-44",
+     "m1-45",
+     "m1-46"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07",
+     "m2-16",
+     "m2-17",
+     "m2-18",
+     "m2-19",
+     "m2-20",
+     "m2-21",
+     "m2-22",
+     "m2-23",
+     "m2-24",
+     "m2-25",
+     "m2-26",
+     "m2-27",
+     "m2-28",
+     "m2-29",
+     "m2-30"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15",
+     "w01",
+     "m2-31",
+     "m2-32",
+     "m2-33",
+     "m2-34",
+     "m2-35",
+     "m2-36",
+     "m2-37",
+     "m2-38",
+     "m2-39",
+     "m2-40",
+     "m2-41",
+     "m2-42",
+     "m2-43",
+     "m2-44",
+     "m2-45",
+     "m2-46",
+     "m2-47"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12",
+     "w04",
+     "m3-20",
+     "m3-21",
+     "m3-22",
+     "m3-23",
+     "m3-24",
+     "m3-25",
+     "m3-26",
+     "m3-27",
+     "m3-28",
+     "m3-29",
+     "m3-30",
+     "m3-31",
+     "m3-32",
+     "m3-33",
+     "m3-34",
+     "m3-35",
+     "m3-36",
+     "m3-37",
+     "m3-38",
+     "m3-39"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16",
+     "w02",
+     "w03",
+     "w05",
+     "w06",
+     "w07",
+     "w08",
+     "m3-40",
+     "m3-41",
+     "m3-42",
+     "m3-43",
+     "m3-44",
+     "m3-45",
+     "m3-46",
+     "m3-47",
+     "m3-48",
+     "m3-49",
+     "m3-50",
+     "m3-51",
+     "m3-52",
+     "m3-53",
+     "m3-54",
+     "m3-55",
+     "m3-56",
+     "m3-57",
+     "m3-58",
+     "m3-59",
+     "m3-60",
+     "m3-61"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09",
+     "m4-17",
+     "m4-18",
+     "m4-19",
+     "m4-20",
+     "m4-21",
+     "m4-22",
+     "m4-23",
+     "m4-24",
+     "m4-25",
+     "m4-26",
+     "m4-27",
+     "m4-28",
+     "m4-29",
+     "m4-30",
+     "m4-31",
+     "m4-32",
+     "m4-33",
+     "m4-34",
+     "m4-35",
+     "m4-36"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z05",
+     "z06",
+     "z07",
+     "z08",
+     "z09",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   },
+   "w01": {
+    "q": "A"
+   },
+   "w02": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "w03": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "w04": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral",
+     "accesorios"
+    ]
+   },
+   "w05": {
+    "q": "D",
+    "fl": 3
+   },
+   "w06": {
+    "q": "D",
+    "s": 45,
+    "fl": 3
+   },
+   "w07": {
+    "q": "A",
+    "fl": 3
+   },
+   "w08": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "h11": {
+    "q": "T"
+   },
+   "h12": {
+    "q": "D",
+    "s": 60
+   },
+   "h13": {
+    "q": "T"
+   },
+   "h14": {
+    "q": "A"
+   },
+   "h15": {
+    "q": "T"
+   },
+   "h16": {
+    "q": "D"
+   },
+   "h17": {
+    "q": "T"
+   },
+   "h18": {
+    "q": "A"
+   },
+   "m1-16": {
+    "q": "T"
+   },
+   "m1-17": {
+    "q": "D"
+   },
+   "m1-18": {
+    "q": "T"
+   },
+   "m1-19": {
+    "q": "T"
+   },
+   "m1-20": {
+    "q": "A"
+   },
+   "m1-21": {
+    "q": "T"
+   },
+   "m1-22": {
+    "q": "T"
+   },
+   "m1-23": {
+    "q": "D"
+   },
+   "m1-24": {
+    "q": "T"
+   },
+   "m1-25": {
+    "q": "A"
+   },
+   "m1-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m1-27": {
+    "q": "T"
+   },
+   "m1-28": {
+    "q": "T"
+   },
+   "m1-29": {
+    "q": "T"
+   },
+   "m1-30": {
+    "q": "T"
+   },
+   "m1-31": {
+    "q": "A"
+   },
+   "m1-32": {
+    "q": "T"
+   },
+   "m1-33": {
+    "q": "T"
+   },
+   "m1-34": {
+    "q": "T"
+   },
+   "m1-35": {
+    "q": "A"
+   },
+   "m1-36": {
+    "q": "T"
+   },
+   "m1-37": {
+    "q": "T"
+   },
+   "m1-38": {
+    "q": "T"
+   },
+   "m1-39": {
+    "q": "T"
+   },
+   "m1-40": {
+    "q": "T"
+   },
+   "m1-41": {
+    "q": "T"
+   },
+   "m1-42": {
+    "q": "T"
+   },
+   "m1-43": {
+    "q": "T"
+   },
+   "m1-44": {
+    "q": "T"
+   },
+   "m1-45": {
+    "q": "A"
+   },
+   "m1-46": {
+    "q": "T"
+   },
+   "m2-16": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-17": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-18": {
+    "q": "A"
+   },
+   "m2-19": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-20": {
+    "q": "A"
+   },
+   "m2-21": {
+    "q": "A"
+   },
+   "m2-22": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-23": {
+    "q": "A"
+   },
+   "m2-24": {
+    "q": "A",
+    "s": 240
+   },
+   "m2-25": {
+    "q": "A"
+   },
+   "m2-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-27": {
+    "q": "A"
+   },
+   "m2-28": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-29": {
+    "q": "A"
+   },
+   "m2-30": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-31": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-32": {
+    "q": "A"
+   },
+   "m2-33": {
+    "q": "D",
+    "s": 60
+   },
+   "m2-34": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-35": {
+    "q": "A"
+   },
+   "m2-36": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-37": {
+    "q": "A",
+    "s": 60
+   },
+   "m2-38": {
+    "q": "A"
+   },
+   "m2-39": {
+    "q": "T"
+   },
+   "m2-40": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-41": {
+    "q": "A"
+   },
+   "m2-42": {
+    "q": "D"
+   },
+   "m2-43": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-44": {
+    "q": "A"
+   },
+   "m2-45": {
+    "q": "A",
+    "s": 90
+   },
+   "m2-46": {
+    "q": "A",
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m2-47": {
+    "q": "A"
+   },
+   "m3-20": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-21": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-22": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-23": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-24": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-25": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-26": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-27": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-28": {
+    "q": "T",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-29": {
+    "q": "A",
+    "s": 120,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-30": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-31": {
+    "q": "D",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-32": {
+    "q": "A",
+    "s": 240,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-33": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-34": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-35": {
+    "q": "A",
+    "fl": 2
+   },
+   "m3-36": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-37": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-38": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-39": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-40": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "m3-41": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-42": {
+    "q": "D",
+    "s": 900,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-43": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-44": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-45": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-46": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "m3-47": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-48": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-49": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-50": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-51": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-52": {
+    "q": "D",
+    "s": 60,
+    "fl": 3
+   },
+   "m3-53": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-54": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-55": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-56": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m3-57": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-58": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-59": {
+    "q": "D",
+    "s": 600,
+    "fl": 4
+   },
+   "m3-60": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-61": {
+    "q": "D",
+    "fl": 4
+   },
+   "m4-17": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-18": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-19": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-20": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-21": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-22": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-23": {
+    "q": "D",
+    "pl": 3,
+    "df": 1
+   },
+   "m4-24": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-25": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-26": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-27": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-28": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-29": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-30": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-31": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-32": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-33": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-34": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-35": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-36": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "z05": {
+    "q": "T"
+   },
+   "z06": {
+    "q": "A"
+   },
+   "z07": {
+    "q": "T"
+   },
+   "z08": {
+    "q": "D"
+   },
+   "z09": {
+    "q": "D",
+    "s": 120
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "553e5344f5278ae860eb37009f5c1ae47880ccba0739cdfc4aa0ad5bcee3a0d6"
+   ],
+   "sincensura": [
+    "466e5bfa32998f2727414cb210010133a446c511e013d43a29cccb80e688d19d"
+   ],
+   "afterdark": [
+    "847778db6e92f0a577a7d87f0193d30b3b314ccdd91dc79a5914609bf8c28cf7"
+   ],
+   "sinlimites": [
+    "fa9fcfb286b588378048342e5766f55f15ee09b1c8a79c5002e518d3c07e8829"
+   ],
+   "todo": [
+    "9c0390d751772095cf7a033120fa372eac1ca092dec105ff61b4129a4d29f917"
+   ]
+  },
+  "extras_visibles": false,
+  "por_etapa_cierre": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  }
+ },
+ "extras": {
+  "secretos": {
+   "tit": "10 000 Hemmeligheter",
+   "lema": "30 hemmeligheter. 30 oppdrag.",
+   "jak": {
+    "p": [
+     "Hvert kort skjuler en hemmelighet – av den typen par holder for seg selv.",
+     "Les dem høyt, etter tur og sakte.",
+     "Så kommer oppdraget: gjør det allerede i natt, eller sett av en dato til det.",
+     "Avtal et stoppord først. Blir det sagt, stopper alt med en gang."
+    ],
+    "i": "Les. Kjenn etter. Og gjør det på deres måte."
+   },
+   "cartas": [
+    {
+     "t": "HOTELL|I VÅR EGEN BY",
+     "q": "Vi tok et hotellrom ti minutter hjemmefra. Vi sjekket inn hver for oss. Og vi møttes i baren som to fremmede.",
+     "d": "Planlegg deres egen kveld som fremmede denne måneden."
+    },
+    {
+     "t": "BREVET",
+     "q": "Jeg skrev et brev til ham om alt jeg ville at han skulle gjøre med meg. Han leste det høyt… og gjorde så alt sammen.",
+     "d": "Skriv ditt eget allerede i natt."
+    },
+    {
+     "t": "SPEILET",
+     "q": "Vi hadde aldri sett oss selv utenfra. Første gang klarte jeg ikke å ta øynene fra synet. Nå henger det et speil rett overfor senga.",
+     "d": "Finn et speil."
+    },
+    {
+     "t": "VEIEN|HJEM",
+     "q": "Etter et bryllup hvisket han meg i øret hva han skulle gjøre med meg så snart vi var hjemme. Det var de lengste tjue minuttene i mitt liv.",
+     "d": "Hvisk et løfte i øret til partneren din. Og la ham eller henne vente en time."
+    },
+    {
+     "t": "LISTEN",
+     "q": "Vi skrev begge ned fem ting vi lengtet etter, men aldri hadde turt å innrømme. Tre av dem var de samme.",
+     "d": "Skriv listene deres. Bytt dem. Sett ring rundt det dere har felles."
+    },
+    {
+     "t": "VEKKERUR",
+     "q": "Før vekkerklokka ringte, vekket hun meg sakte med leppene sine. Siden har jeg ikke klart å få det ut av hodet.",
+     "d": "Still vekkerklokka tjue minutter tidligere."
+    },
+    {
+     "t": "DAMP",
+     "q": "Alle speilene på badet dugget. Vannet ble kaldt. Vi merket det ikke engang.",
+     "d": "Dusj sammen i natt. Helt uten å ha det travelt."
+    },
+    {
+     "t": "BILDET",
+     "q": "Klokka tre om ettermiddagen sendte hun meg ett bilde. Bare kragebeinet hennes. Resten av dagen klarte jeg ikke å konsentrere meg om noe som helst.",
+     "d": "Send et frekt bilde i morgen. Akkurat nok."
+    },
+    {
+     "t": "UNDER|BORDET",
+     "q": "Hele middagen lå hånden hans på kneet mitt. Ingen av oss rørte desserten.",
+     "d": "Neste gang dere spiser ute: én hånd, hele kvelden."
+    },
+    {
+     "t": "BIND FOR|ØYNENE",
+     "q": "Første gang han bandt et skjerf for øynene mine, føltes hver berøring som den aller første.",
+     "d": "Bytt på å ha bind for øynene."
+    },
+    {
+     "t": "SANGEN|VÅR",
+     "q": "Vi har én sang vi ikke lenger kan sette på når det er andre til stede. Gjett selv hvorfor.",
+     "d": "Velg deres egen sang i natt."
+    },
+    {
+     "t": "TALE-|MELDINGEN",
+     "q": "Han var ute og reiste. Jeg sendte ham en talemelding som han absolutt ikke kunne spille av på flyplassen.",
+     "d": "Spill inn en. Send den først når partneren din er alene."
+    },
+    {
+     "t": "EN|ANNEN",
+     "q": "For én natt ble jeg en annen. Nytt navn, ny stemme, nye regler. Han elsket å bli kjent med meg på nytt.",
+     "d": "Presenter deg for partneren din som en helt ny person."
+    },
+    {
+     "t": "KJØKKENET",
+     "q": "Maten ble brent. Det var verdt det.",
+     "d": "Sett i gang med noe mens dere lager mat."
+    },
+    {
+     "t": "IKKE|ENNÅ",
+     "q": "Første gang sa jeg nei. Han presset aldri. Et halvt år senere ba jeg om det selv.",
+     "d": "Fortell hverandre om ett «ikke ennå» – helt uten press."
+    },
+    {
+     "t": "VARM|OLJE",
+     "q": "Varm olje fra et massasjelys, dråpe for dråpe over hele ryggen min. Jeg hadde aldri trodd at jeg skulle nyte det så mye.",
+     "d": "Prøv et massasjelys – test oljen på håndleddet først."
+    },
+    {
+     "t": "BALKONGEN",
+     "q": "Først kysset vi bare. Under oss byens lys. Følelsen av at noen nesten kunne se oss, holdt oss ikke lenger tilbake.",
+     "d": "I natt et nytt sted – privat, men ikke i senga deres."
+    },
+    {
+     "t": "EN UKES|VENTING",
+     "q": "Vi avtalte: en uke uten sex. Bare berøringer og erting. På den sjuende dagen hadde vi vår beste natt noensinne.",
+     "d": "Prøv det i tre dager. Bare erting."
+    },
+    {
+     "t": "I|MØRKET",
+     "q": "I mørket fortalte jeg ham endelig om fantasien min. Han slo på lampen og sa: ‹Vis meg det.›",
+     "d": "Slå av lyset. Fortell hverandre én fantasi hver."
+    },
+    {
+     "t": "SLIPSET|HANS",
+     "q": "Slipset hans rundt håndleddet mitt. Løst nok til at jeg kunne slippe fri. Jeg ville ikke.",
+     "d": "Velg noe mykt. Bind det løst."
+    },
+    {
+     "t": "KLOKKA TO|OM NATTA",
+     "q": "En hytte en helg. Klokka to om natta: det private bassenget. Uten badetøy. Vi snakker fortsatt om det.",
+     "d": "Planlegg en helg borte med én hemmelig regel."
+    },
+    {
+     "t": "INSTRUKSER",
+     "q": "Hun fortalte meg nøyaktig hvor, hvor fort og hvor hardt hun ville ha det. Den beste sexen i ekteskapet vårt – fordi jeg endelig visste det.",
+     "d": "I natt gir du instruksene. Høyt."
+    },
+    {
+     "t": "IS",
+     "q": "En isbit. Leppene hans. Så is igjen. Jeg sluttet å telle.",
+     "d": "Finn frem isbitbrettet."
+    },
+    {
+     "t": "BARE EN|MASSASJE",
+     "q": "Det startet som en ordentlig massasje. Etter ti minutter hadde vi begge for lengst glemt massasjen.",
+     "d": "Tilby en ordentlig massasje. Se hvor lenge den varer."
+    },
+    {
+     "t": "DE FØRSTE|MELDINGENE",
+     "q": "Vi leste de første meldingene våre igjen, fra da vi nettopp hadde møtt hverandre. Etterpå gjenopplevde vi vår første natt.",
+     "d": "Gå tilbake til begynnelsen sammen."
+    },
+    {
+     "t": "INGENTING|UNDER",
+     "q": "Jeg tok på meg en kjole med ingenting under. Midt i festen fortalte jeg ham det.",
+     "d": "Skjul en hemmelighet under klærne. Avslør den i riktig øyeblikk."
+    },
+    {
+     "t": "Å GI|SLIPP",
+     "q": "Det er alltid jeg som styrer. Én natt ga jeg ham styringen – helt. Jeg har aldri følt meg så fri.",
+     "d": "Den som pleier å føre, blir ført i natt."
+    },
+    {
+     "t": "21.00",
+     "q": "Klokka tolv sendte han: ‹I kveld. 21.00. Vær klar.› Ikke noe mer. Det var den lengste ettermiddagen i mitt liv.",
+     "d": "Send en invitasjon. Uten detaljer."
+    },
+    {
+     "t": "ENDELIG|ALENE",
+     "q": "Vi var alltid stille – barna, naboene, vanen. Den første natten vi var alene, holdt vi ikke lenger noe tilbake.",
+     "d": "Ikke hold tilbake en eneste lyd i natt."
+    },
+    {
+     "t": "DAGBOKA",
+     "q": "Vi fører dagbok. Hver gang vi prøver noe nytt, skriver vi det ned. Den er nesten full.",
+     "d": "Start deres egen dagbok i natt. Første side: dette spillet."
+    }
+   ]
+  },
+  "sincensura": {
+   "tit": "Usensurert – kortstokk",
+   "lema": "Tre av settene – helt ut på kanten.",
+   "jak": {
+    "p": [
+     "Denne kortstokken låser opp den usensurerte siden av settene Oppvarming, Action og Stillinger.",
+     "Spill den for seg, eller bland hver del inn i settet den hører til.",
+     "Trekk et kort sammen, les det høyt og følg det til punkt og prikke.",
+     "Avtal et stoppord først. Blir det sagt, stopper alt med en gang."
+    ],
+    "i": "Spillet dere kjenner. Bare uten bremser."
+   },
+   "cartas": [
+    {
+     "t": "UTEN HENDER|10 MINUTTER",
+     "c": "Oppvarming",
+     "p": [
+      "Nøyaktig ti minutter med kyss og berøring – uten hender. Bare lepper, hud og pust."
+     ],
+     "i": "Bruker du hendene, koster det deg et plagg."
+    },
+    {
+     "t": "NULL|CENTIMETER",
+     "c": "Oppvarming",
+     "p": [
+      "Nærmere. Enda nærmere. Hud mot hud, bare et sukk mellom leppene deres.",
+      "Kyss er forbudt. Det er også å slippe hverandre."
+     ],
+     "i": "Den som kysser først, kler av den andre."
+    },
+    {
+     "t": "AVKLEDNING|I SAKTE FILM",
+     "c": "Oppvarming",
+     "p": [
+      "Kle av hverandre, ett plagg om gangen – bruk et helt minutt på hvert plagg.",
+      "Kyss hver centimeter som kommer til syne."
+     ],
+     "i": "Det er forbudt å skynde seg."
+    },
+    {
+     "t": "FANTASI|HØYT",
+     "c": "Oppvarming",
+     "p": [
+      "Fortell partneren din i detalj nøyaktig hva du skal gjøre med ham eller henne i natt.",
+      "Til du er ferdig, får ikke partneren din røre deg."
+     ],
+     "i": "Ta deg god tid."
+    },
+    {
+     "t": "KART OVER|HELE KROPPEN",
+     "c": "Oppvarming",
+     "p": [
+      "Partneren din ligger helt stille. Kyss fra anklene til halsen, og ikke hopp over et eneste sted…"
+     ],
+     "i": "…aller minst de imellom."
+    },
+    {
+     "t": "NÅDELØS|ERTING",
+     "c": "Oppvarming",
+     "p": [
+      "Berør alt unntatt det stedet partneren din lengter mest etter.",
+      "Fem minutter."
+     ],
+     "i": "Begynner partneren din å trygle, legg til et minutt."
+    },
+    {
+     "t": "LANGSOM|STRIPTEASE",
+     "c": "Oppvarming",
+     "p": [
+      "Sett på en sang. Kle av deg sakte foran partneren din, og se ham eller henne i øynene."
+     ],
+     "i": "Se får man. Røre får man ikke."
+    },
+    {
+     "t": "HET|PUST",
+     "c": "Oppvarming",
+     "p": [
+      "Be partneren din lukke øynene. La pusten din gli sakte over hals, bryst, mage og lår – uten å røre huden en eneste gang."
+     ],
+     "i": "La spenningen gjøre jobben."
+    },
+    {
+     "t": "ÆRLIG|SVAR",
+     "c": "Oppvarming",
+     "p": [
+      "Spør hverandre: «Hva har du lenge hatt lyst til å prøve, men ikke turt å si høyt?»",
+      "Svar ærlig."
+     ],
+     "i": "Bestem så sammen om det skjer i natt."
+    },
+    {
+     "t": "MERKER",
+     "c": "Oppvarming",
+     "p": [
+      "Velg tre steder på kroppen til partneren din. Kyss hvert sted så lenge og så sakte at det blir et merke."
+     ],
+     "i": "Bare steder som kan dekkes til."
+    },
+    {
+     "t": "ORAL|MARATON",
+     "c": "Action",
+     "p": [
+      "Skjem bort hverandre med munnen etter tur. Fem minutter hver, tre runder."
+     ],
+     "i": "Ingen får komme før slutten av siste runde."
+    },
+    {
+     "t": "UTEN PAUSE:|DOBBEL ERTING",
+     "c": "Action",
+     "p": [
+      "Fortsett med hånden også mens dere elsker – to rytmer på én gang."
+     ],
+     "i": "Ikke stopp et sekund før en av dere gir seg."
+    },
+    {
+     "t": "NEDTELLING",
+     "c": "Action",
+     "p": [
+      "Start på hundre. Ett tall for hvert støt – tell høyt nedover.",
+      "Bytt tempo for hvert tiende."
+     ],
+     "i": "Dere skal helt ned til null."
+    },
+    {
+     "t": "AKKURAT|PÅ KANTEN",
+     "c": "Action",
+     "p": [
+      "Ta partneren din fem ganger helt nær klimaks. Stopp hver gang akkurat i tide."
+     ],
+     "i": "Sjette gang… stopper du ikke."
+    },
+    {
+     "t": "HVERT MINUTT|EN ORDRE",
+     "c": "Action",
+     "p": [
+      "Sett en tidtaker. Hvert minutt gir den som ligger nederst, en ny ordre: fortere, saktere, dypere, hardere, stopp."
+     ],
+     "i": "Adlyd med en gang."
+    },
+    {
+     "t": "ANDRE|RUNDE",
+     "c": "Action",
+     "p": [
+      "Ta ikke mer enn to minutters pause etter den første orgasmen. Hender, lepper, hva som helst –"
+     ],
+     "i": "helt til andre runde."
+    },
+    {
+     "t": "HVERT|ROM",
+     "c": "Action",
+     "p": [
+      "Tre rom. Tre minutter i hvert rom."
+     ],
+     "i": "Før dere har vært i alle tre, får ingen komme."
+    },
+    {
+     "t": "FULL|UTSIKT",
+     "c": "Action",
+     "p": [
+      "Alt lys på. Ingen dyne, ingenting å gjemme seg bak, ingen lukkede øyne.",
+      "Elsk slik at dere ser hverandre hele tiden."
+     ],
+     "i": "Se på alt."
+    },
+    {
+     "t": "HOLD INGENTING|TILBAKE",
+     "c": "Action",
+     "p": [
+      "I natt holder dere ingenting tilbake. Hver lyd høyt. Hvert ord som faller deg inn – si det."
+     ],
+     "i": "Gi veggene noe å lytte til."
+    },
+    {
+     "t": "BUNDNE HENDER,|FULL ACTION",
+     "c": "Action",
+     "p": [
+      "Bind hendene til den ene løst over hodet. Den andre gjør alt alene –"
+     ],
+     "i": "og bestemmer over alt."
+    },
+    {
+     "t": "USENSURERT|VIFTE",
+     "c": "Stillinger",
+     "p": [
+      "Den som mottar, lener seg med svai i ryggen over ryggstøet på en stol.",
+      "Én hånd på hoften, den andre i håret –"
+     ],
+     "i": "først mykt, så ikke fullt så mykt."
+    },
+    {
+     "t": "LOTUS,|NÆRMERE",
+     "c": "Stillinger",
+     "p": [
+      "Sett dere overfor hverandre, og slå bena rundt hverandre. Hold så hardt rundt hverandre at det ikke er plass imellom.",
+      "Bare hoftene beveger seg."
+     ],
+     "i": "Med åpne øyne."
+    },
+    {
+     "t": "OPP MOT|VEGGEN",
+     "c": "Stillinger",
+     "p": [
+      "Stående, mot veggen; det ene benet løftet og støttet.",
+      "Ingen seng. Ingen støtte. Ingen pause."
+     ],
+     "i": "Hold godt fast."
+    },
+    {
+     "t": "PÅ KANTEN|AV SENGA",
+     "c": "Stillinger",
+     "p": [
+      "Den som mottar, ligger helt ute på sengekanten med bena på skuldrene til den andre."
+     ],
+     "i": "Dypt og sakte… og så slett ikke sakte lenger."
+    },
+    {
+     "t": "OMVENDT|COWGIRL",
+     "c": "Stillinger",
+     "p": [
+      "Over, med ryggen til partneren din. Den som ligger nederst, bare ser på og holder rundt hoftene dine."
+     ],
+     "i": "Den som sitter over, bestemmer alle reglene."
+    },
+    {
+     "t": "USENSURERT|SKJE",
+     "c": "Stillinger",
+     "p": [
+      "Legg dere på siden, den ene bak den andre. Den bakerste legger en hånd mellom bena til den andre og hvisker i øret."
+     ],
+     "i": "Ikke stopp med noen av delene."
+    },
+    {
+     "t": "PÅ ALLE FIRE,|UTEN FILTER",
+     "c": "Stillinger",
+     "p": [
+      "På alle fire. Hendene på hoftene, et fast grep.",
+      "Tempoet bestemmer den som mottar –"
+     ],
+     "i": "og når det skal gå fortere."
+    },
+    {
+     "t": "TRONEN",
+     "c": "Stillinger",
+     "p": [
+      "En av dere setter seg på en stol. Den andre setter seg overskrevs på fanget hans eller hennes, ansikt til ansikt."
+     ],
+     "i": "Stolen beveger seg ikke. Alt annet gjør det."
+    },
+    {
+     "t": "KJØKKEN-|BENKEN",
+     "c": "Stillinger",
+     "p": [
+      "Den som mottar, sitter på kanten av kjøkkenbenken eller et solid bord. Den andre står mellom bena."
+     ],
+     "i": "Maten kan vente."
+    },
+    {
+     "t": "FLATT|OG DYPT",
+     "c": "Stillinger",
+     "p": [
+      "Den som mottar, ligger på magen med samlede ben. Den andre ligger over med hele kroppen."
+     ],
+     "i": "Sakte. Dypt. Tett."
+    }
+   ]
+  },
+  "afterdark": {
+   "tit": "Kortstokken Lyset Av",
+   "lema": "30 fantasier og scener for to.",
+   "jak": {
+    "p": [
+     "Trekk et kort sammen, og les scenen høyt.",
+     "Rekvisitter? Bruk det dere har hjemme.",
+     "Ikke gå ut av rollen før en av dere stopper scenen.",
+     "Avtal et trafikklys: grønt – fortsett, gult – senk tempoet, rødt – alt stopper."
+    ],
+    "i": "Hver scene foregår innenfor grensene dere begge sier ja til."
+   },
+   "cartas": [
+    {
+     "t": "DEN FREMMEDE|I BAREN",
+     "c": "Scene",
+     "p": [
+      "Møt hverandre på kjøkkenet som om dere aldri har sett hverandre før. En av dere er der allerede, med et glass i hånden."
+     ],
+     "lab": "FØRSTE REPLIKK",
+     "lt": "«Er denne plassen ledig?»"
+    },
+    {
+     "t": "ROOM|SERVICE",
+     "c": "Scene",
+     "p": [
+      "En av dere er hotellgjest. Den andre banker på med et brett i hånden."
+     ],
+     "lab": "REKVISITTER",
+     "lt": "Håndkle, badekåpe, hva enn som ligger på brettet.",
+     "i": "«Kan jeg hente noe mer til deg?»"
+    },
+    {
+     "t": "DANSE-|TIMEN",
+     "c": "Scene",
+     "p": [
+      "Sett på en langsom sang. En av dere underviser, den andre kommer hele tiden ut av takt.",
+      "Hver feil skal rettes – helt tett på."
+     ],
+     "i": "«Nei… sånn her.»"
+    },
+    {
+     "t": "MALEREN|OG MUSEN",
+     "c": "Fantasi",
+     "p": [
+      "En av dere står modell. Den andre tegner – eller later som – og instruerer hver detalj.",
+      "Haken opp. Stroppen ned. Bare litt til…"
+     ],
+     "i": "Kunst tar tid."
+    },
+    {
+     "t": "AVHØRET",
+     "c": "Dominans",
+     "p": [
+      "En av dere er mistenkt, med hendene på ryggen. Den andre stiller spørsmålene.",
+      "Hver løgn koster et plagg."
+     ],
+     "i": "«Fortell om i går kveld. Time for time. Jeg lytter.»"
+    },
+    {
+     "t": "SPA-|HELG",
+     "c": "Scene",
+     "p": [
+      "Håndkle, olje, dempet lys. En av dere er gjest, den andre massør med svært strenge regler."
+     ],
+     "i": "«Bare slapp av. Jeg sier fra når du får snu deg.»"
+    },
+    {
+     "t": "ETTER|ARBEIDSTID",
+     "c": "Scene",
+     "p": [
+      "Kontoret er tomt. En av dere har blitt igjen «for å gjøre ferdig rapporten»."
+     ],
+     "lab": "REKVISITTER",
+     "lt": "Skjorte, slips, briller; spisebordet som skrivebord.",
+     "i": "«Lukk døren.»"
+    },
+    {
+     "t": "FEIL|NUMMER",
+     "c": "Fantasi",
+     "p": [
+      "Send meldinger til hverandre fra hvert deres rom, som to fremmede som har slått feil nummer.",
+      "Flørt til en av dere kommer inn til den andre."
+     ],
+     "i": "Gå aldri ut av rollen i meldingene."
+    },
+    {
+     "t": "UNIFORMEN",
+     "c": "Kostyme",
+     "p": [
+      "Sett sammen en uniform av det dere har for hånden: hvit skjorte, caps, belte, skilt.",
+      "Den som har den på, har kommandoen i natt."
+     ],
+     "i": "Regler er regler."
+    },
+    {
+     "t": "MASKE-|BALL",
+     "c": "Kostyme",
+     "p": [
+      "Improviser en maske – av blonder, et skjerf, hva som helst. Demp lyset, sett på langsom musikk.",
+      "Dere kjenner ikke hverandre."
+     ],
+     "i": "Dere vet bare at dere gjerne vil bli kjent."
+    },
+    {
+     "t": "JA, HERRE.|JA, FRUE.",
+     "c": "Dominans",
+     "p": [
+      "I ti minutter får en av dere bare svare «Ja, herre» eller «Ja, frue».",
+      "Svaret på enhver anmodning er «ja» – innenfor grensene deres."
+     ],
+     "i": "Stoppordet gjelder også her."
+    },
+    {
+     "t": "STOLEN",
+     "c": "Dominans",
+     "p": [
+      "En av dere setter seg og får ikke bevege seg. Den andre erter, lener seg tett inntil, viser seg frem…",
+      "…og bestemmer selv over hver berøring."
+     ],
+     "i": "Hendene blir på stolen."
+    },
+    {
+     "t": "TRE|REGLER",
+     "c": "Dominans",
+     "p": [
+      "Den som fører, gir tre ordrer. Den andre utfører dem én etter én, uten spørsmål."
+     ],
+     "i": "Bytt så roller."
+    },
+    {
+     "t": "TILLATELSE",
+     "c": "Dominans",
+     "p": [
+      "I natt må en av dere be om lov til alt: til en berøring, et kyss, til å kle av seg."
+     ],
+     "i": "Spør pent."
+    },
+    {
+     "t": "FOTO-|GRAFEN",
+     "c": "Fantasi",
+     "p": [
+      "En av dere er modell. Den andre leder fotoseansen med et innbilt kamera.",
+      "For hver ny positur ryker et plagg."
+     ],
+     "i": "«Perfekt. Bli sånn.»"
+    },
+    {
+     "t": "NABOEN|BANKER PÅ",
+     "c": "Scene",
+     "p": [
+      "En av dere banker på deres egen dør for å låne noe. Den andre åpner i det han eller hun har på seg akkurat nå."
+     ],
+     "i": "Samtalen varer akkurat så lenge dere holder ut."
+    },
+    {
+     "t": "LIV-|VAKTEN",
+     "c": "Scene",
+     "p": [
+      "En av dere er VIP. Den andre er livvakt og får ikke krysse grensen…",
+      "…før ordren kommer."
+     ],
+     "i": "Beskytt for enhver pris."
+    },
+    {
+     "t": "DRESS-|CODE",
+     "c": "Kostyme",
+     "p": [
+      "Dere velger hvert ett plagg som den andre skal ha på resten av natten. Ingenting annet."
+     ],
+     "i": "Klager tas ikke imot."
+    },
+    {
+     "t": "STRIPP-|POKER",
+     "c": "Lek",
+     "p": [
+      "Trekk et kort hver. Den med det høyeste velger: et plagg eller en ordre."
+     ],
+     "i": "Spill til en av dere ikke har mer igjen av noen av delene."
+    },
+    {
+     "t": "SILKE-|BÅNDET",
+     "c": "Dominans",
+     "p": [
+      "Et skjerf eller et slips; håndleddene løst bundet – aldri stramt, alltid lett å løsne.",
+      "Den som er fri, gjør i ti minutter hva han eller hun vil."
+     ],
+     "i": "Spør ofte om alt er greit."
+    },
+    {
+     "t": "AUDITIONEN",
+     "c": "Scene",
+     "p": [
+      "En av dere leter etter en skuespiller til en helt spesiell rolle. Den andre må gjøre seg fortjent til den.",
+      "Innenfor grensene deres er alt lov."
+     ],
+     "i": "«Vis meg hva du kan.»"
+    },
+    {
+     "t": "FØRSTE DATE,|IGJEN",
+     "c": "Fantasi",
+     "p": [
+      "Spill den første daten deres på nytt, som om dere akkurat holder på å bli kjent. De samme spørsmålene, den samme spenningen."
+     ],
+     "i": "Bare med en annen slutt denne gangen."
+    },
+    {
+     "t": "HOTELL-|NØKKELEN",
+     "c": "Fantasi",
+     "p": [
+      "Soverommet deres er nå et hotellrom i en by der ingen kjenner dere. Nye navn. Nye regler."
+     ],
+     "i": "Det som skjer her, blir her."
+    },
+    {
+     "t": "UNDER-|SØKELSEN",
+     "c": "Scene",
+     "p": [
+      "En hvit skjorte gjør nytten som legefrakk. En av dere spiller en svært grundig lege. Den andre beskriver hvor det «gjør vondt»."
+     ],
+     "i": "«Det må vi nok se nærmere på.»"
+    },
+    {
+     "t": "PÅ|KOMMANDO",
+     "c": "Dominans",
+     "p": [
+      "I et kvarter betjener en av dere den andre: en drink, en massasje, alt den andre ber om."
+     ],
+     "i": "Den som blir betjent, gir bare ordrer."
+    },
+    {
+     "t": "SPIONEN",
+     "c": "Lek",
+     "p": [
+      "En av dere skjuler en hemmelighet på sin egen kropp – et ord, en lapp, et kyss med leppestift. Den andre skal finne den –"
+     ],
+     "i": "bare med hender og lepper."
+    },
+    {
+     "t": "STUM-|FILM",
+     "c": "Fantasi",
+     "p": [
+      "Ingen får snakke. Spill fantasien bare med bevegelser."
+     ],
+     "i": "Gjetter partneren din den, lever dere den ut sammen."
+    },
+    {
+     "t": "PRIVAT|SHOW",
+     "c": "Kostyme",
+     "p": [
+      "En av dere viser frem hva som henger i skapet. Den andre er kunde og velger hva som blir på…"
+     ],
+     "i": "…og hva som ryker av."
+    },
+    {
+     "t": "BEKK-|MØRKT",
+     "c": "Fantasi",
+     "p": [
+      "Slå av lyset. Telefonene bort. Vær en annen – nytt navn, ny stemme."
+     ],
+     "i": "Partneren din skal forføre den fremmede du er nå."
+    },
+    {
+     "t": "BYTTEDE|ROLLER",
+     "c": "Dominans",
+     "p": [
+      "Den som førte i natt, adlyder nå. Den som adlød, har nå kommandoen."
+     ],
+     "i": "Samme spill. Makten har skiftet hender."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "Kortstokken Uten Grenser",
+   "lema": "30 kort. Ingen filter.",
+   "jak": {
+    "p": [
+     "Stokk kortene, og legg dem med bildesiden ned.",
+     "Etter tur trekker en av dere et kort og leser det høyt.",
+     "Gjør nøyaktig det som står. Hver av dere kan hoppe over ett kort per natt.",
+     "Avtal et stoppord først. Blir det sagt, stopper alt med en gang."
+    ],
+    "i": "For voksne som begge har lyst til å spille. Samtykke først. Alltid."
+   },
+   "cartas": [
+    {
+     "t": "FORBUDT|HVISKING",
+     "c": "Tilståelse",
+     "p": [
+      "Len deg tett inntil partneren din. Hvisk i øret nøyaktig hva han eller hun skal gjøre med deg nå."
+     ],
+     "i": "Uten skam. Uten filter."
+    },
+    {
+     "t": "ØNSKE|FOR ØNSKE",
+     "c": "Lyst",
+     "p": [
+      "Dere nevner hver én konkret ting dere vil ha i natt.",
+      "Begge ønskene blir oppfylt, rekkefølgen spiller ingen rolle."
+     ],
+     "i": "Si det slik at det ikke er noen tvil."
+    },
+    {
+     "t": "FORBUDTE|ORD",
+     "c": "Tilståelse",
+     "p": [
+      "Fortell høyt en fantasi som ingen noensinne har hørt.",
+      "Bestem så sammen: spiller dere den med en gang…"
+     ],
+     "i": "…eller sparer dere den til senere."
+    },
+    {
+     "t": "IS|OG ILD",
+     "c": "Sanser",
+     "p": [
+      "La en isbit gli sakte fra halsen ned til brystet. Følg så samme vei med varme lepper."
+     ],
+     "i": "Først kulde. Så ild."
+    },
+    {
+     "t": "SMAKS-|PRØVE",
+     "c": "Sanser",
+     "p": [
+      "Noe søtt på huden – honning, sjokolade, krem. Fjern det sakte. Bare med leppene."
+     ],
+     "i": "En dessert skal man ikke forhaste."
+    },
+    {
+     "t": "VANDRENDE|KYSS",
+     "c": "Overgivelse",
+     "p": [
+      "Kyss hele kroppen til partneren din, centimeter for centimeter, ovenfra og ned. Hendene på ryggen hele tiden."
+     ],
+     "i": "Velg den lengste veien ned."
+    },
+    {
+     "t": "BIND FOR|ØYNENE",
+     "c": "Sanser",
+     "p": [
+      "En av dere har bind for øynene. Den andre velger tre steder å berøre eller smake på, i tilfeldig rekkefølge."
+     ],
+     "i": "Uten forvarsel."
+    },
+    {
+     "t": "ØYNENE LUKKET,|HENDENE BUNDET",
+     "c": "Overgivelse",
+     "p": [
+      "En av dere har bind for øynene og håndleddene løst bundet med et plagg.",
+      "Nøyaktig fem minutter med kos med munnen."
+     ],
+     "i": "Ingen titting. Ingen gjengjeld."
+    },
+    {
+     "t": "BUNDNE HENDER,|FRI LYST",
+     "c": "Overgivelse",
+     "p": [
+      "Hendene dine er bundet med et plagg. I fem minutter bestemmer partneren din hvordan og hvor du blir berørt."
+     ],
+     "i": "Du skal bare kjenne etter."
+    },
+    {
+     "t": "DOBBEL|ERTING",
+     "c": "Intensitet",
+     "p": [
+      "Lepper og hender på én gang. Flytt fokus hvert halve minutt."
+     ],
+     "i": "La aldri partneren din vite hva som kommer."
+    },
+    {
+     "t": "LEK PÅ|KANTEN",
+     "c": "Umettelig",
+     "p": [
+      "Ta partneren din helt nær klimaks med leppene dine… og stopp akkurat i tide.",
+      "Vent. Pust. Begynn på nytt. Tre ganger."
+     ],
+     "i": "Først da får partneren din komme."
+    },
+    {
+     "t": "NØYAKTIG|60 SEKUNDER",
+     "c": "Intensitet",
+     "p": [
+      "Skjem bort hverandre oralt samtidig – 69 – i nøyaktig seksti sekunder.",
+      "Det er forbudt å stoppe før. Og å senke farten."
+     ],
+     "i": "Hvis dere klarer det, tell høyt."
+    },
+    {
+     "t": "VARMT|VANN",
+     "c": "Sanser",
+     "p": [
+      "Dusj sammen. Skjem bort partneren din med munnen under det varme vannet, helt uten hast."
+     ],
+     "i": "La vannet holde styr på tiden."
+    },
+    {
+     "t": "FULL|KONTROLL",
+     "c": "Kontroll",
+     "p": [
+      "I fem minutter har en av dere kommandoen: stilling, tempo, trykk. Den andre adlyder."
+     ],
+     "i": "Uten spørsmål."
+    },
+    {
+     "t": "IKKE DIN|RYTME",
+     "c": "Kontroll",
+     "p": [
+      "Mens dere elsker, bestemmer den som ligger nederst, tempoet – ved å trykke med fingrene på ryggen til den andre."
+     ],
+     "i": "Dere kan bytte når som helst."
+    },
+    {
+     "t": "BYTTEDE|ROLLER",
+     "c": "Oppdagelse",
+     "p": [
+      "Den som alltid ligger øverst… ikke i natt. Bytt de vanlige rollene i favorittstillingen deres."
+     ],
+     "i": "Se hva som forandrer seg."
+    },
+    {
+     "t": "BLINDT|I STILLING",
+     "c": "Oppdagelse",
+     "p": [
+      "Velg en stilling dere aldri har prøvd. Ikke forklar den. Før partneren din inn i den bare med hendene dine."
+     ],
+     "i": "Ikke et ord."
+    },
+    {
+     "t": "STILLHETS-|LEKEN",
+     "c": "Mot",
+     "p": [
+      "Elsk i fullstendig stillhet. Den som først snakker eller lager en lyd, må være på alle fire resten av natten."
+     ],
+     "i": "Bit deg i leppa."
+    },
+    {
+     "t": "UBRUTT|BLIKK",
+     "c": "Nærhet",
+     "p": [
+      "Med åpne øyne. Fra start til slutt. Det er forbudt å lukke øynene og å se bort.",
+      "Den som ser bort først, trekker neste kort."
+     ],
+     "i": "Hold ut."
+    },
+    {
+     "t": "ENDELØST|KYSS",
+     "c": "Nærhet",
+     "p": [
+      "Mens dere elsker, fortsetter leppene deres å møtes. Til det er over, bryter dere ikke kysset."
+     ],
+     "i": "Pust i hverandre."
+    },
+    {
+     "t": "SPEILET",
+     "c": "Speiling",
+     "p": [
+      "Finn et speil. Elsk foran det, og se på speilbildet deres."
+     ],
+     "i": "Ikke se bort."
+    },
+    {
+     "t": "SI DET|HØYT",
+     "c": "Stemme",
+     "p": [
+      "Si alt. Høyt og i detalj: hva du kjenner, hvor og hvor mye."
+     ],
+     "i": "Hvert øyeblikk."
+    },
+    {
+     "t": "ANGI|RYTMEN",
+     "c": "Rytme",
+     "p": [
+      "Velg en sang. Beveg dere i rytmen mens dere elsker.",
+      "Når tempoet øker, følger dere med."
+     ],
+     "i": "La musikken bestemme."
+    },
+    {
+     "t": "SAKTE|OG DYPT",
+     "c": "Rytme",
+     "p": [
+      "Elsk i nøyaktig fem minutter så sakte som det overhodet er mulig. Det er forbudt å øke farten."
+     ],
+     "i": "Kjenn hver centimeter."
+    },
+    {
+     "t": "DOBBELT|TEMPO",
+     "c": "Intensitet",
+     "p": [
+      "Start sakte. Nøyaktig to minutter. Bytt så uten forvarsel til et intenst tempo.",
+      "Når, bestemmer den som mottar."
+     ],
+     "i": "Vær klar."
+    },
+    {
+     "t": "STIGENDE|RYTME",
+     "c": "Rytme",
+     "p": [
+      "Start veldig sakte. Hvert minutt litt fortere. Bygg opp til dere begge når klimaks."
+     ],
+     "i": "Helt til det siste."
+    },
+    {
+     "t": "TRE STILLINGER,|ETT MÅL",
+     "c": "Intensitet",
+     "p": [
+      "Bytt stilling hvert halvannet minutt. Ingen pause innimellom.",
+      "Ikke stopp før en av dere kommer."
+     ],
+     "i": "Klar. Ferdig. Bytt."
+    },
+    {
+     "t": "ET ANNET|STED",
+     "c": "Oppdagelse",
+     "p": [
+      "Forlat soverommet. Stue, kjøkken, dusj, gang – et hvilket som helst sted der dere aldri har gjort det."
+     ],
+     "i": "I natt akkurat der."
+    },
+    {
+     "t": "FORLENGELSE",
+     "c": "Hvile",
+     "p": [
+      "Ikke stopp etter den første orgasmen. Fem minutter til med myke, langsomme berøringer – uten å jage etter en til."
+     ],
+     "i": "…med mindre den kommer av seg selv."
+    },
+    {
+     "t": "SISTE|TILSTÅELSE",
+     "c": "Hvile",
+     "p": [
+      "Kryp tett inntil hverandre etterpå. Fortell hverandre en fantasi hver som dere vil prøve neste gang."
+     ],
+     "i": "Her begynner det neste spillet."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

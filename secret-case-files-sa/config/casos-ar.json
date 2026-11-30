@@ -1,0 +1,41 @@
+{
+ "id": "casos-ar",
+ "tienda": "secret-case-files-sa",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "ar",
+ "sal": "casos-ar-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "QwBBFN4ku7Km",
+  "pistas": "hQ9Xn-tzrJDL",
+  "kit": "b15PPuaCLV8m",
+  "acertijos": "5mBJ_j0HN9BL",
+  "t2": "miVHrEjR7kgp",
+  "combo": "3E1Z4C96lXue"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "اكتب بريدك الإلكتروني",
+  "emailSub": "استخدم البريد الذي اشتريت به. ستُفتح الإضافات التي اشتريتها تلقائيًا.",
+  "emailLabel": "البريد الإلكتروني",
+  "continue": "افتح ملفاتي",
+  "privacy": "نحتفظ على هذا الجهاز برمز تحقق فقط. لا يُرسَل بريدك إلى أي مكان.",
+  "refresh": "تحديث المشتريات",
+  "change": "بريد آخر",
+  "offline": "أنت غير متصل. ما فتحته سابقًا يبقى متاحًا.",
+  "error": "تعذّر تحميل مشترياتك. حاول مرة أخرى.",
+  "empty": "لم نجد مشتريات بعد. دفعت للتو؟ حدّث بعد بضع دقائق.",
+  "install": "أضف إلى الشاشة الرئيسية",
+  "ios": "اضغط على أيقونة المشاركة واختر «إضافة إلى الشاشة الرئيسية».",
+  "installOther": "افتح قائمة المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».",
+  "close": "إغلاق",
+  "skip": "متابعة بدون بريد"
+ }
+}

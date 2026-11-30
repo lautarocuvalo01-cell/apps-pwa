@@ -1,0 +1,102 @@
+{
+ "id": "pecado-da",
+ "tienda": "hemmelige-naetter",
+ "marca": "Hemmelige Nætter",
+ "idioma": "da",
+ "locale": "da-DK",
+ "sal": "pecado-da-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/da.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Total Kontrol",
+   "lema": "Kegel for mænd: 21 dage til at holde længere",
+   "precio": "75 kr.",
+   "tachado": "259 kr.",
+   "link_pago": "https://buy.stripe.com/dRm5kC4XQ3pQ1Xz6jGc7v1L",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 Hemmeligheder",
+   "precio": "45 kr.",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/bJe00i3TMf8y1XzbE0c7u1n",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Ucensureret – kortsæt",
+   "precio": "75 kr.",
+   "tachado": "95 kr.",
+   "off": 21,
+   "link_pago": "https://buy.stripe.com/eVqaEW4XQ9Oe59LeQcc7u1o",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Sættet Lyset Slukket",
+   "precio": "45 kr.",
+   "tachado": "55 kr.",
+   "off": 18,
+   "link_pago": "https://buy.stripe.com/bJe5kCgGy0dEeKlcI4c7u1p",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Sættet Uden Grænser",
+   "precio": "55 kr.",
+   "tachado": "69 kr.",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/4gM28qcqi9Oe7hT8rOc7u1q",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Alle 4 sæt samlet",
+   "precio": "189 kr.",
+   "tachado": "220 kr.",
+   "off": 14,
+   "link_pago": "https://buy.stripe.com/8x23cuaia3pQ0TvdM8c7u1r",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Skriv din e-mail",
+  "emailSub": "Brug e-mailen fra dit køb. Dine købte sæt åbner af sig selv.",
+  "emailLabel": "E-mail",
+  "continue": "Åbn mine sæt",
+  "privacy": "Vi gemmer kun en kontrolkode på denne enhed. Din e-mail sendes ingen steder hen.",
+  "refresh": "Opdater køb",
+  "change": "Anden e-mail",
+  "offline": "Du er offline. Sæt, du har åbnet før, er stadig her.",
+  "error": "Vi kunne ikke hente dine køb. Prøv igen.",
+  "empty": "Ingen køb fundet endnu. Har du lige betalt? Opdater dine køb om et par minutter.",
+  "pending": "Kommer snart",
+  "buy": "Lås op",
+  "open": "Spil",
+  "shelf": "Ekstra sæt til jer to",
+  "library": "Jeres bibliotek",
+  "install": "Føj til hjemmeskærm",
+  "ios": "Tryk på del-ikonet og vælg ‘Føj til hjemmeskærm’.",
+  "installOther": "Åbn browserens menu og vælg ‘Installer app’ eller ‘Føj til startskærm’.",
+  "close": "Luk",
+  "offer": "Kun til jer",
+  "programa": "Guidet program",
+  "incluye": "Indeholder"
+ }
+}

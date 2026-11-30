@@ -1,0 +1,102 @@
+{
+ "id": "pecado-sr",
+ "tienda": "tajne-noci-srb",
+ "marca": "Tajne Noći",
+ "idioma": "sr",
+ "locale": "sr-Latn-RS",
+ "sal": "pecado-sr-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/sr.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Potpuna Kontrola",
+   "lema": "Kegel za muškarce: 21 dan da izdržiš duže",
+   "precio": "1.190 RSD",
+   "tachado": "4.190 RSD",
+   "link_pago": "https://buy.stripe.com/00w8wO2PI1hI9q1cI4c7v1Q",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 tajni",
+   "precio": "590 RSD",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/fZu9ASeyqe4u8lXbE0c7u1H",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Režim bez cenzure",
+   "precio": "1.090 RSD",
+   "tachado": "1.390 RSD",
+   "off": 22,
+   "link_pago": "https://buy.stripe.com/4gMcN4cqi9OeeKlcI4c7u1I",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Špil Ugašeno svetlo",
+   "precio": "590 RSD",
+   "tachado": "790 RSD",
+   "off": 25,
+   "link_pago": "https://buy.stripe.com/fZufZg8a20dEdGhdM8c7u1J",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Špil Bez granica",
+   "precio": "790 RSD",
+   "tachado": "990 RSD",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/5kQaEWaia3pQ6dPazWc7u1K",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Sva 4 špila zajedno",
+   "precio": "2.590 RSD",
+   "tachado": "3.060 RSD",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/28E8wOcqie4ufOpfUgc7u1L",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Upiši svoj imejl",
+  "emailSub": "Koristi imejl sa kupovine. Kupljeni špilovi se otvaraju sami.",
+  "emailLabel": "Imejl",
+  "continue": "Otvori moje špilove",
+  "privacy": "Na ovom uređaju čuvamo samo kontrolni kod. Tvoj imejl se nikud ne šalje.",
+  "refresh": "Osveži kupovine",
+  "change": "Drugi imejl",
+  "offline": "Nisi na mreži. Ranije otvoreni špilovi su i dalje tu.",
+  "error": "Kupovine nisu mogle da se učitaju. Pokušaj ponovo.",
+  "empty": "Još nismo pronašli kupovinu. Upravo si platio? Osveži kupovine za nekoliko minuta.",
+  "pending": "Uskoro",
+  "buy": "Otključaj",
+  "open": "Igraj",
+  "shelf": "Dodatni špilovi za vas dvoje",
+  "library": "Vaša biblioteka",
+  "install": "Dodaj na početni ekran",
+  "ios": "Dodirni ikonu za deljenje i izaberi „Dodaj na početni ekran”.",
+  "installOther": "Otvori meni pregledača i izaberi „Instaliraj aplikaciju” ili „Dodaj na početni ekran”.",
+  "close": "Zatvori",
+  "offer": "Samo za vas",
+  "programa": "Vođeni program",
+  "incluye": "Sadrži"
+ }
+}

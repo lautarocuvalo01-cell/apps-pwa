@@ -1,0 +1,3780 @@
+{
+ "data": {
+  "lang": "fi",
+  "marca": "Salaiset Yöt",
+  "mono": "SY",
+  "ui": {
+   "juego": "Korttipeli pareille · 18+",
+   "idioma": "Kieli",
+   "portada_lema": "Yö, jona löydätte toisenne uudelleen.",
+   "empezar": "Aloita yö",
+   "empezar_sub": "Ohjattu yö, joka etenee hitaasti. Te päätätte tahdin.",
+   "seguir_noche": "Jatka siitä, mihin jäitte",
+   "libre": "Valitse pakka",
+   "libre_sub": "Kun tiedätte jo, mitä haluatte.",
+   "como": "Näin pelaatte",
+   "imprimir": "Tulostettavat kortit",
+   "imprimir_sub": "Kaikki kortit ({n}) · 9 per sivu, valmiina leikattaviksi",
+   "imprimir_btn": "Tulosta kortit",
+   "imprimir_ayuda": "Tulostusikkuna avautuu. Valitse tulostin ja leikkaa katkoviivaa pitkin.",
+   "paso": "Vaihe {n}/4",
+   "siguiente": "Seuraava",
+   "atras": "Takaisin",
+   "nombres_tit": "Ketkä pelaavat tänä yönä?",
+   "nombres_sub": "Näin sovellus tietää, kenen vuoro on. Lempinimikin käy.",
+   "nombre1_ph": "Nimesi",
+   "nombre2_ph": "Kumppanisi nimi",
+   "nombre1_def": "Pelaaja 1",
+   "nombre2_def": "Pelaaja 2",
+   "ambiente_tit": "Luokaa tunnelma",
+   "ambiente_sub": "Mikään näistä ei ole pakollista, mutta ne tekevät kaiken eron.",
+   "ambiente": [
+    "Himmeä valaistus tai muutama kynttilä",
+    "Rauhallista musiikkia taustalla",
+    "Jotain hyvää juotavaa",
+    "Puhelimet äänettömällä",
+    "Ei minnekään kiire"
+   ],
+   "pacto_tit": "Ensin sopimus",
+   "pacto": [
+    "Te asetatte rajat. Voitte ohittaa minkä tahansa kortin selittelemättä.",
+    "Vain täydestä sydämestä annettu kyllä lasketaan. Jos jompikumpi epäröi, se on ei.",
+    "Mitä pelissä tapahtuu, jää peliin."
+   ],
+   "palabra_tit": "Turvasananne",
+   "palabra_sub": "Jos jompikumpi sanoo sen, kaikki loppuu, kysymättä. Valitkaa yksi tai keksikää oma.",
+   "palabras": [
+    "Ananas",
+    "Punainen valo",
+    "Tauko"
+   ],
+   "palabra_ph": "Oma sananne",
+   "pacto_ok": "Sovittu",
+   "etapa_de": "Vaihe {n}/{total}",
+   "empezar_etapa": "Aloita",
+   "cartas_etapa": "Kortteja tässä vaiheessa: {n}",
+   "turno_uno": "{a}, sinun vuorosi",
+   "turno_dos": "Te molemmat",
+   "turno_turnos": "{a} aloittaa, sitten {b}",
+   "toca": "Napauta korttia kääntääksesi sen",
+   "hecho": "Valmis, seuraava",
+   "pasar": "Ohita",
+   "pasada": "Selitystä ei tarvita. Tässä toinen.",
+   "timer_iniciar": "Käynnistä {t}",
+   "timer_pausa": "Tauko",
+   "timer_seguir": "Jatka",
+   "timer_fin": "Aika loppui!",
+   "recordatorio": "Turvasana: {p}",
+   "intensidad": "Intensiteetti",
+   "placer": "Nautinto",
+   "dificultad": "Vaikeus",
+   "check_tit": "Miltä tuntuu?",
+   "check_sub": "Olette päässeet läpi vaiheen ”{etapa}”. Katsokaa toisianne hetki ennen kuin valitsette.",
+   "subir": "Pykälä ylöspäin",
+   "subir_sub": "Eteenpäin: ”{siguiente}”",
+   "otra": "Vielä yksi samanlainen",
+   "otra_sub": "Ei vielä eteenpäin",
+   "bajar": "Pykälä alaspäin",
+   "bajar_sub": "Takaisin johonkin rauhallisempaan",
+   "terminar": "Riittää tältä yöltä",
+   "terminar_sub": "Siirry jälkileikkiin",
+   "fin_tit": "Hyvää yötä",
+   "fin_sub": "Pelattuja kortteja: {n}. Pääsitte vaiheeseen ”{etapa}”.",
+   "fin_frase": "Mitä pelissä tapahtui, jää peliin.",
+   "otra_noche": "Pelatkaa vielä yksi yö",
+   "inicio": "Takaisin alkuun",
+   "salir": "Lopeta",
+   "salir_tit": "Lopetetaanko yö tähän?",
+   "salir_si": "Kyllä, jälkileikkiin",
+   "salir_no": "Jatketaan pelaamista",
+   "mazos_tit": "Pakat",
+   "mazos_sub": "Valitkaa yksi ja sekoittakaa. Ei järjestystä, ei lisäsääntöjä.",
+   "n_cartas": "{n} korttia",
+   "mezclar": "Sekoita",
+   "anterior": "Edellinen",
+   "volver": "Takaisin",
+   "carta_de": "Kortti {n}/{total}",
+   "instalar": "Aina käden ulottuvilla: napauta iPhonessa Jaa ja sitten ”Lisää Koti-valikkoon”. Androidissa avaa valikko ⋮ ja valitse ”Lisää aloitusnäytölle”.",
+   "reglas": [
+    [
+     "h",
+     "Ohjattu yö"
+    ],
+    [
+     "p",
+     "Paras tapa pelata ensimmäisellä kerralla. Sovellus aloittaa kevyillä kysymyksillä ja nostaa lämpötilaa hitaasti, vaihe vaiheelta. Jokaisen vaiheen jälkeen sovellus kysyy, miltä tuntuu: voitte nousta pykälän, pysyä paikallanne, hidastaa tai lopettaa."
+    ],
+    [
+     "h",
+     "Vuorot"
+    ],
+    [
+     "p",
+     "Jokaisessa kortissa lukee, kenen vuoro on. Jotkut ovat toiselle teistä, toiset teille molemmille, ja joihinkin vastaatte vuorotellen."
+    ],
+    [
+     "h",
+     "Kortin ohittaminen"
+    ],
+    [
+     "p",
+     "Eikö kortti ole teidän juttunne? Napauttakaa ”Ohita”, niin saatte toisen. Selitystä ei tarvita."
+    ],
+    [
+     "h",
+     "3 kultaista sääntöä"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "Te asetatte rajat. Aina."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Vain täydestä sydämestä annettu kyllä lasketaan. Jos jompikumpi epäröi, se on ei. Turvasana pysäyttää kaiken."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "Mitä pelissä tapahtuu, jää peliin. Ei arvosteluja eikä moitteita jälkikäteen."
+    ],
+    [
+     "h",
+     "Tarvitsetko apua?"
+    ]
+   ],
+   "noche_tit": "Teidän yönne, teidän tavallanne",
+   "tiempo_tit": "Paljonko teillä on aikaa?",
+   "tiempos": [
+    [
+     "Hetki",
+     "Noin 30 minuuttia"
+    ],
+    [
+     "Tunti",
+     "Kelloa katsomatta"
+    ],
+    [
+     "Koko yö",
+     "Ei mitään kiirettä"
+    ]
+   ],
+   "afuera_tit": "Haluatteko jättää jotain väliin?",
+   "afuera_sub": "Merkitsemänne asiat eivät tule vastaan tänä yönä.",
+   "afuera": {
+    "oral": "Suuseksi",
+    "roles": "Roolileikit",
+    "accesorios": "Jää ja peilit",
+    "exigentes": "Vaativat asennot"
+   },
+   "nada_afuera": "Ei mitään, mennään",
+   "extras_tit": "Lisäpakat",
+   "extras_sub": "Kun haluatte mennä pidemmälle.",
+   "bloqueado": "Lukittu",
+   "desbloqueado": "Avattu",
+   "codigo_tit": "Avaa ”{mazo}”",
+   "codigo_sub": "Jo ostettu? Koodisi on ostoksesi sähköpostissa.",
+   "codigo_ph": "Koodisi",
+   "codigo_ok": "Avaa",
+   "codigo_mal": "Koodi ei toimi. Tarkista, että kirjoitit sen oikein, ilman välilyöntejä.",
+   "comprar": "Minulla ei ole sitä vielä",
+   "comprar_pronto": "Pian voit ostaa sen suoraan täältä.",
+   "cerrar": "Sulje",
+   "desbloquear_btn": "Avaa · {precio}",
+   "pago_seguro": "Turvallinen maksu Apple Paylla, Google Paylla tai kortilla. Pakka avautuu heti, kun olet maksanut.",
+   "ya_lo_tengo": "Olen jo ostanut sen",
+   "ya_lo_tengo_txt": "Päivitä ostokset tai avaa tilauksesi avauslinkki.",
+   "desbloqueado_toast": "Pakka on avattu. Hauskoja hetkiä!",
+   "vista_previa": "Tältä kortti näyttää",
+   "mazo_extra": "Lisäpakka",
+   "fin_upsell_tit": "Haluatteko aivan toisenlaisen yön?",
+   "fin_upsell_sub": "”{mazo}” sisältää 30 uutta korttia ensi kertaa varten.",
+   "ver_mazo": "Katso pakka",
+   "codigo_invalido_link": "Tämä avauslinkki ei ole voimassa. Lähetä meille viesti, niin korjaamme asian.",
+   "pdf_app_tit": "PELATKAA MYÖS SOVELLUKSESSA",
+   "pdf_app_sub": "Skannaa koodi puhelimella, niin ”{mazo}” avautuu itsestään sovelluksessanne.",
+   "up_tit": "Se, mitä ette ole vielä uskaltaneet pelata",
+   "up_sub": "Kortteja, joita pelissänne ei ole. Avattu minuutissa.",
+   "incluye": "Muutama kortti tästä pakasta",
+   "y_mas": "ja {n} muuta",
+   "combo_tit": "Kaikki {n} pakkaa yhdessä",
+   "combo_sub": "Kaikki lisäpakat kerralla – edullisemmin kuin erikseen.",
+   "combo_btn": "Avaa kaikki {n} · {precio}",
+   "hasta_off": "jopa −{n} %",
+   "off_badge": "−{n} %",
+   "ya_compraste": "Jo ostettu? Päivitä ostokset, niin pakka aukeaa.",
+   "noche_n": "Yö {n}",
+   "juega_1": "Pelaatte yhdellä puhelimella, yhdessä.",
+   "juega_2": "Mitään ei tarvitse tulostaa: ojentakaa puhelinta toisillenne ja kääntäkää kortit yksi kerrallaan.",
+   "juega_3": "Pidättekö enemmän paperista? Kaikki kortit ovat valmiina tulostettaviksi.",
+   "pdf_btn": "Lataa tulostettavaksi",
+   "pdf_sub": "{n} korttia · 9 per A4-arkki",
+   "fav_si": "Tallenna suosikkeihin",
+   "fav_no": "Poista suosikeista",
+   "favs_tit": "Suosikit",
+   "favs_sub": "Kortit, jotka merkitsitte sydämellä.",
+   "sorpresa": "Yllätystila",
+   "sorpresa_sub": "Satunnaisia kortteja, joita ette ole vielä pelanneet.",
+   "ctrl_otra": "Vielä yksi",
+   "ctrl_bajar": "Rauhallisemmin",
+   "ctrl_terminar": "Lopeta",
+   "toast_otra": "Vielä yksi kortti tulossa",
+   "toast_bajar": "Otetaan vähän rauhallisemmin"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Jään rikkominen",
+    "sub": "Aloittakaa naurulla.",
+    "intro": "Kevyitä kysymyksiä ja vähän leikkiä tunnelmaan pääsemiseksi. Täällä kukaan ei vielä punastu."
+   },
+   "complicidad": {
+    "nombre": "Yhteys",
+    "sub": "Keskustelukin on kosketusta.",
+    "intro": "Muistoja, kaipausta ja sitä, mitä ei ole koskaan sanottu. Ei kiirettä: kuunnelkaa toisianne todella."
+   },
+   "confesiones": {
+    "nombre": "Tunnustukset",
+    "sub": "Se, mitä ette ole koskaan uskaltaneet sanoa.",
+    "intro": "Kysymykset muuttuvat intiimimmiksi. Vastaa rehellisesti, vaikka punastuisit vähän."
+   },
+   "caricias": {
+    "nombre": "Hyväilyt",
+    "sub": "Hitaasti, iho ihoa vasten.",
+    "intro": "Nyt kehot ovat mukana, mutta ilman kiirettä. Hitaasti on parempi."
+   },
+   "tension": {
+    "nombre": "Jännite",
+    "sub": "Katso, hipaise, pidättele.",
+    "intro": "Haasteita toistenne kiusoitteluun menemättä pidemmälle. Hauskuus on odotuksessa."
+   },
+   "fuego": {
+    "nombre": "Hidas tuli",
+    "sub": "Kädet, suu eikä kiirettä.",
+    "intro": "Halu on jo täällä. Näillä korteilla annatte toisillenne nautintoa vuorotellen: rauhassa, ajan kanssa ja jutellen."
+   },
+   "sinfrenos": {
+    "nombre": "Ilman jarruja",
+    "sub": "Kun odottaa ei enää tarvitse.",
+    "intro": "Leikkejä rytmillä, rooleilla ja antautumisella. Muistakaa turvasananne."
+   },
+   "posiciones": {
+    "nombre": "Asennot",
+    "sub": "Jokaisella oma arvosanansa nautinnolle ja vaikeudelle.",
+    "intro": "Helpoimmista rohkeimpiin. Kokeilkaa asentoja, joita teitä huvittaa."
+   },
+   "cierre": {
+    "nombre": "Jälkileikki",
+    "sub": "Laskeutukaa hitaasti yhdessä.",
+    "intro": "Yö päättyy niin kuin alkoi: keskusteluun. Nämä kortit ovat toisistanne huolehtimista varten."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "ENSIVAIKUTELMA",
+    "b": "Kerro kumppanillesi, mitä ajattelit ihan ensimmäiseksi, kun tapasitte. Suodattamatta.",
+    "n": "Nauraa saa."
+   },
+   "h02": {
+    "t": "KOLME SANAA",
+    "b": "Kuvaile kumppaniasi kolmella sanalla. Sitten on kumppanisi vuoro kuvailla sinua.",
+    "n": null
+   },
+   "h03": {
+    "t": "TOTTA VAI TARUA",
+    "b": "Kerro kaksi asiaa itsestäsi, joita kumppanisi ei vielä tiedä: toinen on totta, toinen keksitty. Kumppanisi arvaa, kumpi on kumpi.",
+    "n": null
+   },
+   "h04": {
+    "t": "TUNNUSMUSIIKKI",
+    "b": "Valitse kappale, jonka haluat kuulla taustalla tänä yönä. Laita se soimaan nyt.",
+    "n": null
+   },
+   "h05": {
+    "t": "KATASTROFITREFFIT",
+    "b": "Mitkä olivat katastrofaalisimmat tai hauskimmat treffinne? Kertokaa tarina yhdessä, kumpikin omalla versiollaan.",
+    "n": null
+   },
+   "h06": {
+    "t": "SALAINEN ASE",
+    "b": "Mitä kumppanisi tekee, mikä saa sinut sulamaan täysin, vaikka hän ei edes huomaa sitä itse?",
+    "n": "Ele, katse, sana."
+   },
+   "h07": {
+    "t": "UUSI KEHU",
+    "b": "Anna kumppanillesi kehu, jota et ole koskaan antanut aiemmin.",
+    "n": "Katso kumppaniasi silmiin, kun sanot sen."
+   },
+   "h08": {
+    "t": "MALJA",
+    "b": "Kohottakaa lasinne. Kumpikin nostaa maljan jollekin, mitä rakastaa toisessa.",
+    "n": null
+   },
+   "h09": {
+    "t": "ÄLÄ NAURA",
+    "b": "Katsokaa toisianne silmiin 30 sekuntia sanomatta mitään. Joka nauraa ensin, antaa toiselle suudelman.",
+    "n": null
+   },
+   "h10": {
+    "t": "ENSIMMÄINEN SUUDELMA",
+    "b": "Anna kumppanillesi suudelma minne tahansa paitsi suulle. Valitse sitten, minne seuraava osuu.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "ENSIMMÄINEN KIPINÄ",
+    "b": "Kerro kumppanillesi tarkalleen siitä hetkestä, kun tunsit halun heräävän ensimmäistä kertaa: mitä ympärillä tapahtui, mikä ajatus mieleesi tuli ja mitä se teki kehollesi.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "NAUTINNON KARTTA",
+    "b": "Nimeä kolme kohtaa kehossasi, joista pidät erityisen paljon, kun niitä kosketetaan – myös sellaisia, joista ette ole koskaan puhuneet.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "SALAINEN FANTASIA",
+    "b": "Paljasta fantasia, josta kukaan ei tiedä. Sitä ei tarvitse toteuttaa tänä iltana: jo sen sanominen ääneen on intiimiä.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "MIKÄ MINUA SYTYTTÄÄ",
+    "b": "Nimeä kolme asiaa kumppanissasi, jotka sytyttävät sinut – kehossa tai jossain aivan muussa.",
+    "n": "Katso kumppaniasi silmiin, kun sanot ne."
+   },
+   "m1-05": {
+    "t": "KUUMA MUISTO",
+    "b": "Valitkaa kaunein intiimi hetki, jonka olette jakaneet, ja kuvailkaa se yksityiskohtaisesti: missä, miten ja mikä teki siitä erityisen.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "KYLLÄ, EI, EHKÄ",
+    "b": "Sanokaa kumpikin yksi asia, jota olette aina halunneet kokeilla, yksi, joka ei houkuta lainkaan, ja yksi, joka herättää uteliaisuuden.",
+    "n": "Ilman tuomitsemista."
+   },
+   "m1-07": {
+    "t": "TUNNUSTUS",
+    "b": "Tunnusta ajatus kumppanistasi, joka on käynyt mielessäsi tällä viikolla, mutta jota et ole sanonut ääneen.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "TÄYDELLINEN YÖ",
+    "b": "Kuvaile, miten teidän täydellinen yönne kahdestaan alkaisi – askel askeleelta, siitä hetkestä kun astutte ovesta sisään.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "KIELLETTY KEHU",
+    "b": "Sano jotain hyvin konkreettista, mitä rakastat siinä, miten kumppanisi koskettaa tai suutelee sinua.",
+    "n": "Yksityiskohtaisesti."
+   },
+   "m1-10": {
+    "t": "MITÄ ET TIEDÄ MINUSTA",
+    "b": "Paljasta jotain, mistä nautit tai mitä kaipaat ja mistä kumppanisi ei luultavasti vielä tiedä.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "TURVASANA",
+    "b": "Sopikaa yhdessä turvasana tälle illalle ja puhukaa siitä, mitä toisistanne huolehtiminen pelin aikana tarkoittaa.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "KEHO SANOIKSI",
+    "b": "Kuvaile kumppanisi kehoa ääneen niin, että sellainenkin, joka ei ole koskaan nähnyt sitä, voisi kuvitella sen.",
+    "n": "Täydellä ihailulla."
+   },
+   "m1-13": {
+    "t": "UUSI RITUAALI",
+    "b": "Minkä kumppanisi kosketuksen tai eleen pitäisi tästä lähtien muuttua teille tavaksi?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "ILMAN HÄPEÄÄ",
+    "b": "Katso kumppaniasi silmiin ja jatka lausetta: ”Kaikkein eniten haluaisin, että…”",
+    "n": null
+   },
+   "m1-15": {
+    "t": "LUPA",
+    "b": "Kerro kumppanillesi, mitä hänen on lupa tehdä sinulle tänä iltana. Kysy sitten, mitä sinun on lupa tehdä hänelle.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "HENKÄYS",
+    "b": "Ei suudelmaa: vie huulesi lähelle kumppanisi kaulaa, korvaa tai olkapäätä ja vain hengitä – hyvin hitaasti, 30 sekunnin ajan. Ei kosketusta: vain henkäyksesi lämpö.",
+    "n": "Vaihtakaa sitten rooleja."
+   },
+   "m2-02": {
+    "t": "VIISI SENTTIÄ",
+    "b": "Tuokaa kasvonne niin lähelle, että niiden välissä on vain 5 cm. Suutelematta ja koskematta pidätte etäisyyden 2 minuutin ajan. Vain henkäyksiä ja katseita.",
+    "n": "Joka antaa periksi ensin, häviää."
+   },
+   "m2-03": {
+    "t": "ANNA ARVOSANA!",
+    "b": "Toinen teistä mainitsee jotain intiimiä. Toinen vastaa arvosanalla 1–10 sen mukaan, kuinka paljon se houkuttaa. Jos tulee 7 tai enemmän, sovitte, milloin kokeilette.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "NÄKYMÄTÖN JÄLKI",
+    "b": "Koskematta toiseen jompikumpi piirtää sormella ilmaan reitin toisen kehon yläpuolelle. Toinen seuraa sitä katseellaan ja sanoo ääneen, mitä kukin kohta herättää.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "KOKO SELKÄ",
+    "b": "Kumppanisi makaa vatsallaan. Painamatta, kuin piirtäisit, annat sormenpäiden vaeltaa koko selän yli – olkapäistä vyötärölle asti.",
+    "n": "Hitaasti, jättämättä yhtään senttiä väliin."
+   },
+   "m2-06": {
+    "t": "TUOLILEIKKI",
+    "b": "Toinen istuu tuolilla, toinen seisoo edessä. Ei sylissä istumista eikä suudelmia suulle: 3 minuuttia viettelyä pelkällä läheisyydellä, kosketuksilla kaulaan ja korviin – ja sanoilla.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "SUORA LÄHETYS",
+    "b": "Toinen sulkee silmänsä, toinen hyväilee. Silmät suljettuina oleva kuvailee ääneen, mitä tuntee – suorana ja yksityiskohtaisesti. Hyväilijä antaa sanojen ohjata itseään.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "EI KORKEAMMALLE",
+    "b": "Aloita jalkapohjista ja anna käsien vaeltaa hitaasti polviin asti. Ei korkeammalle. Toista kolme kertaa. Sääntö, ettet saa mennä korkeammalle, on osa peliä.",
+    "n": null
+   },
+   "m2-09": {
+    "t": "KIELLETTY ALUE",
+    "b": "Valitkaa kumpikin toisen kehosta yksi kohta, johon ei saa koskea 15 minuuttiin. Kun tiedät, ettet saa koskea siihen kohtaan, syntyy aivan erilainen jännite.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "LÄMPÖTILA",
+    "b": "Avoimella kämmenellä ja sitten kupatulla kädellä tutkit kumppanisi kehon eri osia: kaulaa, selkää, vatsaa, käsiä. Missä on lämpimintä?",
+    "n": "Kertokaa sitten toisillenne, mitä eroja tunsitte."
+   },
+   "m2-11": {
+    "t": "SULJETUT SILMÄT",
+    "b": "Toinen sulkee silmänsä. Toinen tekee täsmälleen yhden asian: mitä tahansa, missä tahansa. Vain yhden. Silmät suljettuina olevan pitää arvata, mitä se tarkalleen oli.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "HIDASTETTUNA",
+    "b": "Seisokaa tiiviisti kietoutuneina ja liikkukaa kuin tanssissa – mutta hidastettuna. Ei musiikkia: ainoa opas on toisen keho.",
+    "n": "3 minuuttia."
+   },
+   "m2-13": {
+    "t": "NOLLA ETÄISYYTTÄ",
+    "b": "Halatkaa iho ihoa vasten, täysin liikkumatta, 2 minuutin ajan. Tämä ei ole lohdutushalaus: olette kokonaan läsnä toisillenne.",
+    "n": "Hengittäkää samaan tahtiin."
+   },
+   "m2-14": {
+    "t": "AISTIEN JOKERI",
+    "b": "Toinen valitsee aistin: näön, kuulon, kosketuksen tai hajun. Toisella on 3 minuuttia aikaa herättää juuri se aisti niin luovasti kuin mahdollista.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "SUURI LUPA",
+    "b": "Pakan viimeinen kortti. Sanokaa kumpikin yksi asia, jonka toinen saa tehdä teille tänä iltana kysymättä ensin.",
+    "n": "Se on voimassa koko yön."
+   },
+   "m3-01": {
+    "t": "3 MINUUTTIA",
+    "b": "Tasan 3 minuuttia suuseksiä ilman taukoa. Antaja ei vaihda tekniikkaa eikä kohtaa. Saaja ei ohjaa mitään käsillään.",
+    "n": "Kun aika on täynnä, vaihtakaa rooleja."
+   },
+   "m3-02": {
+    "t": "VAIN HUULET",
+    "b": "Suuseksiä ilman käsiä: vain huulet, kieli ja henkäykset. Antaja pitää kätensä toisen lantiolla. 5 minuuttia sääntöä rikkomatta.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "G-PISTE",
+    "b": "Stimuloikaa kädellä 4 minuutin ajan vain G-pistettä tai eturauhasta. Ei mitään muuta. Sano koko ajan, mitä haluat: kovempaa, pehmeämmin, hitaammin.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "KLITORIS",
+    "b": "Stimuloi klitorista kädellä 5 minuutin ajan. Saaja antaa ohjeen toisensa perään. Antaja noudattaa jokaista ohjetta tarkasti, improvisoimatta.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "NÄNNIT",
+    "b": "10 minuuttia vain nänneille: kieli, huulet, kevyt painallus sormilla. Et saa mennä alemmas etkä keskittyä mihinkään muuhun.",
+    "n": "Vinkki: vaihtele painetta ja lämpötilaa."
+   },
+   "m3-06": {
+    "t": "VÄLILIHA",
+    "b": "Pehmeää ulkoista välilihan stimulointia – sukuelinten ja peräaukon välistä aluetta – kiertävin painalluksin. Miehillä se voimistaa nautintoa; naisilla se stimuloi G-pistettä ulkopuolelta.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "LANTIO",
+    "b": "Seksiä, jossa kaikki pyörii lantion liikkeiden ympärillä. 5 minuuttia asentoa vaihtamatta. Leikkikää rytmillä, syvyydellä ja kulmalla – vain tällä yhdellä liikkeellä.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "TAHDINANTAJA",
+    "b": "Seksin aikana alla tai edessä oleva määrää koko tahdin lantiollaan. Päällä tai takana oleva vain seuraa.",
+    "n": "Älä ota ohjia. Koskaan."
+   },
+   "m3-09": {
+    "t": "KAKSOISRYTMI",
+    "b": "Seksin aikana stimuloitte samalla klitorista kädellä. Tahdistakaa kaksi rytmiä yhteen. Tavoite: tulla yhtä aikaa.",
+    "n": "Puhukaa avoimesti koko ajan."
+   },
+   "m3-10": {
+    "t": "KULTAINEN MINUUTTI",
+    "b": "60 sekuntia maksimaalista intensiteettiä: ei rajoja, ei tahtia, kaikki peliin. Sitten 60 sekunnin täydellinen tauko toisiinne koskematta.",
+    "n": "Toistakaa kolme kertaa."
+   },
+   "m3-11": {
+    "t": "LÄHTÖLASKENTA",
+    "b": "Teillä on 15 minuuttia aikaa saada molemmat orgasmi. Jos ette onnistu, aloitatte alusta. Jos onnistutte, ensin tullut valitsee seuraavan kortin.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "20 MINUUTTIA",
+    "b": "Vuorotelkaa suuseksissä 20 minuutin ajan: 5 minuuttia kumpikin, ja niin edelleen. Ainoa sääntö on sekuntikello.",
+    "n": "Ette saa lopettaa aiemmin."
+   },
+   "m3-13": {
+    "t": "VAELTAVA JÄÄ",
+    "b": "Seksin tai suuseksin aikana jääpala vaeltaa saajan selällä, kaulalla ja rinnalla. Kuuman ja kylmän ihon vastakohta muuttaa kaiken.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "SUUN LÄMPÖ",
+    "b": "Juo hyvin kylmää tai lämmintä vettä (älä polta suutasi) ennen suuseksiä. Suusi lämpötila muuttaa tuntemuksen kokonaan.",
+    "n": "Vaihtele lämpötilaa välillä."
+   },
+   "m3-15": {
+    "t": "HOTELLI",
+    "b": "Olette hotellissa vieraassa kaupungissa. Teillä on vain tämä yksi yö, eikä kukaan tunne teitä. Näytelkää kohtaus 15 minuutin ajan. Uudessa paikassa keho sallii itselleen enemmän.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "POMO JA ASSISTENTTI",
+    "b": "Valtapeli: toinen on toisen pomo. Improvisoikaa kaikki – käskyt, vastarinta, neuvottelu.",
+    "n": "Ei aikarajaa, ei sekuntikelloa."
+   },
+   "m3-17": {
+    "t": "TÄYTTYMÄTÖN TOIVE",
+    "b": "Paljastakaa kumpikin jotain, mitä olette joskus toivoneet, mutta mikä ei koskaan toteutunut. Tämä kortti on lupa antaa sen tapahtua nyt.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "LAHJA",
+    "b": "Toisella on 15 minuuttia aikaa antaa toiselle niin täydellinen kokemus kuin mahdollista. Ei korttia, ei kelloa näkyvissä, ei taukoa.",
+    "n": "Vain anna."
+   },
+   "m3-19": {
+    "t": "PEILI",
+    "b": "Etsikää peili ja jatkakaa sen edessä. Asento vapaa – mutta katsokaa peilikuvaanne koko ajan.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "LÄHETYSSAARNAAJA",
+    "b": "Vastaanottava osapuoli makaa selällään jalat hieman erillään. Tunkeutuva osapuoli on päällä ja nojaa käsiinsä.",
+    "n": "Tyyny lantion alla antaa paremman kulman."
+   },
+   "m4-02": {
+    "t": "TUULIMYLLY",
+    "b": "Maatkaa kasvokkain ja kietokaa jalat toistenne vyötärön ympäri niin, että lantiot kohtaavat.",
+    "n": "Hitaita, syviä liikkeitä."
+   },
+   "m4-03": {
+    "t": "AMATSONI",
+    "b": "Tunkeutuva osapuoli istuu tuolilla; vastaanottava istuu sylissä, kasvokkain.",
+    "n": "Valitkaa tukeva tuoli."
+   },
+   "m4-04": {
+    "t": "RATSASTAJA",
+    "b": "Tunkeutuva osapuoli makaa selällään. Vastaanottava istuu päällä polvet koukussa, kuin ratsailla. Täydellinen G-pisteelle.",
+    "n": "Päällä oleva määrää tahdin."
+   },
+   "m4-05": {
+    "t": "DOGGY STYLE",
+    "b": "Vastaanottava osapuoli on nelinkontin. Tunkeutuva on polvillaan takana ja ohjaa syvyyttä.",
+    "n": "Vapaa käsi voi myös stimuloida klitorista."
+   },
+   "m4-06": {
+    "t": "KATAPULTTI",
+    "b": "Tunkeutuva osapuoli on polvillaan ja pitää kiinni toisen jaloista, kun toinen makaa selällään ja nostaa jalat kohti kattoa.",
+    "n": "Aloittakaa hitaasti – asento menee hyvin syvälle."
+   },
+   "m4-07": {
+    "t": "VIUHKA",
+    "b": "Vastaanottava osapuoli nojaa korkeampaan pintaan – pöytään tai baarijakkaraan – ja notkistaa selkää kevyesti. Toinen seisoo takana, kuin doggy stylessä.",
+    "n": "Etsikää korkeus, joka on mukava teille molemmille."
+   },
+   "m4-08": {
+    "t": "PEIKKOVUORI",
+    "b": "Vastaanottava osapuoli on polvillaan ja halaa tyynykasaa. Tunkeutuva on polvillaan takana, rinta vastaanottajan selkää vasten.",
+    "n": "Tyynyt ovat tärkeitä – ne jakavat painon."
+   },
+   "m4-09": {
+    "t": "KORKEALENTÄJÄ",
+    "b": "Tunkeutuva osapuoli seisoo ja kannattelee toisen painoa, kun toinen kietoo kädet ja jalat vyötärön ympäri.",
+    "n": "Nojatkaa seinään. Lyhyt mutta intensiivinen."
+   },
+   "m4-10": {
+    "t": "P-PISTE",
+    "b": "Täydellinen P-pisteelle, eturauhashieronnan kera. Vastaanottava osapuoli makaa selällään; toinen asettuu mukavasti eteen.",
+    "n": "Liukuvoidetta ja jatkuvaa viestintää."
+   },
+   "m4-11": {
+    "t": "69",
+    "b": "Toinen makaa selällään, toinen vatsallaan; kummankin suu toisen sukupuolielinten kohdalla. Antaa ja saada yhtä aikaa.",
+    "n": "Ensimmäisellä kerralla voitte kokeilla kyljellään maaten."
+   },
+   "m4-12": {
+    "t": "KORKKIRUUVI",
+    "b": "Nauttiva osapuoli seisoo; toinen istuu kantapäidensä päällä edessä ja hemmottelee kumppaniaan suullaan. Katsekontakti on osa peliä.",
+    "n": "Kädet voivat työskennellä muuallakin."
+   },
+   "m4-13": {
+    "t": "KUNINGATTAREN VALTAISTUIN",
+    "b": "Nauttiva osapuoli istuu selällään makaavan toisen kasvojen päälle – mutta ei koskaan koko painollaan.",
+    "n": "Tue tasapainoa polvillasi."
+   },
+   "m4-14": {
+    "t": "MERENNEITO",
+    "b": "Nauttiva osapuoli makaa selällään lantio aivan sängyn reunalla. Toinen istuu tai on polvillaan edessä, jotta ylettyy mukavasti.",
+    "n": "Sängyn reuna on paras ystäväsi."
+   },
+   "m4-15": {
+    "t": "HUILU",
+    "b": "Nauttiva osapuoli makaa selällään; toinen makaa vatsallaan jalkojen välissä polvet koukussa.",
+    "n": "Tyyny lantion alla auttaa paljon."
+   },
+   "m4-16": {
+    "t": "SAKSET",
+    "b": "Maatkaa kasvokkain jalat lomittain; tunkeutuva osapuoli on hieman ylempänä. Tahdistakaa lantioiden rytmi ja käyttäkää jalkojen välistä kitkaa.",
+    "n": "Täydellinen klitoriksen stimulointiin."
+   },
+   "z01": {
+    "t": "PITÄKÄÄ HUOLTA TOISISTANNE",
+    "b": "Lasi vettä, viltti, jotain hyvää. Kysy kumppaniltasi, mitä hän juuri nyt tarvitsee, ja anna se.",
+    "n": null
+   },
+   "z02": {
+    "t": "YÖN PARASTA",
+    "b": "Kertokaa kumpikin, mistä piditte tänä yönä kaikkein eniten.",
+    "n": "Yksityiskohtaisesti: niin nautitte siitä kahdesti."
+   },
+   "z03": {
+    "t": "ENSI KERRALLA",
+    "b": "Kertokaa toisillenne yksi asia, jonka teette mielellänne uudelleen, ja yksi, jota haluatte kokeilla ensi kerralla.",
+    "n": null
+   },
+   "z04": {
+    "t": "PITKÄ HALAUS",
+    "b": "Halatkaa kokonainen minuutti puhumatta. Hengittäkää yhdessä ja antakaa yön laskeutua.",
+    "n": null
+   },
+   "w01": {
+    "t": "ETEISESSÄ. NYT.",
+    "b": "Paina minut seinää vasten. Toinen käsi niskaani, toisella vedät pikkuhousuni alas. Mekko saa jäädä päälle.",
+    "n": null
+   },
+   "w02": {
+    "t": "10 MINUUTTIA",
+    "b": "Pysäytä sarja. Sinä selälläsi, minä päällä. Ratsastan sinua hitaasti, etkä saa liikkua. Joka voihkaisee ensin, häviää.",
+    "n": null
+   },
+   "w03": {
+    "t": "5 MINUUTTIA",
+    "b": "Sido käteni pääni yläpuolelle. En voi liikkua. Sinä päätät, mihin, kuinka kovaa ja kuinka kauan panet minua. Saan sanoa vain: lisää.",
+    "n": null
+   },
+   "w04": {
+    "t": "3 MINUUTTIA SILMÄT SIDOTTUINA",
+    "b": "Pysyt 3 minuuttia silmät sidottuina liikkumatta, kun minä imen kyrpääsi.",
+    "n": null
+   },
+   "w05": {
+    "t": "KUNNES IKKUNAT HÖYRYSTYVÄT",
+    "b": "Pysäköi jonnekin pimeään. Siirry takapenkille. Istun päällesi enkä lopeta ennen kuin tulet.",
+    "n": null
+   },
+   "w06": {
+    "t": "45 SEKUNTIA",
+    "b": "Istu päälleni niin, että olen sisälläsi, ja liiku 45 sekuntia. Laukeaminen kielletty.",
+    "n": null
+   },
+   "w07": {
+    "t": "SEISTEN",
+    "b": "Pane minua seisten ja nosta toinen jalkani ylös.",
+    "n": null
+   },
+   "w08": {
+    "t": "2 MINUUTTIA",
+    "b": "Masturboi kasvojeni päällä 2 minuuttia.",
+    "n": null
+   },
+   "h11": {
+    "t": "SUPERVOIMA",
+    "b": "Jos kumppanillasi olisi salainen supervoima arjessa, mikä se olisi? Perustele oikealla esimerkillä.",
+    "n": null
+   },
+   "h12": {
+    "t": "SOKKOPIIRUSTUS",
+    "b": "Piirtäkää toistenne kasvot paperille silmät kiinni. Aikaa on minuutti. Näyttäkää sitten tulokset toisillenne.",
+    "n": "Rumin piirros voittaa."
+   },
+   "h13": {
+    "t": "ELOKUVA",
+    "b": "Jos rakkaustarinanne olisi elokuva, mikä sen nimi olisi – ja kuka näyttelisi sinua?",
+    "n": null
+   },
+   "h14": {
+    "t": "SULOINEN TAPA",
+    "b": "Matki jotakin kumppanisi tapaa tai tyypillistä elettä. Kumppanisi arvaa, mikä se on.",
+    "n": "Hellästi, mutta armotta."
+   },
+   "h15": {
+    "t": "MATKA",
+    "b": "Valitse paikka maailmalta, jonne karkaatte kahdestaan viikonlopuksi, ja kuvaile ensimmäinen päivä aamusta iltaan.",
+    "n": null
+   },
+   "h16": {
+    "t": "KIPPIS",
+    "b": "Sanokaa yhtä aikaa kolmeen laskettuanne, mikä toisen kehonosa on teistä ihanin. Jos vastaatte samoin, tulee tuplasuukko.",
+    "n": null
+   },
+   "h17": {
+    "t": "SALAINEN PAKKOMIELLE",
+    "b": "Tunnusta jokin pieni pakkomielteesi, jota kumppanisi ei ole vielä huomannut – tai jota hän esittää olevansa näkemättä.",
+    "n": null
+   },
+   "h18": {
+    "t": "LAULU KORVAAN",
+    "b": "Hyräile tai kuiskaa kumppanisi korvaan pätkä laulusta, joka muistuttaa sinua hänestä. Kumppanisi arvaa, mikä laulu se on.",
+    "n": null
+   },
+   "m1-16": {
+    "t": "PÄIVÄ, JOLLOIN RAKASTUIN",
+    "b": "Kerro ihan tavallisesta päivästä, jolloin tunsit rakastavasi kumppaniasi enemmän kuin koskaan. Mitä hän teki, ja miksi se kosketti sinua?",
+    "n": null
+   },
+   "m1-17": {
+    "t": "KÄDET",
+    "b": "Pitäkää toisianne kädestä ja olkaa hiljaa minuutin ajan katsoen vain toisen käsiä. Kertokaa sitten kumpikin, mitä huomasitte.",
+    "n": null
+   },
+   "m1-18": {
+    "t": "MIKÄ TUO MINULLE RAUHAA",
+    "b": "Kerro kumppanillesi jostakin, mitä hän tekee ja mikä tuo sinulle rauhaa, vaikka se olisi pienikin asia.",
+    "n": "Pienetkin asiat lasketaan."
+   },
+   "m1-19": {
+    "t": "ENSIMMÄINEN VIESTI",
+    "b": "Yrittäkää yhdessä muistaa ensimmäinen viesti, jonka lähetitte toisillenne, tai ensimmäinen pitkä keskustelunne. Kumpi muistaa enemmän?",
+    "n": null
+   },
+   "m1-20": {
+    "t": "PIENI LUPAUS",
+    "b": "Lupaa kumppanillesi jotakin pientä ja konkreettista tälle viikolle. Jotakin, minkä pystyt varmasti pitämään.",
+    "n": null
+   },
+   "m1-21": {
+    "t": "MIELIKUVA",
+    "b": "Kuvaile kuva kumppanistasi, jonka olet tallentanut mieleesi etkä ole koskaan kertonut siitä. Missä olitte, mitä hänellä oli päällään, miten hän katsoi sinua.",
+    "n": null
+   },
+   "m1-22": {
+    "t": "KEHO KERTOO",
+    "b": "Mikä kehosi osa kaipaa tällä viikolla eniten huomiota: selkä, jalat, pää, iho? Kumppanisi ottaa sen muistiin.",
+    "n": "Voidaan lunastaa myöhemmin."
+   },
+   "m1-23": {
+    "t": "KOLMEN LISTA",
+    "b": "Tehkää yhdessä lista kolmesta asiasta, jotka haluatte tehdä parina ennen vuoden loppua. Yhden on oltava rohkea.",
+    "n": null
+   },
+   "m1-24": {
+    "t": "MITÄ IHAILEN",
+    "b": "Kerro kumppanillesi jotakin, mitä ihailet siinä, miten hän kohtaa elämän – konkreettisen esimerkin kera.",
+    "n": null
+   },
+   "m1-25": {
+    "t": "LÄMPÖMITTARI",
+    "b": "Asteikolla 1–10: kuinka paljon himoa tunsit kumppaniasi kohtaan tällä viikolla? Kerro, mikä hetki sai korkeimman arvosanan.",
+    "n": null
+   },
+   "m1-26": {
+    "t": "OTSA OTSAA VASTEN",
+    "b": "Painakaa otsat vastakkain silmät kiinni kahden minuutin ajan. Hengittäkää vain ja tunnustelkaa toisen pään painoa.",
+    "n": null
+   },
+   "m1-27": {
+    "t": "ENSIMMÄINEN KERTA YHDESSÄ",
+    "b": "Kerro, mitä ajattelit ja tunsit ensimmäisellä kerralla, kun olitte intiimisti yhdessä. Se, mitä et ole koskaan sanonut ääneen.",
+    "n": null
+   },
+   "m1-28": {
+    "t": "PELKO",
+    "b": "Onko intiimielämässänne jotakin, mitä pelkäät tai häpeät pyytää? Sano se nyt. Kumppanisi saa vastata vain: ”Kiitos, että kerroit.”",
+    "n": "Ei väittelyä, vain kuuntelua."
+   },
+   "m1-29": {
+    "t": "UNI",
+    "b": "Kerro eroottisesta unesta, jonka olet nähnyt – kumppanisi kanssa tai ilman. Niin yksityiskohtaisesti kuin uskallat.",
+    "n": null
+   },
+   "m1-30": {
+    "t": "MITÄ KAIPAAN ENITEN",
+    "b": "Mitä teitte suhteen alussa, mitä kaipaat? Mitä tarvittaisiin, jotta alkaisitte tehdä sitä taas?",
+    "n": null
+   },
+   "m1-31": {
+    "t": "TARKKA HETKI",
+    "b": "Kerro tarkka hetki yhteisenä yönä, jolloin tunsit eniten himoa. Mitä kumppanisi teki herättääkseen sen?",
+    "n": null
+   },
+   "m1-32": {
+    "t": "HALUTTUNA OLEMINEN",
+    "b": "Milloin olet tuntenut olevasi eniten kumppanisi haluama? Ja mitä tarvitset tunteaksesi sen useammin?",
+    "n": null
+   },
+   "m1-33": {
+    "t": "SANA",
+    "b": "Minkä sanan haluaisit kuulla kumppanisi kuiskaavan korvaasi kesken kaiken? Sano se ensin itse ja kuuntele, miltä se kuulostaa.",
+    "n": null
+   },
+   "m1-34": {
+    "t": "ENSIMMÄINEN FANTASIA",
+    "b": "Mikä on ensimmäinen fantasia, jonka muistat koskaan olleen sinulla? Onko se yhä olemassa vai onko se muuttunut?",
+    "n": null
+   },
+   "m1-35": {
+    "t": "MITÄ EN SANONUT",
+    "b": "Kerro jostakin, mistä nautit sängyssä, mutta mitä et silloin sanonut ääneen ujoudesta.",
+    "n": "Parempi myöhään kuin ei milloinkaan."
+   },
+   "m1-36": {
+    "t": "PAIKKA",
+    "b": "Missä kodin ulkopuolisessa paikassa olet fantasioinut kumppanistasi? Kuvaile kohtaus.",
+    "n": null
+   },
+   "m1-37": {
+    "t": "OMA KEHO",
+    "b": "Mitä kehosi osaa sinun on vaikea rakastaa? Kumppanisi katsoo sinua ja kertoo, mitä hän ajattelee juuri siitä osasta.",
+    "n": "Hellästi."
+   },
+   "m1-38": {
+    "t": "YHTEYS",
+    "b": "Mikä saa sinut tuntemaan olosi kaikkein läheisimmäksi kumppanisi kanssa: puhuminen, koskettaminen, nauraminen vai seksi? Miksi?",
+    "n": null
+   },
+   "m1-39": {
+    "t": "RAJA",
+    "b": "Sano yksi asia, jota et tänä iltana halua tehdä missään nimessä. Kumppanisi kunnioittaa sitä kysymättä syytä.",
+    "n": "Myös ei:n sanominen on intiimiyttä."
+   },
+   "m1-40": {
+    "t": "PÄIVÄN AJATUS",
+    "b": "Tunnusta, milloin viimeksi ajattelit kumppaniasi seksuaalisesti päivän aikana. Missä olit ja mitä kuvittelit.",
+    "n": null
+   },
+   "m1-41": {
+    "t": "MITÄ OPETIT MINULLE",
+    "b": "Mitä olet oppinut omasta nautinnostasi kumppanisi ansiosta?",
+    "n": null
+   },
+   "m1-42": {
+    "t": "AVOIN KIRJE",
+    "b": "Jos voisit muuttaa yhden ainoan asian intiimielämässänne loukkaamatta ketään, mikä se olisi?",
+    "n": "Sanotaan hellästi ja kuunnellaan rauhassa."
+   },
+   "m1-43": {
+    "t": "RYTMI",
+    "b": "Pidätkö enemmän hitaasta ja pitkästä vai nopeasta ja kiihkeästä? Riippuuko se päivästä? Kerro, milloin haluat mitäkin.",
+    "n": null
+   },
+   "m1-44": {
+    "t": "EPÄVARMUUS",
+    "b": "Mikä saa sinut epäilemään itseäsi intiimeinä hetkinä? Kumppanisi vastaa kolmella asialla, jotka hän näkee sinussa ja joita hän rakastaa.",
+    "n": null
+   },
+   "m1-45": {
+    "t": "PEILIN SALAISUUS",
+    "b": "Oletko koskaan katsonut peiliin ja ajatellut: ”Tänään haluan itseäni”? Kerro kumppanillesi, milloin se oli ja mitä sinulla oli päälläsi.",
+    "n": null
+   },
+   "m1-46": {
+    "t": "KIELLETTY KYSYMYS",
+    "b": "Kysy kumppaniltasi se intiimi kysymys, jota et ole koskaan uskaltanut kysyä. Hän saa jättää vastaamatta, mutta ei valehdella.",
+    "n": null
+   },
+   "m2-16": {
+    "t": "HIUKSET",
+    "b": "Kumppanisi laskee päänsä syliisi. Silitä kahden minuutin ajan hänen hiuksiaan ja päänahkaansa sormenpäilläsi.",
+    "n": "Hitaasti, otsalta niskaan."
+   },
+   "m2-17": {
+    "t": "TOISEN KÄDET",
+    "b": "Hiero kumppanisi käsiä kolmen minuutin ajan: jokainen sormi, kämmen, ranne. Ilman kiirettä.",
+    "n": null
+   },
+   "m2-18": {
+    "t": "KAULA",
+    "b": "Kulje kumppanisi kaulaa pitkin pelkillä huulilla suutelematta – vain hipaisten. Korvasta solisluuhun, kummallakin puolella.",
+    "n": null
+   },
+   "m2-19": {
+    "t": "JALAT",
+    "b": "Kumppanisi käy makuulle, ja sinä hierot hänen jalkojaan kolmen minuutin ajan. Lujaa painetta jalkapohjaan, hellästi varpaiden väliin.",
+    "n": "Voidetta tai öljyä, jos on."
+   },
+   "m2-20": {
+    "t": "HÖYHEN",
+    "b": "Sivele jollakin pehmeällä – höyhenellä, huivilla tai hiustesi latvoilla – kumppanisi käsivarsia ja selkää hänen pitäessään silmiä kiinni.",
+    "n": null
+   },
+   "m2-21": {
+    "t": "KIRJAIMET SELÄSSÄ",
+    "b": "Kirjoita sormella sana kumppanisi selkään. Hänen on arvattava se. Jos hän arvaa oikein, hän saa valita, mihin suutelet.",
+    "n": null
+   },
+   "m2-22": {
+    "t": "LUSIKKA-HALAUS",
+    "b": "Käykää kyljellenne peräkkäin. Takana oleva silittää edessä olevan vatsaa, käsivarsia ja rintaa – ei alemmas – kolmen minuutin ajan.",
+    "n": null
+   },
+   "m2-23": {
+    "t": "KASVOT",
+    "b": "Kumppanisi sulkee silmänsä. Kulje sormenpäilläsi hänen kasvoillaan kuin painaisit ne mieleesi: kulmakarvat, silmäluomet, huulet, leuka.",
+    "n": null
+   },
+   "m2-24": {
+    "t": "HARTIAHIERONTA",
+    "b": "Neljän minuutin hieronta kumppanisi hartioille ja niskaan. Kysy kahdesti, haluaako hän kovempaa vai kevyempää.",
+    "n": null
+   },
+   "m2-25": {
+    "t": "LASKETUT SUUDELMAT",
+    "b": "Anna kumppanillesi kymmenen hidasta suudelmaa kymmeneen eri kohtaan. Laske ne ääneen. Kymmenennen kohdan valitsee kumppanisi.",
+    "n": null
+   },
+   "m2-26": {
+    "t": "VAIN SORMENPÄÄT",
+    "b": "Sulkekaa molemmat silmänne. Tutkikaa toisen kasvoja ja käsivarsia pelkillä sormenpäillä kahden minuutin ajan puhumatta.",
+    "n": null
+   },
+   "m2-27": {
+    "t": "LÄMMIN HENKÄYS",
+    "b": "Vie raollaan olevat huulesi sentin päähän kumppanisi ihosta ja kuljeta niitä ranteesta olkapäähän puhaltaen lämmintä ilmaa. Koskematta.",
+    "n": null
+   },
+   "m2-28": {
+    "t": "ALASELKÄ",
+    "b": "Hiero kumppanisi alaselkää avoimin kämmenin hitain ympyröin kolmen minuutin ajan.",
+    "n": "Sinne päivän jännitys kertyy."
+   },
+   "m2-29": {
+    "t": "KARTTA HUULILLA",
+    "b": "Suutele hitaasti niitä kolmea kohtaa, jotka kumppanisi on nimennyt suosikeikseen. Jos hän ei ole vielä nimennyt niitä, hän nimeää ne nyt.",
+    "n": null
+   },
+   "m2-30": {
+    "t": "IHO IHOA VASTEN",
+    "b": "Riisukaa yläosat ja halatkaa kaksi minuuttia liikkumatta. Tunnustelkaa vain toisen lämpöä.",
+    "n": null
+   },
+   "m2-31": {
+    "t": "KUISKAUS",
+    "b": "Kuiskaa kahden minuutin ajan kumppanisi korvaan, mitä tekisit hänelle, jos sääntöjä ei olisi. Koskematta.",
+    "n": "Kumppanisi ei saa vastata."
+   },
+   "m2-32": {
+    "t": "VAATEKAPPALE",
+    "b": "Riisu kumppaniltasi yksi vaatekappale, minkä vain haluat, niin hitaasti kuin pystyt. Suutelematta.",
+    "n": null
+   },
+   "m2-33": {
+    "t": "LIIKKUMATON SUUDELMA",
+    "b": "Suudelkaa kokonainen minuutti liikuttamatta huulia tai käsiä. Pelkkä kosketus.",
+    "n": "Vaikeampaa kuin miltä kuulostaa."
+   },
+   "m2-34": {
+    "t": "KÄDET SELÄN TAAKSE",
+    "b": "Kumppanisi vie kätensä selän taakse eikä saa käyttää niitä. Sinulla on kolme minuuttia aikaa suudella häntä mihin haluat – paitsi suulle.",
+    "n": null
+   },
+   "m2-35": {
+    "t": "KÄSKY",
+    "b": "Anna kumppanillesi yksinkertainen, aistikas käsky: tule lähemmäs, käänny, katso minua. Se on toteutettava hitaasti.",
+    "n": null
+   },
+   "m2-36": {
+    "t": "PITKÄ KATSE",
+    "b": "Katsokaa toisianne silmiin kahden minuutin ajan kämmenen leveyden päästä. Saatte pitää toisianne kädestä, ei muuta.",
+    "n": null
+   },
+   "m2-37": {
+    "t": "LYHYT STRIPTEASE",
+    "b": "Minuutin striptease kumppanillesi, musiikin kanssa tai ilman. Loppuun asti ei tarvitse mennä: riittää, että kiusoittelet.",
+    "n": "Nauraa saa."
+   },
+   "m2-38": {
+    "t": "MATKA PERILLE PÄÄSEMÄTTÄ",
+    "b": "Suutele kumppaniasi suulta alaspäin, hitaasti. Juuri ennen kuin pääset perille, palaa takaisin ylös. Kahdesti.",
+    "n": null
+   },
+   "m2-39": {
+    "t": "KUUMA TOTUUS",
+    "b": "Esitä kyllä vai ei -kysymys siitä, mitä kumppanisi haluaa tänä yönä. Jokaisesta ”kyllä”-vastauksesta riisut yhden vaatekappaleen.",
+    "n": null
+   },
+   "m2-40": {
+    "t": "SIDOTUT SILMÄT",
+    "b": "Sido huivi kumppanisi silmille. Kolme minuuttia suudelmia ja hyväilyjä kohtiin, joita hän ei odota.",
+    "n": "Kysy ensin, tuntuuko se hyvältä."
+   },
+   "m2-41": {
+    "t": "LAHJAKSI SINULLE",
+    "b": "Valitse jokin kumppanisi kehon osa ja omistaudu sille kokonainen minuutti, kuin se olisi lahja. Kumppanisi ei saa liikkua.",
+    "n": null
+   },
+   "m2-42": {
+    "t": "KÄSIEN PEILI",
+    "b": "Toinen hyväilee hitaasti omaa kehoaan. Toisen on toistettava jokainen liike täsmälleen kumppaninsa keholla.",
+    "n": null
+   },
+   "m2-43": {
+    "t": "VAATTEIDEN PÄÄLTÄ",
+    "b": "Kaksi minuuttia hyväilyjä vaatteiden päältä, missä haluatte. Käden vieminen vaatteiden alle on kielletty.",
+    "n": "Kangaskin lämmittää."
+   },
+   "m2-44": {
+    "t": "VIESTI",
+    "b": "Lähetä kumppanisi puhelimeen viesti siitä, mitä haluat tapahtuvan seuraavaksi. Hänen on luettava se ääneen.",
+    "n": null
+   },
+   "m2-45": {
+    "t": "TIIVIS TANSSI",
+    "b": "Laita soimaan hidas kappale ja tanssi tiiviisti kumppanisi kanssa lantiot toisiaan hipoen. Kumpikaan ei saa käyttää käsiään.",
+    "n": null
+   },
+   "m2-46": {
+    "t": "JÄÄPALA SUUSSA",
+    "b": "Pidä jääpalaa suussasi ja suutele kumppanisi kaulaa, rintaa ja napaa. Kylmää ja kuumaa.",
+    "n": null
+   },
+   "m2-47": {
+    "t": "KUISKATTU LUPAUS",
+    "b": "Kuiskaa kumppanillesi, mitä teet ensimmäiseksi, kun tämä vaihe on ohi. Ja pidä sitten sanasi.",
+    "n": null
+   },
+   "m3-20": {
+    "t": "ÖLJY",
+    "b": "Viisi minuuttia öljyhierontaa kumppanisi koko keholle. Ensin selkä, sitten etupuoli. Menemättä suoraan siihen ilmeisimpään.",
+    "n": "Lopun päättää kumppanisi."
+   },
+   "m3-21": {
+    "t": "REIDET",
+    "b": "Suutele ja hyväile kumppanisi reisien sisäpintoja kolmen minuutin ajan. Menemättä keskelle asti.",
+    "n": "Odotus on osa nautintoa."
+   },
+   "m3-22": {
+    "t": "OHJAAVA KÄSI",
+    "b": "Kumppanisi ottaa kätesi ja ohjaa sitä kehollaan näyttäen tarkalleen, miten hän haluaa tulla kosketetuksi. Neljä minuuttia. Sinä vain opit.",
+    "n": null
+   },
+   "m3-23": {
+    "t": "KATSO MINUA",
+    "b": "Kosketa itseäsi kumppanisi edessä viiden minuutin ajan. Kumppanisi vain katsoo koskematta.",
+    "n": "Se on lahja, ei koe."
+   },
+   "m3-24": {
+    "t": "HIDAS KIELI",
+    "b": "Hyvin hidasta suuseksiä kolmen minuutin ajan: kieli lattana, pitkiä vetoja, ei vauhtia – vaikka sitä pyydettäisiin.",
+    "n": null
+   },
+   "m3-25": {
+    "t": "AAKKOSET",
+    "b": "Piirrä kielelläsi tai sormillasi aakkosia kumppanisi herkimpään kohtaan. Kerro, kun löydät hänen lempikirjaimensa.",
+    "n": "Käytä voittajakirjainta loppuun asti."
+   },
+   "m3-26": {
+    "t": "KAKSI KOHTAA",
+    "b": "Kiihota kumppaniasi kahdesta kohdasta yhtä aikaa molemmin käsin neljän minuutin ajan. Anna hänen kertoa, mikä yhdistelmä tuntuu parhaalta.",
+    "n": null
+   },
+   "m3-27": {
+    "t": "REUNALLA",
+    "b": "Vie kumppanisi käsilläsi tai suullasi aivan orgasmin partaalle ja pysähdy. Toista kolme kertaa. Neljännellä kerralla et pysähdy.",
+    "n": "Kysy joka kierroksella."
+   },
+   "m3-28": {
+    "t": "VOIHKAISU",
+    "b": "Kolme minuuttia intiimejä hyväilyjä. Sääntö: vastaanottajan on sanottava ääneen, mitä hän tuntee. Mitään salaamatta.",
+    "n": null
+   },
+   "m3-29": {
+    "t": "PELKÄT HUULET",
+    "b": "Kaksi minuuttia suuseksiä pelkillä huulilla, ilman kieltä. Sitten kaksi minuuttia pelkällä kielellä. Kumppanisi valitsee voittajan.",
+    "n": null
+   },
+   "m3-30": {
+    "t": "KOKO KEHO",
+    "b": "Suutele kumppaniasi varpaista päähän jättämättä yhtään kohtaa väliin. Viisi minuuttia. Intiimit alueet eivät käy oikotiestä.",
+    "n": null
+   },
+   "m3-31": {
+    "t": "RISTIKKÄISET KÄDET",
+    "b": "Hyväilkää toisianne yhtä aikaa kasvokkain kolmen minuutin ajan. Katsokaa toisianne silmiin koko ajan.",
+    "n": null
+   },
+   "m3-32": {
+    "t": "LELU",
+    "b": "Jos teillä on seksilelu, käytä sitä kumppanisi kanssa neljän minuutin ajan hänen ohjeidensa mukaan. Jos ei ole, käytä käsiä ja kirjoittakaa ostos muistiin ensi kertaa varten.",
+    "n": null
+   },
+   "m3-33": {
+    "t": "PAINE",
+    "b": "Kokeile kädelläsi kolmea eri painetta kumppanisi intiimialueelle: hyvin kevyt, keskivahva ja luja. Kumppanisi valitsee, millä jatkat.",
+    "n": null
+   },
+   "m3-34": {
+    "t": "HYRÄILY",
+    "b": "Hyräile suu kiinni jotakin laulua suuseksin aikana. Värinä hoitaa loput. Kolme minuuttia.",
+    "n": null
+   },
+   "m3-35": {
+    "t": "SUUDELMAKYLPY",
+    "b": "Kumppanisi käy vatsalleen. Suutele koko selkä, pakarat ja jalkojen takaosat, ilman kiirettä.",
+    "n": null
+   },
+   "m3-36": {
+    "t": "TIIMALASI",
+    "b": "Kolme minuuttia hyvin hitaita intiimejä hyväilyjä. Joka minuutti kiristät tahtia vähän. Viimeisellä minuutilla annat kaikkesi.",
+    "n": null
+   },
+   "m3-37": {
+    "t": "SUIDEN KIERROS",
+    "b": "Toinen antaa suuseksiä minuutin, sitten vaihdatte. Jatkakaa vuorotellen, kunnes joku pyytää, ettei toinen lopettaisi.",
+    "n": null
+   },
+   "m3-38": {
+    "t": "SOKKONA",
+    "b": "Kumppanisi antaa koskettaa itseään silmät kiinni neljän minuutin ajan. Sinä vaihtelet käsiä, suuta ja henkäyksiä varoittamatta.",
+    "n": null
+   },
+   "m3-39": {
+    "t": "PYYNTÖ",
+    "b": "Kumppanisi sanoo ääneen selvin sanoin, mitä haluaa sinun tekevän nyt. Ja sinä teet sen juuri niin.",
+    "n": "Jos häntä ujostuttaa, hän voi kuiskata sen korvaan."
+   },
+   "m3-40": {
+    "t": "ILMAN KIIRETTÄ",
+    "b": "Kymmenen minuuttia seksiä äärimmäisen hitaasti, kuin teillä olisi kaikki maailman aika. Tahdin kiristäminen on kielletty.",
+    "n": "Hengittäkää yhdessä."
+   },
+   "m3-41": {
+    "t": "KOLME ASENTOA",
+    "b": "Rakastelkaa kolmessa eri asennossa. Kumpikin valitsee yhden, ja kolmannen valitsette yhdessä.",
+    "n": null
+   },
+   "m3-42": {
+    "t": "TUNTEMATTOMAT",
+    "b": "Olette juuri tavanneet baarissa. Toinen kutsuu toisen kotiinsa. Näytelkää kohtausta 15 minuuttia eri nimillä.",
+    "n": "Roolista ei saa pudota."
+   },
+   "m3-43": {
+    "t": "LISÄÄ VAI HITAAMMIN",
+    "b": "Seksin aikana: aina kun toinen sanoo ”lisää”, toinen kiihdyttää. Aina kun toinen sanoo ”hitaammin”, toinen hidastaa. Vain nämä kaksi sanaa.",
+    "n": null
+   },
+   "m3-44": {
+    "t": "SINÄ PÄÄTÄT",
+    "b": "Tämä kortti antaa sinulle vallan: sinä päätät asennon, rytmin ja sen, milloin lopetetaan. Kumppanisi saa sanoa vain kyllä tai turvasananne.",
+    "n": null
+   },
+   "m3-45": {
+    "t": "ULOS MAKUUHUONEESTA",
+    "b": "Jatkakaa jossain muualla kotona: keittiössä, sohvalla, suihkussa. Valitkaa yhdessä ja menkää heti.",
+    "n": "Vetäkää verhot kunnolla kiinni."
+   },
+   "m3-46": {
+    "t": "EI ÄÄNTÄKÄÄN",
+    "b": "Kaksi minuuttia seksiä täydessä hiljaisuudessa, kuin joku voisi kuulla teidät. Ensimmäinen, joka päästää äänen, valitsee itselleen suloisen rangaistuksen.",
+    "n": null
+   },
+   "m3-47": {
+    "t": "HIEROJA",
+    "b": "Toinen on hieroja ja toinen asiakas, joka pyytää erikoiskäsittelyä. Improvisoikaa hierontapöydältä niin pitkälle kuin pääsette.",
+    "n": null
+   },
+   "m3-48": {
+    "t": "TUHMAT SANAT",
+    "b": "Seksin aikana kummankin on sanottava ääneen kolme asiaa, joita rakastaa toisen tekevän itselleen. Kaunistelematta.",
+    "n": null
+   },
+   "m3-49": {
+    "t": "SILMÄT SIDOTTUINA",
+    "b": "Vastaanottajalla on silmät sidottuina viiden minuutin seksin ajan, eikä hän tiedä, mitä seuraavaksi tapahtuu.",
+    "n": "Sopikaa turvasana etukäteen."
+   },
+   "m3-50": {
+    "t": "PIKAPANO",
+    "b": "Teillä on viisi minuuttia, ei yhtään enempää, kuin joku olisi tulossa kotiin. Kaikki on sallittua paitsi riisuutuminen kokonaan.",
+    "n": null
+   },
+   "m3-51": {
+    "t": "KAKSI ORGASMIA",
+    "b": "Tavoite: vastaanottaja saa tänä yönä orgasmin kahdesti. Toisella kerralla eri tekniikalla kuin ensimmäisellä.",
+    "n": "Ilman paineita: matkakin on tärkeä."
+   },
+   "m3-52": {
+    "t": "TAUKO KESKELLÄ",
+    "b": "Kesken kaiken pysähtykää kokonaan minuutiksi irrottamatta toisistanne – vain suudellen. Kun aika on täynnä, jatkakaa entistä kiihkeämmin.",
+    "n": "Tauko nostaa lämpötilaa."
+   },
+   "m3-53": {
+    "t": "OPETTAJA",
+    "b": "Toinen opettaa toiselle vaihe vaiheelta, miten hänelle tuotetaan nautintoa, kuin kyseessä olisi ensimmäinen oppitunti. Oppilas tekee muistiinpanot käsillään.",
+    "n": null
+   },
+   "m3-54": {
+    "t": "VALLANVAIHTO",
+    "b": "Joka toinen minuutti päättäjä vaihtuu. Päättäjä valitsee asennon ja rytmin. Jatkakaa, kunnes joku antaa periksi.",
+    "n": null
+   },
+   "m3-55": {
+    "t": "VALOT PÄÄLLÄ",
+    "b": "Tällä kertaa valot päällä ja katsekontaktissa koko ajan. Ei piiloutumista.",
+    "n": "Jos se tuntuu vaikealta, aloittakaa himmeästä valosta."
+   },
+   "m3-56": {
+    "t": "OVEA VASTEN",
+    "b": "Seisten, ovea tai seinää vasten, niin kauan kuin jalat kestävät. Sen jälkeen jatkatte sänkyyn loppuun asti.",
+    "n": null
+   },
+   "m3-57": {
+    "t": "PALKINTO",
+    "b": "Se, joka tuli ensin edellisessä kortissa – tai se, joka arvotaan – saa kymmenen minuuttia pelkästään omalle nautinnolleen.",
+    "n": "Toinen ei pyydä mitään vastineeksi."
+   },
+   "m3-58": {
+    "t": "VAATEKAAPIN PEILI",
+    "b": "Asettukaa ison peilin eteen ja tehkää se katsoen peilikuvaanne – irrottamatta katsettanne toistenne silmistä peilissä.",
+    "n": null
+   },
+   "m3-59": {
+    "t": "JATKUVA KYLLÄ",
+    "b": "Kymmenen minuuttia, joiden aikana ainoa sallittu sana on ”kyllä”. Jokainen kyllä pyytää lisää. Turvasana on yhä voimassa.",
+    "n": null
+   },
+   "m3-60": {
+    "t": "ILLAN FANTASIA",
+    "b": "Valitkaa yksi fantasioista, joista kerroitte Tunnustuksissa, ja viekää se sänkyyn nyt – versiona, joka tuntuu hyvältä teille molemmille.",
+    "n": null
+   },
+   "m3-61": {
+    "t": "LOPPUUN ASTI",
+    "b": "Ei kortteja, ei sääntöjä, ei kelloa. Tällä kertaa siihen asti, kunnes kumpikin on saanut tarpeeksi. Sen jälkeen pitkä halaus.",
+    "n": null
+   },
+   "m4-17": {
+    "t": "LUSIKKA",
+    "b": "Maatkaa kyljellään peräkkäin. Tunkeutuva osapuoli tulee sisään takaa ja halaa toista vyötäröltä.",
+    "n": "Täydellinen hitaaseen tahtiin ja niskan suutelemiseen."
+   },
+   "m4-18": {
+    "t": "LOOTUS",
+    "b": "Tunkeutuva osapuoli istuu jalat ristissä. Vastaanottava osapuoli istuu hänen päälleen kasvokkain ja kietoo jalat hänen ympärilleen.",
+    "n": "Hyvin intiimi: katsokaa toisianne silmiin."
+   },
+   "m4-19": {
+    "t": "KÄÄNTEINEN COWGIRL",
+    "b": "Tunkeutuva osapuoli makaa selällään. Vastaanottava osapuoli istuu päälle selin ja määrää rytmin nojaten käsillään toisen reisiin.",
+    "n": "Alla olevalla on kädet vapaina selälle ja pakaroille."
+   },
+   "m4-20": {
+    "t": "ALASIN",
+    "b": "Vastaanottava osapuoli makaa selällään ja vetää polvet rintaa vasten. Tunkeutuva osapuoli asettuu päälle kasvokkain.",
+    "n": "Hyvin syvä: aloittakaa hitaasti."
+   },
+   "m4-21": {
+    "t": "TÄHTI",
+    "b": "Vastaanottava osapuoli makaa selällään toinen jalka suorana ja toinen koukussa. Tunkeutuva osapuoli tulee sisään sivulta, vinosti.",
+    "n": "Mukava ja helppo pitää pitkään."
+   },
+   "m4-22": {
+    "t": "SÄNGYN REUNA",
+    "b": "Vastaanottava osapuoli makaa selällään lantio sängyn reunalla ja jalat seisovan kumppanin harteilla.",
+    "n": "Sängyn korkeus ratkaisee."
+   },
+   "m4-23": {
+    "t": "SAMMAKKO",
+    "b": "Vastaanottava osapuoli makaa vatsallaan jalat hieman erillään. Tunkeutuva osapuoli makaa päällä kyynärvarsiinsa nojaten.",
+    "n": "Tyyny lantion alla muuttaa kaiken."
+   },
+   "m4-24": {
+    "t": "KOTTIKÄRRYT",
+    "b": "Vastaanottava osapuoli nojaa käsillään lattiaan. Tunkeutuva osapuoli seisoo ja pitää toisen jalkoja vyötärönsä korkeudella.",
+    "n": "Lyhyt ja hauska. Parhaiten maton päällä."
+   },
+   "m4-25": {
+    "t": "TUOLI",
+    "b": "Tunkeutuva osapuoli istuu tukevalla tuolilla. Vastaanottava osapuoli istuu päälle selin, jalat lattiassa.",
+    "n": "Takana oleva voi hyväillä koko etupuolta."
+   },
+   "m4-26": {
+    "t": "PERHONEN",
+    "b": "Vastaanottava osapuoli makaa pöydän tai sängyn reunalla lantio koholla. Tunkeutuva osapuoli seisoo ja pitää kiinni toisen lantiosta.",
+    "n": "Laittakaa alle pyyhe tai tyyny."
+   },
+   "m4-27": {
+    "t": "SILTA",
+    "b": "Tunkeutuva osapuoli makaa selällään polvet koukussa. Vastaanottava osapuoli istuu päälle kasvot kohti toisen jalkoja ja nojaa käsillään taaksepäin.",
+    "n": "Muuttakaa kulmaa painoa siirtämällä."
+   },
+   "m4-28": {
+    "t": "SYLELY",
+    "b": "Istukaa sängyllä kasvokkain. Vastaanottava osapuoli istuu toisen reisille, ja halaatte toisianne tiukasti.",
+    "n": "Enemmän hankausta kuin liikettä: täydellinen klitorikselle."
+   },
+   "m4-29": {
+    "t": "KAARI",
+    "b": "Tunkeutuva osapuoli istuu polvillaan kantapäiden päällä. Vastaanottava osapuoli istuu päälle selin ja nojaa taaksepäin toisen rintaa vasten.",
+    "n": "Takana olevan kädet ovat vapaina kaikkeen."
+   },
+   "m4-30": {
+    "t": "HISSI",
+    "b": "Seisten: vastaanottava osapuoli nostaa toisen jalkansa tuolille tai sängyn reunalle. Tunkeutuva osapuoli tulee sisään edestä.",
+    "n": "Pituuseron tasaaminen auttaa."
+   },
+   "m4-31": {
+    "t": "SOHVASUUDELMA",
+    "b": "Suuseksiä saava istuu sohvan reunalla jalat levällään. Toinen polvistuu lattialle tyynyn päälle.",
+    "n": "Mukavuus ensin: säästäkää polvia."
+   },
+   "m4-32": {
+    "t": "SEISTEN TAKAA",
+    "b": "Vastaanottava osapuoli seisoo ja kumartuu eteenpäin kädet sängyn päällä. Tunkeutuva osapuoli seisoo takana.",
+    "n": "Toinen käsi lantiolla, toinen vapaana hyväilyyn."
+   },
+   "m4-33": {
+    "t": "KYNTTILÄ",
+    "b": "Vastaanottava osapuoli makaa selällään ja nostaa molemmat suorat jalkansa polvillaan olevan kumppanin toista olkapäätä vasten.",
+    "n": "Yhteen puristetut jalat lisäävät hankausta."
+   },
+   "m4-34": {
+    "t": "69 KYLJELLÄÄN",
+    "b": "Maatkaa kyljellään vastakkaisiin suuntiin, kummankin pää toisen intiimialueen kohdalla. Käyttäkää toisen reittä tyynynä.",
+    "n": "Mukavampi ja kestävämpi kuin klassinen 69."
+   },
+   "m4-35": {
+    "t": "ROOMALAINEN",
+    "b": "Tunkeutuva osapuoli makaa selällään. Vastaanottava osapuoli istuu päälle kasvokkain ja kumartuu eteenpäin, kunnes rinnat koskettavat.",
+    "n": "Suudelmia, hankausta ja lyhyitä liikkeitä."
+   },
+   "m4-36": {
+    "t": "AKROBAATTI",
+    "b": "Vastaanottava osapuoli makaa selällään ja nostaa lantionsa käsillä alaselkää tukien. Tunkeutuva osapuoli on polvillaan ja kannattelee toista.",
+    "n": "Vain jos kummallakin riittää energiaa. Lyhyt mutta kiihkeä."
+   },
+   "z05": {
+    "t": "PÄIVÄN SANA",
+    "b": "Tiivistäkää kumpikin ilta yhteen ainoaan sanaan. Kertokaa sitten, miksi valitsitte sen.",
+    "n": null
+   },
+   "z06": {
+    "t": "VIIMEINEN HELLYYS",
+    "b": "Kysy kumppaniltasi, mihin hän haluaa viimeisen suukon ennen nukahtamista, ja anna se.",
+    "n": null
+   },
+   "z07": {
+    "t": "KIITOS SIITÄ",
+    "b": "Sano kumppanillesi ”kiitos siitä, että…” ja täydennä jollakin konkreettisella tästä illasta.",
+    "n": "Katsoen häntä silmiin."
+   },
+   "z08": {
+    "t": "SEURAAVA YÖ",
+    "b": "Valitkaa jo nyt seuraavan yönne päivä ja merkitkää se puhelimeen. Antakaa tapahtumalle salainen nimi.",
+    "n": null
+   },
+   "z09": {
+    "t": "HENGITTÄKÄÄ YHDESSÄ",
+    "b": "Käykää makuulle sylikkäin ja hengittäkää samaan tahtiin kahden minuutin ajan puhumatta. Antakaa kehon rauhoittua toisen vieressä.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10 000 salaisuutta",
+    "sub": "Kysymyksiä, joilla opitte tuntemaan toisenne joka nurkkaa myöten."
+   },
+   "sincensura": {
+    "nombre": "Sensuroimaton tila",
+    "sub": "Samat yöt, ilman filtteriä."
+   },
+   "afterdark": {
+    "nombre": "Valot pois -pakka",
+    "sub": "Kortteja siihen hetkeen, kun valot sammuvat."
+   },
+   "sinlimites": {
+    "nombre": "Ei rajoja -pakka",
+    "sub": "Pareille, jotka ovat jo kokeilleet kaikkea."
+   },
+   "kamasutra": {
+    "nombre": "Suuri Kamasutra",
+    "sub": "30 asentoa vaihe vaiheelta selitettynä."
+   },
+   "reto30": {
+    "nombre": "30 yön haaste",
+    "sub": "Yksi kortti yössä, kokonainen kuukausi."
+   }
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "por_etapa_posiciones": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11",
+     "m1-16",
+     "m1-17",
+     "m1-18",
+     "m1-19",
+     "m1-20",
+     "m1-21",
+     "m1-22",
+     "m1-23",
+     "m1-24",
+     "m1-25",
+     "m1-26"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15",
+     "m1-27",
+     "m1-28",
+     "m1-29",
+     "m1-30",
+     "m1-31",
+     "m1-32",
+     "m1-33",
+     "m1-34",
+     "m1-35",
+     "m1-36",
+     "m1-37",
+     "m1-38",
+     "m1-39",
+     "m1-40",
+     "m1-41",
+     "m1-42",
+     "m1-43",
+     "m1-44",
+     "m1-45",
+     "m1-46"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07",
+     "m2-16",
+     "m2-17",
+     "m2-18",
+     "m2-19",
+     "m2-20",
+     "m2-21",
+     "m2-22",
+     "m2-23",
+     "m2-24",
+     "m2-25",
+     "m2-26",
+     "m2-27",
+     "m2-28",
+     "m2-29",
+     "m2-30"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15",
+     "w01",
+     "m2-31",
+     "m2-32",
+     "m2-33",
+     "m2-34",
+     "m2-35",
+     "m2-36",
+     "m2-37",
+     "m2-38",
+     "m2-39",
+     "m2-40",
+     "m2-41",
+     "m2-42",
+     "m2-43",
+     "m2-44",
+     "m2-45",
+     "m2-46",
+     "m2-47"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12",
+     "w04",
+     "m3-20",
+     "m3-21",
+     "m3-22",
+     "m3-23",
+     "m3-24",
+     "m3-25",
+     "m3-26",
+     "m3-27",
+     "m3-28",
+     "m3-29",
+     "m3-30",
+     "m3-31",
+     "m3-32",
+     "m3-33",
+     "m3-34",
+     "m3-35",
+     "m3-36",
+     "m3-37",
+     "m3-38",
+     "m3-39"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16",
+     "w02",
+     "w03",
+     "w05",
+     "w06",
+     "w07",
+     "w08",
+     "m3-40",
+     "m3-41",
+     "m3-42",
+     "m3-43",
+     "m3-44",
+     "m3-45",
+     "m3-46",
+     "m3-47",
+     "m3-48",
+     "m3-49",
+     "m3-50",
+     "m3-51",
+     "m3-52",
+     "m3-53",
+     "m3-54",
+     "m3-55",
+     "m3-56",
+     "m3-57",
+     "m3-58",
+     "m3-59",
+     "m3-60",
+     "m3-61"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09",
+     "m4-17",
+     "m4-18",
+     "m4-19",
+     "m4-20",
+     "m4-21",
+     "m4-22",
+     "m4-23",
+     "m4-24",
+     "m4-25",
+     "m4-26",
+     "m4-27",
+     "m4-28",
+     "m4-29",
+     "m4-30",
+     "m4-31",
+     "m4-32",
+     "m4-33",
+     "m4-34",
+     "m4-35",
+     "m4-36"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z05",
+     "z06",
+     "z07",
+     "z08",
+     "z09",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   },
+   "w01": {
+    "q": "A"
+   },
+   "w02": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "w03": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "w04": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral",
+     "accesorios"
+    ]
+   },
+   "w05": {
+    "q": "D",
+    "fl": 3
+   },
+   "w06": {
+    "q": "D",
+    "s": 45,
+    "fl": 3
+   },
+   "w07": {
+    "q": "A",
+    "fl": 3
+   },
+   "w08": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "h11": {
+    "q": "T"
+   },
+   "h12": {
+    "q": "D",
+    "s": 60
+   },
+   "h13": {
+    "q": "T"
+   },
+   "h14": {
+    "q": "A"
+   },
+   "h15": {
+    "q": "T"
+   },
+   "h16": {
+    "q": "D"
+   },
+   "h17": {
+    "q": "T"
+   },
+   "h18": {
+    "q": "A"
+   },
+   "m1-16": {
+    "q": "T"
+   },
+   "m1-17": {
+    "q": "D"
+   },
+   "m1-18": {
+    "q": "T"
+   },
+   "m1-19": {
+    "q": "T"
+   },
+   "m1-20": {
+    "q": "A"
+   },
+   "m1-21": {
+    "q": "T"
+   },
+   "m1-22": {
+    "q": "T"
+   },
+   "m1-23": {
+    "q": "D"
+   },
+   "m1-24": {
+    "q": "T"
+   },
+   "m1-25": {
+    "q": "A"
+   },
+   "m1-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m1-27": {
+    "q": "T"
+   },
+   "m1-28": {
+    "q": "T"
+   },
+   "m1-29": {
+    "q": "T"
+   },
+   "m1-30": {
+    "q": "T"
+   },
+   "m1-31": {
+    "q": "A"
+   },
+   "m1-32": {
+    "q": "T"
+   },
+   "m1-33": {
+    "q": "T"
+   },
+   "m1-34": {
+    "q": "T"
+   },
+   "m1-35": {
+    "q": "A"
+   },
+   "m1-36": {
+    "q": "T"
+   },
+   "m1-37": {
+    "q": "T"
+   },
+   "m1-38": {
+    "q": "T"
+   },
+   "m1-39": {
+    "q": "T"
+   },
+   "m1-40": {
+    "q": "T"
+   },
+   "m1-41": {
+    "q": "T"
+   },
+   "m1-42": {
+    "q": "T"
+   },
+   "m1-43": {
+    "q": "T"
+   },
+   "m1-44": {
+    "q": "T"
+   },
+   "m1-45": {
+    "q": "A"
+   },
+   "m1-46": {
+    "q": "T"
+   },
+   "m2-16": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-17": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-18": {
+    "q": "A"
+   },
+   "m2-19": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-20": {
+    "q": "A"
+   },
+   "m2-21": {
+    "q": "A"
+   },
+   "m2-22": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-23": {
+    "q": "A"
+   },
+   "m2-24": {
+    "q": "A",
+    "s": 240
+   },
+   "m2-25": {
+    "q": "A"
+   },
+   "m2-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-27": {
+    "q": "A"
+   },
+   "m2-28": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-29": {
+    "q": "A"
+   },
+   "m2-30": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-31": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-32": {
+    "q": "A"
+   },
+   "m2-33": {
+    "q": "D",
+    "s": 60
+   },
+   "m2-34": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-35": {
+    "q": "A"
+   },
+   "m2-36": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-37": {
+    "q": "A",
+    "s": 60
+   },
+   "m2-38": {
+    "q": "A"
+   },
+   "m2-39": {
+    "q": "T"
+   },
+   "m2-40": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-41": {
+    "q": "A"
+   },
+   "m2-42": {
+    "q": "D"
+   },
+   "m2-43": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-44": {
+    "q": "A"
+   },
+   "m2-45": {
+    "q": "A",
+    "s": 90
+   },
+   "m2-46": {
+    "q": "A",
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m2-47": {
+    "q": "A"
+   },
+   "m3-20": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-21": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-22": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-23": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-24": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-25": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-26": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-27": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-28": {
+    "q": "T",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-29": {
+    "q": "A",
+    "s": 120,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-30": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-31": {
+    "q": "D",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-32": {
+    "q": "A",
+    "s": 240,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-33": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-34": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-35": {
+    "q": "A",
+    "fl": 2
+   },
+   "m3-36": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-37": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-38": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-39": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-40": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "m3-41": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-42": {
+    "q": "D",
+    "s": 900,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-43": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-44": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-45": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-46": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "m3-47": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-48": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-49": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-50": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-51": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-52": {
+    "q": "D",
+    "s": 60,
+    "fl": 3
+   },
+   "m3-53": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-54": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-55": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-56": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m3-57": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-58": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-59": {
+    "q": "D",
+    "s": 600,
+    "fl": 4
+   },
+   "m3-60": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-61": {
+    "q": "D",
+    "fl": 4
+   },
+   "m4-17": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-18": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-19": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-20": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-21": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-22": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-23": {
+    "q": "D",
+    "pl": 3,
+    "df": 1
+   },
+   "m4-24": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-25": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-26": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-27": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-28": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-29": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-30": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-31": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-32": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-33": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-34": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-35": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-36": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "z05": {
+    "q": "T"
+   },
+   "z06": {
+    "q": "A"
+   },
+   "z07": {
+    "q": "T"
+   },
+   "z08": {
+    "q": "D"
+   },
+   "z09": {
+    "q": "D",
+    "s": 120
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "d78b6d6e8d072f7a5951db149981c36c8308ea8e13cc03731cfee8df16e51d82"
+   ],
+   "sincensura": [
+    "10a63ac880bae4eb16050a82c5e138e635b37d9e3b1b63dfcdba932adc1bd083"
+   ],
+   "afterdark": [
+    "a2f9b4e4279b9b4c6f7974c43698b9a0ab79d3e8150f928eaf1938cf8c631d6c"
+   ],
+   "sinlimites": [
+    "8f7abc2cef575d43022cb9b754e908c3f77ead881d9d6ab607a728a5b0c2e8fd"
+   ],
+   "todo": [
+    "36e18e30ee10c788d72f548d379a918d374f789ce839b0240811bb9729862405"
+   ]
+  },
+  "extras_visibles": false,
+  "por_etapa_cierre": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  }
+ },
+ "extras": {
+  "secretos": {
+   "tit": "10 000 salaisuutta",
+   "lema": "30 salaisuutta. 30 haastetta.",
+   "jak": {
+    "p": [
+     "Jokainen kortti kätkee salaisuuden – sellaisen, jonka parit yleensä pitävät omana tietonaan.",
+     "Lukekaa ne ääneen, vuorotellen ja rauhassa.",
+     "Sitten tulee haaste: tehkää se jo tänä iltana tai sopikaa päivä.",
+     "Sopikaa turvasana ennen kuin aloitatte. Kun jompikumpi sanoo sen, kaikki pysähtyy heti."
+    ],
+    "i": "Lukekaa. Tuntekaa. Ja tehkää se omalla tavallanne."
+   },
+   "cartas": [
+    {
+     "t": "HOTELLI|OMASSA KAUPUNGISSA",
+     "q": "Varasimme hotellihuoneen kymmenen minuutin päästä kotoa. Kirjauduimme sisään erikseen ja tapasimme baarissa kuin kaksi vierasta.",
+     "d": "Suunnitelkaa oma yönne vieraina tässä kuussa."
+    },
+    {
+     "t": "KIRJE",
+     "q": "Kirjoitin hänelle kirjeen kaikesta, mitä halusin hänen tekevän minulle. Hän luki sen ääneen… ja sitten hän teki kaiken.",
+     "d": "Kirjoita omasi jo tänä iltana."
+    },
+    {
+     "t": "PEILI",
+     "q": "Emme olleet koskaan nähneet itseämme ulkopuolelta. Ensimmäisellä kerralla en saanut katsettani irti siitä kuvasta. Nyt meillä on peili sängyn vastapäätä.",
+     "d": "Etsikää peili."
+    },
+    {
+     "t": "MATKA|KOTIIN",
+     "q": "Häiden jälkeen hän kuiskasi korvaani, mitä tekisi minulle, kun pääsemme kotiin. Ne olivat elämäni pisimmät kaksikymmentä minuuttia.",
+     "d": "Kuiskaa lupaus kumppanisi korvaan. Anna sitten odotuksen kestää tunnin."
+    },
+    {
+     "t": "LISTA",
+     "q": "Kirjoitimme kumpikin viisi asiaa, joita kaipasimme, mutta joita emme olleet koskaan uskaltaneet myöntää. Kolme oli samoja.",
+     "d": "Kirjoittakaa listanne. Vaihtakaa ne. Merkitkää yhteiset."
+    },
+    {
+     "t": "HERÄTYS",
+     "q": "Ennen kuin herätyskello soi, hän herätti minut hitaasti huulillaan. Siitä asti en ole voinut unohtaa sitä.",
+     "d": "Laita herätys kaksikymmentä minuuttia aiemmaksi."
+    },
+    {
+     "t": "HÖYRY",
+     "q": "Kylpyhuoneessa kaikki peilit huurtuivat. Vesi kylmeni. Emme edes huomanneet sitä.",
+     "d": "Menkää suihkuun yhdessä tänä iltana. Ilman mitään kiirettä."
+    },
+    {
+     "t": "KUVA",
+     "q": "Kolmelta iltapäivällä hän lähetti yhden ainoan kuvan. Vain solisluun. Loppupäivän en pystynyt keskittymään mihinkään.",
+     "d": "Lähetä huomenna kiusoitteleva kuva. Juuri sopivasti."
+    },
+    {
+     "t": "PÖYDÄN|ALLA",
+     "q": "Koko illallisen ajan hänen kätensä oli polvellani. Kumpikaan meistä ei koskenut jälkiruokaan.",
+     "d": "Kun seuraavan kerran syötte ulkona: yksi käsi, koko ilta."
+    },
+    {
+     "t": "ENSIMMÄINEN|SIDE SILMILLÄ",
+     "q": "Kun hän ensimmäisen kerran sitoi silmäni, jokainen kosketus tuntui kuin aivan ensimmäiseltä.",
+     "d": "Pitäkää silmäsidettä vuorotellen."
+    },
+    {
+     "t": "MEIDÄN|BIISIMME",
+     "q": "Meillä on kappale, jota emme voi enää kuunnella muiden seurassa. Arvaa miksi.",
+     "d": "Valitkaa oma kappaleenne tänä iltana."
+    },
+    {
+     "t": "ÄÄNI-|VIESTI",
+     "q": "Hän oli matkoilla. Lähetin ääniviestin, jota hän ei todellakaan voinut kuunnella keskellä lentokenttää.",
+     "d": "Äänitä sellainen. Lähetä se, kun kumppanisi ei ole ihmisten ilmoilla."
+    },
+    {
+     "t": "JOKU|TOINEN",
+     "q": "Yhtenä yönä olin joku toinen. Uusi nimi, uusi ääni, uudet säännöt. Hän rakasti tutustua minuun uudelleen.",
+     "d": "Esittäydy kumppanillesi jonakin toisena."
+    },
+    {
+     "t": "KEITTIÖ",
+     "q": "Illallinen paloi pohjaan. Se oli joka sekunnin arvoista.",
+     "d": "Aloittakaa jotain ruokaa laittaessanne."
+    },
+    {
+     "t": "EI VIELÄ",
+     "q": "Ensimmäisellä kerralla sanoin ei. Hän ei koskaan painostanut. Puoli vuotta myöhemmin minä pyysin sitä.",
+     "d": "Kertokaa kumpikin yhdestä ”ei vielä” -asiasta, täysin ilman painetta."
+    },
+    {
+     "t": "KYNTTILÄ",
+     "q": "Lämmintä öljyä hierontakynttilästä, pisara pisaralta koko selälle. En tiennyt, että pitäisin siitä niin paljon.",
+     "d": "Kokeilkaa hierontakynttilää: testatkaa lämpötila ensin ranteeseen."
+    },
+    {
+     "t": "PARVEKE",
+     "q": "Ensin me vain suutelimme. Alapuolellamme kaupungin valot. Tunne siitä, että joku melkein näkisi meidät, sai meidät jatkamaan.",
+     "d": "Tänä iltana uudessa paikassa: yksityisessä, mutta ei sängyssänne."
+    },
+    {
+     "t": "VIIKON|ODOTUS",
+     "q": "Teimme sopimuksen: viikko ilman seksiä. Vain hyväilyjä ja kiusoittelua. Seitsemäs yö oli elämämme paras.",
+     "d": "Kokeilkaa kolme päivää. Pelkkää kiusoittelua."
+    },
+    {
+     "t": "PIMEÄSSÄ",
+     "q": "Pimeässä kerroin vihdoin fantasiastani. Hän sytytti yövalon ja sanoi: ’Näytä minulle.’",
+     "d": "Sammuttakaa valot. Kertokaa kumpikin fantasiastanne."
+    },
+    {
+     "t": "HÄNEN|SOLMIONSA",
+     "q": "Hänen solmionsa ranteideni ympärillä. Niin löysällä, että olisin päässyt irti. En halunnut.",
+     "d": "Valitkaa jotain pehmeää. Sitokaa löysästi."
+    },
+    {
+     "t": "KAHDELTA|YÖLLÄ",
+     "q": "Mökki, jonka vuokrasimme viikonlopuksi. Kahdelta yöllä: palju vain meille. Ei uima-asuja. Puhumme siitä yhä.",
+     "d": "Suunnitelkaa viikonloppumatka yhdellä salaisella säännöllä."
+    },
+    {
+     "t": "OHJEET",
+     "q": "Hän sanoi tarkalleen, missä, missä tahdissa ja kuinka kovaa hän halusi. Avioliittomme paras seksi, koska vihdoin tiesin.",
+     "d": "Tänä iltana sinä annat ohjeet. Ääneen."
+    },
+    {
+     "t": "JÄÄ",
+     "q": "Jääpala. Hänen huulensa. Taas jäätä. Menetin laskuista.",
+     "d": "Ottakaa esiin jääpalamuotti."
+    },
+    {
+     "t": "HIERONTA,|MUKA",
+     "q": "Se alkoi oikeana hierontana. Kymmenen minuutin päästä olimme molemmat unohtaneet hieronnan.",
+     "d": "Anna oikea hieronta. Katsotaan, kauanko se kestää."
+    },
+    {
+     "t": "ENSIMMÄISET|VIESTIT",
+     "q": "Luimme uudelleen ensimmäiset viestimme ajalta, jolloin olimme juuri tavanneet. Ja sitten elimme ensimmäisen yömme uudelleen.",
+     "d": "Palatkaa yhdessä alkuun."
+    },
+    {
+     "t": "EI MITÄÄN|ALLA",
+     "q": "Minulla oli mekko, eikä sen alla mitään. Kesken juhlien kuiskasin sen hänen korvaansa.",
+     "d": "Kätke salaisuus vaatteidesi alle. Paljasta se oikealla hetkellä."
+    },
+    {
+     "t": "OHJIEN|LUOVUTUS",
+     "q": "Minä pidän aina ohjat käsissäni. Yhtenä yönä annoin ne hänelle, kokonaan. En ollut koskaan tuntenut itseäni niin vapaaksi.",
+     "d": "Se, joka yleensä ohjaa, antaa tänä iltana ohjata itseään."
+    },
+    {
+     "t": "21.00",
+     "q": "Lounaalla hän kirjoitti: ’Tänä iltana. 21.00. Ole valmis.’ Siinä kaikki. Siitä tuli elämäni pisin iltapäivä.",
+     "d": "Lähetä kutsu. Ilman yksityiskohtia."
+    },
+    {
+     "t": "VIHDOIN|KAHDESTAAN",
+     "q": "Olimme aina olleet hiljaa: lapset, naapurit, tottumus. Ensimmäisenä yönä kahdestaan emme pidätelleet mitään.",
+     "d": "Älä pidättele yhtäkään ääntä tänä iltana."
+    },
+    {
+     "t": "PÄIVÄKIRJA",
+     "q": "Meillä on päiväkirja. Aina kun kokeilemme jotain uutta, kirjoitamme sen muistiin. Se on melkein täynnä.",
+     "d": "Aloittakaa oma päiväkirjanne tänä iltana. Ensimmäinen sivu: tämä peli."
+    }
+   ]
+  },
+  "sincensura": {
+   "tit": "Sensuroimaton tila",
+   "lema": "3 pakkaa, loppuun asti.",
+   "jak": {
+    "p": [
+     "Tämä pakka avaa Lämmittely-, Kiihko- ja Asennot-pakan sensuroimattoman puolen.",
+     "Pelatkaa sitä erikseen tai sekoittakaa jokainen osa oman pakkansa joukkoon.",
+     "Nostakaa kortti yhdessä, lukekaa se ääneen ja noudattakaa sitä pilkulleen.",
+     "Sopikaa turvasana ennen kuin aloitatte. Kun jompikumpi sanoo sen, kaikki pysähtyy heti."
+    ],
+    "i": "Peli, jonka jo tunnette. Ilman jarruja."
+   },
+   "cartas": [
+    {
+     "t": "ILMAN KÄSIÄ|10 MINUUTTIA",
+     "c": "Lämmittely",
+     "p": [
+      "Tasan kymmenen minuutin ajan suutelette ja hyväilette toisianne käyttämättä käsiä. Vain huulet, iho ja henkäykset."
+     ],
+     "i": "Jos käytät käsiä, se maksaa yhden vaatteen."
+    },
+    {
+     "t": "NOLLA|SENTTIÄ",
+     "c": "Lämmittely",
+     "p": [
+      "Lähemmäs. Ja vielä lähemmäs. Iho ihoa vasten, huulten välissä vain henkäys.",
+      "Suuteleminen kielletty. Koskettamisen lopettaminen kielletty."
+     ],
+     "i": "Joka suutelee ensin, riisuu toisen."
+    },
+    {
+     "t": "RIISUKAA|HITAASTI",
+     "c": "Lämmittely",
+     "p": [
+      "Riisukaa toisenne vaate kerrallaan, kokonainen minuutti vaatetta kohden.",
+      "Suutele jokaista paljastuvaa senttiä."
+     ],
+     "i": "Kiirehtiminen kielletty."
+    },
+    {
+     "t": "FANTASIA|ÄÄNEEN",
+     "c": "Lämmittely",
+     "p": [
+      "Kerro kumppanillesi kaikkine yksityiskohtineen, mitä aiot tehdä tänä yönä.",
+      "Ennen kuin olet valmis, sinuun ei saa koskea."
+     ],
+     "i": "Ota kaikki tarvitsemasi aika."
+    },
+    {
+     "t": "KEHON|KARTTA",
+     "c": "Lämmittely",
+     "p": [
+      "Kumppanisi makaa täysin liikkumatta. Suutele tiesi nilkoista kaulaan asti jättämättä yhtään kohtaa väliin…"
+     ],
+     "i": "…varsinkaan niitä keskeltä."
+    },
+    {
+     "t": "ARMOTON|KIUSOITTELU",
+     "c": "Lämmittely",
+     "p": [
+      "Hyväile kaikkialta paitsi sieltä, missä kumppanisi kaipaa eniten.",
+      "Viisi minuuttia."
+     ],
+     "i": "Jos kumppanisi alkaa anoa, lisää minuutti."
+    },
+    {
+     "t": "HIDAS|STRIPTEASE",
+     "c": "Lämmittely",
+     "p": [
+      "Laita kappale soimaan. Riisuudu hitaasti kumppanillesi, kun katsotte toisianne silmiin."
+     ],
+     "i": "Katsoa saa. Koskea ei."
+    },
+    {
+     "t": "KUUMA|HENGITYS",
+     "c": "Lämmittely",
+     "p": [
+      "Pyydä kumppaniasi sulkemaan silmänsä. Anna henkäyksesi vaeltaa hitaasti kaulan, rinnan, vatsan ja reisien yli koskematta ihoon kertaakaan."
+     ],
+     "i": "Anna odotuksen tehdä tehtävänsä."
+    },
+    {
+     "t": "REHELLINEN|VASTAUS",
+     "c": "Lämmittely",
+     "p": [
+      "Kysykää toisiltanne: ”Mitä olet pitkään halunnut kokeilla, mutta häpeät sanoa ääneen?”",
+      "Vastatkaa rehellisesti."
+     ],
+     "i": "Päättäkää sitten, tapahtuuko se tänä yönä."
+    },
+    {
+     "t": "JÄLJET",
+     "c": "Lämmittely",
+     "p": [
+      "Valitse kolme kohtaa kumppanisi kehosta. Suutele niitä niin kauan ja niin kiihkeästi, että niihin jää jäljet."
+     ],
+     "i": "Vain sinne, missä ne voi peittää."
+    },
+    {
+     "t": "SUUSEKSI-|MARATON",
+     "c": "Kiihko",
+     "p": [
+      "Hemmotelkaa toisianne suulla vuorotellen. Viisi minuuttia kumpikin, kolme kierrosta."
+     ],
+     "i": "Kukaan ei saa tulla ennen kuin viimeinen kierros on ohi."
+    },
+    {
+     "t": "ILMAN TAUKOA:|KAKSOISNAUTINTO",
+     "c": "Kiihko",
+     "p": [
+      "Samalla kun rakastelette, jatkat hyväilyä kädellä pysähtymättä: kaksi rytmiä yhtä aikaa."
+     ],
+     "i": "Älä pysähdy sekunniksikaan ennen kuin jompikumpi antaa periksi."
+    },
+    {
+     "t": "LASKEKAA|TAAKSEPÄIN",
+     "c": "Kiihko",
+     "p": [
+      "Aloittakaa sadasta. Jokainen liike on yksi luku: laskekaa ääneen taaksepäin.",
+      "Vaihtakaa tahtia joka kymmenennellä."
+     ],
+     "i": "Teidän on päästävä nollaan asti."
+    },
+    {
+     "t": "JUURI|RAJALLA",
+     "c": "Kiihko",
+     "p": [
+      "Vie kumppanisi orgasmin partaalle viisi kertaa. Lopeta aina juuri ennen."
+     ],
+     "i": "Kuudennella kerralla… älä lopeta."
+    },
+    {
+     "t": "KÄSKY|MINUUTISSA",
+     "c": "Kiihko",
+     "p": [
+      "Laittakaa ajastin. Joka minuutti alla oleva antaa uuden käskyn: nopeammin, hitaammin, syvemmälle, kovempaa, seis."
+     ],
+     "i": "Sitä totellaan heti."
+    },
+    {
+     "t": "TOINEN|KIERROS",
+     "c": "Kiihko",
+     "p": [
+      "Ensimmäisen orgasmin jälkeen ette lepää kahta minuuttia pidempään. Kädet, huulet, mikä tahansa…"
+     ],
+     "i": "…toiseen kierrokseen asti."
+    },
+    {
+     "t": "JOKAINEN|HUONE",
+     "c": "Kiihko",
+     "p": [
+      "Kolme huonetta. Kolme minuuttia jokaisessa."
+     ],
+     "i": "Kukaan ei saa tulla ennen kuin olette käyneet kaikissa kolmessa."
+    },
+    {
+     "t": "TÄYSI|VALAISTUS",
+     "c": "Kiihko",
+     "p": [
+      "Kaikki valot päällä. Ei peittoja, ei mitään, minkä taakse piiloutua, ei suljettuja silmiä.",
+      "Tehkää se niin, että näette toisenne koko ajan."
+     ],
+     "i": "Katsokaa kaikkea."
+    },
+    {
+     "t": "ILMAN|ESTOJA",
+     "c": "Kiihko",
+     "p": [
+      "Tänä yönä ette pidä mitään itsellänne. Jokainen ääni saa kuulua. Jokainen mieleen tuleva sana sanotaan ääneen."
+     ],
+     "i": "Antakaa seinille jotain kuunneltavaa."
+    },
+    {
+     "t": "SIDOTUT KÄDET,|TÄYSI KIIHKO",
+     "c": "Kiihko",
+     "p": [
+      "Sitokaa toisen kädet pään yläpuolelle kiristämättä. Toinen tekee kaiken…"
+     ],
+     "i": "…ja päättää kaikesta."
+    },
+    {
+     "t": "VIUHKA|SENSUROIMATTOMANA",
+     "c": "Asennot",
+     "p": [
+      "Vastaanottava osapuoli nojaa tuolin selkänojaan selkä notkolla.",
+      "Toinen käsi lantiolla, toinen hiuksissa…"
+     ],
+     "i": "…ensin varovasti, sitten ei enää aivan yhtä varovasti."
+    },
+    {
+     "t": "LOOTUS,|VIELÄ TIIVIIMMIN",
+     "c": "Asennot",
+     "p": [
+      "Istukaa kasvokkain ja kietokaa jalat toistenne ympärille. Halatkaa niin tiukasti, ettei väliin jää tilaa.",
+      "Vain lantiot liikkuvat."
+     ],
+     "i": "Silmät auki."
+    },
+    {
+     "t": "SEINÄÄ|VASTEN",
+     "c": "Asennot",
+     "p": [
+      "Seisaaltaan seinää vasten; toinen jalka ilmassa, tukevalla otteella.",
+      "Ei sänkyä. Ei tukea. Ei taukoa."
+     ],
+     "i": "Pitäkää kiinni."
+    },
+    {
+     "t": "SÄNGYN|REUNALLA",
+     "c": "Asennot",
+     "p": [
+      "Vastaanottava osapuoli makaa aivan sängyn reunalla jalat toisen olkapäillä."
+     ],
+     "i": "Syvään ja hitaasti… sitten ei lainkaan hitaasti."
+    },
+    {
+     "t": "KÄÄNTEINEN|RATSASTAJA",
+     "c": "Asennot",
+     "p": [
+      "Päällä, selkä kumppaniisi päin. Alla oleva vain katsoo ja pitää kiinni lantiostasi."
+     ],
+     "i": "Päällä oleva päättää kaikki säännöt."
+    },
+    {
+     "t": "LUSIKKA|SENSUROIMATTOMANA",
+     "c": "Asennot",
+     "p": [
+      "Maatkaa kyljellään, toinen toisen takana. Takana oleva vie käden toisen jalkojen väliin ja kuiskaa korvaan."
+     ],
+     "i": "Älkää lopettako kumpaakaan."
+    },
+    {
+     "t": "NELINKONTIN,|ILMAN FILTTERIÄ",
+     "c": "Asennot",
+     "p": [
+      "Nelinkontin. Kädet tukevasti lantiolla.",
+      "Tahdin määrää vastaanottava osapuoli…"
+     ],
+     "i": "…ja kun tuntuu oikealta, nopeammin."
+    },
+    {
+     "t": "VALTAISTUIN",
+     "c": "Asennot",
+     "p": [
+      "Toinen istuu tuolille. Toinen istuu hajareisin syliin, kasvokkain."
+     ],
+     "i": "Tuoli pysyy paikallaan. Muu ei."
+    },
+    {
+     "t": "KEITTIÖN|TASO",
+     "c": "Asennot",
+     "p": [
+      "Vastaanottava osapuoli istuu keittiön tason tai tukevan pöydän reunalle. Toinen seisoo jalkojen välissä."
+     ],
+     "i": "Illallinen saa odottaa."
+    },
+    {
+     "t": "MAATEN|JA SYVÄLLE",
+     "c": "Asennot",
+     "p": [
+      "Vastaanottava osapuoli makaa vatsallaan jalat yhdessä. Toinen asettuu päälle koko kehollaan."
+     ],
+     "i": "Hitaasti. Syvälle. Tiiviisti."
+    }
+   ]
+  },
+  "afterdark": {
+   "tit": "Valot pois -pakka",
+   "lema": "30 fantasiaa ja kohtausta kahdelle.",
+   "jak": {
+    "p": [
+     "Nostakaa kortti yhdessä ja lukekaa kohtaus ääneen.",
+     "Rekvisiitta? Mitä kotoa löytyy.",
+     "Älkää astuko ulos roolista ennen kuin jompikumpi sanoo seis.",
+     "Sopikaa liikennevalot: vihreä – jatketaan, keltainen – hiljennetään, punainen – kaikki pysähtyy."
+    ],
+    "i": "Jokainen kohtaus tapahtuu rajoissa, jotka olette molemmat hyväksyneet."
+   },
+   "cartas": [
+    {
+     "t": "VIERAS|BAARISSA",
+     "c": "Kohtaus",
+     "p": [
+      "Tapaatte keittiössä kuin ette olisi koskaan nähneet. Toinen on jo paikalla lasi kädessä."
+     ],
+     "lab": "ENSIMMÄINEN REPLIIKKI",
+     "lt": "”Onko tämä paikka vapaa?”"
+    },
+    {
+     "t": "HUONE-|PALVELU",
+     "c": "Kohtaus",
+     "p": [
+      "Toinen asuu hotellissa. Toinen koputtaa oveen tarjotin kädessä."
+     ],
+     "lab": "REKVISIITTA",
+     "lt": "Pyyhe, kylpytakki, mitä tarjottimella onkin.",
+     "i": "”Saako olla vielä jotain muuta?”"
+    },
+    {
+     "t": "TANSSI-|TUNTI",
+     "c": "Kohtaus",
+     "p": [
+      "Laittakaa hidas kappale soimaan. Toinen opettaa; toinen sotkeutuu askeliin.",
+      "Jokainen virhe on korjattava, hyvin läheltä."
+     ],
+     "i": "”Ei… näin.”"
+    },
+    {
+     "t": "TAITEILIJA|JA MUUSA",
+     "c": "Fantasia",
+     "p": [
+      "Toinen poseeraa. Toinen piirtää – tai esittää piirtävänsä – ja ohjaa jokaista yksityiskohtaa.",
+      "Leuka ylös. Olkaimet alas. Vähän vielä…"
+     ],
+     "i": "Taide vie aikaa."
+    },
+    {
+     "t": "KUULUSTELIJA",
+     "c": "Valta",
+     "p": [
+      "Toinen on epäilty, kädet selän takana. Toinen esittää kysymykset.",
+      "Jokainen valhe maksaa yhden vaatteen."
+     ],
+     "i": "”Kerro eilisillasta. Tunti tunnilta. Kuuntelen.”"
+    },
+    {
+     "t": "KYLPYLÄ-|VIIKONLOPPU",
+     "c": "Kohtaus",
+     "p": [
+      "Pyyhe, öljy, himmeä valo. Toinen on asiakas; toinen hieroja, jolla on hyvin tiukat säännöt."
+     ],
+     "i": "”Rentoutukaa. Sanon kyllä, milloin saatte kääntyä.”"
+    },
+    {
+     "t": "TÖIDEN|JÄLKEEN",
+     "c": "Kohtaus",
+     "p": [
+      "Toimisto on tyhjä. Toinen on jäänyt myöhään ”viimeistelemään raporttia”."
+     ],
+     "lab": "REKVISIITTA",
+     "lt": "Kauluspaita, solmio, silmälasit; ruokapöytä saa olla kirjoituspöytä.",
+     "i": "”Sulje ovi.”"
+    },
+    {
+     "t": "VÄÄRÄ|NUMERO",
+     "c": "Fantasia",
+     "p": [
+      "Kirjoitelkaa toisillenne eri huoneista kuin kaksi vierasta, jotka ovat soittaneet väärään numeroon.",
+      "Flirttailkaa, kunnes toinen tulee huoneeseen."
+     ],
+     "i": "Älkää koskaan astuko ulos roolista viesteissä."
+    },
+    {
+     "t": "UNIVORMU",
+     "c": "Asu",
+     "p": [
+      "Improvisoikaa univormu siitä, mitä kotoa löytyy: valkoinen paita, lippalakki, vyö, tarjotin.",
+      "Sen käyttäjä määrää tänä iltana."
+     ],
+     "i": "Säännöt ovat sääntöjä."
+    },
+    {
+     "t": "NAAMIAISET",
+     "c": "Asu",
+     "p": [
+      "Improvisoikaa naamio: vähän pitsiä, huivi, mitä tahansa. Himmeä valo, hidas musiikki.",
+      "Ette tunne toisianne."
+     ],
+     "i": "Tiedätte vain, että haluatte tutustua."
+    },
+    {
+     "t": "KYLLÄ, HERRA.|KYLLÄ, ROUVA.",
+     "c": "Valta",
+     "p": [
+      "Kymmenen minuutin ajan toinen saa vastata vain ”Kyllä, herra” tai ”Kyllä, rouva”.",
+      "Jokaiseen pyyntöön ”kyllä”, rajojenne sisällä."
+     ],
+     "i": "Turvasana on voimassa tässäkin."
+    },
+    {
+     "t": "TUOLI",
+     "c": "Valta",
+     "p": [
+      "Toinen istuu eikä saa liikkua. Toinen kiusoittelee, tulee hyvin lähelle, esittelee itseään…",
+      "…ja päättää jokaisesta kosketuksesta."
+     ],
+     "i": "Kädet pysyvät tuolissa."
+    },
+    {
+     "t": "KOLME|SÄÄNTÖÄ",
+     "c": "Valta",
+     "p": [
+      "Määräävä antaa kolme käskyä. Toinen toteuttaa ne järjestyksessä, kysymättä."
+     ],
+     "i": "Vaihtakaa sitten rooleja."
+    },
+    {
+     "t": "LUPA",
+     "c": "Valta",
+     "p": [
+      "Tänä iltana toisen on pyydettävä lupa kaikkeen: koskemiseen, suutelemiseen, riisumiseen."
+     ],
+     "i": "Pyydä kauniisti."
+    },
+    {
+     "t": "VALOKUVAAJA",
+     "c": "Fantasia",
+     "p": [
+      "Toinen on malli. Toinen johtaa kuvauksia leikkikameralla.",
+      "Jokaisesta uudesta kuvasta lähtee yksi vaate."
+     ],
+     "i": "”Täydellistä. Pysy noin.”"
+    },
+    {
+     "t": "NAAPURI|SOITTAA OVIKELLOA",
+     "c": "Kohtaus",
+     "p": [
+      "Soittakaa omaa ovikelloanne lainataksenne jotain. Toinen avaa oven siinä, mitä hänellä juuri sattuu olemaan päällä."
+     ],
+     "i": "Keskustelu kestää täsmälleen niin kauan kuin kestätte."
+    },
+    {
+     "t": "HENKI-|VARTIJA",
+     "c": "Kohtaus",
+     "p": [
+      "Toinen on VIP-henkilö. Toinen on henkivartija, joka ei saa ylittää rajaa…",
+      "…ennen kuin käsky tulee."
+     ],
+     "i": "Suojele hinnalla millä hyvänsä."
+    },
+    {
+     "t": "PUKUKOODI",
+     "c": "Asu",
+     "p": [
+      "Valitkaa kumpikin yksi vaate, jota toisen on pidettävä loppuillan. Ei mitään muuta."
+     ],
+     "i": "Valituksia ei oteta vastaan."
+    },
+    {
+     "t": "STRIP-|POKERI",
+     "c": "Leikki",
+     "p": [
+      "Jakakaa yksi kortti kummallekin. Korkeimman kortin saanut valitsee: vaate tai käsky."
+     ],
+     "i": "Pelatkaa, kunnes toisella ei ole enää mitään annettavaa."
+    },
+    {
+     "t": "SILKILLÄ|SIDOTTU",
+     "c": "Valta",
+     "p": [
+      "Huivi tai solmio; ranteet löysästi sidottuina, ei koskaan tiukasti, aina helposti avattavissa.",
+      "Se, jonka kädet ovat vapaat, tekee mitä haluaa kymmenen minuuttia."
+     ],
+     "i": "Kysy usein, tuntuuko kaikki hyvältä."
+    },
+    {
+     "t": "KOE-|ESIINTYMINEN",
+     "c": "Kohtaus",
+     "p": [
+      "Toinen etsii jotakuta hyvin erityiseen rooliin. Toisen on voitettava se.",
+      "Rajojenne sisällä kaikki on sallittua."
+     ],
+     "i": "”Näytä, mitä osaat.”"
+    },
+    {
+     "t": "ENSITREFFIT,|UUDELLEEN",
+     "c": "Fantasia",
+     "p": [
+      "Näytelkää ensitreffinne kuin olisitte juuri tavanneet. Samat kysymykset, sama kutkutus."
+     ],
+     "i": "Mutta tällä kertaa ne päättyvät toisin."
+    },
+    {
+     "t": "HUONEEN|AVAIN",
+     "c": "Fantasia",
+     "p": [
+      "Makuuhuoneenne on nyt hotellihuone kaupungissa, jossa kukaan ei tunne teitä. Uudet nimet. Uudet säännöt."
+     ],
+     "i": "Mitä täällä tapahtuu, jää tänne."
+    },
+    {
+     "t": "LÄÄKÄRIN|VASTAANOTTO",
+     "c": "Kohtaus",
+     "p": [
+      "Valkoinen paita saa olla lääkärintakki. Toinen esittää hyvin huolellista lääkäriä. Toinen selittää, mihin ”sattuu”."
+     ],
+     "i": "”Katsotaanpa sitten vähän tarkemmin.”"
+    },
+    {
+     "t": "PALVELUKSESSASI",
+     "c": "Valta",
+     "p": [
+      "Viidentoista minuutin ajan toinen on toisen palveluksessa: juomaa, hierontaa, mitä tahansa."
+     ],
+     "i": "Palveltava vain antaa käskyjä."
+    },
+    {
+     "t": "VAKOOJA",
+     "c": "Leikki",
+     "p": [
+      "Toinen kätkee salaisuuden kehoonsa: sanan, lapun, huulipunajäljen. Toisen on löydettävä se…"
+     ],
+     "i": "…pelkillä käsillä ja huulilla."
+    },
+    {
+     "t": "MYKKÄ-|ELOKUVA",
+     "c": "Fantasia",
+     "p": [
+      "Puhuminen kielletty. Esittäkää fantasia pelkillä eleillä."
+     ],
+     "i": "Jos kumppanisi arvaa oikein, toteutatte sen yhdessä."
+    },
+    {
+     "t": "YKSITYIS-|NÄYTÖS",
+     "c": "Asu",
+     "p": [
+      "Toinen esittelee, mitä vaatekaapista löytyy. Toinen on asiakas ja valitsee, mikä saa jäädä päälle…"
+     ],
+     "i": "…ja mikä lähtee."
+    },
+    {
+     "t": "TÄYSI|PIMEYS",
+     "c": "Fantasia",
+     "p": [
+      "Valot sammuksiin. Puhelimet pois. Ole joku muu: uusi nimi, uusi ääni."
+     ],
+     "i": "Kumppanisi on valloitettava se vieras, joka nyt olet."
+    },
+    {
+     "t": "ROOLIEN|VAIHTO",
+     "c": "Valta",
+     "p": [
+      "Se, joka on tänä iltana määrännyt, tottelee nyt. Se, joka totteli, määrää nyt."
+     ],
+     "i": "Sama peli. Valta on vaihtanut käsiä."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "Ei rajoja -pakka",
+   "lema": "30 korttia. Ei filtteriä.",
+   "jak": {
+    "p": [
+     "Sekoittakaa pakka ja asettakaa se kuvapuoli alaspäin.",
+     "Vuorotelkaa: toinen nostaa kortin ja lukee sen ääneen.",
+     "Tehkää täsmälleen niin kuin siinä lukee. Kumpikin saa ohittaa yhden kortin yössä.",
+     "Sopikaa turvasana ennen kuin aloitatte. Kun jompikumpi sanoo sen, kaikki pysähtyy heti."
+    ],
+    "i": "Aikuisille, jotka molemmat haluavat pelata. Suostumus ensin. Aina."
+   },
+   "cartas": [
+    {
+     "t": "KIELLETTY|KUISKAUS",
+     "c": "Tunnustus",
+     "p": [
+      "Tule lähemmäs. Kuiskaa kumppanisi korvaan tarkalleen, mitä haluat sinulle tapahtuvan nyt."
+     ],
+     "i": "Ilman häpeää. Ilman filtteriä."
+    },
+    {
+     "t": "TOIVE|TOIVETTA VASTAAN",
+     "c": "Halu",
+     "p": [
+      "Sanokaa kumpikin yksi konkreettinen asia, jonka haluatte tänä iltana.",
+      "Molemmat toiveet täytetään; järjestyksellä ei ole väliä."
+     ],
+     "i": "Sano se niin, ettei sitä voi ymmärtää väärin."
+    },
+    {
+     "t": "KIELLETYT|SANAT",
+     "c": "Tunnustus",
+     "p": [
+      "Kerro ääneen fantasiasta, jota kukaan ei ole koskaan kuullut.",
+      "Päättäkää sitten yhdessä: toteutatteko sen heti…"
+     ],
+     "i": "…vai säästättekö sen myöhemmäksi?"
+    },
+    {
+     "t": "JÄÄ|JA TULI",
+     "c": "Aistit",
+     "p": [
+      "Anna jääpalan liukua hitaasti kaulalta rintaan. Kulje sitten sama reitti lämpimin huulin."
+     ],
+     "i": "Ensin kylmä. Sitten tuli."
+    },
+    {
+     "t": "MAUT",
+     "c": "Aistit",
+     "p": [
+      "Jotain makeaa iholle: hunajaa, suklaata, kermaa. Poista se hitaasti. Vain huulilla."
+     ],
+     "i": "Jälkiruokaa ei syödä kiireellä."
+    },
+    {
+     "t": "VAELTAVA|SUUDELMA",
+     "c": "Antautuminen",
+     "p": [
+      "Suutele kumppanisi koko kehoa sentti sentiltä ylhäältä alas. Kädet selän takana koko ajan."
+     ],
+     "i": "Valitse pisin reitti alas."
+    },
+    {
+     "t": "SILMÄ-|SIDE",
+     "c": "Aistit",
+     "p": [
+      "Toisella on silmäside. Toinen valitsee kolme kohtaa, joihin koskea tai joita maistaa, missä järjestyksessä tahansa."
+     ],
+     "i": "Varoittamatta."
+    },
+    {
+     "t": "SILMÄSIDE,|SIDOTUT KÄDET",
+     "c": "Luovutus",
+     "p": [
+      "Toisella on silmäside ja ranteet löysästi sidottuina vaatteella.",
+      "Tasan viisi minuuttia nautintoa suulla."
+     ],
+     "i": "Katsominen kielletty. Vastavuoroisuus kielletty."
+    },
+    {
+     "t": "SIDOTUT KÄDET,|VAPAAT HALUT",
+     "c": "Luovutus",
+     "p": [
+      "Kätesi on sidottu vaatteella. Viiden minuutin ajan kumppanisi päättää, miten ja mihin sinua kosketetaan."
+     ],
+     "i": "Ainoa, mitä voit tehdä, on tuntea."
+    },
+    {
+     "t": "KAKSOIS-|NAUTINTO",
+     "c": "Intensiteetti",
+     "p": [
+      "Huulet ja kädet yhtä aikaa. Vaihda uuteen kohtaan kolmenkymmenen sekunnin välein."
+     ],
+     "i": "Kumppanisi ei saa tietää, mitä tulee seuraavaksi."
+    },
+    {
+     "t": "LEIKKI|REUNALLA",
+     "c": "Kyltymätön",
+     "p": [
+      "Vie kumppanisi huulillasi melkein perille… ja lopeta juuri ennen.",
+      "Odota. Hengitä. Aloita alusta. Kolme kertaa."
+     ],
+     "i": "Vasta sitten: älä lopeta."
+    },
+    {
+     "t": "TASAN|60 SEKUNTIA",
+     "c": "Intensiteetti",
+     "p": [
+      "Molemminpuolista suuseksiä, 69, tasan kuudenkymmenen sekunnin ajan.",
+      "Lopettaminen aiemmin kielletty. Hidastaminen kielletty."
+     ],
+     "i": "Laskekaa ääneen, jos pystytte."
+    },
+    {
+     "t": "KUUMAA|VETTÄ",
+     "c": "Aistit",
+     "p": [
+      "Menkää suihkuun yhdessä. Kuuman veden alla hemmottelet kumppaniasi suullasi, ilman mitään kiirettä."
+     ],
+     "i": "Vesi määrää ajan."
+    },
+    {
+     "t": "TÄYSI|KONTROLLI",
+     "c": "Kontrolli",
+     "p": [
+      "Viiden minuutin ajan toinen päättää: asento, tahti, paine. Toinen tottelee."
+     ],
+     "i": "Ei kysymyksiä."
+    },
+    {
+     "t": "EI SINUN|TAHTISI",
+     "c": "Kontrolli",
+     "p": [
+      "Samalla kun rakastelette, alla oleva määrää tahdin rummuttamalla kevyesti sormilla toisen selkään."
+     ],
+     "i": "Saatte vaihtaa, kun haluatte."
+    },
+    {
+     "t": "ROOLIEN|VAIHTO",
+     "c": "Löytöretki",
+     "p": [
+      "Se, joka on aina päällä… ei tänä iltana. Lempiasennossanne vaihdatte tavalliset roolit."
+     ],
+     "i": "Huomatkaa, mikä muuttuu."
+    },
+    {
+     "t": "ASENTO|SOKKONA",
+     "c": "Löytöretki",
+     "p": [
+      "Valitse asento, jota ette ole koskaan kokeilleet. Älä selitä sitä. Ohjaa kumppanisi siihen vain käsilläsi."
+     ],
+     "i": "Ei sanaakaan."
+    },
+    {
+     "t": "HILJAISUUDEN|LEIKKI",
+     "c": "Rohkeus",
+     "p": [
+      "Tehkää se täydessä hiljaisuudessa. Joka ensimmäisenä sanoo jotain tai päästää äänen, viettää loppuyön nelinkontin."
+     ],
+     "i": "Pure huultasi."
+    },
+    {
+     "t": "KIINTEÄ|KATSE",
+     "c": "Läheisyys",
+     "p": [
+      "Silmät auki. Alusta loppuun. Silmien sulkeminen kielletty, poispäin katsominen kielletty.",
+      "Joka katsoo ensin pois, nostaa seuraavan kortin."
+     ],
+     "i": "Kestäkää."
+    },
+    {
+     "t": "LOPUTON|SUUDELMA",
+     "c": "Läheisyys",
+     "p": [
+      "Rakastellessanne huulenne ovat yhdessä. Älkää katkaisko suudelmaa ennen kuin kaikki on ohi."
+     ],
+     "i": "Hengittäkää toisianne."
+    },
+    {
+     "t": "PEILI",
+     "c": "Peilikuva",
+     "p": [
+      "Etsikää peili. Tehkää se sen edessä ja katsokaa peilikuvaanne."
+     ],
+     "i": "Älkää katsoko pois."
+    },
+    {
+     "t": "SANO SE|ÄÄNEEN",
+     "c": "Ääni",
+     "p": [
+      "Sano kaikki. Ääneen ja yksityiskohtaisesti: mitä tunnet, missä ja kuinka paljon."
+     ],
+     "i": "Joka hetki."
+    },
+    {
+     "t": "MÄÄRÄÄ|TAHTI",
+     "c": "Rytmi",
+     "p": [
+      "Valitkaa kappale. Rakastellessanne liikutte sen tahdissa.",
+      "Kun musiikin tempo kiihtyy, kiihdytätte tekin."
+     ],
+     "i": "Antakaa musiikin päättää."
+    },
+    {
+     "t": "HITAASTI|JA SYVÄLLE",
+     "c": "Rytmi",
+     "p": [
+      "Tasan viiden minuutin ajan teette sen niin hitaasti kuin pystytte. Tempon nostaminen kielletty."
+     ],
+     "i": "Tuntekaa jokainen sentti."
+    },
+    {
+     "t": "KAKSOIS-|RYTMI",
+     "c": "Intensiteetti",
+     "p": [
+      "Aloittakaa hitaasti. Tasan kaksi minuuttia. Vaihtakaa sitten varoittamatta kiihkeään tahtiin.",
+      "Milloin se tapahtuu, päättää vastaanottava osapuoli."
+     ],
+     "i": "Olkaa valmiina."
+    },
+    {
+     "t": "NOUSEVA|TAHTI",
+     "c": "Rytmi",
+     "p": [
+      "Aloittakaa hyvin hitaasti. Joka minuutti vähän nopeammin. Kiihdyttäkää, kunnes molemmat tulette."
+     ],
+     "i": "Loppuun asti."
+    },
+    {
+     "t": "KOLME ASENTOA,|YKSI MAALI",
+     "c": "Intensiteetti",
+     "p": [
+      "Vaihtakaa asentoa yhdeksänkymmenen sekunnin välein. Ei taukoa välissä.",
+      "Älkää lopettako ennen kuin jompikumpi tulee."
+     ],
+     "i": "Paikoillenne. Valmiit. Vaihto."
+    },
+    {
+     "t": "UUSI|PAIKKA",
+     "c": "Löytöretki",
+     "p": [
+      "Lähtekää makuuhuoneesta. Olohuone, keittiö, suihku, eteinen: mikä tahansa paikka, jossa ette ole vielä tehneet sitä."
+     ],
+     "i": "Tänä iltana, juuri siellä."
+    },
+    {
+     "t": "PIDENNYS",
+     "c": "Rauha",
+     "p": [
+      "Ensimmäisen orgasmin jälkeen ette lopeta. Vielä viisi minuuttia pehmeitä, hitaita hyväilyjä tavoittelematta uutta…"
+     ],
+     "i": "…ellei se tule itsestään."
+    },
+    {
+     "t": "VIIMEINEN|TUNNUSTUS",
+     "c": "Rauha",
+     "p": [
+      "Kun kaikki on ohi: halatkaa. Kertokaa kumpikin fantasiasta, jota haluatte kokeilla ensi kerralla."
+     ],
+     "i": "Tästä alkaa seuraava peli."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

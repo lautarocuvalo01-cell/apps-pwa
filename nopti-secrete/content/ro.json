@@ -1,0 +1,3780 @@
+{
+ "data": {
+  "lang": "ro",
+  "marca": "Nopți Secrete",
+  "mono": "NS",
+  "ui": {
+   "juego": "Joc de cărți pentru cupluri · 18+",
+   "idioma": "Limba",
+   "portada_lema": "O noapte în care să vă redescoperiți.",
+   "empezar": "Începeți noaptea",
+   "empezar_sub": "O noapte ghidată, pas cu pas. Ritmul îl stabiliți voi.",
+   "seguir_noche": "Continuați de unde ați rămas",
+   "libre": "Alegeți un pachet",
+   "libre_sub": "Pentru când știți deja ce vreți să jucați.",
+   "como": "Cum se joacă",
+   "imprimir": "Cărți de imprimat",
+   "imprimir_sub": "Toate cărțile ({n}) · 9 pe pagină, gata de decupat",
+   "imprimir_btn": "Printează cărțile",
+   "imprimir_ayuda": "Se va deschide fereastra de printare. Alege imprimanta și decupează pe linia punctată.",
+   "paso": "Pasul {n} din 4",
+   "siguiente": "Mai departe",
+   "atras": "Înapoi",
+   "nombres_tit": "Cine joacă în seara asta?",
+   "nombres_sub": "Așa aplicația știe cine e la rând. Merg și poreclele.",
+   "nombre1_ph": "Numele tău",
+   "nombre2_ph": "Numele persoanei iubite",
+   "nombre1_def": "Jucător 1",
+   "nombre2_def": "Jucător 2",
+   "ambiente_tit": "Creați atmosfera",
+   "ambiente_sub": "Nimic din toate astea nu e obligatoriu, dar face toată diferența.",
+   "ambiente": [
+    "Lumină difuză sau câteva lumânări",
+    "Muzică încet, pe fundal",
+    "Ceva bun de băut",
+    "Telefoanele pe silențios",
+    "Timp, fără nicio grabă"
+   ],
+   "pacto_tit": "Înainte să începeți, o înțelegere",
+   "pacto": [
+    "Limitele le stabiliți voi. Puteți sări peste orice carte, fără explicații.",
+    "Contează doar un „da” spus cu chef. Dacă unul dintre voi ezită, e „nu”.",
+    "Ce se întâmplă în joc rămâne în joc."
+   ],
+   "palabra_tit": "Cuvântul vostru de siguranță",
+   "palabra_sub": "Dacă unul dintre voi îl spune, totul se oprește, fără întrebări. Alegeți unul sau scrieți-l pe al vostru.",
+   "palabras": [
+    "Ananas",
+    "Semafor",
+    "Pauză"
+   ],
+   "palabra_ph": "Alt cuvânt",
+   "pacto_ok": "Ne-am înțeles",
+   "etapa_de": "Etapa {n} din {total}",
+   "empezar_etapa": "Începem",
+   "cartas_etapa": "Cărți în etapa asta: {n}",
+   "turno_uno": "La rând: {a}",
+   "turno_dos": "Amândoi, împreună",
+   "turno_turnos": "Începe {a}, apoi {b}",
+   "toca": "Atingeți cartea ca s-o întoarceți",
+   "hecho": "Gata, următoarea",
+   "pasar": "Pas",
+   "pasada": "Fără explicații. Uite alta.",
+   "timer_iniciar": "Pornește {t}",
+   "timer_pausa": "Pauză",
+   "timer_seguir": "Continuă",
+   "timer_fin": "Timpul a expirat!",
+   "recordatorio": "Cuvânt de siguranță: {p}",
+   "intensidad": "Intensitate",
+   "placer": "Plăcere",
+   "dificultad": "Dificultate",
+   "check_tit": "Cum vă simțiți?",
+   "check_sub": "Ați terminat „{etapa}”. Priviți-vă o clipă înainte să alegeți.",
+   "subir": "Mai urcăm puțin",
+   "subir_sub": "Trecem la „{siguiente}”",
+   "otra": "Încă una la fel",
+   "otra_sub": "Încă nu vreți să treceți mai departe",
+   "bajar": "Coborâm puțin",
+   "bajar_sub": "Ne întoarcem la ceva mai liniștit",
+   "terminar": "Ne oprim aici în seara asta",
+   "terminar_sub": "Trecem la final",
+   "fin_tit": "Noapte bună",
+   "fin_sub": "Cărți jucate: {n}. Ați ajuns până la „{etapa}”.",
+   "fin_frase": "Ce s-a întâmplat în joc rămâne în joc.",
+   "otra_noche": "Încă o noapte de joc",
+   "inicio": "Înapoi la început",
+   "salir": "Ieșire",
+   "salir_tit": "Încheiați noaptea aici?",
+   "salir_si": "Da, mergem la final",
+   "salir_no": "Mai jucăm",
+   "mazos_tit": "Pachetele",
+   "mazos_sub": "Alegeți unul și amestecați. Fără ordine, fără reguli în plus.",
+   "n_cartas": "Cărți: {n}",
+   "mezclar": "Amestecă",
+   "anterior": "Precedenta",
+   "volver": "Înapoi",
+   "carta_de": "Cartea {n} din {total}",
+   "instalar": "Ca s-o aveți mereu la îndemână: pe iPhone, atingeți Distribuie și apoi „Adaugă pe ecranul principal”. Pe Android, deschideți meniul ⋮ și alegeți „Adaugă pe ecranul de pornire”.",
+   "reglas": [
+    [
+     "h",
+     "Noaptea ghidată"
+    ],
+    [
+     "p",
+     "E cel mai bun mod de a juca prima dată. Aplicația începe cu întrebări ușoare și crește temperatura încet, etapă cu etapă. După fiecare etapă vă întreabă cum vă simțiți: puteți urca, rămâne unde sunteți, coborî sau încheia."
+    ],
+    [
+     "h",
+     "Cine e la rând"
+    ],
+    [
+     "p",
+     "Pe fiecare carte scrie cine e la rând. Unele sunt pentru unul dintre voi, altele pentru amândoi împreună, iar la altele răspundeți pe rând."
+    ],
+    [
+     "h",
+     "Dacă o carte nu vă place"
+    ],
+    [
+     "p",
+     "Dacă o carte nu e pentru voi, atingeți „Pas” și primiți alta. Nu trebuie să explicați nimic."
+    ],
+    [
+     "h",
+     "Cele 3 reguli de aur"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "Limitele le stabiliți voi. Întotdeauna."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Contează doar un „da” spus cu chef. Dacă unul dintre voi ezită, e „nu”. Cuvântul de siguranță oprește totul."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "Ce se întâmplă în joc rămâne în joc. Fără judecăți și fără reproșuri după."
+    ],
+    [
+     "h",
+     "Ai nevoie de ajutor?"
+    ]
+   ],
+   "noche_tit": "Noaptea voastră, pe măsura voastră",
+   "tiempo_tit": "Cât timp aveți?",
+   "tiempos": [
+    [
+     "Puțin",
+     "Cam 30 de minute"
+    ],
+    [
+     "O oră",
+     "Fără să vă uitați la ceas"
+    ],
+    [
+     "Toată noaptea",
+     "Fără nicio grabă"
+    ]
+   ],
+   "afuera_tit": "Vreți să lăsați ceva deoparte?",
+   "afuera_sub": "Ce bifați nu va apărea în noaptea asta.",
+   "afuera": {
+    "oral": "Sex oral",
+    "roles": "Jocuri de rol",
+    "accesorios": "Gheață și oglinzi",
+    "exigentes": "Poziții dificile"
+   },
+   "nada_afuera": "Nimic, vrem tot",
+   "extras_tit": "Pachete în plus",
+   "extras_sub": "Pentru când vreți să mergeți mai departe.",
+   "bloqueado": "Blocat",
+   "desbloqueado": "Deblocat",
+   "codigo_tit": "Deblochează „{mazo}”",
+   "codigo_sub": "L-ai cumpărat deja? Codul e în e-mailul de la cumpărare.",
+   "codigo_ph": "Codul tău",
+   "codigo_ok": "Deblochează",
+   "codigo_mal": "Codul nu funcționează. Verifică dacă e scris corect, fără spații.",
+   "comprar": "Încă nu-l am",
+   "comprar_pronto": "În curând îl vei putea lua direct de aici.",
+   "cerrar": "Închide",
+   "desbloquear_btn": "Deblochează · {precio}",
+   "pago_seguro": "Plată securizată cu Apple Pay, Google Pay sau card. Pachetul se deblochează imediat după plată.",
+   "ya_lo_tengo": "L-am cumpărat deja",
+   "ya_lo_tengo_txt": "Actualizează cumpărăturile sau deschide linkul de deblocare din comandă.",
+   "desbloqueado_toast": "Pachet deblocat. Distracție plăcută!",
+   "vista_previa": "Așa arată o carte",
+   "mazo_extra": "Pachet în plus",
+   "fin_upsell_tit": "Vreți o noapte cu totul altfel?",
+   "fin_upsell_sub": "„{mazo}” aduce 30 de cărți noi pentru data viitoare.",
+   "ver_mazo": "Vezi pachetul",
+   "codigo_invalido_link": "Linkul de deblocare nu e valid. Scrie-ne și rezolvăm.",
+   "pdf_app_tit": "JUCAȚI-L ȘI ÎN APLICAȚIE",
+   "pdf_app_sub": "Scanați codul cu telefonul și „{mazo}” se deblochează singur în aplicația voastră.",
+   "up_tit": "Ce încă n-ați îndrăznit să jucați",
+   "up_sub": "Cărți care nu sunt în jocul vostru. Le deblocați într-un minut.",
+   "incluye": "Câteva dintre cărți",
+   "y_mas": "și încă {n}",
+   "combo_tit": "Toate cele {n} pachete împreună",
+   "combo_sub": "Toate pachetele în plus deodată, mai ieftin decât separat.",
+   "combo_btn": "Deblochează toate cele {n} · {precio}",
+   "hasta_off": "până la −{n}%",
+   "off_badge": "−{n}%",
+   "ya_compraste": "L-ai cumpărat deja? Actualizează cumpărăturile ca să se deschidă.",
+   "noche_n": "Noaptea {n}",
+   "juega_1": "Se joacă pe un singur telefon, amândoi.",
+   "juega_2": "Nu trebuie să printați nimic: dați-vă telefonul de la unul la altul și întoarceți fiecare carte.",
+   "juega_3": "Preferați hârtia? Aveți toate cărțile gata de printat.",
+   "pdf_btn": "Descarcă pentru printat",
+   "pdf_sub": "{n} cărți · 9 pe o foaie A4",
+   "fav_si": "Salvează la favorite",
+   "fav_no": "Scoate din favorite",
+   "favs_tit": "Favorite",
+   "favs_sub": "Cărțile pe care le-ați marcat cu inimioară.",
+   "sorpresa": "Modul surpriză",
+   "sorpresa_sub": "Cărți la întâmplare dintre cele pe care nu le-ați jucat încă.",
+   "ctrl_otra": "Încă una",
+   "ctrl_bajar": "Mai domol",
+   "ctrl_terminar": "Gata",
+   "toast_otra": "Mai adăugăm o carte",
+   "toast_bajar": "Revenim la ceva mai liniștit"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Spargem gheața",
+    "sub": "Începem râzând.",
+    "intro": "Întrebări ușoare și puțină joacă, ca să intrați în atmosferă. Aici încă nu roșește nimeni."
+   },
+   "complicidad": {
+    "nombre": "Complicitate",
+    "sub": "Și vorba e o atingere.",
+    "intro": "Amintiri, dorințe și lucruri nespuse. Fără grabă: ascultați-vă cu adevărat."
+   },
+   "confesiones": {
+    "nombre": "Mărturisiri",
+    "sub": "Ce n-ați îndrăznit niciodată să spuneți.",
+    "intro": "Întrebările devin mai intime. Răspundeți sincer, chiar dacă roșiți puțin."
+   },
+   "caricias": {
+    "nombre": "Mângâieri",
+    "sub": "Încet, piele pe piele.",
+    "intro": "Acum intră în joc și corpul, dar fără grabă. Încet e mai bine."
+   },
+   "tension": {
+    "nombre": "Tensiune",
+    "sub": "Priviri, atingeri ușoare, răbdare.",
+    "intro": "Provocări ca să vă ațâțați fără să mergeți până la capăt. Farmecul e în așteptare."
+   },
+   "fuego": {
+    "nombre": "Foc mocnit",
+    "sub": "Mâini, gură și fără grabă.",
+    "intro": "Dorința e deja acolo. Cărțile astea sunt ca să vă dăruiți plăcere pe rând, cu timp și vorbind."
+   },
+   "sinfrenos": {
+    "nombre": "Fără frâne",
+    "sub": "Când nu mai e nevoie să așteptați.",
+    "intro": "Jocuri de ritm, de rol și de abandon. Nu uitați cuvântul de siguranță."
+   },
+   "posiciones": {
+    "nombre": "Poziții",
+    "sub": "Fiecare cu plăcerea și dificultatea ei.",
+    "intro": "De la cele mai simple la cele mai îndrăznețe. Încercați-le pe cele care vă tentează."
+   },
+   "cierre": {
+    "nombre": "Tandrețe",
+    "sub": "Coborâm încet, împreună.",
+    "intro": "Noaptea se termină cum a început: vorbind. Cărțile astea sunt ca să aveți grijă unul de altul."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "PRIMA IMPRESIE",
+    "b": "Spune-i persoanei iubite primul lucru pe care l-ai gândit când v-ați cunoscut. Fără filtru.",
+    "n": "Aveți voie să râdeți."
+   },
+   "h02": {
+    "t": "TREI CUVINTE",
+    "b": "Descrie persoana iubită în trei cuvinte. Apoi e rândul ei să te descrie pe tine.",
+    "n": null
+   },
+   "h03": {
+    "t": "ADEVĂR SAU MINCIUNĂ",
+    "b": "Spune două lucruri despre tine pe care persoana iubită nu le știe: unul adevărat și unul inventat. Trebuie să ghicească care e care.",
+    "n": null
+   },
+   "h04": {
+    "t": "COLOANA SONORĂ",
+    "b": "Alege melodia pe care ai pune-o pe fundal în noaptea asta. Puneți-o acum.",
+    "n": null
+   },
+   "h05": {
+    "t": "ÎNTÂLNIREA DEZASTRU",
+    "b": "Care a fost cea mai dezastruoasă sau cea mai amuzantă întâlnire a voastră? Povestiți-o împreună, fiecare cu versiunea lui.",
+    "n": null
+   },
+   "h06": {
+    "t": "ARMA SECRETĂ",
+    "b": "Ce face persoana iubită de te dezarmează complet, chiar dacă nici nu-și dă seama?",
+    "n": "Un gest, o privire, un cuvânt."
+   },
+   "h07": {
+    "t": "COMPLIMENTUL NOU",
+    "b": "Fă-i persoanei iubite un compliment pe care nu i l-ai făcut niciodată.",
+    "n": "Privind-o în ochi."
+   },
+   "h08": {
+    "t": "TOASTUL",
+    "b": "Ridicați paharele. Fiecare ține un toast pentru ceva ce adoră la celălalt.",
+    "n": null
+   },
+   "h09": {
+    "t": "INTERZIS SĂ RÂZI",
+    "b": "Priviți-vă în ochi 30 de secunde fără să vorbiți. Cine râde primul îi dă celuilalt un sărut.",
+    "n": null
+   },
+   "h10": {
+    "t": "PRIMUL SĂRUT",
+    "b": "Dă-i persoanei iubite un sărut oriunde, numai pe gură nu. Apoi alege unde va fi următorul.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "PRIMA SCÂNTEIE",
+    "b": "Spune-i persoanei iubite momentul exact în care ți-ai dat seama că îți place. Ce ai văzut, ce ai gândit și ce ai simțit în corp.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "HARTA PLĂCERII",
+    "b": "Numește trei locuri de pe corpul tău unde adori atingerile, poate chiar unele pe care nu le-ai cerut niciodată cu voce tare.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "FANTEZIA SECRETĂ",
+    "b": "Dezvăluie o fantezie pe care n-ai povestit-o nimănui. Nu trebuie s-o trăiți în noaptea asta: doar s-o spui cu voce tare e deja intimitate.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "CE MĂ EXCITĂ",
+    "b": "Numește trei lucruri la persoana iubită, fizice sau nu, care te aprind.",
+    "n": "Privește-o în ochi cât vorbești."
+   },
+   "m1-05": {
+    "t": "AMINTIRE FIERBINTE",
+    "b": "Alegeți împreună cel mai frumos moment intim pe care l-ați trăit și povestiți-l în detaliu: unde a fost, cum a fost și ce l-a făcut unic.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "DA, NU, POATE",
+    "b": "Spuneți fiecare un lucru pe care ați vrut mereu să-l încercați, unul care nu vă atrage și unul care vă stârnește curiozitatea.",
+    "n": "Fără judecăți."
+   },
+   "m1-07": {
+    "t": "MĂRTURISIRE",
+    "b": "Mărturisește ceva ce ai gândit despre persoana iubită săptămâna asta și nu i-ai spus.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "NOAPTEA PERFECTĂ",
+    "b": "Descrie cum ar începe o noapte perfectă în doi, pas cu pas, din clipa în care intrați pe ușă.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "COMPLIMENTUL INTERZIS",
+    "b": "Spune un lucru foarte concret pe care îl adori la felul în care te atinge sau te sărută persoana iubită.",
+    "n": "Nu te zgârci la detalii."
+   },
+   "m1-10": {
+    "t": "CE NU ȘTII DESPRE MINE",
+    "b": "Dezvăluie o plăcere sau o dorință pe care persoana iubită probabil încă n-o cunoaște.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "CUVÂNTUL DE SIGURANȚĂ",
+    "b": "Alegeți împreună un cuvânt de siguranță pentru noaptea asta și vorbiți despre ce înseamnă să aveți grijă unul de altul în timpul jocului.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "CORPUL ÎN CUVINTE",
+    "b": "Descrie cu voce tare corpul persoanei iubite, ca și cum i l-ai povesti cuiva care nu l-a văzut niciodată.",
+    "n": "Cu toată admirația."
+   },
+   "m1-13": {
+    "t": "UN RITUAL NOU",
+    "b": "Ce mângâiere sau ce gest al persoanei iubite v-ar plăcea să devină un obicei?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "FĂRĂ RUȘINE",
+    "b": "Completează fraza privind-o pe persoana iubită în ochi: „Te doresc atât de mult, încât…”",
+    "n": null
+   },
+   "m1-15": {
+    "t": "PERMISIUNE",
+    "b": "Spune-i persoanei iubite ce are voie să-ți facă în noaptea asta. Apoi întreab-o ce ai voie tu.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "RESPIRAȚIE",
+    "b": "Fără sărut: apropie buzele de gâtul, urechea sau umărul persoanei iubite și expiră foarte încet, timp de 30 de secunde. Nicio atingere, doar căldura respirației tale.",
+    "n": "Apoi mută-te în alt loc."
+   },
+   "m2-02": {
+    "t": "CINCI CENTIMETRI",
+    "b": "Apropiați-vă fețele până la cinci centimetri. Păstrați distanța asta două minute, fără să vă sărutați sau să vă atingeți. Doar respirație și priviri.",
+    "n": "Cine cedează primul pierde."
+   },
+   "m2-03": {
+    "t": "DĂ-I O NOTĂ!",
+    "b": "Unul dintre voi numește ceva intim. Celălalt răspunde cu o notă de la 1 la 10, după cât chef are. La 7 sau mai mult, vorbiți despre când.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "URMA INVIZIBILĂ",
+    "b": "Fără atingere, desenează cu degetul în aer drumul pe care ți-ar plăcea să-l parcurgi pe corpul celuilalt. Celălalt îl urmărește cu privirea și spune ce simte în fiecare punct.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "TOT SPATELE",
+    "b": "Persoana iubită se întinde pe burtă. Plimbă vârfurile degetelor pe tot spatele, fără să apeși, ca și cum ai desena. De la umeri până la talie.",
+    "n": "Încet, fără să sari peste niciun colț."
+   },
+   "m2-06": {
+    "t": "JOCUL PE SCAUN",
+    "b": "Persoana iubită stă pe scaun, iar tu stai în picioare în fața ei. Fără să te așezi în brațele ei și fără sărut pe gură: seduce-o trei minute doar prin apropiere, mângâieri pe gât și pe urechi, și cuvinte.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "ÎN DIRECT",
+    "b": "Persoana iubită închide ochii și descrie cu voce tare ce simte în timp ce o atingi. Pe loc și în detaliu. Tu te ghidezi după ce auzi.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "MAI SUS NU",
+    "b": "Începe de la tălpile persoanei iubite și urcă încet cu mâinile până la genunchi. Niciun centimetru mai sus. Repetă de trei ori.",
+    "n": "Regula că mai sus nu ai voie face parte din joc."
+   },
+   "m2-09": {
+    "t": "ZONA INTERZISĂ",
+    "b": "Fiecare alege un loc de pe corpul celuilalt care rămâne interzis timp de 15 minute. Când știi că acolo nu ai voie să atingi, totul se schimbă.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "TEMPERATURA",
+    "b": "Cu palma deschisă și apoi strânsă, explorează diferite locuri ale persoanei iubite: gâtul, spatele, burta, mâinile. Unde e cel mai cald?",
+    "n": "Spuneți-vă apoi ce diferențe ați simțit."
+   },
+   "m2-11": {
+    "t": "OCHII ÎNCHIȘI",
+    "b": "Persoana iubită închide ochii. Tu faci un singur lucru: ce vrei și unde vrei. Trebuie să ghicească exact ce a fost.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "CU ÎNCETINITORUL",
+    "b": "În picioare, strâns îmbrățișați, mișcați-vă ca la dans, dar cu încetinitorul. Fără muzică: singurul ghid e corpul celuilalt.",
+    "n": "Timp de trei minute."
+   },
+   "m2-13": {
+    "t": "DISTANȚĂ ZERO",
+    "b": "Lipiți unul de altul, corp la corp, fără să vă mișcați, timp de două minute. Nu e o îmbrățișare de consolare: sunteți aici pe deplin unul pentru altul.",
+    "n": "Încercați să respirați în același ritm."
+   },
+   "m2-14": {
+    "t": "JOKERUL SIMȚURILOR",
+    "b": "Persoana iubită alege un simț: văzul, auzul, atingerea sau mirosul. Ai trei minute să-l stârnești în cel mai creativ mod posibil.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "MAREA PERMISIUNE",
+    "b": "Fiecare îi spune celuilalt un singur lucru pe care are voie să-l facă în noaptea asta fără să mai întrebe.",
+    "n": "E valabil până la răsărit."
+   },
+   "m3-01": {
+    "t": "3 MINUTE",
+    "b": "Sex oral exact trei minute, fără pauză. Tu nu schimbi nici tehnica, nici locul. Persoana iubită nu ghidează cu mâinile.",
+    "n": "La final, schimbați rolurile."
+   },
+   "m3-02": {
+    "t": "DOAR BUZELE",
+    "b": "Sex oral fără mâini: doar buze, limbă și respirație. Mâinile tale se odihnesc pe șoldurile persoanei iubite, fără să apese. Cinci minute fără să încălcați regula.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "PUNCTUL G",
+    "b": "Stimulează cu mâinile doar punctul G sau prostata persoanei iubite, timp de patru minute. Nicăieri altundeva. Pe parcurs, îți spune ce vrea: mai tare, mai ușor, mai încet.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "CLITORISUL",
+    "b": "Stimulează cu mâinile clitorisul persoanei iubite timp de cinci minute, urmându-i indicațiile întocmai. Fără improvizații.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "SFÂRCURILE",
+    "b": "Zece minute doar pentru sfârcurile persoanei iubite: limbă, buze și o apăsare ușoară a degetelor. Fără să cobori și fără să te ocupi de altceva.",
+    "n": "Secretul: alternează presiunea și temperatura."
+   },
+   "m3-06": {
+    "t": "PERINEUL",
+    "b": "Stimulează din exterior perineul persoanei iubite, zona dintre organele genitale și anus, cu o presiune blândă, în cerc. La bărbat intensifică totul; la femeie trezește punctul G din exterior.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "ȘOLDURILE",
+    "b": "Sex în care totul se învârte în jurul mișcării șoldurilor. Cinci minute fără să schimbați poziția: jucați-vă cu ritmul, adâncimea și unghiul.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "STĂPÂNUL RITMULUI",
+    "b": "În timpul sexului, cine e dedesubt sau în față dă tot ritmul din șolduri. Cine e deasupra sau în spate doar urmează.",
+    "n": "Fără să preluați controlul, niciodată."
+   },
+   "m3-09": {
+    "t": "RITM DUBLU",
+    "b": "În timpul sexului, adăugați și stimularea clitorisului cu mâna. Sincronizați cele două ritmuri. Scopul: să ajungeți la orgasm împreună.",
+    "n": "Vorbiți tot timpul."
+   },
+   "m3-10": {
+    "t": "MINUTUL DE AUR",
+    "b": "Șaizeci de secunde de intensitate maximă, fără limite, dând totul. Apoi șaizeci de secunde de pauză totală, fără să vă atingeți.",
+    "n": "Repetați ciclul de trei ori."
+   },
+   "m3-11": {
+    "t": "NUMĂRĂTOAREA INVERSĂ",
+    "b": "Aveți 15 minute ca amândoi să ajungeți la orgasm. Dacă nu reușiți, o luați de la capăt. Dacă reușiți, cine a ajuns primul alege următoarea carte.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "20 DE MINUTE",
+    "b": "Douăzeci de minute de sex oral, pe rând: cinci pentru unul, cinci pentru celălalt, și iar de la început. Cronometrul e singura regulă.",
+    "n": "Interzis să vă opriți mai devreme."
+   },
+   "m3-13": {
+    "t": "GHEAȚA CĂLĂTOARE",
+    "b": "În plină intimitate, plimbă un cub de gheață pe spatele, gâtul și pieptul persoanei iubite. Contrastul dintre cald și rece schimbă totul.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "CĂLDURA GURII",
+    "b": "Înainte de sexul oral, ia o gură de apă foarte rece sau călduță, fără să te arzi. Temperatura gurii tale schimbă complet senzația.",
+    "n": "Alternați pe parcurs."
+   },
+   "m3-15": {
+    "t": "HOTELUL",
+    "b": "Sunteți într-un hotel, într-un oraș unde nu vă cunoaște nimeni, și aveți doar noaptea asta. Jucați scena 15 minute. Într-un loc nou, corpul își permite mai mult.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "ȘEFUL ȘI SECRETARA",
+    "b": "Unul dintre voi are autoritate asupra celuilalt. Improvizați totul: ordinele, rezistența, negocierea.",
+    "n": "Fără limită de timp. Costumele sunt binevenite."
+   },
+   "m3-17": {
+    "t": "DORINȚA NEÎMPLINITĂ",
+    "b": "Fiecare povestește ceva ce și-a dorit cândva și nu s-a întâmplat niciodată. Cartea asta e permisiunea ca să se întâmple acum.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "DĂRUIREA",
+    "b": "Ai 15 minute să-i oferi persoanei iubite cea mai completă experiență de care ești în stare. Fără cărți, fără ceas la vedere, fără întreruperi.",
+    "n": "Doar dăruiește."
+   },
+   "m3-19": {
+    "t": "OGLINDA",
+    "b": "Găsiți o oglindă și continuați în fața ei, în ce poziție vreți, dar priviți-vă reflexia tot timpul.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "MISIONARUL",
+    "b": "Cine primește stă întins pe spate, cu picioarele ușor depărtate. Cine pătrunde e deasupra, sprijinit în brațe.",
+    "n": "O pernă sub șolduri îmbunătățește unghiul."
+   },
+   "m4-02": {
+    "t": "MOARA DE VÂNT",
+    "b": "Întinși față în față, înlănțuiți-vă picioarele în jurul taliei celuilalt, până când șoldurile vi se întâlnesc.",
+    "n": "Mișcări lente și adânci."
+   },
+   "m4-03": {
+    "t": "AMAZOANA",
+    "b": "Cine primește stă în brațele celuilalt, față în față. Un scaun solid vă ajută să stați amândoi comod.",
+    "n": "Ideal, un scaun fără brațe."
+   },
+   "m4-04": {
+    "t": "CĂLĂREȚUL",
+    "b": "Cine pătrunde stă întins pe spate. Cine primește stă deasupra, cu genunchii îndoiți, ca la călărie. Ideal pentru punctul G.",
+    "n": "Ritmul îl dă cine e deasupra."
+   },
+   "m4-05": {
+    "t": "DOGGY STYLE",
+    "b": "Cine primește stă în patru labe. Cine pătrunde stă în genunchi în spate și controlează adâncimea.",
+    "n": "O mână liberă poate stimula clitorisul."
+   },
+   "m4-06": {
+    "t": "CATAPULTA",
+    "b": "Cine primește stă întins pe spate, cu picioarele ridicate. Cine pătrunde stă în genunchi și îi ține picioarele.",
+    "n": "Începeți încet: pătrunde foarte adânc."
+   },
+   "m4-07": {
+    "t": "EVANTAIUL",
+    "b": "Cine primește se sprijină cu brațele de o suprafață înaltă, ca o masă, și își arcuiește ușor spatele. Cine pătrunde stă în picioare în spate.",
+    "n": "Găsiți o înălțime comodă pentru amândoi."
+   },
+   "m4-08": {
+    "t": "MUNTELE MAGIC",
+    "b": "Cine primește stă în genunchi și îmbrățișează câteva perne. Celălalt stă în genunchi în spate și își lipește pieptul de spatele lui.",
+    "n": "Pernele sunt esențiale: distribuie greutatea."
+   },
+   "m4-09": {
+    "t": "ZBORUL ÎNALT",
+    "b": "Cine pătrunde stă în picioare și îl susține pe celălalt, care îl cuprinde de talie cu picioarele și brațele.",
+    "n": "Sprijiniți-vă de un perete. Scurt, dar intens."
+   },
+   "m4-10": {
+    "t": "PUNCTUL P",
+    "b": "Ideal pentru punctul P, cu masajul prostatei. Cine primește stă întins pe spate, iar celălalt se așază comod în fața lui.",
+    "n": "Lubrifiant și multă comunicare."
+   },
+   "m4-11": {
+    "t": "69",
+    "b": "Unul stă întins pe spate, iar celălalt deasupra, în sens invers, cu gura fiecăruia la nivelul intimității celuilalt. A da și a primi în același timp.",
+    "n": "Prima dată, încercați culcați pe o parte."
+   },
+   "m4-12": {
+    "t": "TIRBUȘONUL",
+    "b": "Cine primește plăcerea orală stă în picioare. Celălalt stă în fața lui, pe podea, așezat pe călcâie. Contactul vizual face parte din joc.",
+    "n": "Mâinile pot lucra și în altă parte."
+   },
+   "m4-13": {
+    "t": "TRONUL REGINEI",
+    "b": "Cine primește plăcerea orală se așază pe fața celuilalt, care stă întins pe spate, fără să-și lase toată greutatea.",
+    "n": "Sprijină-te în genunchi ca să-ți păstrezi echilibrul."
+   },
+   "m4-14": {
+    "t": "SIRENA",
+    "b": "Cine primește plăcerea orală stă întins pe spate, cu șoldurile pe marginea patului. Celălalt stă în fața lui, așezat sau în genunchi.",
+    "n": "Marginea patului e cel mai bun aliat al vostru."
+   },
+   "m4-15": {
+    "t": "FLAUTUL",
+    "b": "Cine primește plăcerea orală stă întins pe spate. Celălalt stă pe burtă între picioarele lui, cu genunchii îndoiți.",
+    "n": "O pernă sub șolduri ajută."
+   },
+   "m4-16": {
+    "t": "FOARFECA",
+    "b": "Întinși față în față, cu picioarele împletite, cine pătrunde e puțin mai sus. Sincronizați ritmul șoldurilor.",
+    "n": "Frecarea e ideală pentru stimularea clitorisului."
+   },
+   "z01": {
+    "t": "GRIJA DE DUPĂ",
+    "b": "Un pahar cu apă, o pătură, ceva bun. Întreab-o pe persoana iubită de ce are nevoie acum și oferă-i asta.",
+    "n": null
+   },
+   "z02": {
+    "t": "CE A FOST MAI FRUMOS",
+    "b": "Fiecare povestește ce i-a plăcut cel mai mult în noaptea asta.",
+    "n": "Cu detalii: așa vă bucurați de două ori."
+   },
+   "z03": {
+    "t": "DATA VIITOARE",
+    "b": "Spuneți-vă un lucru pe care ați vrea să-l repetați și unul pe care ați vrea să-l încercați data viitoare.",
+    "n": null
+   },
+   "z04": {
+    "t": "ÎMBRĂȚIȘAREA LUNGĂ",
+    "b": "Îmbrățișați-vă un minut întreg, fără să vorbiți. Respirați împreună și lăsați noaptea să se așeze.",
+    "n": null
+   },
+   "w01": {
+    "t": "PE HOL. ACUM.",
+    "b": "Lipește-mă de perete. Cu o mână ține-mă de ceafă, cu cealaltă trage-mi chiloții jos. Rochia rămâne pe mine.",
+    "n": null
+   },
+   "w02": {
+    "t": "10 MINUTE",
+    "b": "Pune serialul pe pauză. Tu pe spate, eu deasupra. Te călăresc încet și n-ai voie să te miști. Cine geme primul, pierde.",
+    "n": null
+   },
+   "w03": {
+    "t": "5 MINUTE",
+    "b": "Leagă-mi mâinile deasupra capului. Nu mă pot mișca. Tu decizi unde, cât de tare și cât de mult mă fuți. Eu am voie să spun doar: încă.",
+    "n": null
+   },
+   "w04": {
+    "t": "3 MINUTE LEGAT LA OCHI",
+    "b": "Stai 3 minute legat la ochi, fără să te miști, în timp ce ți-o sug.",
+    "n": null
+   },
+   "w05": {
+    "t": "PÂNĂ SE ABURESC GEAMURILE",
+    "b": "Parchează undeva unde e întuneric. Treci în spate. Mă așez peste tine și nu mă opresc până nu termini.",
+    "n": null
+   },
+   "w06": {
+    "t": "45 DE SECUNDE",
+    "b": "Stai deasupra mea, cu mine în tine, și mișcă-te 45 de secunde. E interzis să termini.",
+    "n": null
+   },
+   "w07": {
+    "t": "ÎN PICIOARE",
+    "b": "Fute-mă în picioare și ridică-mi un picior.",
+    "n": null
+   },
+   "w08": {
+    "t": "2 MINUTE",
+    "b": "Masturbează-te pe fața mea timp de 2 minute.",
+    "n": null
+   },
+   "h11": {
+    "t": "SUPERPUTEREA",
+    "b": "Dacă persoana iubită ar avea o superputere secretă în viața de zi cu zi, care ar fi? Spune de ce, cu un exemplu real.",
+    "n": null
+   },
+   "h12": {
+    "t": "PORTRETUL ORB",
+    "b": "Fiecare desenează fața celuilalt pe o foaie, cu ochii închiși, într-un minut. Apoi vă arătați rezultatul.",
+    "n": "Câștigă desenul cel mai urât."
+   },
+   "h13": {
+    "t": "FILMUL",
+    "b": "Dacă povestea voastră de dragoste ar fi un film, ce titlu ar avea și cine ar juca rolul tău?",
+    "n": null
+   },
+   "h14": {
+    "t": "TICUL ADORABIL",
+    "b": "Imită un obicei sau un gest tipic al persoanei iubite. Ea trebuie să ghicească ce e.",
+    "n": "Cu drag, dar fără milă."
+   },
+   "h15": {
+    "t": "ESCAPADA",
+    "b": "Alege un loc din lume unde să fugiți amândoi un weekend și descrie prima zi, de dimineața până seara.",
+    "n": null
+   },
+   "h16": {
+    "t": "NOROC!",
+    "b": "La trei, spuneți în același timp partea din corpul celuilalt care vă place cel mai mult. Dacă nimeriți la fel, sărut dublu.",
+    "n": null
+   },
+   "h17": {
+    "t": "MANIA SECRETĂ",
+    "b": "Mărturisește o manie de-a ta pe care persoana iubită n-a descoperit-o încă sau pe care se preface că n-o vede.",
+    "n": null
+   },
+   "h18": {
+    "t": "CÂNTECUL LA URECHE",
+    "b": "Fredonează sau șoptește-i la ureche o bucată dintr-un cântec care îți amintește de ea. Trebuie să ghicească ce cântec e.",
+    "n": null
+   },
+   "m1-16": {
+    "t": "ZIUA ÎN CARE M-AM ÎNDRĂGOSTIT",
+    "b": "Povestește o zi obișnuită în care ai simțit că o iubești pe persoana iubită mai mult ca oricând. Ce făcea și de ce te-a atins.",
+    "n": null
+   },
+   "m1-17": {
+    "t": "MÂINILE",
+    "b": "Țineți-vă de mâini și stați un minut în tăcere, privind doar mâinile celuilalt. Apoi fiecare spune ce a descoperit.",
+    "n": null
+   },
+   "m1-18": {
+    "t": "CE ÎMI DĂ LINIȘTE",
+    "b": "Spune-i persoanei iubite un lucru pe care îl face și care îți dă liniște, oricât de mărunt.",
+    "n": "Și lucrurile mici contează."
+   },
+   "m1-19": {
+    "t": "PRIMUL MESAJ",
+    "b": "Încercați să vă amintiți împreună primul mesaj pe care vi l-ați trimis sau prima conversație lungă. Cine își amintește mai mult?",
+    "n": null
+   },
+   "m1-20": {
+    "t": "PROMISIUNEA MICĂ",
+    "b": "Promite-i persoanei iubite ceva mic și concret pentru săptămâna asta. Ceva ce poți respecta sigur.",
+    "n": null
+   },
+   "m1-21": {
+    "t": "FOTOGRAFIA DIN MINTE",
+    "b": "Descrie o imagine cu persoana iubită pe care o păstrezi în minte și pe care nu i-ai povestit-o niciodată. Unde era, ce purta, cum te-a privit.",
+    "n": null
+   },
+   "m1-22": {
+    "t": "CE-MI CERE CORPUL",
+    "b": "Ce parte a corpului îți cere mai multă atenție săptămâna asta: spatele, picioarele, capul, pielea? Persoana iubită ia notă.",
+    "n": "Se poate încasa mai târziu."
+   },
+   "m1-23": {
+    "t": "LISTA DE TREI",
+    "b": "Faceți împreună o listă cu trei lucruri pe care vreți să le faceți ca și cuplu până la sfârșitul anului. Unul trebuie să fie îndrăzneț.",
+    "n": null
+   },
+   "m1-24": {
+    "t": "CE ADMIR",
+    "b": "Spune-i persoanei iubite ce admiri la felul în care înfruntă viața, cu un exemplu concret.",
+    "n": null
+   },
+   "m1-25": {
+    "t": "TERMOMETRUL",
+    "b": "De la 1 la 10, cât de mult ai dorit-o pe persoana iubită săptămâna asta? Spune care a fost momentul cu nota cea mai mare.",
+    "n": null
+   },
+   "m1-26": {
+    "t": "FRUNTE LÂNGĂ FRUNTE",
+    "b": "Lipiți-vă frunțile, cu ochii închiși, timp de două minute. Doar respirați și simțiți greutatea capului celuilalt.",
+    "n": null
+   },
+   "m1-27": {
+    "t": "PRIMA DATĂ ÎMPREUNĂ",
+    "b": "Povestește ce ai gândit și ce ai simțit prima dată când ați fost intimi. Ce n-ai spus niciodată cu voce tare.",
+    "n": null
+   },
+   "m1-28": {
+    "t": "TEAMA",
+    "b": "E ceva în intimitate ce ți-e teamă sau rușine să ceri? Spune-o acum. Persoana iubită poate răspunde doar „mulțumesc că mi-ai spus”.",
+    "n": "Fără discuții, doar ascultați."
+   },
+   "m1-29": {
+    "t": "VISUL",
+    "b": "Povestește un vis erotic pe care l-ai avut, cu persoana iubită sau nu. Cu toate detaliile pe care îndrăznești să le spui.",
+    "n": null
+   },
+   "m1-30": {
+    "t": "CE-MI LIPSEȘTE CEL MAI MULT",
+    "b": "Ce făceați la începutul relației și îți lipsește acum? Ce ar trebui ca să o faceți din nou?",
+    "n": null
+   },
+   "m1-31": {
+    "t": "CLIPA EXACTĂ",
+    "b": "Povestește clipa exactă, dintr-o noapte împreună, în care ai simțit cea mai mare dorință. Ce a făcut persoana iubită ca s-o aprindă.",
+    "n": null
+   },
+   "m1-32": {
+    "t": "SĂ FII DORIT",
+    "b": "Când te-ai simțit cel mai dorit sau cea mai dorită de persoana iubită? Și de ce ai nevoie ca să simți asta mai des?",
+    "n": null
+   },
+   "m1-33": {
+    "t": "CUVÂNTUL",
+    "b": "Ce cuvânt ți-ar plăcea să-l auzi șoptit la ureche, chiar în toiul momentului? Spune-i-l tu primul, să vezi cum sună.",
+    "n": null
+   },
+   "m1-34": {
+    "t": "PRIMA FANTEZIE",
+    "b": "Care e prima fantezie pe care ți-o amintești din viața ta? Mai e acolo sau s-a schimbat?",
+    "n": null
+   },
+   "m1-35": {
+    "t": "CE NU ȚI-AM SPUS",
+    "b": "Povestește ceva ce ți-a plăcut enorm în pat și n-ai spus atunci, de rușine.",
+    "n": "Mai bine mai târziu decât niciodată."
+   },
+   "m1-36": {
+    "t": "LOCUL",
+    "b": "În ce loc, în afara casei, ți-ai imaginat vreodată că ești cu persoana iubită? Descrie scena.",
+    "n": null
+   },
+   "m1-37": {
+    "t": "PROPRIUL CORP",
+    "b": "Ce parte a corpului tău îți e greu s-o iubești? Persoana iubită îți spune, privindu-te, ce crede despre partea aceea.",
+    "n": "Cu tandrețe."
+   },
+   "m1-38": {
+    "t": "CONEXIUNEA",
+    "b": "Ce te face să te simți mai conectat sau mai conectată cu persoana iubită: vorbitul, atingerile, râsul sau sexul? De ce?",
+    "n": null
+   },
+   "m1-39": {
+    "t": "LIMITA",
+    "b": "Spune un lucru pe care azi nu vrei în niciun caz să-l faci. Persoana iubită îl respectă fără să ceară explicații.",
+    "n": "Și un „nu” e intimitate."
+   },
+   "m1-40": {
+    "t": "GÂNDUL ZILEI",
+    "b": "Mărturisește ultima dată când te-ai gândit la persoana iubită într-un fel sexual în timpul zilei. Unde erai și ce ți-ai imaginat.",
+    "n": null
+   },
+   "m1-41": {
+    "t": "CE M-AI ÎNVĂȚAT",
+    "b": "Ce ai descoperit despre propria plăcere datorită persoanei iubite?",
+    "n": null
+   },
+   "m1-42": {
+    "t": "SCRISOAREA DESCHISĂ",
+    "b": "Dacă ai putea schimba un singur lucru în viața voastră intimă, fără să superi pe nimeni, care ar fi?",
+    "n": "Se spune cu drag și se ascultă cu calm."
+   },
+   "m1-43": {
+    "t": "RITMUL",
+    "b": "Preferi lent și lung sau rapid și intens? Depinde de zi? Explică-i când ți se întâmplă fiecare.",
+    "n": null
+   },
+   "m1-44": {
+    "t": "NESIGURANȚA",
+    "b": "Ce te face să te îndoiești de tine în intimitate? Persoana iubită îți răspunde cu trei lucruri pe care le vede la tine și care o înnebunesc.",
+    "n": null
+   },
+   "m1-45": {
+    "t": "SECRETUL OGLINZII",
+    "b": "Te-ai privit vreodată în oglindă și ai gândit „azi mă doresc”? Spune-i persoanei iubite când a fost și ce purtai.",
+    "n": null
+   },
+   "m1-46": {
+    "t": "ÎNTREBAREA INTERZISĂ",
+    "b": "Pune-i persoanei iubite întrebarea intimă pe care n-ai îndrăznit niciodată s-o pui. Are dreptul să sară peste ea, dar nu să mintă.",
+    "n": null
+   },
+   "m2-16": {
+    "t": "PĂRUL",
+    "b": "Persoana iubită își pune capul în poala ta. Timp de două minute, mângâie-i părul și scalpul cu vârful degetelor.",
+    "n": "Încet, de la frunte până la ceafă."
+   },
+   "m2-17": {
+    "t": "MÂINILE EI",
+    "b": "Masează-i mâinile persoanei iubite timp de trei minute: fiecare deget, palma, încheietura. Fără grabă.",
+    "n": null
+   },
+   "m2-18": {
+    "t": "GÂTUL",
+    "b": "Parcurge gâtul persoanei iubite doar cu buzele, fără să săruți: doar atingând ușor. De la ureche la claviculă, pe o parte și pe cealaltă.",
+    "n": null
+   },
+   "m2-19": {
+    "t": "TĂLPILE",
+    "b": "Persoana iubită se întinde, iar tu îi masezi tălpile trei minute. Apăsare fermă pe talpă, blândă printre degete.",
+    "n": "Cu cremă sau ulei, dacă aveți."
+   },
+   "m2-20": {
+    "t": "PANA",
+    "b": "Cu ceva moale, o pană, o eșarfă sau vârful părului, plimbă-te pe brațele și pe spatele persoanei iubite, care stă cu ochii închiși.",
+    "n": null
+   },
+   "m2-21": {
+    "t": "LITERE PE SPATE",
+    "b": "Scrie cu degetul un cuvânt pe spatele persoanei iubite. Trebuie să-l ghicească. Dacă nimerește, alege unde o săruți.",
+    "n": null
+   },
+   "m2-22": {
+    "t": "ÎMBRĂȚIȘAREA ÎN LINGURIȚĂ",
+    "b": "Întindeți-vă pe o parte, unul în spatele celuilalt. Cel din spate mângâie burta, brațele și pieptul celui din față, fără să coboare mai jos, trei minute.",
+    "n": null
+   },
+   "m2-23": {
+    "t": "CHIPUL",
+    "b": "Persoana iubită închide ochii. Parcurge-i fața cu buricele degetelor, ca și cum ai vrea s-o înveți pe de rost: sprâncene, pleoape, buze, bărbie.",
+    "n": null
+   },
+   "m2-24": {
+    "t": "MASAJUL DE UMERI",
+    "b": "Patru minute de masaj pe umerii și ceafa persoanei iubite. Întreab-o de două ori dacă vrea mai tare sau mai ușor.",
+    "n": null
+   },
+   "m2-25": {
+    "t": "SĂRUTURI NUMĂRATE",
+    "b": "Dă-i persoanei iubite zece săruturi lente, în zece locuri diferite. Numără-le cu voce tare. Al zecelea îl alege ea.",
+    "n": null
+   },
+   "m2-26": {
+    "t": "DOAR BURICELE DEGETELOR",
+    "b": "Amândoi cu ochii închiși. Explorați fața și brațele celuilalt doar cu vârful degetelor, două minute, fără să vorbiți.",
+    "n": null
+   },
+   "m2-27": {
+    "t": "AERUL CALD",
+    "b": "Plimbă-ți buzele întredeschise la un centimetru de pielea persoanei iubite, de la încheietură la umăr, suflând aer cald. Fără s-o atingi.",
+    "n": null
+   },
+   "m2-28": {
+    "t": "ZONA LOMBARĂ",
+    "b": "Masează partea de jos a spatelui persoanei iubite cu palmele deschise, în cercuri lente, trei minute.",
+    "n": "Acolo se adună tensiunea zilei."
+   },
+   "m2-29": {
+    "t": "HARTA CU BUZELE",
+    "b": "Sărută încet cele trei locuri pe care persoana iubită le-a numit preferatele ei. Dacă nu le-a numit încă, să le spună acum.",
+    "n": null
+   },
+   "m2-30": {
+    "t": "PIELE PE PIELE",
+    "b": "Dați jos tot ce aveți pe partea de sus și îmbrățișați-vă două minute, fără să vă mișcați. Doar simțiți căldura celuilalt.",
+    "n": null
+   },
+   "m2-31": {
+    "t": "ȘOAPTA",
+    "b": "Timp de două minute, șoptește-i la ureche persoanei iubite ce i-ai face dacă n-ar exista reguli. Fără s-o atingi.",
+    "n": "Persoana iubită nu are voie să răspundă."
+   },
+   "m2-32": {
+    "t": "O HAINĂ",
+    "b": "Dă-i jos persoanei iubite o haină, pe care vrei tu, cât de încet poți. Fără săruturi.",
+    "n": null
+   },
+   "m2-33": {
+    "t": "SĂRUTUL NEMIȘCAT",
+    "b": "Sărutați-vă un minut întreg fără să mișcați buzele sau mâinile. Doar atingerea.",
+    "n": "Mai greu decât pare."
+   },
+   "m2-34": {
+    "t": "MÂINILE LA SPATE",
+    "b": "Persoana iubită își ține mâinile la spate și nu le poate folosi. Ai trei minute s-o săruți unde vrei, mai puțin pe gură.",
+    "n": null
+   },
+   "m2-35": {
+    "t": "PORUNCA",
+    "b": "Dă-i persoanei iubite o poruncă simplă și senzuală: să se apropie, să se întoarcă, să te privească. Trebuie s-o îndeplinească încet.",
+    "n": null
+   },
+   "m2-36": {
+    "t": "PRIVIREA LUNGĂ",
+    "b": "Priviți-vă în ochi două minute, la o palmă distanță. Vă puteți atinge mâinile, nimic mai mult.",
+    "n": null
+   },
+   "m2-37": {
+    "t": "STRIPTEASE SCURT",
+    "b": "Un minut de striptease pentru persoana iubită, cu sau fără muzică. Nu trebuie să-l termini: doar s-o provoci.",
+    "n": "Râsul e permis."
+   },
+   "m2-38": {
+    "t": "DRUMUL FĂRĂ SOSIRE",
+    "b": "Sărut-o pe persoana iubită de la gură în jos, încet. Când ești pe punctul să ajungi, urcă înapoi. De două ori.",
+    "n": null
+   },
+   "m2-39": {
+    "t": "ADEVĂR FIERBINTE",
+    "b": "Pune o întrebare cu da sau nu despre ce vrea persoana iubită în noaptea asta. Pentru fiecare „da”, îți scoți o haină.",
+    "n": null
+   },
+   "m2-40": {
+    "t": "OCHII LEGAȚI",
+    "b": "Leagă-i ochii persoanei iubite cu o eșarfă. Trei minute de săruturi și mângâieri în locuri la care nu se așteaptă.",
+    "n": "Întreab-o înainte dacă se simte confortabil."
+   },
+   "m2-41": {
+    "t": "CADOUL",
+    "b": "Alege o parte a corpului persoanei iubite și dedică-i un minut întreg doar ei, ca și cum ar fi un cadou. Persoana iubită nu are voie să se miște.",
+    "n": null
+   },
+   "m2-42": {
+    "t": "OGLINDA MÂINILOR",
+    "b": "Unul își mângâie încet propriul corp. Celălalt trebuie să copieze exact fiecare mișcare pe corpul lui.",
+    "n": null
+   },
+   "m2-43": {
+    "t": "PESTE HAINE",
+    "b": "Două minute de mângâieri peste haine, unde vrei. Interzis să bagi mâna pe dedesubt.",
+    "n": "Și materialul încinge."
+   },
+   "m2-44": {
+    "t": "MESAJUL",
+    "b": "Scrie-i persoanei iubite un mesaj pe telefon cu ce vrei să se întâmple mai departe. Trebuie să-l citească cu voce tare.",
+    "n": null
+   },
+   "m2-45": {
+    "t": "DANS LIPIȚI",
+    "b": "Pune o melodie lentă și dansează lipit de persoana iubită, atingându-vă cu șoldurile. Nimeni nu are voie să folosească mâinile.",
+    "n": null
+   },
+   "m2-46": {
+    "t": "GHEAȚA ÎN GURĂ",
+    "b": "Ține un cub de gheață în gură și sărută gâtul, pieptul și buricul persoanei iubite. Rece și cald.",
+    "n": null
+   },
+   "m2-47": {
+    "t": "PROMISIUNEA ȘOPTITĂ",
+    "b": "Șoptește-i persoanei iubite primul lucru pe care îl vei face când se termină etapa asta. Apoi, treci la fapte.",
+    "n": null
+   },
+   "m3-20": {
+    "t": "ULEIUL",
+    "b": "Cinci minute de masaj cu ulei pe tot corpul persoanei iubite. Întâi spatele, apoi fața. Fără să mergi direct la ce e evident.",
+    "n": "Finalul îl alege persoana iubită."
+   },
+   "m3-21": {
+    "t": "COAPSELE",
+    "b": "Trei minute de săruturi și mângâieri pe interiorul coapselor persoanei iubite. Fără să ajungi la centru.",
+    "n": "Așteptarea face parte din plăcere."
+   },
+   "m3-22": {
+    "t": "MÂNA CĂLĂUZĂ",
+    "b": "Persoana iubită îți ia mâna și o plimbă pe corpul ei, arătându-ți exact cum îi place să fie atinsă. Patru minute. Tu doar înveți.",
+    "n": null
+   },
+   "m3-23": {
+    "t": "PRIVEȘTE-MĂ",
+    "b": "Atinge-te în fața persoanei iubite timp de cinci minute. Ea doar privește, fără să atingă.",
+    "n": "E un cadou, nu un examen."
+   },
+   "m3-24": {
+    "t": "LIMBA LENTĂ",
+    "b": "Sex oral foarte lent, trei minute: limba lată, mișcări lungi, fără să accelerezi, chiar dacă ți se cere.",
+    "n": null
+   },
+   "m3-25": {
+    "t": "ALFABETUL",
+    "b": "Cu limba sau cu degetele, desenează literele alfabetului pe zona cea mai sensibilă a persoanei iubite. Să-ți spună când găsești litera ei preferată.",
+    "n": "Folosește litera câștigătoare până la final."
+   },
+   "m3-26": {
+    "t": "DOUĂ LOCURI",
+    "b": "Stimulează persoana iubită în două locuri deodată, cu ambele mâini, timp de patru minute. Să-ți spună ce combinație îi place mai mult.",
+    "n": null
+   },
+   "m3-27": {
+    "t": "PE MUCHIE",
+    "b": "Du-o pe persoana iubită, cu mâinile sau cu gura, până aproape de orgasm și oprește-te. Repetă de trei ori. A patra oară, nu te mai opri.",
+    "n": "Întreab-o la fiecare tură."
+   },
+   "m3-28": {
+    "t": "GEMETUL",
+    "b": "Trei minute de mângâieri intime. Regula: cine primește trebuie să spună cu voce tare ce simte. Fără să ascundă nimic.",
+    "n": null
+   },
+   "m3-29": {
+    "t": "DOAR BUZELE",
+    "b": "Două minute de sex oral doar cu buzele, fără limbă. Apoi două minute doar cu limba. Persoana iubită alege câștigătorul.",
+    "n": null
+   },
+   "m3-30": {
+    "t": "TOT CORPUL",
+    "b": "Sărut-o pe persoana iubită din tălpi până în creștet, fără să sari peste nicio porțiune. Cinci minute. Zonele intime nu sunt scurtătură.",
+    "n": null
+   },
+   "m3-31": {
+    "t": "MÂINI ÎNCRUCIȘATE",
+    "b": "Vă mângâiați amândoi în același timp, față în față, trei minute. Priviți-vă în ochi tot timpul.",
+    "n": null
+   },
+   "m3-32": {
+    "t": "JUCĂRIA",
+    "b": "Dacă aveți o jucărie, folosește-o cu persoana iubită patru minute, după indicațiile ei. Dacă nu aveți, folosește mâinile și treceți-o pe lista de cumpărături.",
+    "n": null
+   },
+   "m3-33": {
+    "t": "APĂSAREA",
+    "b": "Încearcă trei apăsări diferite cu mâna pe sexul persoanei iubite: foarte ușoară, medie și fermă. Ea alege cu care continui.",
+    "n": null
+   },
+   "m3-34": {
+    "t": "FREDONATUL",
+    "b": "În timpul sexului oral, fredonează un cântec cu gura închisă. Vibrația face restul. Trei minute.",
+    "n": null
+   },
+   "m3-35": {
+    "t": "PLOAIE DE SĂRUTURI",
+    "b": "Persoana iubită se întinde pe burtă. Sărută-i tot spatele, fesele și partea din spate a picioarelor, fără grabă.",
+    "n": null
+   },
+   "m3-36": {
+    "t": "CLEPSIDRA",
+    "b": "Trei minute de mângâieri intime foarte lente. La fiecare minut, accelerează puțin. Ultimul, la maximum.",
+    "n": null
+   },
+   "m3-37": {
+    "t": "RUNDA DE GURI",
+    "b": "Unul face sex oral un minut, apoi schimbați. Continuați pe rând până când cineva cere să nu vă mai opriți.",
+    "n": null
+   },
+   "m3-38": {
+    "t": "OCHII ÎNCHIȘI",
+    "b": "Persoana iubită se lasă atinsă cu ochii închiși patru minute. Tu alternezi mâinile, gura și respirația, fără să anunți.",
+    "n": null
+   },
+   "m3-39": {
+    "t": "CEREREA",
+    "b": "Persoana iubită îți spune cu voce tare, cu cuvinte clare, ce vrea să-i faci acum. Tu faci exact așa.",
+    "n": "Dacă îi e rușine, să ți-o spună la ureche."
+   },
+   "m3-40": {
+    "t": "FĂRĂ GRABĂ",
+    "b": "Zece minute de sex într-un ritm foarte lent, ca și cum ați avea tot timpul din lume. Interzis să accelerați.",
+    "n": "Respirați împreună."
+   },
+   "m3-41": {
+    "t": "TREI POZIȚII",
+    "b": "Faceți dragoste trecând prin trei poziții diferite. Fiecare alege una, pe a treia o alegeți împreună.",
+    "n": null
+   },
+   "m3-42": {
+    "t": "DOI NECUNOSCUȚI",
+    "b": "Tocmai v-ați cunoscut într-un bar. Unul îl invită pe celălalt la el acasă. Jucați scena 15 minute, cu alte nume.",
+    "n": "Nimeni nu iese din personaj."
+   },
+   "m3-43": {
+    "t": "MAI MULT, MAI ÎNCET",
+    "b": "În timpul sexului, de câte ori unul spune „mai mult”, celălalt crește intensitatea. De câte ori spune „încet”, o scade. Doar aceste două cuvinte.",
+    "n": null
+   },
+   "m3-44": {
+    "t": "CINE CONDUCE",
+    "b": "Cartea asta îți dă controlul: tu decizi poziția, ritmul și când se termină. Persoana iubită poate spune doar „da” sau cuvântul de siguranță.",
+    "n": null
+   },
+   "m3-45": {
+    "t": "ÎN AFARA DORMITORULUI",
+    "b": "Continuați în alt loc din casă: bucătăria, canapeaua, dușul. Alegeți împreună și mergeți acum.",
+    "n": "Trageți bine draperiile."
+   },
+   "m3-46": {
+    "t": "FĂRĂ ZGOMOT",
+    "b": "Două minute de sex în liniște totală, ca și cum v-ar putea auzi cineva. Primul care scoate un sunet își alege o pedeapsă dulce.",
+    "n": null
+   },
+   "m3-47": {
+    "t": "MASEURUL",
+    "b": "Unul e maseurul, celălalt clientul care cere un serviciu special. Improvizați de pe masa de masaj până unde ajungeți.",
+    "n": null
+   },
+   "m3-48": {
+    "t": "CUVINTE DEOCHEATE",
+    "b": "În timpul sexului, fiecare trebuie să spună cu voce tare trei lucruri pe care adoră să i le facă celălalt. Fără să îndulcească.",
+    "n": null
+   },
+   "m3-49": {
+    "t": "LEGAT LA OCHI",
+    "b": "Cine primește are ochii legați timp de cinci minute de sex. Nu știe ce urmează.",
+    "n": "Stabiliți dinainte cuvântul de siguranță."
+   },
+   "m3-50": {
+    "t": "PE FUGĂ",
+    "b": "Aveți cinci minute, nici unul în plus, ca și cum ar fi să vină cineva. E voie orice, mai puțin să vă dezbrăcați complet.",
+    "n": null
+   },
+   "m3-51": {
+    "t": "DOUĂ ORGASME",
+    "b": "Obiectivul: cine primește să ajungă de două ori în noaptea asta. A doua oară, cu altă tehnică decât prima.",
+    "n": "Fără presiune: contează și drumul."
+   },
+   "m3-52": {
+    "t": "PAUZA DIN MIJLOC",
+    "b": "În toiul sexului, opriți-vă complet un minut, fără să vă desprindeți, doar sărutându-vă. Când sună ceasul, continuați cu mai multă poftă decât înainte.",
+    "n": "Pauza ridică temperatura."
+   },
+   "m3-53": {
+    "t": "PROFESORUL",
+    "b": "Unul îl învață pe celălalt, pas cu pas, cum să-i dea plăcere, ca la prima lecție. Elevul ia notițe cu mâinile.",
+    "n": null
+   },
+   "m3-54": {
+    "t": "SCHIMBUL DE ROLURI",
+    "b": "La fiecare două minute, se schimbă cine conduce. Cine conduce alege poziția și ritmul. Continuați până se predă cineva.",
+    "n": null
+   },
+   "m3-55": {
+    "t": "CU LUMINA APRINSĂ",
+    "b": "De data asta, cu lumina aprinsă și privindu-vă tot timpul. Fără să vă ascundeți.",
+    "n": "Dacă vă e greu, începeți cu o lumină slabă."
+   },
+   "m3-56": {
+    "t": "LIPIȚI DE UȘĂ",
+    "b": "În picioare, lipiți de o ușă sau de un perete, cât vă țin picioarele. Apoi terminați în pat.",
+    "n": null
+   },
+   "m3-57": {
+    "t": "PREMIUL",
+    "b": "Cine a ajuns primul la cartea de dinainte, sau cine iese la tragere la sorți, primește zece minute dedicate doar plăcerii lui.",
+    "n": "Celălalt nu cere nimic în schimb."
+   },
+   "m3-58": {
+    "t": "OGLINDA DE LA DULAP",
+    "b": "Așezați-vă în fața unei oglinzi mari și faceți-o privindu-vă în reflexie, fără să vă desprindeți privirea de ochii celuilalt de acolo.",
+    "n": null
+   },
+   "m3-59": {
+    "t": "DA, MEREU DA",
+    "b": "Zece minute în care singurul cuvânt permis e „da”. Fiecare „da” cere mai mult. Cuvântul de siguranță rămâne valabil.",
+    "n": null
+   },
+   "m3-60": {
+    "t": "FANTEZIA DE AZI",
+    "b": "Alegeți una dintre fanteziile povestite la Mărturisiri și duceți-o acum în pat, în varianta care vă convine amândurora.",
+    "n": null
+   },
+   "m3-61": {
+    "t": "PÂNĂ LA CAPĂT",
+    "b": "Fără cărți, fără reguli, fără ceas. De data asta, până terminați amândoi. Apoi, o îmbrățișare lungă.",
+    "n": null
+   },
+   "m4-17": {
+    "t": "LINGURIȚA",
+    "b": "Întinși pe o parte, unul în spatele celuilalt. Cine pătrunde intră din spate și îl cuprinde pe celălalt de talie.",
+    "n": "Perfectă ca să mergeți încet și să sărutați gâtul."
+   },
+   "m4-18": {
+    "t": "LOTUSUL",
+    "b": "Cine pătrunde stă cu picioarele încrucișate. Cine primește se așază deasupra, față în față, și îl cuprinde cu picioarele.",
+    "n": "Foarte intimă: priviți-vă în ochi."
+   },
+   "m4-19": {
+    "t": "CĂLĂREAȚA INVERSĂ",
+    "b": "Cine pătrunde stă întins pe spate. Cine primește se așază deasupra, cu spatele, și dă ritmul sprijinindu-se cu mâinile pe coapsele lui.",
+    "n": "Cel de jos are mâinile libere pentru spate și fese."
+   },
+   "m4-20": {
+    "t": "NICOVALA",
+    "b": "Cine primește stă întins pe spate și își trage genunchii la piept. Cine pătrunde se așază deasupra, din față.",
+    "n": "Foarte adâncă: începeți încet."
+   },
+   "m4-21": {
+    "t": "STEAUA",
+    "b": "Cine primește stă pe spate, cu un picior întins și celălalt îndoit. Cine pătrunde intră din lateral, pe diagonală.",
+    "n": "Comodă și ușor de ținut mult timp."
+   },
+   "m4-22": {
+    "t": "MARGINEA PATULUI",
+    "b": "Cine primește stă pe spate, cu șoldurile pe marginea patului și picioarele pe umerii celuilalt, care stă în picioare.",
+    "n": "Înălțimea patului contează."
+   },
+   "m4-23": {
+    "t": "BROASCA",
+    "b": "Cine primește stă pe burtă, cu picioarele ușor depărtate. Cine pătrunde se întinde deasupra, sprijinit în antebrațe.",
+    "n": "O pernă sub șolduri schimbă totul."
+   },
+   "m4-24": {
+    "t": "ROABA",
+    "b": "Cine primește se sprijină cu mâinile pe podea. Cine pătrunde, în picioare, îi ține picioarele la înălțimea taliei.",
+    "n": "Scurtă și amuzantă. Mai bine pe covor."
+   },
+   "m4-25": {
+    "t": "SCAUNUL",
+    "b": "Cine pătrunde se așază pe un scaun solid. Cine primește se așază deasupra, cu spatele, cu tălpile pe podea.",
+    "n": "Cel din spate poate mângâia tot ce e în față."
+   },
+   "m4-26": {
+    "t": "FLUTURELE",
+    "b": "Cine primește se întinde pe marginea unei mese sau a patului, cu șoldurile ridicate. Cine pătrunde, în picioare, îi ține șoldurile.",
+    "n": "Puneți dedesubt un prosop sau o pernă."
+   },
+   "m4-27": {
+    "t": "PODUL",
+    "b": "Cine pătrunde stă pe spate, cu genunchii îndoiți. Cine primește se așază deasupra, cu fața spre picioarele lui, și se sprijină cu mâinile în spate.",
+    "n": "Schimbați unghiul mutând greutatea."
+   },
+   "m4-28": {
+    "t": "ÎMBRĂȚIȘAREA",
+    "b": "Așezați în pat, față în față. Cine primește se așază pe coapsele celuilalt și vă îmbrățișați strâns.",
+    "n": "Mai multă frecare decât mișcare: ideală pentru clitoris."
+   },
+   "m4-29": {
+    "t": "ARCUL",
+    "b": "Cine pătrunde stă în genunchi, așezat pe călcâie. Cine primește se așază deasupra, cu spatele, și se lasă pe spate, sprijinit de pieptul lui.",
+    "n": "Mâinile celui din spate rămân libere pentru orice."
+   },
+   "m4-30": {
+    "t": "LIFTUL",
+    "b": "În picioare, cine primește își sprijină un picior pe un scaun sau pe marginea patului. Cine pătrunde intră din față.",
+    "n": "Ajută să compensați diferența de înălțime."
+   },
+   "m4-31": {
+    "t": "SĂRUTUL DE PE CANAPEA",
+    "b": "Cine primește oral se așază pe marginea canapelei, cu picioarele depărtate. Celălalt îngenunchează pe podea, pe o pernă.",
+    "n": "Confortul înainte de toate: aveți grijă de genunchi."
+   },
+   "m4-32": {
+    "t": "DIN SPATE, ÎN PICIOARE",
+    "b": "Cine primește stă în picioare și se apleacă în față, cu mâinile pe pat. Cine pătrunde stă în picioare, în spate.",
+    "n": "O mână pe șold, cealaltă liberă pentru mângâieri."
+   },
+   "m4-33": {
+    "t": "LUMÂNAREA",
+    "b": "Cine primește stă pe spate și își sprijină ambele picioare întinse pe un umăr al celuilalt, care stă în genunchi.",
+    "n": "Picioarele lipite cresc frecarea."
+   },
+   "m4-34": {
+    "t": "69 PE O PARTE",
+    "b": "Întinși pe o parte, în sens opus, fiecare cu capul la nivelul sexului celuilalt. Folosiți coapsa celuilalt drept pernă.",
+    "n": "Mai comod și mai lung decât 69-ul clasic."
+   },
+   "m4-35": {
+    "t": "ROMANA",
+    "b": "Cine pătrunde stă pe spate. Cine primește se așază deasupra, din față, și se apleacă până își lipește pieptul de al lui.",
+    "n": "Săruturi, frecare și mișcări scurte."
+   },
+   "m4-36": {
+    "t": "ACROBAȚIA",
+    "b": "Cine primește stă pe spate și își ridică șoldurile, sprijinindu-se cu mâinile pe spatele de jos. Cine pătrunde îngenunchează și îl susține.",
+    "n": "Doar dacă aveți amândoi energie. Scurtă, dar intensă."
+   },
+   "z05": {
+    "t": "CUVÂNTUL ZILEI",
+    "b": "Fiecare rezumă noaptea într-un singur cuvânt. Apoi explicați de ce l-ați ales.",
+    "n": null
+   },
+   "z06": {
+    "t": "ULTIMA ALINTARE",
+    "b": "Întreab-o pe persoana iubită unde vrea un ultim sărut înainte de culcare și dă-i-l.",
+    "n": null
+   },
+   "z07": {
+    "t": "ÎȚI MULȚUMESC PENTRU",
+    "b": "Spune-i persoanei iubite „îți mulțumesc pentru…” și completează cu ceva concret din noaptea asta.",
+    "n": "Privind-o în ochi."
+   },
+   "z08": {
+    "t": "NOAPTEA URMĂTOARE",
+    "b": "Alegeți chiar acum ziua următoarei voastre nopți și notați-o în telefon. Dați evenimentului un nume secret.",
+    "n": null
+   },
+   "z09": {
+    "t": "RESPIRAȚI ÎMPREUNĂ",
+    "b": "Întindeți-vă îmbrățișați și respirați în același ritm două minute, fără să vorbiți. Lăsați corpul să se liniștească lângă celălalt.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10.000 de secrete",
+    "sub": "Întrebări ca să vă cunoașteți până în cel mai ascuns colț."
+   },
+   "sincensura": {
+    "nombre": "Modul Fără Cenzură",
+    "sub": "Aceleași nopți, fără filtru."
+   },
+   "afterdark": {
+    "nombre": "Pachetul Lumini Stinse",
+    "sub": "Cărți pentru când se sting luminile."
+   },
+   "sinlimites": {
+    "nombre": "Pachetul Fără Limite",
+    "sub": "Pentru cuplurile care au încercat deja totul."
+   },
+   "kamasutra": {
+    "nombre": "Marea Kamasutra",
+    "sub": "30 de poziții explicate pas cu pas."
+   },
+   "reto30": {
+    "nombre": "Provocarea celor 30 de nopți",
+    "sub": "O carte pe noapte, o lună întreagă."
+   }
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "por_etapa_posiciones": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11",
+     "m1-16",
+     "m1-17",
+     "m1-18",
+     "m1-19",
+     "m1-20",
+     "m1-21",
+     "m1-22",
+     "m1-23",
+     "m1-24",
+     "m1-25",
+     "m1-26"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15",
+     "m1-27",
+     "m1-28",
+     "m1-29",
+     "m1-30",
+     "m1-31",
+     "m1-32",
+     "m1-33",
+     "m1-34",
+     "m1-35",
+     "m1-36",
+     "m1-37",
+     "m1-38",
+     "m1-39",
+     "m1-40",
+     "m1-41",
+     "m1-42",
+     "m1-43",
+     "m1-44",
+     "m1-45",
+     "m1-46"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07",
+     "m2-16",
+     "m2-17",
+     "m2-18",
+     "m2-19",
+     "m2-20",
+     "m2-21",
+     "m2-22",
+     "m2-23",
+     "m2-24",
+     "m2-25",
+     "m2-26",
+     "m2-27",
+     "m2-28",
+     "m2-29",
+     "m2-30"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15",
+     "w01",
+     "m2-31",
+     "m2-32",
+     "m2-33",
+     "m2-34",
+     "m2-35",
+     "m2-36",
+     "m2-37",
+     "m2-38",
+     "m2-39",
+     "m2-40",
+     "m2-41",
+     "m2-42",
+     "m2-43",
+     "m2-44",
+     "m2-45",
+     "m2-46",
+     "m2-47"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12",
+     "w04",
+     "m3-20",
+     "m3-21",
+     "m3-22",
+     "m3-23",
+     "m3-24",
+     "m3-25",
+     "m3-26",
+     "m3-27",
+     "m3-28",
+     "m3-29",
+     "m3-30",
+     "m3-31",
+     "m3-32",
+     "m3-33",
+     "m3-34",
+     "m3-35",
+     "m3-36",
+     "m3-37",
+     "m3-38",
+     "m3-39"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16",
+     "w02",
+     "w03",
+     "w05",
+     "w06",
+     "w07",
+     "w08",
+     "m3-40",
+     "m3-41",
+     "m3-42",
+     "m3-43",
+     "m3-44",
+     "m3-45",
+     "m3-46",
+     "m3-47",
+     "m3-48",
+     "m3-49",
+     "m3-50",
+     "m3-51",
+     "m3-52",
+     "m3-53",
+     "m3-54",
+     "m3-55",
+     "m3-56",
+     "m3-57",
+     "m3-58",
+     "m3-59",
+     "m3-60",
+     "m3-61"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09",
+     "m4-17",
+     "m4-18",
+     "m4-19",
+     "m4-20",
+     "m4-21",
+     "m4-22",
+     "m4-23",
+     "m4-24",
+     "m4-25",
+     "m4-26",
+     "m4-27",
+     "m4-28",
+     "m4-29",
+     "m4-30",
+     "m4-31",
+     "m4-32",
+     "m4-33",
+     "m4-34",
+     "m4-35",
+     "m4-36"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z05",
+     "z06",
+     "z07",
+     "z08",
+     "z09",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   },
+   "w01": {
+    "q": "A"
+   },
+   "w02": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "w03": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "w04": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral",
+     "accesorios"
+    ]
+   },
+   "w05": {
+    "q": "D",
+    "fl": 3
+   },
+   "w06": {
+    "q": "D",
+    "s": 45,
+    "fl": 3
+   },
+   "w07": {
+    "q": "A",
+    "fl": 3
+   },
+   "w08": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "h11": {
+    "q": "T"
+   },
+   "h12": {
+    "q": "D",
+    "s": 60
+   },
+   "h13": {
+    "q": "T"
+   },
+   "h14": {
+    "q": "A"
+   },
+   "h15": {
+    "q": "T"
+   },
+   "h16": {
+    "q": "D"
+   },
+   "h17": {
+    "q": "T"
+   },
+   "h18": {
+    "q": "A"
+   },
+   "m1-16": {
+    "q": "T"
+   },
+   "m1-17": {
+    "q": "D"
+   },
+   "m1-18": {
+    "q": "T"
+   },
+   "m1-19": {
+    "q": "T"
+   },
+   "m1-20": {
+    "q": "A"
+   },
+   "m1-21": {
+    "q": "T"
+   },
+   "m1-22": {
+    "q": "T"
+   },
+   "m1-23": {
+    "q": "D"
+   },
+   "m1-24": {
+    "q": "T"
+   },
+   "m1-25": {
+    "q": "A"
+   },
+   "m1-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m1-27": {
+    "q": "T"
+   },
+   "m1-28": {
+    "q": "T"
+   },
+   "m1-29": {
+    "q": "T"
+   },
+   "m1-30": {
+    "q": "T"
+   },
+   "m1-31": {
+    "q": "A"
+   },
+   "m1-32": {
+    "q": "T"
+   },
+   "m1-33": {
+    "q": "T"
+   },
+   "m1-34": {
+    "q": "T"
+   },
+   "m1-35": {
+    "q": "A"
+   },
+   "m1-36": {
+    "q": "T"
+   },
+   "m1-37": {
+    "q": "T"
+   },
+   "m1-38": {
+    "q": "T"
+   },
+   "m1-39": {
+    "q": "T"
+   },
+   "m1-40": {
+    "q": "T"
+   },
+   "m1-41": {
+    "q": "T"
+   },
+   "m1-42": {
+    "q": "T"
+   },
+   "m1-43": {
+    "q": "T"
+   },
+   "m1-44": {
+    "q": "T"
+   },
+   "m1-45": {
+    "q": "A"
+   },
+   "m1-46": {
+    "q": "T"
+   },
+   "m2-16": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-17": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-18": {
+    "q": "A"
+   },
+   "m2-19": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-20": {
+    "q": "A"
+   },
+   "m2-21": {
+    "q": "A"
+   },
+   "m2-22": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-23": {
+    "q": "A"
+   },
+   "m2-24": {
+    "q": "A",
+    "s": 240
+   },
+   "m2-25": {
+    "q": "A"
+   },
+   "m2-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-27": {
+    "q": "A"
+   },
+   "m2-28": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-29": {
+    "q": "A"
+   },
+   "m2-30": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-31": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-32": {
+    "q": "A"
+   },
+   "m2-33": {
+    "q": "D",
+    "s": 60
+   },
+   "m2-34": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-35": {
+    "q": "A"
+   },
+   "m2-36": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-37": {
+    "q": "A",
+    "s": 60
+   },
+   "m2-38": {
+    "q": "A"
+   },
+   "m2-39": {
+    "q": "T"
+   },
+   "m2-40": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-41": {
+    "q": "A"
+   },
+   "m2-42": {
+    "q": "D"
+   },
+   "m2-43": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-44": {
+    "q": "A"
+   },
+   "m2-45": {
+    "q": "A",
+    "s": 90
+   },
+   "m2-46": {
+    "q": "A",
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m2-47": {
+    "q": "A"
+   },
+   "m3-20": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-21": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-22": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-23": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-24": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-25": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-26": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-27": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-28": {
+    "q": "T",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-29": {
+    "q": "A",
+    "s": 120,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-30": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-31": {
+    "q": "D",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-32": {
+    "q": "A",
+    "s": 240,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-33": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-34": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-35": {
+    "q": "A",
+    "fl": 2
+   },
+   "m3-36": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-37": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-38": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-39": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-40": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "m3-41": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-42": {
+    "q": "D",
+    "s": 900,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-43": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-44": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-45": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-46": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "m3-47": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-48": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-49": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-50": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-51": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-52": {
+    "q": "D",
+    "s": 60,
+    "fl": 3
+   },
+   "m3-53": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-54": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-55": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-56": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m3-57": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-58": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-59": {
+    "q": "D",
+    "s": 600,
+    "fl": 4
+   },
+   "m3-60": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-61": {
+    "q": "D",
+    "fl": 4
+   },
+   "m4-17": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-18": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-19": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-20": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-21": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-22": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-23": {
+    "q": "D",
+    "pl": 3,
+    "df": 1
+   },
+   "m4-24": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-25": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-26": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-27": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-28": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-29": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-30": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-31": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-32": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-33": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-34": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-35": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-36": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "z05": {
+    "q": "T"
+   },
+   "z06": {
+    "q": "A"
+   },
+   "z07": {
+    "q": "T"
+   },
+   "z08": {
+    "q": "D"
+   },
+   "z09": {
+    "q": "D",
+    "s": 120
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "39355c0a663c5c118f28acc5d9ed144f88cdd722044d104e0ab04ba249034ced"
+   ],
+   "sincensura": [
+    "c57d598f27460c964d4e9d1abfa3094b6589ff7c580368a62dc35a96ccecc03b"
+   ],
+   "afterdark": [
+    "440f018adb4aeda437924dc78e02c4208f01e80663e7437b67296cf6eb283563"
+   ],
+   "sinlimites": [
+    "7fdad4ba56638a86e39a980c4d99c2a7d5d19128936741bc2ebe93c067365569"
+   ],
+   "todo": [
+    "8d5e58764e83d532050ef19405484ea6d313777615c33591efc2a906c141cc89"
+   ]
+  },
+  "extras_visibles": false,
+  "por_etapa_cierre": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  }
+ },
+ "extras": {
+  "secretos": {
+   "tit": "10.000 de secrete",
+   "lema": "30 de secrete. 30 de provocări.",
+   "jak": {
+    "p": [
+     "Fiecare carte ascunde un secret – dintre cele pe care cuplurile le păstrează doar pentru ele.",
+     "Citiți-le cu voce tare, pe rând și fără grabă.",
+     "Apoi vine provocarea: faceți-o chiar în seara asta sau stabiliți o dată precisă.",
+     "Înainte să începeți, stabiliți un cuvânt de siguranță. Când unul dintre voi îl spune, totul se oprește pe loc."
+    ],
+    "i": "Citiți. Simțiți. Și faceți-o în felul vostru."
+   },
+   "cartas": [
+    {
+     "t": "UN HOTEL|ÎN ORAȘUL NOSTRU",
+     "q": "Am rezervat o cameră de hotel la zece minute de casă. Ne-am cazat separat. Ne-am întâlnit la bar ca doi străini.",
+     "d": "Plănuiți luna asta propria voastră noapte de străini."
+    },
+    {
+     "t": "SCRISOAREA",
+     "q": "I-am scris o scrisoare cu tot ce voiam să-mi facă. A citit-o cu voce tare… și apoi a făcut totul.",
+     "d": "Scrie-o pe a ta chiar în seara asta."
+    },
+    {
+     "t": "OGLINDA",
+     "q": "Nu ne văzuserăm niciodată din afară. Prima dată nu-mi puteam lua ochii de la imaginea aceea. Acum avem o oglindă în fața patului.",
+     "d": "Căutați o oglindă."
+    },
+    {
+     "t": "DRUMUL|SPRE CASĂ",
+     "q": "După o nuntă mi-a șoptit la ureche ce avea să-mi facă acasă. Au fost cele mai lungi douăzeci de minute din viața mea.",
+     "d": "Șoptește-i persoanei iubite o promisiune la ureche. Apoi las-o să aștepte o oră."
+    },
+    {
+     "t": "LISTA",
+     "q": "Am scris amândoi cinci lucruri pe care ni le doream și nu îndrăzniserăm niciodată să le mărturisim. Trei se potriveau.",
+     "d": "Scrieți-vă listele. Schimbați-le între voi. Marcați ce se potrivește."
+    },
+    {
+     "t": "TREZIREA",
+     "q": "Înainte să sune alarma, m-a trezit încet cu buzele. De atunci nu-mi iese din minte.",
+     "d": "Pune alarma cu douăzeci de minute mai devreme."
+    },
+    {
+     "t": "ABUR",
+     "q": "În baie s-au aburit toate oglinzile. Apa s-a răcit. Nici n-am observat.",
+     "d": "În seara asta, duș împreună. Fără nicio grabă."
+    },
+    {
+     "t": "POZA",
+     "q": "La trei după-amiaza mi-a trimis o singură poză. Doar clavicula. Tot restul zilei nu m-am mai putut concentra la nimic.",
+     "d": "Mâine trimite o poză provocatoare. Doar cât trebuie."
+    },
+    {
+     "t": "SUB|MASĂ",
+     "q": "Toată cina a ținut mâna pe genunchiul meu. Niciunul dintre noi n-a mai gustat desertul.",
+     "d": "La următoarea cină în oraș: o mână, toată seara."
+    },
+    {
+     "t": "PRIMA|EȘARFĂ",
+     "q": "Prima dată când mi-a legat ochii, fiecare atingere a fost ca prima.",
+     "d": "Purtați eșarfa pe rând."
+    },
+    {
+     "t": "CÂNTECUL|NOSTRU",
+     "q": "Avem un cântec pe care nu-l mai putem asculta de față cu nimeni. Ghiciți de ce.",
+     "d": "În seara asta alegeți-vă propriul cântec."
+    },
+    {
+     "t": "MESAJUL|VOCAL",
+     "q": "El era plecat. I-am trimis un mesaj vocal pe care în aeroport nu-l putea asculta în niciun caz.",
+     "d": "Înregistrează unul. Trimite-l când persoana iubită e singură."
+    },
+    {
+     "t": "ALTĂ|PERSOANĂ",
+     "q": "Într-o noapte am fost altcineva. Nume nou, voce nouă, reguli noi. I-a plăcut la nebunie să mă cunoască din nou.",
+     "d": "Prezintă-te ca altcineva."
+    },
+    {
+     "t": "BUCĂTĂRIA",
+     "q": "Cina s-a ars. A meritat din plin.",
+     "d": "Începeți ceva în timp ce gătiți."
+    },
+    {
+     "t": "ÎNCĂ NU",
+     "q": "Prima dată am spus nu. N-a insistat niciodată. După șase luni i-am cerut-o eu.",
+     "d": "Mărturisiți-vă fiecare câte un «încă nu», fără nicio presiune."
+    },
+    {
+     "t": "LUMÂNAREA",
+     "q": "Ulei cald dintr-o lumânare de masaj, picătură cu picătură pe tot spatele. Nu știam că o să-mi placă atât de mult.",
+     "d": "Încercați o lumânare de masaj: înainte, verificați temperatura pe încheietură."
+    },
+    {
+     "t": "BALCONUL",
+     "q": "La început doar ne sărutam. Jos, luminile orașului. Senzația că aproape ne puteau vedea nu ne-a lăsat să ne oprim.",
+     "d": "În seara asta, într-un loc nou: intim, dar nu în patul vostru."
+    },
+    {
+     "t": "O SĂPTĂMÂNĂ|DE AȘTEPTARE",
+     "q": "Am făcut un pact: o săptămână fără sex. Doar mângâieri și tachinare. A șaptea noapte a fost cea mai bună din viața noastră.",
+     "d": "Încercați trei zile. Doar tachinare."
+    },
+    {
+     "t": "PE|ÎNTUNERIC",
+     "q": "Pe întuneric i-am povestit în sfârșit fantezia mea. A aprins veioza și mi-a spus: «Arată-mi».",
+     "d": "Stingeți lumina. Mărturisiți fiecare câte o fantezie."
+    },
+    {
+     "t": "CRAVATA|LUI",
+     "q": "Cravata lui la încheietura mea. Destul de lejeră ca să mă pot elibera. N-am vrut.",
+     "d": "Alegeți ceva moale. Legați lejer."
+    },
+    {
+     "t": "LA DOUĂ|NOAPTEA",
+     "q": "O cabană la munte închiriată pentru weekend. La două noaptea, ciubăr doar pentru noi. Fără costum de baie. Încă vorbim despre asta.",
+     "d": "Plănuiți o escapadă de weekend cu o singură regulă secretă."
+    },
+    {
+     "t": "INSTRUC-|ȚIUNI",
+     "q": "Mi-a spus exact unde, în ce ritm și cât de tare voia. Cel mai bun sex din căsnicia noastră, pentru că în sfârșit știam.",
+     "d": "În seara asta tu dai instrucțiunile. Cu voce tare."
+    },
+    {
+     "t": "GHEAȚĂ",
+     "q": "Un cub de gheață. Buzele lui. Iar gheață. Am pierdut șirul.",
+     "d": "Scoateți tava cu gheață."
+    },
+    {
+     "t": "UN MASAJ,|CHIPURILE",
+     "q": "A început ca un masaj adevărat. După zece minute uitaserăm amândoi de masaj.",
+     "d": "Oferă un masaj adevărat. Să vedem cât durează."
+    },
+    {
+     "t": "PRIMELE|MESAJE",
+     "q": "Am recitit primele noastre mesaje, de când abia ne cunoșteam. Și apoi ne-am retrăit prima noapte.",
+     "d": "Întoarceți-vă împreună la început."
+    },
+    {
+     "t": "NIMIC|PE DEDESUBT",
+     "q": "Am purtat o rochie fără nimic pe dedesubt. În mijlocul petrecerii i-am spus-o la ureche.",
+     "d": "Ascunde un secret sub haine. Dezvăluie-l la momentul potrivit."
+    },
+    {
+     "t": "SĂ CEDEZI|CONTROLUL",
+     "q": "Eu țin mereu frâiele. Într-o noapte i le-am dat lui, complet. Nu mă simțisem niciodată atât de liberă.",
+     "d": "Cine de obicei conduce, în seara asta se lasă condus."
+    },
+    {
+     "t": "21:00",
+     "q": "La prânz mi-a scris: «Diseară. 21:00. Fii gata». Atât. A fost cea mai lungă după-amiază din viața mea.",
+     "d": "Trimite o invitație. Fără detalii."
+    },
+    {
+     "t": "ÎN SFÂRȘIT|SINGURI",
+     "q": "Fuseserăm mereu tăcuți: copiii, vecinii, obișnuința. Prima noapte când am rămas singuri nu ne-am mai abținut deloc.",
+     "d": "În seara asta nu vă mai abțineți de la niciun sunet."
+    },
+    {
+     "t": "JURNALUL",
+     "q": "Avem un jurnal. De fiecare dată când încercăm ceva nou, îl notăm. E aproape plin.",
+     "d": "Începeți în seara asta propriul jurnal. Prima pagină: jocul ăsta."
+    }
+   ]
+  },
+  "sincensura": {
+   "tit": "Modul Fără Cenzură",
+   "lema": "Cele 3 pachete, până la capăt.",
+   "jak": {
+    "p": [
+     "Pachetul ăsta deblochează fața fără cenzură a pachetelor Încălzire, Acțiune și Poziții.",
+     "Jucați-l separat sau amestecați fiecare parte cu pachetul ei din joc.",
+     "Trageți o carte împreună, citiți-o cu voce tare și urmați-o întocmai.",
+     "Înainte să începeți, stabiliți un cuvânt de siguranță. Când unul dintre voi îl spune, totul se oprește pe loc."
+    ],
+    "i": "Jocul pe care deja îl știți. Fără frâne."
+   },
+   "cartas": [
+    {
+     "t": "FĂRĂ MÂINI|10 MINUTE",
+     "c": "Încălzire",
+     "p": [
+      "Timp de exact zece minute, sărutați-vă și mângâiați-vă fără să folosiți mâinile. Doar buze, piele și respirație."
+     ],
+     "i": "Dacă folosești mâinile, te costă o haină."
+    },
+    {
+     "t": "ZERO|CENTIMETRI",
+     "c": "Încălzire",
+     "p": [
+      "Mai aproape. Și mai aproape. Piele pe piele, între buze doar un fir de respirație.",
+      "Interzis să vă sărutați. Interzis să nu vă mai atingeți."
+     ],
+     "i": "Cine sărută primul îl dezbracă pe celălalt."
+    },
+    {
+     "t": "DEZBRĂCAȚI|ÎNCET",
+     "c": "Încălzire",
+     "p": [
+      "Dezbrăcați-vă unul pe altul haină cu haină, câte un minut întreg pentru fiecare.",
+      "Sărutați fiecare centimetru care rămâne descoperit."
+     ],
+     "i": "Interzis să vă grăbiți."
+    },
+    {
+     "t": "FANTEZIE|CU VOCE TARE",
+     "c": "Încălzire",
+     "p": [
+      "Povestește-i persoanei iubite, cu toate detaliile, ce o să-i faci în noaptea asta.",
+      "Până nu termini, nu are voie să te atingă."
+     ],
+     "i": "Ia-ți tot timpul."
+    },
+    {
+     "t": "HARTA|CORPULUI",
+     "c": "Încălzire",
+     "p": [
+      "Persoana iubită stă întinsă, nemișcată. Sărut-o de la glezne până la gât, fără să sari peste niciun colț…"
+     ],
+     "i": "…mai ales peste cele din mijloc."
+    },
+    {
+     "t": "TACHINARE|FĂRĂ MILĂ",
+     "c": "Încălzire",
+     "p": [
+      "Mângâie peste tot, mai puțin acolo unde persoana iubită își dorește cel mai mult.",
+      "Cinci minute."
+     ],
+     "i": "Dacă începe să implore, mai adaugă un minut."
+    },
+    {
+     "t": "STRIPTEASE|LENT",
+     "c": "Încălzire",
+     "p": [
+      "Puneți un cântec. Dezbracă-te încet pentru persoana iubită, privind-o în ochi."
+     ],
+     "i": "Se poate privi. Nu se poate atinge."
+    },
+    {
+     "t": "RESPIRAȚIE|FIERBINTE",
+     "c": "Încălzire",
+     "p": [
+      "Roagă persoana iubită să închidă ochii. Plimbă-ți încet respirația pe gâtul, pieptul, burta și coapsele ei, fără să-i atingi pielea nici măcar o dată."
+     ],
+     "i": "Lasă așteptarea să-și facă treaba."
+    },
+    {
+     "t": "RĂSPUNSUL|SINCER",
+     "c": "Încălzire",
+     "p": [
+      "Întrebați-vă unul pe altul: «Ce vrei de mult să încerci și ți-e rușine să spui cu voce tare?»",
+      "Răspundeți sincer."
+     ],
+     "i": "Apoi hotărâți dacă se întâmplă în noaptea asta."
+    },
+    {
+     "t": "URME",
+     "c": "Încălzire",
+     "p": [
+      "Alege trei locuri pe corpul persoanei iubite. Sărută-le atât de încet și atât de mult încât să rămână urme."
+     ],
+     "i": "Doar unde se pot acoperi."
+    },
+    {
+     "t": "MARATON|ORAL",
+     "c": "Acțiune",
+     "p": [
+      "Pe rând, răsfățați-vă cu gura. Cinci minute fiecare, trei runde."
+     ],
+     "i": "Nimeni nu are voie să termine înainte să se încheie ultima rundă."
+    },
+    {
+     "t": "FĂRĂ PAUZĂ:|PLĂCERE DUBLĂ",
+     "c": "Acțiune",
+     "p": [
+      "În timp ce o faceți, continuă să mângâi cu mâna fără oprire: două ritmuri deodată."
+     ],
+     "i": "Nu vă opriți nicio secundă până nu cedează unul dintre voi."
+    },
+    {
+     "t": "NUMĂRĂ|INVERS",
+     "c": "Acțiune",
+     "p": [
+      "Începeți de la o sută. Fiecare mișcare, un număr: numărați invers cu voce tare.",
+      "La fiecare zece, schimbați ritmul."
+     ],
+     "i": "Trebuie să ajungeți până la zero."
+    },
+    {
+     "t": "CHIAR|LA LIMITĂ",
+     "c": "Acțiune",
+     "p": [
+      "Du persoana iubită de cinci ori chiar până în pragul orgasmului. Oprește-te mereu chiar înainte."
+     ],
+     "i": "A șasea oară… nu te opri."
+    },
+    {
+     "t": "UN ORDIN|PE MINUT",
+     "c": "Acțiune",
+     "p": [
+      "Puneți un cronometru. La fiecare minut, cel de dedesubt dă un ordin nou: mai repede, mai încet, mai adânc, mai tare, stop."
+     ],
+     "i": "Se execută pe loc."
+    },
+    {
+     "t": "RUNDA|A DOUA",
+     "c": "Acțiune",
+     "p": [
+      "După primul orgasm, nu vă odihniți mai mult de două minute. Mâini, buze, orice…"
+     ],
+     "i": "…până la runda a doua."
+    },
+    {
+     "t": "FIECARE|CAMERĂ",
+     "c": "Acțiune",
+     "p": [
+      "Trei camere. Trei minute în fiecare."
+     ],
+     "i": "Până nu treceți prin toate trei, nimeni nu are voie să termine."
+    },
+    {
+     "t": "LA|VEDERE",
+     "c": "Acțiune",
+     "p": [
+      "Toate luminile aprinse. Fără pături, fără ascunzișuri, fără ochi închiși.",
+      "Faceți-o așa încât să vă vedeți tot timpul."
+     ],
+     "i": "Priviți tot."
+    },
+    {
+     "t": "FĂRĂ|REȚINERI",
+     "c": "Acțiune",
+     "p": [
+      "În noaptea asta nu păstrați nimic pentru voi. Fiecare sunet, cu voce tare. Fiecare cuvânt care vă trece prin cap se spune."
+     ],
+     "i": "Să aibă și pereții ce asculta."
+    },
+    {
+     "t": "MÂINI LEGATE,|ACȚIUNE TOTALĂ",
+     "c": "Acțiune",
+     "p": [
+      "Unuia dintre voi legați-i mâinile deasupra capului, fără să strângeți. Celălalt face totul…"
+     ],
+     "i": "…și hotărăște totul."
+    },
+    {
+     "t": "EVANTAIUL|FĂRĂ CENZURĂ",
+     "c": "Poziții",
+     "p": [
+      "Cel care primește se sprijină de spătarul unui scaun, cu spatele arcuit.",
+      "O mână pe șold, cealaltă în păr…"
+     ],
+     "i": "…întâi cu blândețe, apoi nu chiar așa."
+    },
+    {
+     "t": "LOTUS,|MAI LIPIȚI",
+     "c": "Poziții",
+     "p": [
+      "Așezați-vă față în față și cuprindeți-vă cu picioarele. Îmbrățișați-vă atât de strâns încât să nu rămână loc între voi.",
+      "Se mișcă doar șoldurile."
+     ],
+     "i": "Cu ochii deschiși."
+    },
+    {
+     "t": "LÂNGĂ|PERETE",
+     "c": "Poziții",
+     "p": [
+      "În picioare, lângă perete; un picior în aer, bine ținut.",
+      "Fără pat. Fără sprijin. Fără pauză."
+     ],
+     "i": "Țineți-vă bine."
+    },
+    {
+     "t": "PE MARGINEA|PATULUI",
+     "c": "Poziții",
+     "p": [
+      "Cel care primește stă întins chiar pe marginea patului, cu picioarele pe umerii celuilalt."
+     ],
+     "i": "Adânc și încet… apoi deloc încet."
+    },
+    {
+     "t": "CĂLĂREAȚA|INVERSĂ",
+     "c": "Poziții",
+     "p": [
+      "Deasupra, cu spatele la persoana iubită. Cel de dedesubt doar privește și te ține de șolduri."
+     ],
+     "i": "Toate regulile le face cel de deasupra."
+    },
+    {
+     "t": "LINGURIȚA|FĂRĂ CENZURĂ",
+     "c": "Poziții",
+     "p": [
+      "Întindeți-vă pe o parte, unul în spatele celuilalt. Adaugă o mână între picioarele celuilalt și o șoaptă la ureche."
+     ],
+     "i": "Nu te opri cu niciuna dintre ele."
+    },
+    {
+     "t": "ÎN PATRU LABE,|FĂRĂ FILTRU",
+     "c": "Poziții",
+     "p": [
+      "În patru labe. Mâinile pe șolduri, ferm.",
+      "Ritmul îl dă cel care primește…"
+     ],
+     "i": "…și când vrea, mai repede."
+    },
+    {
+     "t": "TRONUL",
+     "c": "Poziții",
+     "p": [
+      "Unul dintre voi se așază pe un scaun. Celălalt se așază călare pe picioarele lui, față în față."
+     ],
+     "i": "Scaunul nu se mișcă. Restul, da."
+    },
+    {
+     "t": "BLATUL|DE BUCĂTĂRIE",
+     "c": "Poziții",
+     "p": [
+      "Cel care primește se așază pe marginea blatului sau a unei mese solide. Celălalt, în picioare, între picioarele lui."
+     ],
+     "i": "Cina mai poate aștepta."
+    },
+    {
+     "t": "PLAT|ȘI ADÂNC",
+     "c": "Poziții",
+     "p": [
+      "Cel care primește stă întins pe burtă, cu picioarele lipite. Celălalt se întinde deasupra, cu tot corpul."
+     ],
+     "i": "Încet. Adânc. Bine lipiți."
+    }
+   ]
+  },
+  "afterdark": {
+   "tit": "Pachetul Lumini Stinse",
+   "lema": "30 de fantezii și scene pentru doi.",
+   "jak": {
+    "p": [
+     "Trageți o carte împreună și citiți scena cu voce tare.",
+     "Recuzita? Ce aveți prin casă.",
+     "Nu ieșiți din rol până când unul dintre voi nu oprește jocul.",
+     "Folosiți semaforul: verde, continuăm; galben, mai încet; roșu, totul se oprește."
+    ],
+    "i": "Fiecare scenă are loc în limitele acceptate de amândoi."
+   },
+   "cartas": [
+    {
+     "t": "UN STRĂIN|LA BAR",
+     "c": "Scenă",
+     "p": [
+      "Întâlniți-vă în bucătărie ca și cum nu v-ați fi văzut niciodată. Unul dintre voi e deja acolo, cu un pahar în mână."
+     ],
+     "lab": "PRIMA REPLICĂ",
+     "lt": "„E liber locul ăsta?”"
+    },
+    {
+     "t": "ROOM|SERVICE",
+     "c": "Scenă",
+     "p": [
+      "Unul dintre voi stă la hotel. Celălalt bate la ușă cu o tavă în mână."
+     ],
+     "lab": "RECUZITĂ",
+     "lt": "Prosop, halat, ce e în farfurie.",
+     "i": "„Mai doriți ceva?”"
+    },
+    {
+     "t": "LECȚIE|DE DANS",
+     "c": "Scenă",
+     "p": [
+      "Puneți o melodie lentă. Unul predă; celălalt se încurcă în pași.",
+      "Fiecare greșeală trebuie corectată, foarte de aproape."
+     ],
+     "i": "„Nu… așa.”"
+    },
+    {
+     "t": "PICTORUL|ȘI MUZA",
+     "c": "Fantezie",
+     "p": [
+      "Unul pozează. Celălalt desenează, sau se preface că desenează, și dirijează fiecare detaliu.",
+      "Bărbia sus. Bretelele jos. Încă puțin…"
+     ],
+     "i": "Arta are nevoie de timp."
+    },
+    {
+     "t": "INTERO-|GATORIUL",
+     "c": "Dominare",
+     "p": [
+      "Unul dintre voi e suspect, cu mâinile la spate. Celălalt pune întrebările.",
+      "Fiecare minciună costă o haină."
+     ],
+     "i": "„Aseară. Oră cu oră. Te ascult.”"
+    },
+    {
+     "t": "WEEKEND|LA SPA",
+     "c": "Scenă",
+     "p": [
+      "Prosop, ulei, lumină difuză. Unul e clientul; celălalt, un maseur cu reguli foarte stricte."
+     ],
+     "i": "„Relaxați-vă, vă rog. Vă spun eu când vă puteți întoarce.”"
+    },
+    {
+     "t": "DUPĂ|PROGRAM",
+     "c": "Scenă",
+     "p": [
+      "Biroul e gol. Unul dintre voi a rămas până târziu „să termine raportul”."
+     ],
+     "lab": "RECUZITĂ",
+     "lt": "Cămașă, cravată, ochelari; masa din sufragerie ține loc de birou.",
+     "i": "„Închide ușa.”"
+    },
+    {
+     "t": "NUMĂR|GREȘIT",
+     "c": "Fantezie",
+     "p": [
+      "Scrieți-vă din camere diferite, ca doi străini care au greșit numărul.",
+      "Flirtați până când unul dintre voi intră în cameră."
+     ],
+     "i": "În mesaje nu ieșiți niciodată din rol."
+    },
+    {
+     "t": "UNIFORMA",
+     "c": "Costum",
+     "p": [
+      "Improvizați o uniformă din ce aveți la îndemână: cămașă albă, șapcă, curea, o insignă.",
+      "Cine o poartă comandă în seara asta."
+     ],
+     "i": "Regulile sunt reguli."
+    },
+    {
+     "t": "BAL|MASCAT",
+     "c": "Costum",
+     "p": [
+      "Improvizați o mască: din dantelă, dintr-o eșarfă, din orice. Lumină slabă, muzică lentă.",
+      "Nu vă cunoașteți."
+     ],
+     "i": "Știți doar că vreți să vă cunoașteți."
+    },
+    {
+     "t": "DA, DOMNULE.|DA, DOAMNĂ.",
+     "c": "Dominare",
+     "p": [
+      "Timp de zece minute, unul dintre voi poate răspunde doar „Da, domnule” sau „Da, doamnă”.",
+      "La fiecare cerere, un „da”, în limitele voastre."
+     ],
+     "i": "Cuvântul de siguranță e valabil și aici."
+    },
+    {
+     "t": "SCAUNUL",
+     "c": "Dominare",
+     "p": [
+      "Unul se așază și nu are voie să se miște. Celălalt îl provoacă, se apropie mult, se expune…",
+      "…și hotărăște fiecare atingere."
+     ],
+     "i": "Mâinile rămân pe scaun."
+    },
+    {
+     "t": "TREI|REGULI",
+     "c": "Dominare",
+     "p": [
+      "Cine comandă dă trei ordine. Celălalt le îndeplinește pe rând, fără întrebări."
+     ],
+     "i": "Apoi schimbați rolurile."
+    },
+    {
+     "t": "PERMISIUNE",
+     "c": "Dominare",
+     "p": [
+      "În seara asta, unul dintre voi trebuie să ceară voie pentru orice: să atingă, să sărute, să dezbrace."
+     ],
+     "i": "Cere frumos."
+    },
+    {
+     "t": "FOTOGRAFUL",
+     "c": "Fantezie",
+     "p": [
+      "Unul dintre voi e modelul. Celălalt conduce ședința foto cu un aparat imaginar.",
+      "Fiecare poză nouă cere ceva mai puține haine."
+     ],
+     "i": "„Perfect. Rămâi așa.”"
+    },
+    {
+     "t": "SUNĂ|VECINUL",
+     "c": "Scenă",
+     "p": [
+      "Sună la propria ușă ca să ceri ceva împrumut. Celălalt deschide cu ce are pe el în clipa aceea."
+     ],
+     "i": "Conversația durează exact cât rezistați."
+    },
+    {
+     "t": "BODY-|GUARDUL",
+     "c": "Scenă",
+     "p": [
+      "Unul e un VIP. Celălalt, bodyguardul lui, care nu are voie să treacă linia…",
+      "…până nu primește ordinul."
+     ],
+     "i": "Protejează cu orice preț."
+    },
+    {
+     "t": "COD|VESTIMENTAR",
+     "c": "Costum",
+     "p": [
+      "Fiecare alege o haină pe care celălalt trebuie s-o poarte până la sfârșitul serii. Nimic altceva."
+     ],
+     "i": "Reclamațiile nu se acceptă."
+    },
+    {
+     "t": "STRIP|POKER",
+     "c": "Joc",
+     "p": [
+      "Împărțiți câte o carte fiecăruia. Cine trage cartea cea mai mare alege: o haină sau un ordin."
+     ],
+     "i": "Jucați până când unuia dintre voi nu-i mai rămâne nici una, nici alta."
+    },
+    {
+     "t": "LEGAT|CU MĂTASE",
+     "c": "Dominare",
+     "p": [
+      "O eșarfă sau o cravată; încheieturile legate lejer, niciodată strâns, mereu ușor de desfăcut.",
+      "Cine are mâinile libere face ce vrea timp de zece minute."
+     ],
+     "i": "Întrebați des dacă totul e în regulă."
+    },
+    {
+     "t": "CASTINGUL",
+     "c": "Scenă",
+     "p": [
+      "Unul caută pe cineva pentru un rol foarte special. Celălalt trebuie să-l câștige.",
+      "În limitele voastre, totul e permis."
+     ],
+     "i": "„Arată-mi ce știi să faci.”"
+    },
+    {
+     "t": "PRIMA|ÎNTÂLNIRE, IAR",
+     "c": "Fantezie",
+     "p": [
+      "Repetați prima voastră întâlnire ca și cum abia v-ați fi cunoscut. Aceleași întrebări, aceleași emoții."
+     ],
+     "i": "Doar că de data asta se termină altfel."
+    },
+    {
+     "t": "CHEIA|DE LA CAMERĂ",
+     "c": "Fantezie",
+     "p": [
+      "Dormitorul vostru e acum o cameră de hotel într-un oraș unde nu vă cunoaște nimeni. Nume noi. Reguli noi."
+     ],
+     "i": "Ce se întâmplă aici rămâne aici."
+    },
+    {
+     "t": "CONSULTAȚIA",
+     "c": "Scenă",
+     "p": [
+      "O cămașă albă ține loc de halat. Unul face pe doctorul foarte meticulos. Celălalt îi explică unde îl „doare”."
+     ],
+     "i": "„Hai să vedem de aproape.”"
+    },
+    {
+     "t": "LA ORDINELE|TALE",
+     "c": "Dominare",
+     "p": [
+      "Timp de cincisprezece minute, unul dintre voi e în serviciul celuilalt: băutură, masaj, orice cere."
+     ],
+     "i": "Cine e servit doar dă ordine."
+    },
+    {
+     "t": "SPIONUL",
+     "c": "Joc",
+     "p": [
+      "Unul ascunde un secret pe corp: un cuvânt, un bilețel, o urmă de ruj. Celălalt trebuie să-l găsească…"
+     ],
+     "i": "…doar cu mâinile și cu buzele."
+    },
+    {
+     "t": "FILM|MUT",
+     "c": "Fantezie",
+     "p": [
+      "Interzis să vorbiți. Jucați o fantezie doar prin gesturi."
+     ],
+     "i": "Dacă jumătatea ta o ghicește, o trăiți împreună."
+    },
+    {
+     "t": "DEFILARE|PRIVATĂ",
+     "c": "Costum",
+     "p": [
+      "Unul dintre voi defilează cu ce are în dulap. Celălalt e clientul și alege ce rămâne pe corp…"
+     ],
+     "i": "…și ce se dă jos."
+    },
+    {
+     "t": "ÎNTUNERIC|TOTAL",
+     "c": "Fantezie",
+     "p": [
+      "Luminile stinse. Telefoanele deoparte. Fii altcineva: nume nou, voce nouă."
+     ],
+     "i": "Jumătatea ta trebuie să cucerească necunoscutul care ești acum."
+    },
+    {
+     "t": "SCHIMB|DE ROLURI",
+     "c": "Dominare",
+     "p": [
+      "Cine a comandat în seara asta, acum ascultă. Cine asculta, acum comandă."
+     ],
+     "i": "Același joc. Puterea a trecut în alte mâini."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "Pachetul Fără Limite",
+   "lema": "30 de cărți. Niciun filtru.",
+   "jak": {
+    "p": [
+     "Amestecați pachetul și lăsați-l cu fața în jos.",
+     "Pe rând: unul dintre voi trage o carte și o citește cu voce tare.",
+     "Faceți exact ce scrie. Fiecare poate sări peste o carte pe noapte.",
+     "Înainte să începeți, stabiliți un cuvânt de siguranță. Când unul dintre voi îl spune, totul se oprește pe loc."
+    ],
+    "i": "Pentru adulți care vor să joace amândoi. Întâi, consimțământul. Mereu."
+   },
+   "cartas": [
+    {
+     "t": "ȘOAPTĂ|INTERZISĂ",
+     "c": "Confesiune",
+     "p": [
+      "Apropie-te. Șoptește-i jumătății tale la ureche ce vrei exact să-ți facă acum."
+     ],
+     "i": "Fără rușine. Fără filtru."
+    },
+    {
+     "t": "DORINȚĂ|PE DORINȚĂ",
+     "c": "Dorință",
+     "p": [
+      "Fiecare spune un lucru concret pe care și-l dorește în seara asta.",
+      "Se împlinesc amândouă dorințele; ordinea nu contează."
+     ],
+     "i": "Spune-o așa încât să nu rămână nicio îndoială."
+    },
+    {
+     "t": "CUVINTE|INTERZISE",
+     "c": "Confesiune",
+     "p": [
+      "Povestește cu voce tare o fantezie pe care n-a auzit-o nimeni niciodată.",
+      "Apoi hotărâți împreună: o jucați chiar acum…"
+     ],
+     "i": "…sau o păstrați pentru mai târziu?"
+    },
+    {
+     "t": "GHEAȚĂ|ȘI FOC",
+     "c": "Simțuri",
+     "p": [
+      "Plimbă încet un cub de gheață de la gât până la piept. Apoi refă același drum cu buzele calde."
+     ],
+     "i": "Întâi frigul. Apoi focul."
+    },
+    {
+     "t": "AROME",
+     "c": "Simțuri",
+     "p": [
+      "Ceva dulce pe piele: miere, ciocolată, frișcă. Adună-l încet. Doar cu buzele."
+     ],
+     "i": "Desertul nu se mănâncă în grabă."
+    },
+    {
+     "t": "SĂRUTUL|CĂLĂTOR",
+     "c": "Dăruire",
+     "p": [
+      "Sărută tot corpul jumătății tale, centimetru cu centimetru, de sus în jos. Mâinile, tot timpul la spate."
+     ],
+     "i": "Alege drumul cel mai lung în jos."
+    },
+    {
+     "t": "LEGAT|LA OCHI",
+     "c": "Simțuri",
+     "p": [
+      "Unul dintre voi are ochii legați. Celălalt alege trei locuri de atins sau de gustat, în ce ordine vrea."
+     ],
+     "i": "Fără avertisment."
+    },
+    {
+     "t": "OCHI LEGAȚI,|MÂINI LEGATE",
+     "c": "Abandon",
+     "p": [
+      "Unul dintre voi are ochii legați și încheieturile legate lejer cu o haină.",
+      "Exact cinci minute de răsfăț cu gura."
+     ],
+     "i": "Interzis să te uiți. Interzis să întorci favoarea."
+    },
+    {
+     "t": "MÂINI LEGATE,|DORINȚE LIBERE",
+     "c": "Abandon",
+     "p": [
+      "Ai mâinile legate cu o haină. Timp de cinci minute, jumătatea ta hotărăște cum și unde să te atingă."
+     ],
+     "i": "Ție nu-ți rămâne decât să simți."
+    },
+    {
+     "t": "PLĂCERE|DUBLĂ",
+     "c": "Intensitate",
+     "p": [
+      "Buze și mâini în același timp. La fiecare treizeci de secunde, schimbă locul pe care te concentrezi."
+     ],
+     "i": "Jumătatea ta să nu știe ce urmează."
+    },
+    {
+     "t": "JOC|PE MUCHIE",
+     "c": "Nesățios",
+     "p": [
+      "Du-ți jumătatea cu buzele până aproape de capăt… și oprește-te chiar înainte.",
+      "Așteaptă. Respiră. Ia-o de la capăt. De trei ori."
+     ],
+     "i": "Abia atunci, nu te mai opri."
+    },
+    {
+     "t": "EXACT|60 DE SECUNDE",
+     "c": "Intensitate",
+     "p": [
+      "Sex oral reciproc, un 69, exact șaizeci de secunde.",
+      "Interzis să vă opriți mai devreme. Interzis să încetiniți."
+     ],
+     "i": "Dacă sunteți în stare, numărați cu voce tare."
+    },
+    {
+     "t": "APĂ|FIERBINTE",
+     "c": "Simțuri",
+     "p": [
+      "Intrați împreună la duș. Sub apa fierbinte, răsfață-ți jumătatea cu gura, fără nicio grabă."
+     ],
+     "i": "Timpul îl dă apa."
+    },
+    {
+     "t": "CONTROL|TOTAL",
+     "c": "Control",
+     "p": [
+      "Timp de cinci minute, unul dintre voi comandă: poziție, ritm, presiune. Celălalt ascultă."
+     ],
+     "i": "Fără întrebări."
+    },
+    {
+     "t": "NU E|RITMUL TĂU",
+     "c": "Control",
+     "p": [
+      "În timp ce o faceți, ritmul îl dă cine e dedesubt, cu bătăi ușoare ale degetelor pe spatele celuilalt."
+     ],
+     "i": "Puteți schimba când vreți."
+    },
+    {
+     "t": "SCHIMB|DE ROLURI",
+     "c": "Descoperire",
+     "p": [
+      "Cine e mereu deasupra… în seara asta nu. În poziția voastră preferată, inversați rolurile obișnuite."
+     ],
+     "i": "Observați ce se schimbă."
+    },
+    {
+     "t": "POZIȚIA|PE ORBEȘTE",
+     "c": "Descoperire",
+     "p": [
+      "Alege o poziție pe care n-ați încercat-o niciodată. N-o explica. Doar ghidează-ți jumătatea spre ea cu mâinile."
+     ],
+     "i": "Niciun cuvânt."
+    },
+    {
+     "t": "JOCUL|TĂCERII",
+     "c": "Curaj",
+     "p": [
+      "Faceți-o în liniște totală. Cine vorbește sau scoate primul un sunet petrece restul nopții în patru labe."
+     ],
+     "i": "Mușcă-ți buza."
+    },
+    {
+     "t": "PRIVIRE|FIXĂ",
+     "c": "Apropiere",
+     "p": [
+      "Cu ochii deschiși. De la început până la sfârșit. Interzis să-i închideți, interzis să vă feriți privirea.",
+      "Cine își ferește primul privirea trage cartea următoare."
+     ],
+     "i": "Rezistați."
+    },
+    {
+     "t": "SĂRUTUL|FĂRĂ SFÂRȘIT",
+     "c": "Apropiere",
+     "p": [
+      "În timp ce o faceți, buzele voastre rămân lipite. Nu întrerupeți sărutul până la final."
+     ],
+     "i": "Respirați-vă unul pe altul."
+    },
+    {
+     "t": "OGLINDA",
+     "c": "Reflexie",
+     "p": [
+      "Căutați o oglindă. Faceți-o în fața ei și priviți-vă reflexia."
+     ],
+     "i": "Nu vă uitați în altă parte."
+    },
+    {
+     "t": "SPUNE-O|CU VOCE TARE",
+     "c": "Voce",
+     "p": [
+      "Spune tot. Cu voce tare și în detaliu: ce simți, unde și cât de mult."
+     ],
+     "i": "Fiecare clipă."
+    },
+    {
+     "t": "DĂ|RITMUL",
+     "c": "Ritm",
+     "p": [
+      "Alegeți o melodie. În timp ce o faceți, mișcați-vă în ritmul ei.",
+      "Când muzica accelerează, accelerați și voi."
+     ],
+     "i": "Să hotărască muzica."
+    },
+    {
+     "t": "LENT|ȘI ADÂNC",
+     "c": "Ritm",
+     "p": [
+      "Timp de exact cinci minute, faceți-o cât de încet puteți. Interzis să accelerați."
+     ],
+     "i": "Simțiți fiecare centimetru."
+    },
+    {
+     "t": "RITM|DUBLU",
+     "c": "Intensitate",
+     "p": [
+      "Începeți încet. Exact două minute. Apoi, fără avertisment, treceți la un ritm intens.",
+      "Momentul îl alege cine primește."
+     ],
+     "i": "Fiți pregătiți."
+    },
+    {
+     "t": "RITM CARE|ACCELEREAZĂ",
+     "c": "Ritm",
+     "p": [
+      "Începeți foarte încet. În fiecare minut, puțin mai repede. Urcați până ajungeți amândoi."
+     ],
+     "i": "Până la capăt."
+    },
+    {
+     "t": "TREI POZIȚII,|UN SINGUR ȚEL",
+     "c": "Intensitate",
+     "p": [
+      "La fiecare nouăzeci de secunde, schimbați poziția. Între ele, nicio pauză.",
+      "Nu vă opriți până nu ajunge unul dintre voi."
+     ],
+     "i": "Pe locuri. Fiți gata. Schimb."
+    },
+    {
+     "t": "ALT|LOC",
+     "c": "Descoperire",
+     "p": [
+      "Ieșiți din dormitor. Sufragerie, bucătărie, duș, hol: orice loc unde n-ați făcut-o încă."
+     ],
+     "i": "În seara asta, exact acolo."
+    },
+    {
+     "t": "PRELUNGIȚI",
+     "c": "Calm",
+     "p": [
+      "După primul orgasm, nu vă opriți. Încă cinci minute de mângâieri blânde și lente, fără să căutați altul…"
+     ],
+     "i": "…decât dacă vine singur."
+    },
+    {
+     "t": "ULTIMA|CONFESIUNE",
+     "c": "Calm",
+     "p": [
+      "Când totul se termină, îmbrățișați-vă. Fiecare mărturisește o fantezie pe care vrea s-o încerce data viitoare."
+     ],
+     "i": "Aici începe jocul următor."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

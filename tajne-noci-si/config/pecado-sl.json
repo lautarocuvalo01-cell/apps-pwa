@@ -1,0 +1,102 @@
+{
+ "id": "pecado-sl",
+ "tienda": "tajne-noci-si",
+ "marca": "Tajne noči",
+ "idioma": "sl",
+ "locale": "sl-SI",
+ "sal": "pecado-sl-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/sl.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Popoln Nadzor",
+   "lema": "Kegel za moške: 21 dni do daljše vzdržljivosti",
+   "precio": "9,90 €",
+   "tachado": "34,90 €",
+   "link_pago": "https://buy.stripe.com/cNifZg0HAd0q8lXdM8c7v1S",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 skrivnosti",
+   "precio": "5,90 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/cNi8wOdum1hI1Xz7nKc7u1R",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Način brez cenzure",
+   "precio": "10,90 €",
+   "tachado": "13,90 €",
+   "off": 22,
+   "link_pago": "https://buy.stripe.com/5kQ28qdum6C2eKlgYkc7u1S",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Komplet Ugasnjene luči",
+   "precio": "5,90 €",
+   "tachado": "7,90 €",
+   "off": 25,
+   "link_pago": "https://buy.stripe.com/6oU8wOcqi5xY1XzfUgc7u1T",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Komplet Brez meja",
+   "precio": "7,90 €",
+   "tachado": "9,90 €",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/5kQeVcaiad0q6dP6jGc7u1U",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Vsi 4 kompleti skupaj",
+   "precio": "25,90 €",
+   "tachado": "30,60 €",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/5kQfZgaia3pQ1XzbE0c7u1V",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Vpiši svoj e-poštni naslov",
+  "emailSub": "Uporabi e-pošto iz nakupa. Kupljeni kompleti se odprejo sami.",
+  "emailLabel": "E-pošta",
+  "continue": "Odpri moje komplete",
+  "privacy": "Na tej napravi hranimo le kontrolno kodo. Tvoje e-pošte ne pošiljamo nikamor.",
+  "refresh": "Osveži nakupe",
+  "change": "Drug e-poštni naslov",
+  "offline": "Nisi povezan. Prej odprti kompleti ostajajo na voljo.",
+  "error": "Nakupov ni bilo mogoče naložiti. Poskusi znova.",
+  "empty": "Nakupov še nismo našli. Si ravnokar plačal? Osveži nakupe čez nekaj minut.",
+  "pending": "Kmalu",
+  "buy": "Odkleni",
+  "open": "Igraj",
+  "shelf": "Dodatni kompleti za vaju",
+  "library": "Vajina knjižnica",
+  "install": "Dodaj na začetni zaslon",
+  "ios": "Tapni ikono za deljenje in izberi »Dodaj na začetni zaslon«.",
+  "installOther": "Odpri meni brskalnika in izberi »Namesti aplikacijo« ali »Dodaj na začetni zaslon«.",
+  "close": "Zapri",
+  "offer": "Samo za vaju",
+  "programa": "Voden program",
+  "incluye": "Vsebuje"
+ }
+}

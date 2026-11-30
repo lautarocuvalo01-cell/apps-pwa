@@ -1,0 +1,35 @@
+{
+ "id": "casos-pt",
+ "tienda": "ficheiros-secretos",
+ "familia": "casos",
+ "marca": "Ficheiros Secretos",
+ "idioma": "pt",
+ "sal": "casos-pt-pwa-v1-public-salt",
+ "llaves": {
+  "pistas": "8CwxL7YKmO1F",
+  "kit": "JRp2vdFxUGRh",
+  "acertijos": "oxBZ1BNQxrQc"
+ },
+ "extras": [
+  "pistas",
+  "kit",
+  "acertijos"
+ ],
+ "ui": {
+  "emailTitle": "Escreve o teu e-mail",
+  "emailSub": "Usa o e-mail da compra. Os baralhos que compraste abrem sozinhos.",
+  "emailLabel": "E-mail",
+  "continue": "Abrir os meus baralhos",
+  "privacy": "Neste dispositivo guardamos apenas um código de verificação. O teu e-mail não é enviado.",
+  "refresh": "Atualizar compras",
+  "change": "Outro e-mail",
+  "offline": "Estás offline. Os baralhos que já abriste continuam disponíveis.",
+  "error": "Não foi possível carregar as tuas compras. Tenta outra vez.",
+  "empty": "Ainda não encontrámos compras. Acabaste de pagar? Atualiza as compras daqui a uns minutos.",
+  "install": "Adicionar ao ecrã principal",
+  "ios": "Toca no ícone de partilhar e escolhe ‘Adicionar ao ecrã principal’.",
+  "installOther": "Abre o menu do navegador e escolhe ‘Instalar aplicação’ ou ‘Adicionar ao ecrã principal’.",
+  "close": "Fechar",
+  "skip": "Continuar sem e-mail"
+ }
+}

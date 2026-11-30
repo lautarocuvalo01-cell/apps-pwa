@@ -1,6 +1,7 @@
 import {startEngine} from './engine.js';
-const requested=new URLSearchParams(location.search).get('tienda')||'pecado-nl';
-const id=/^[a-z0-9-]+$/.test(requested)?requested:'pecado-nl';
+const def=document.documentElement.dataset.app||'pecado-nl';
+const requested=new URLSearchParams(location.search).get('tienda')||def;
+const id=/^[a-z0-9-]+$/.test(requested)?requested:def;
 try{
   const configResponse=await fetch(`config/${id}.json`);
   if(!configResponse.ok)throw new Error('config');
@@ -13,5 +14,5 @@ try{
   startEngine(config,content);
   if('serviceWorker' in navigator){await navigator.serviceWorker.register('./sw.js',{scope:'./'});}
 }catch{
-  document.getElementById('access-status').textContent='De app kan niet worden geladen. Controleer je verbinding en probeer het opnieuw.';
+  document.getElementById('access-status').textContent=document.documentElement.dataset.error||'';
 }

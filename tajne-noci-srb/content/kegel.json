@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "sr",
+ "titulo": "Potpuna Kontrola",
+ "subtitulo": "Kegel za muškarce: 21 dan da izdržiš duže",
+ "promesa": "7 minuta dnevno tokom 21 dana: više kontrole da noć traje koliko god vi želite. Bez pilula, diskretno, direktno sa telefona.",
+ "bullets": [
+  "Pronađi pravi mišić za 2 minuta",
+  "Plan dan po dan sa vođenom štopericom",
+  "Tehnika disanja i pauze za pravi trenutak"
+ ],
+ "intro": {
+  "encontrar": [
+   "Sedi ili lezi udobno, opuštenog stomaka i nogu.",
+   "Zamisli da prekidaš mlaz dok mokriš: to je taj mišić. Koristi to samo kao orijentir, ne kao vežbu.",
+   "Nežno stegni 2-3 sekunde i opusti. Osećaš to unutra i nisko, bez pomeranja zadnjice ili nogu."
+  ],
+  "errores": [
+   "Zadržavanje daha: diši normalno sve vreme.",
+   "Stezanje stomaka, zadnjice ili butina umesto mišića karličnog dna.",
+   "Nepotpuno opuštanje između ponavljanja.",
+   "Raditi više nego što piše u planu: više nije bolje."
+  ],
+  "seguridad": "Ako osetiš bol ili nelagodnost, prekini i posavetuj se sa zdravstvenim stručnjakom. Ovaj program ne zamenjuje savet lekara."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Osnova",
+   "titulo": "Pronađi mišić",
+   "nota": "Prvo ga upoznaj: blaga stezanja i mirno disanje.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Osnova",
+   "titulo": "Sporo stezanje",
+   "nota": "Stegni 3 sekunde, opusti 3. Kvalitet pre kvantiteta.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Osnova",
+   "titulo": "I opuštanje se računa",
+   "nota": "Potpuno opuštanje je pola vežbe.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Osnova",
+   "titulo": "Stalan ritam",
+   "nota": "Isti tempo u svakom ponavljanju, bez žurbe.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Osnova",
+   "titulo": "Četiri sekunde",
+   "nota": "Sekunda više. Ramena i stomak opušteni.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Osnova",
+   "titulo": "Prve brze",
+   "nota": "Kratki impulsi koji bude brzu reakciju.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Osnova",
+   "titulo": "Kraj nedelje",
+   "nota": "Pet sekundi zadržavanja. Sada znaš gde je kontrola.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Snaga",
+   "titulo": "Duže",
+   "nota": "Šest sekundi stezanja. Diši dok stežeš.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Snaga",
+   "titulo": "Lift",
+   "nota": "Penji se sprat po sprat, pa se polako spusti.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Snaga",
+   "titulo": "Brze serije",
+   "nota": "Brzi impulsi: stegni pa potpuno opusti.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Snaga",
+   "titulo": "Sedam sekundi",
+   "nota": "Snaga raste iz redovnosti, ne iz dodatnog napora.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Snaga",
+   "titulo": "Kombinovano",
+   "nota": "Spore, brze i lift u istom treningu.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Snaga",
+   "titulo": "Osam sekundi",
+   "nota": "Vrh ove faze. Čvrsto, bez suvišne napetosti.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Snaga",
+   "titulo": "Na pola puta",
+   "nota": "Dve nedelje iza tebe: mnogi već osećaju razliku.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontrola",
+   "titulo": "Zadrži",
+   "nota": "Deset sekundi uz normalno disanje.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontrola",
+   "titulo": "Pauza i kontrola",
+   "nota": "Stegni, zadrži i opusti kad ti odlučiš.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontrola",
+   "titulo": "Dugi lift",
+   "nota": "Dug uspon, spor i kontrolisan silazak.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontrola",
+   "titulo": "Izdržljivost",
+   "nota": "Duža zadržavanja, potpuni odmori.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontrola",
+   "titulo": "Preciznost",
+   "nota": "Aktiviraj samo pravi mišić, ništa drugo.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontrola",
+   "titulo": "Sve zajedno",
+   "nota": "Spore, brze, lift i zadržavanja.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontrola",
+   "titulo": "Potpuna kontrola",
+   "nota": "Završio si plan. Zadrži 3 treninga nedeljno.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "Disanje 4-6",
+   "texto": "Udahni na nos 4 sekunde i izdahni na usta 6. Intenzitet opada i ritam je ponovo u tvojim rukama."
+  },
+  {
+   "titulo": "Pauza i ponovni početak",
+   "texto": "Kad osetiš da se približavaš granici, stani na nekoliko sekundi, diši i nastavi kad intenzitet opadne. Vežbom se ta granica pomera sve dalje."
+  },
+  {
+   "titulo": "Kontrolno stezanje",
+   "texto": "U najintenzivnijem trenutku stegni istrenirani mišić 5-8 sekundi i polako opusti. To je vežba iz plana, preneta u noć."
+  },
+  {
+   "titulo": "Dnevna navika",
+   "texto": "Veži trening za nešto što već radiš, na primer pranje zuba. Sedam minuta, svaki dan, u isto vreme."
+  }
+ ],
+ "ui": {
+  "empezar": "Počni",
+  "pausa": "Pauza",
+  "seguir": "Nastavi",
+  "apretar": "Stegni",
+  "soltar": "Opusti",
+  "serie": "Serija",
+  "de": "od",
+  "dia": "Dan",
+  "completado": "Završeno!",
+  "racha": "Niz",
+  "proximo": "Sledeće",
+  "hecho_hoy": "Urađeno danas",
+  "ver_tecnicas": "Pogledaj tehnike",
+  "como_encontrar": "Kako da pronađeš mišić"
+ }
+}

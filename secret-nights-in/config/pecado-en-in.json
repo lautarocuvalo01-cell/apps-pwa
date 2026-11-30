@@ -1,0 +1,102 @@
+{
+ "id": "pecado-en-in",
+ "tienda": "secret-nights-in",
+ "marca": "Secret Nights",
+ "idioma": "en",
+ "locale": "en",
+ "sal": "pecado-en-in-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/en.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Total Control",
+   "lema": "Kegel for men: 21 days to last longer",
+   "precio": "₹749",
+   "tachado": "₹2,599",
+   "link_pago": "https://buy.stripe.com/7sY28q8a24tU45H8rOc7v1F",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10,000 Secrets",
+   "precio": "₹159",
+   "tachado": "₹199",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/14AcN43TM5xY6dPcI4c7u13",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Uncensored Mode",
+   "precio": "₹119",
+   "tachado": "₹149",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/4gMdR81LEe4u7hT23qc7u14",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "After Dark Deck",
+   "precio": "₹99",
+   "tachado": "₹129",
+   "off": 23,
+   "link_pago": "https://buy.stripe.com/5kQ3cu3TM0dEeKl37uc7u15",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "No Limits Deck",
+   "precio": "₹79",
+   "tachado": "₹99",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/fZufZgdumgcC6dP37uc7u16",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "All 4 decks together",
+   "precio": "₹389",
+   "tachado": "₹456",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/5kQ14m4XQaSifOp5fCc7u17",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Enter your email",
+  "emailSub": "Use the email from your purchase. Your sets unlock automatically.",
+  "emailLabel": "Email",
+  "continue": "Open my sets",
+  "privacy": "We only keep a check code on this device. Your email is never sent.",
+  "refresh": "Refresh purchases",
+  "change": "Use another email",
+  "offline": "You're offline. Sets you opened before are still here.",
+  "error": "We couldn't load your purchases. Please try again.",
+  "empty": "No purchases found yet. Just paid? Refresh your purchases in a few minutes.",
+  "pending": "Coming soon",
+  "buy": "Unlock",
+  "open": "Play",
+  "shelf": "Extra sets for you two",
+  "library": "Your library",
+  "install": "Add to home screen",
+  "ios": "Tap the share icon and choose ‘Add to Home Screen’.",
+  "installOther": "Open the browser menu and choose ‘Install app’ or ‘Add to Home screen’.",
+  "close": "Close",
+  "offer": "Just for you two",
+  "programa": "Guided program",
+  "incluye": "Includes"
+ }
+}

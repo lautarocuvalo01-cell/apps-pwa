@@ -1,0 +1,14 @@
+const CACHE='pwa-pecado-pt-pt-93251415';
+const SHELL=["./", "./index.html", "./app.js", "./engine.js", "./legacy.css", "./pwa.css", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./config/pecado-pt-pt.json", "./content/pt-pt.json", "./content/kegel.json", "./assets/p58.png", "./assets/p59.png", "./assets/p60.png", "./assets/p61.png", "./assets/p62.png", "./assets/p63.png", "./assets/p64.png", "./assets/p65.png", "./assets/p66.png", "./assets/p67.png", "./assets/p68.png", "./assets/p69.png", "./assets/p70.png", "./assets/p71.png", "./assets/p72.png", "./assets/p73.png", "./assets/mock-kegel.jpg", "./assets/mock-secretos.jpg", "./assets/mock-sincensura.jpg", "./assets/mock-afterdark.jpg", "./assets/mock-sinlimites.jpg", "./assets/mock-todo.jpg"];
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('pwa-pecado-pt-pt-')||k.startsWith('geheime-pwa-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{
+  const url=new URL(event.request.url);
+  if(url.origin!==self.location.origin||event.request.method!=='GET')return;
+  // Never put purchase hashes, offer schedules, or return credentials into Cache Storage.
+  if(/\/(compras|ofertas)\//.test(url.pathname)){event.respondWith(fetch(event.request,{cache:'no-store'}));return;}
+  if(event.request.mode==='navigate'){
+    event.respondWith(fetch(event.request,{cache:'no-store'}).catch(()=>caches.match(new URL('./index.html',self.registration.scope).href)));return;
+  }
+  event.respondWith(fetch(event.request).then(response=>{if(response.ok){const copy=response.clone();event.waitUntil(caches.open(CACHE).then(c=>c.put(event.request,copy)))}return response}).catch(()=>caches.match(event.request)));
+});

@@ -1,0 +1,69 @@
+{
+ "id": "pecado-en",
+ "tienda": "3en1-para-parejas-previa-accion-poses",
+ "marca": "Secret Nights",
+ "idioma": "en",
+ "locale": "en",
+ "sal": "pecado-en-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/en.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Total Control",
+   "lema": "Kegel for men: 21 days to last longer",
+   "precio": "$11.90",
+   "tachado": "$41.90",
+   "link_pago": "https://buy.stripe.com/14AaEWdum9Oeau523qc7v1H",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Uncensored Mode",
+   "precio": "$14.90",
+   "tachado": "$18.99",
+   "off": 22,
+   "link_pago": "https://buy.stripe.com/14A8wOeyq0dEby923qc7u11",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "No Limits Deck",
+   "precio": "$10.90",
+   "tachado": "$13.90",
+   "off": 22,
+   "link_pago": "https://buy.stripe.com/4gM00idum6C231DgYkc7u12",
+   "mock": "assets/mock-sinlimites.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Enter your email",
+  "emailSub": "Use the email from your purchase. Your sets unlock automatically.",
+  "emailLabel": "Email",
+  "continue": "Open my sets",
+  "privacy": "We only keep a check code on this device. Your email is never sent.",
+  "refresh": "Refresh purchases",
+  "change": "Use another email",
+  "offline": "You're offline. Sets you opened before are still here.",
+  "error": "We couldn't load your purchases. Please try again.",
+  "empty": "No purchases found yet. Just paid? Refresh your purchases in a few minutes.",
+  "pending": "Coming soon",
+  "buy": "Unlock",
+  "open": "Play",
+  "shelf": "Extra sets for you two",
+  "library": "Your library",
+  "install": "Add to home screen",
+  "ios": "Tap the share icon and choose ‘Add to Home Screen’.",
+  "installOther": "Open the browser menu and choose ‘Install app’ or ‘Add to Home screen’.",
+  "close": "Close",
+  "offer": "Just for you two",
+  "programa": "Guided program",
+  "incluye": "Includes"
+ }
+}

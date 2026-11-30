@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "nl",
+ "titulo": "Totale Controle",
+ "subtitulo": "Kegel voor mannen: in 21 dagen langer volhouden",
+ "promesa": "7 minuten per dag, 21 dagen lang: meer controle, zodat de nacht zo lang duurt als jullie willen. Zonder pillen, discreet, gewoon op je telefoon.",
+ "bullets": [
+  "Vind de juiste spier in 2 minuten",
+  "Dag-voor-dag plan met begeleide timer",
+  "Ademhalings- en pauzetechniek voor het moment zelf"
+ ],
+ "intro": {
+  "encontrar": [
+   "Ga comfortabel zitten of liggen, met je buik en benen ontspannen.",
+   "Stel je voor dat je de straal stopt tijdens het plassen: dat is de spier. Gebruik dit alleen als referentie, niet als oefening.",
+   "Span zachtjes 2-3 seconden aan en laat los. Je voelt het van binnen en laag, zonder je billen of benen te bewegen."
+  ],
+  "errores": [
+   "Je adem inhouden: blijf de hele tijd normaal ademen.",
+   "Je buik, billen of dijen aanspannen in plaats van de bekkenbodem.",
+   "Niet helemaal loslaten tussen de herhalingen.",
+   "Meer doen dan het plan zegt: meer is niet beter."
+  ],
+  "seguridad": "Voel je pijn of ongemak, stop dan en overleg met een zorgprofessional. Dit programma vervangt geen medisch advies."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Basis",
+   "titulo": "Vind de spier",
+   "nota": "Eerst leren kennen: zachte aanspanningen en rustige ademhaling.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Basis",
+   "titulo": "Langzaam aanspannen",
+   "nota": "3 seconden aanspannen, 3 loslaten. Kwaliteit boven kwantiteit.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Basis",
+   "titulo": "Loslaten telt ook",
+   "nota": "Volledig ontspannen is de helft van de oefening.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Basis",
+   "titulo": "Vast ritme",
+   "nota": "Bij elke herhaling hetzelfde tempo, zonder haast.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Basis",
+   "titulo": "Vier seconden",
+   "nota": "Een seconde erbij. Schouders en buik los.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Basis",
+   "titulo": "Eerste snelle",
+   "nota": "Korte pulsen om de snelle reactie wakker te maken.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Basis",
+   "titulo": "Week één klaar",
+   "nota": "Vijf seconden vasthouden. Je weet nu waar de controle zit.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Kracht",
+   "titulo": "Langer vasthouden",
+   "nota": "Zes seconden aanspannen. Adem door terwijl je aanspant.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Kracht",
+   "titulo": "De lift",
+   "nota": "Verdieping voor verdieping omhoog, dan rustig omlaag.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Kracht",
+   "titulo": "Snelle reeksen",
+   "nota": "Vlotte pulsen: aanspannen en helemaal loslaten.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Kracht",
+   "titulo": "Zeven seconden",
+   "nota": "Kracht komt van regelmaat, niet van extra inspanning.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Kracht",
+   "titulo": "Gemengde sessie",
+   "nota": "Langzaam, snel en lift in één sessie.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Kracht",
+   "titulo": "Acht seconden",
+   "nota": "Het hoogtepunt van deze fase. Stevig, zonder extra spanning.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Kracht",
+   "titulo": "Halverwege",
+   "nota": "Twee weken erop: veel mannen merken het verschil al.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Controle",
+   "titulo": "Vasthouden",
+   "nota": "Tien seconden, gewoon doorademen.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Controle",
+   "titulo": "Pauze en controle",
+   "nota": "Aanspannen, vasthouden en loslaten wanneer jij het wilt.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Controle",
+   "titulo": "Lange lift",
+   "nota": "Lange klim, rustige en gecontroleerde afdaling.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Controle",
+   "titulo": "Uithouding",
+   "nota": "Langer vasthouden, volledige rust ertussen.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Controle",
+   "titulo": "Precisie",
+   "nota": "Gebruik alleen de juiste spier, verder niets.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Controle",
+   "titulo": "Alles samen",
+   "nota": "Langzaam, snel, lift en vasthouden.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Controle",
+   "titulo": "Totale controle",
+   "nota": "Plan voltooid. Houd 3 sessies per week aan.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6 ademhaling",
+   "texto": "Adem 4 seconden in door je neus en 6 seconden uit door je mond. De intensiteit zakt en jij bepaalt weer het tempo."
+  },
+  {
+   "titulo": "Pauze en herstart",
+   "texto": "Voel je dat je dicht bij de grens komt, stop dan een paar seconden, adem en ga verder als de intensiteit zakt. Met oefening schuift die grens steeds verder op."
+  },
+  {
+   "titulo": "De controlegreep",
+   "texto": "Span op het meest intense moment de getrainde spier 5-8 seconden aan en laat langzaam los. Het is de oefening uit het plan, meegenomen in de nacht."
+  },
+  {
+   "titulo": "Dagelijkse gewoonte",
+   "texto": "Koppel je sessie aan iets wat je al doet, zoals tandenpoetsen. Zeven minuten, elke dag, op hetzelfde moment."
+  }
+ ],
+ "ui": {
+  "empezar": "Start",
+  "pausa": "Pauze",
+  "seguir": "Verder",
+  "apretar": "Aanspannen",
+  "soltar": "Loslaten",
+  "serie": "Reeks",
+  "de": "van",
+  "dia": "Dag",
+  "completado": "Voltooid!",
+  "racha": "Reeks dagen",
+  "proximo": "Volgende",
+  "hecho_hoy": "Vandaag gedaan",
+  "ver_tecnicas": "Bekijk technieken",
+  "como_encontrar": "Zo vind je de spier"
+ }
+}

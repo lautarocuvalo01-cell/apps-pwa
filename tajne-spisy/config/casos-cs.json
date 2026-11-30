@@ -1,0 +1,41 @@
+{
+ "id": "casos-cs",
+ "tienda": "tajne-spisy",
+ "familia": "casos",
+ "marca": "Tajné spisy",
+ "idioma": "cs",
+ "sal": "casos-cs-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "p3GBEh4_xx_J",
+  "pistas": "0QtZ1dWMzHy7",
+  "kit": "Cz9V0T-M-MxQ",
+  "acertijos": "-OcQggQsHFsv",
+  "t2": "qj_OpmN6z7U_",
+  "combo": "66W50BoGM3ru"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Zadejte svůj e-mail",
+  "emailSub": "Použijte e-mail z nákupu. Zakoupené balíčky se otevřou samy.",
+  "emailLabel": "E-mail",
+  "continue": "Otevřít moje balíčky",
+  "privacy": "V tomto zařízení ukládáme jen kontrolní kód. Váš e-mail se nikam neposílá.",
+  "refresh": "Obnovit nákupy",
+  "change": "Jiný e-mail",
+  "offline": "Jste offline. Dříve otevřené balíčky zůstávají k dispozici.",
+  "error": "Nákupy se nepodařilo načíst. Zkuste to znovu.",
+  "empty": "Zatím jsme nenašli žádný nákup. Právě jste platili? Obnovte nákupy za pár minut.",
+  "install": "Přidat na plochu",
+  "ios": "Klepněte na ikonu sdílení a zvolte „Přidat na plochu“.",
+  "installOther": "Otevřete nabídku prohlížeče a zvolte „Instalovat aplikaci“ nebo „Přidat na plochu“.",
+  "close": "Zavřít",
+  "skip": "Pokračovat bez e-mailu"
+ }
+}

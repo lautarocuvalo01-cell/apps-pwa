@@ -1,0 +1,41 @@
+{
+ "id": "casos-fi",
+ "tienda": "secret-case-files-fi",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "fi",
+ "sal": "casos-fi-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "7k7YFeO5Npre",
+  "pistas": "N5WLYdnuULEr",
+  "kit": "26FBYw7lSqQx",
+  "acertijos": "IPvFVK20uTVk",
+  "t2": "5q-SAXRB25YA",
+  "combo": "y2qo6rN6FVED"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Kirjoita sähköpostisi",
+  "emailSub": "Käytä ostoksessa käyttämääsi sähköpostia. Ostetut pakat avautuvat itsestään.",
+  "emailLabel": "Sähköposti",
+  "continue": "Avaa pakkani",
+  "privacy": "Tallennamme tähän laitteeseen vain tarkistuskoodin. Sähköpostiasi ei lähetetä minnekään.",
+  "refresh": "Päivitä ostokset",
+  "change": "Toinen sähköposti",
+  "offline": "Olet offline-tilassa. Aiemmin avatut pakat ovat yhä käytössä.",
+  "error": "Ostoksia ei saatu ladattua. Yritä uudelleen.",
+  "empty": "Ostoksia ei vielä löytynyt. Maksoitko juuri? Päivitä ostokset parin minuutin päästä.",
+  "install": "Lisää kotivalikkoon",
+  "ios": "Napauta jakokuvaketta ja valitse ”Lisää Koti-valikkoon”.",
+  "installOther": "Avaa selaimen valikko ja valitse ”Asenna sovellus” tai ”Lisää aloitusnäytölle”.",
+  "close": "Sulje",
+  "skip": "Jatka ilman sähköpostia"
+ }
+}

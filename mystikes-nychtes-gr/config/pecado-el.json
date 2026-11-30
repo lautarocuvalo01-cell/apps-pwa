@@ -1,0 +1,102 @@
+{
+ "id": "pecado-el",
+ "tienda": "mystikes-nychtes-gr",
+ "marca": "Μυστικές Νύχτες",
+ "idioma": "el",
+ "locale": "el-GR",
+ "sal": "pecado-el-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/el.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Απόλυτος Έλεγχος",
+   "lema": "Kegel για άνδρες: 21 μέρες για να αντέχεις περισσότερο",
+   "precio": "9,90 €",
+   "tachado": "34,90 €",
+   "link_pago": "https://buy.stripe.com/00w3cu1LE4tUau54byc7v1R",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 μυστικά",
+   "precio": "5,90 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/cNiaEW1LEaSi6dPgYkc7u1M",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Χωρίς λογοκρισία",
+   "precio": "10,90 €",
+   "tachado": "13,90 €",
+   "off": 22,
+   "link_pago": "https://buy.stripe.com/28E00icqi7G6dGhbE0c7u1N",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Τράπουλα Σβηστά φώτα",
+   "precio": "5,90 €",
+   "tachado": "7,90 €",
+   "off": 25,
+   "link_pago": "https://buy.stripe.com/7sYbJ0eyq7G6cCdazWc7u1O",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Τράπουλα Χωρίς όρια",
+   "precio": "7,90 €",
+   "tachado": "9,90 €",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/bJeaEWfCu5xY9q1gYkc7u1P",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Και οι 4 τράπουλες μαζί",
+   "precio": "25,90 €",
+   "tachado": "30,60 €",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/5kQ3cudum1hI9q14byc7u1Q",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Γράψε το email σου",
+  "emailSub": "Χρησιμοποίησε το email της αγοράς. Οι τράπουλες που αγόρασες ανοίγουν μόνες τους.",
+  "emailLabel": "Email",
+  "continue": "Άνοιξε τις τράπουλές μου",
+  "privacy": "Σε αυτή τη συσκευή κρατάμε μόνο έναν κωδικό ελέγχου. Το email σου δεν αποστέλλεται πουθενά.",
+  "refresh": "Ανανέωση αγορών",
+  "change": "Άλλο email",
+  "offline": "Είσαι εκτός σύνδεσης. Όσες τράπουλες άνοιξες ήδη μένουν διαθέσιμες.",
+  "error": "Δεν μπορέσαμε να φορτώσουμε τις αγορές σου. Δοκίμασε ξανά.",
+  "empty": "Δεν βρέθηκαν ακόμη αγορές. Μόλις πλήρωσες; Ανανέωσε σε λίγα λεπτά.",
+  "pending": "Έρχεται σύντομα",
+  "buy": "Ξεκλείδωμα",
+  "open": "Παίξτε",
+  "shelf": "Έξτρα τράπουλες για εσάς τους δύο",
+  "library": "Η βιβλιοθήκη σας",
+  "install": "Προσθήκη στην αρχική οθόνη",
+  "ios": "Πάτησε το εικονίδιο κοινοποίησης και διάλεξε «Προσθήκη στην οθόνη Αφετηρίας».",
+  "installOther": "Άνοιξε το μενού του προγράμματος περιήγησης και διάλεξε «Εγκατάσταση εφαρμογής» ή «Προσθήκη στην αρχική οθόνη».",
+  "close": "Κλείσιμο",
+  "offer": "Μόνο για εσάς",
+  "programa": "Καθοδηγούμενο πρόγραμμα",
+  "incluye": "Περιλαμβάνει"
+ }
+}

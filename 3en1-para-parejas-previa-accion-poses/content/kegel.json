@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "en",
+ "titulo": "Total Control",
+ "subtitulo": "Kegel for men: 21 days to last longer",
+ "promesa": "7 minutes a day for 21 days: more control, so the night lasts as long as you both want. No pills, discreet, right from your phone.",
+ "bullets": [
+  "Find the right muscle in 2 minutes",
+  "Day-by-day plan with a guided timer",
+  "Breathing and pause techniques for the moment"
+ ],
+ "intro": {
+  "encontrar": [
+   "Sit or lie down comfortably, with your belly and legs relaxed.",
+   "Imagine stopping the flow when you pee: that's the muscle. Use it only as a reference, not as an exercise.",
+   "Squeeze gently for 2-3 seconds and let go. You feel it inside and low, without moving your glutes or legs."
+  ],
+  "errores": [
+   "Holding your breath: keep breathing normally the whole time.",
+   "Squeezing your belly, glutes or thighs instead of the pelvic floor.",
+   "Not fully relaxing between reps.",
+   "Doing more than the plan says: more isn't better."
+  ],
+  "seguridad": "If you feel pain or discomfort, stop and talk to a health professional. This program doesn't replace medical advice."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Foundation",
+   "titulo": "Find the muscle",
+   "nota": "First, get to know it: gentle squeezes and calm breathing.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Foundation",
+   "titulo": "Slow squeeze",
+   "nota": "Squeeze 3 seconds, relax 3. Quality over quantity.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Foundation",
+   "titulo": "Letting go counts too",
+   "nota": "Fully relaxing is half the exercise.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Foundation",
+   "titulo": "Steady rhythm",
+   "nota": "Same tempo on every rep. No rushing.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Foundation",
+   "titulo": "Four seconds",
+   "nota": "One more second. Keep shoulders and belly loose.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Foundation",
+   "titulo": "First quick ones",
+   "nota": "Short pulses to wake up the quick response.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Foundation",
+   "titulo": "Week one done",
+   "nota": "Five-second holds. You know where control lives now.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Strength",
+   "titulo": "Longer holds",
+   "nota": "Six-second squeezes. Breathe while you squeeze.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Strength",
+   "titulo": "The elevator",
+   "nota": "Go up floor by floor, then come down slowly.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Strength",
+   "titulo": "Quick sets",
+   "nota": "Quick pulses: squeeze, then let go completely.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Strength",
+   "titulo": "Seven seconds",
+   "nota": "Strength comes from consistency, not extra effort.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Strength",
+   "titulo": "Mixed session",
+   "nota": "Slow, quick and elevator in one session.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Strength",
+   "titulo": "Eight seconds",
+   "nota": "You've hit this phase's peak. Firm, no extra tension.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Strength",
+   "titulo": "Halfway there",
+   "nota": "Two weeks done: many guys already feel the difference.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Control",
+   "titulo": "Hold it",
+   "nota": "Ten seconds, breathing normally.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Control",
+   "titulo": "Pause and control",
+   "nota": "Squeeze, hold and release when you decide.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Control",
+   "titulo": "Long elevator",
+   "nota": "Long climb, slow and controlled way down.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Control",
+   "titulo": "Endurance",
+   "nota": "Longer holds, full rests.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Control",
+   "titulo": "Precision",
+   "nota": "Use only the right muscle, nothing else.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Control",
+   "titulo": "All together",
+   "nota": "Slow, quick, elevator and holds.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Control",
+   "titulo": "Total control",
+   "nota": "Plan complete. Keep it up 3 times a week.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6 breathing",
+   "texto": "Breathe in through your nose for 4 seconds, out through your mouth for 6. It brings the intensity down and puts you back in charge of the pace."
+  },
+  {
+   "titulo": "Pause and restart",
+   "texto": "When you feel you're getting close to the edge, stop for a few seconds, breathe, and pick up again once the intensity drops. With practice, that edge moves further away."
+  },
+  {
+   "titulo": "The control squeeze",
+   "texto": "At the most intense moment, squeeze the muscle you trained for 5-8 seconds and release slowly. It's your daily exercise, brought into the night."
+  },
+  {
+   "titulo": "Daily habit",
+   "texto": "Tie your session to something you already do, like brushing your teeth. Seven minutes, every day, same time."
+  }
+ ],
+ "ui": {
+  "empezar": "Start",
+  "pausa": "Pause",
+  "seguir": "Resume",
+  "apretar": "Squeeze",
+  "soltar": "Relax",
+  "serie": "Set",
+  "de": "of",
+  "dia": "Day",
+  "completado": "Done!",
+  "racha": "Streak",
+  "proximo": "Next",
+  "hecho_hoy": "Done today",
+  "ver_tecnicas": "See techniques",
+  "como_encontrar": "How to find the muscle"
+ }
+}

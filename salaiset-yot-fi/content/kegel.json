@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "fi",
+ "titulo": "Täysi Hallinta",
+ "subtitulo": "Kegel-harjoitukset miehille: kestä pidempään 21 päivässä",
+ "promesa": "7 minuuttia päivässä 21 päivän ajan: enemmän hallintaa, jotta yö kestää niin kauan kuin haluatte. Ilman pillereitä, huomaamattomasti, suoraan puhelimesta.",
+ "bullets": [
+  "Löydä oikea lihas 2 minuutissa",
+  "Päivä päivältä etenevä ohjelma ja ohjattu ajastin",
+  "Hengitys- ja taukotekniikka oikeaan hetkeen"
+ ],
+ "intro": {
+  "encontrar": [
+   "Istu tai makaa mukavasti, vatsa ja jalat rentoina.",
+   "Kuvittele, että pysäytät virtsasuihkun: se on oikea lihas. Käytä tätä vain apuna, älä harjoituksena.",
+   "Purista kevyesti 2-3 sekuntia ja päästä irti. Tunnet sen sisällä ja alhaalla, liikuttamatta pakaroita tai jalkoja."
+  ],
+  "errores": [
+   "Hengityksen pidättäminen: hengitä normaalisti koko ajan.",
+   "Vatsan, pakaroiden tai reisien jännittäminen lantionpohjan sijaan.",
+   "Et rentoudu kokonaan toistojen välillä.",
+   "Teet enemmän kuin ohjelma sanoo: enemmän ei ole parempi."
+  ],
+  "seguridad": "Jos tunnet kipua tai epämukavuutta, lopeta ja keskustele terveydenhuollon ammattilaisen kanssa. Ohjelma ei korvaa lääkärin neuvoja."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Perusta",
+   "titulo": "Löydä lihas",
+   "nota": "Tutustu ensin: kevyitä puristuksia ja rauhallista hengitystä.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Perusta",
+   "titulo": "Hidas purista",
+   "nota": "Purista 3 sekuntia, rentoudu 3. Laatu ennen määrää.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Perusta",
+   "titulo": "Rentoutuminenkin lasketaan",
+   "nota": "Täysi rentoutuminen on puolet harjoituksesta.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Perusta",
+   "titulo": "Tasainen rytmi",
+   "nota": "Sama tahti jokaisessa toistossa, ilman kiirettä.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Perusta",
+   "titulo": "Neljä sekuntia",
+   "nota": "Sekunti lisää. Hartiat ja vatsa rentoina.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Perusta",
+   "titulo": "Ensimmäiset nopeat",
+   "nota": "Lyhyitä sykäyksiä nopean reaktion herättämiseen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Perusta",
+   "titulo": "Viikko yksi valmis",
+   "nota": "Viiden sekunnin pito. Nyt tiedät, missä hallinta on.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Voima",
+   "titulo": "Pidempään",
+   "nota": "Kuuden sekunnin puristus. Hengitä puristaessa.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Voima",
+   "titulo": "Hissi",
+   "nota": "Nouse kerros kerrokselta ja laskeudu hitaasti.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Voima",
+   "titulo": "Nopeat sarjat",
+   "nota": "Ripeitä sykäyksiä: purista ja päästä kokonaan irti.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Voima",
+   "titulo": "Seitsemän sekuntia",
+   "nota": "Voima kasvaa säännöllisyydestä, ei lisäponnistelusta.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Voima",
+   "titulo": "Yhdistelmä",
+   "nota": "Hitaat, nopeat ja hissi samassa harjoituksessa.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Voima",
+   "titulo": "Kahdeksan sekuntia",
+   "nota": "Vaiheen huippu. Napakasti, ilman turhaa jännitystä.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Voima",
+   "titulo": "Puolivälissä",
+   "nota": "Kaksi viikkoa takana: moni huomaa jo eron.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Hallinta",
+   "titulo": "Pidä",
+   "nota": "Kymmenen sekuntia normaalisti hengittäen.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Hallinta",
+   "titulo": "Tauko ja hallinta",
+   "nota": "Purista, pidä ja päästä irti, kun itse päätät.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Hallinta",
+   "titulo": "Pitkä hissi",
+   "nota": "Pitkä nousu, hidas ja hallittu lasku.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Hallinta",
+   "titulo": "Kestävyys",
+   "nota": "Pidemmät pidot, täydet tauot.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Hallinta",
+   "titulo": "Tarkkuus",
+   "nota": "Käytä vain oikeaa lihasta, ei mitään muuta.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Hallinta",
+   "titulo": "Kaikki yhdessä",
+   "nota": "Hitaat, nopeat, hissi ja pidot.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Hallinta",
+   "titulo": "Täysi hallinta",
+   "nota": "Ohjelma suoritettu. Jatka 3 kertaa viikossa.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6-hengitys",
+   "texto": "Hengitä nenän kautta sisään 4 sekuntia ja suun kautta ulos 6 sekuntia. Intensiteetti laskee ja tahti on taas sinun hallussasi."
+  },
+  {
+   "titulo": "Tauko ja uusi alku",
+   "texto": "Kun tunnet lähestyväsi rajaa, pysähdy muutamaksi sekunniksi, hengitä ja jatka, kun intensiteetti laskee. Harjoittelemalla raja siirtyy yhä kauemmas."
+  },
+  {
+   "titulo": "Hallintapuristus",
+   "texto": "Intensiivisimmällä hetkellä purista harjoittamaasi lihasta 5-8 sekuntia ja päästä hitaasti irti. Se on ohjelman harjoitus, vietynä yöhön."
+  },
+  {
+   "titulo": "Päivittäinen tapa",
+   "texto": "Liitä harjoitus johonkin, mitä teet jo, kuten hampaiden pesuun. Seitsemän minuuttia, joka päivä, samaan aikaan."
+  }
+ ],
+ "ui": {
+  "empezar": "Aloita",
+  "pausa": "Tauko",
+  "seguir": "Jatka",
+  "apretar": "Purista",
+  "soltar": "Rentoudu",
+  "serie": "Sarja",
+  "de": "/",
+  "dia": "Päivä",
+  "completado": "Valmis!",
+  "racha": "Putki",
+  "proximo": "Seuraava",
+  "hecho_hoy": "Tehty tänään",
+  "ver_tecnicas": "Katso tekniikat",
+  "como_encontrar": "Näin löydät lihaksen"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "casos-en",
+ "tienda": "casefiles-india",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "en",
+ "sal": "casos-en-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "5ecAbOKcasWB",
+  "pistas": "TFZb6txhCFr6",
+  "kit": "udan1m_bwCzs",
+  "acertijos": "-TmWv1Ep7iAt",
+  "t2": "SNQJfq0wTl-E",
+  "combo": "V59f7H-1ML5i"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Enter your email",
+  "emailSub": "Use the email from your purchase. Your sets unlock automatically.",
+  "emailLabel": "Email",
+  "continue": "Open my sets",
+  "privacy": "We only keep a check code on this device. Your email is never sent.",
+  "refresh": "Refresh purchases",
+  "change": "Use another email",
+  "offline": "You're offline. Sets you opened before are still here.",
+  "error": "We couldn't load your purchases. Please try again.",
+  "empty": "No purchases found yet. Just paid? Refresh your purchases in a few minutes.",
+  "install": "Add to home screen",
+  "ios": "Tap the share icon and choose ‘Add to Home Screen’.",
+  "installOther": "Open the browser menu and choose ‘Install app’ or ‘Add to Home screen’.",
+  "close": "Close",
+  "skip": "Continue without email"
+ }
+}

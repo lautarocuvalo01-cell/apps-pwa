@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "ro",
+ "titulo": "Control Total",
+ "subtitulo": "Kegel pentru bărbați: 21 de zile ca să reziști mai mult",
+ "promesa": "7 minute pe zi timp de 21 de zile: mai mult control, ca noaptea să dureze cât vreți voi. Fără pastile, discret, direct de pe telefon.",
+ "bullets": [
+  "Găsește mușchiul potrivit în 2 minute",
+  "Plan zi de zi cu cronometru ghidat",
+  "Tehnică de respirație și de pauză pentru momentul potrivit"
+ ],
+ "intro": {
+  "encontrar": [
+   "Așază-te sau întinde-te comod, cu abdomenul și picioarele relaxate.",
+   "Imaginează-ți că oprești jetul când urinezi: acela e mușchiul. Folosește asta doar ca reper, nu ca exercițiu.",
+   "Contractă ușor 2-3 secunde și relaxează. Se simte în interior și jos, fără să miști fesierii sau picioarele."
+  ],
+  "errores": [
+   "Ții respirația: respiră normal tot timpul.",
+   "Contracți abdomenul, fesierii sau coapsele în loc de planșeul pelvin.",
+   "Nu relaxezi complet între repetări.",
+   "Faci mai mult decât scrie în plan: mai mult nu înseamnă mai bine."
+  ],
+  "seguridad": "Dacă simți durere sau disconfort, oprește-te și discută cu un specialist. Acest program nu înlocuiește un sfat medical."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Bază",
+   "titulo": "Găsește mușchiul",
+   "nota": "Întâi îl cunoști: contracții ușoare și respirație calmă.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Bază",
+   "titulo": "Contracție lentă",
+   "nota": "Contractă 3 secunde, relaxează 3. Calitate înainte de cantitate.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Bază",
+   "titulo": "Și relaxarea contează",
+   "nota": "Relaxarea completă e jumătate din exercițiu.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Bază",
+   "titulo": "Ritm constant",
+   "nota": "Același tempo la fiecare repetare, fără grabă.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Bază",
+   "titulo": "Patru secunde",
+   "nota": "O secundă în plus. Umerii și abdomenul relaxați.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Bază",
+   "titulo": "Primele rapide",
+   "nota": "Impulsuri scurte ca să trezești reacția rapidă.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Bază",
+   "titulo": "Final de săptămână",
+   "nota": "Cinci secunde menținute. Acum știi unde e controlul.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Forță",
+   "titulo": "Mai mult timp",
+   "nota": "Șase secunde de contracție. Respiră în timp ce contracți.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Forță",
+   "titulo": "Liftul",
+   "nota": "Urcă etaj cu etaj și coboară încet.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Forță",
+   "titulo": "Serii rapide",
+   "nota": "Impulsuri vii: contractă și relaxează complet.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Forță",
+   "titulo": "Șapte secunde",
+   "nota": "Forța crește din constanță, nu din efort în plus.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Forță",
+   "titulo": "Antrenament mixt",
+   "nota": "Lente, rapide și lift în aceeași sesiune.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Forță",
+   "titulo": "Opt secunde",
+   "nota": "Ai ajuns la vârful etapei. Ferm, fără tensiune în plus.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Forță",
+   "titulo": "La jumătatea drumului",
+   "nota": "Două săptămâni gata: mulți simt deja diferența.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Control",
+   "titulo": "Menține",
+   "nota": "Zece secunde cu respirație normală.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Control",
+   "titulo": "Pauză și control",
+   "nota": "Contractă, menține și relaxează când decizi tu.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Control",
+   "titulo": "Lift lung",
+   "nota": "Urcare lungă, coborâre lentă și controlată.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Control",
+   "titulo": "Rezistență",
+   "nota": "Menținere mai lungă, pauze complete.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Control",
+   "titulo": "Precizie",
+   "nota": "Activează doar mușchiul potrivit, nimic altceva.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Control",
+   "titulo": "Totul împreună",
+   "nota": "Lente, rapide, lift și menținute.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Control",
+   "titulo": "Control total",
+   "nota": "Ai terminat planul. Păstrează 3 sesiuni pe săptămână.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "Respirația 4-6",
+   "texto": "Inspiră pe nas 4 secunde și expiră pe gură 6. Intensitatea scade și preiei din nou controlul ritmului."
+  },
+  {
+   "titulo": "Pauză și reluare",
+   "texto": "Când simți că te apropii de limită, oprește-te câteva secunde, respiră și reia când scade intensitatea. Cu exercițiu, limita se mută tot mai departe."
+  },
+  {
+   "titulo": "Strânsoarea de control",
+   "texto": "În momentul cel mai intens, contractă 5-8 secunde mușchiul antrenat și relaxează încet. E exercițiul din plan, dus în noapte."
+  },
+  {
+   "titulo": "Obicei zilnic",
+   "texto": "Leagă sesiunea de ceva ce faci deja, de exemplu spălatul pe dinți. Șapte minute, în fiecare zi, la aceeași oră."
+  }
+ ],
+ "ui": {
+  "empezar": "Începe",
+  "pausa": "Pauză",
+  "seguir": "Continuă",
+  "apretar": "Contractă",
+  "soltar": "Relaxează",
+  "serie": "Serie",
+  "de": "din",
+  "dia": "Ziua",
+  "completado": "Gata!",
+  "racha": "Serie de zile",
+  "proximo": "Următorul",
+  "hecho_hoy": "Făcut azi",
+  "ver_tecnicas": "Vezi tehnicile",
+  "como_encontrar": "Cum găsești mușchiul"
+ }
+}

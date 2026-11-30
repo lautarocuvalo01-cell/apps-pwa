@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "no",
+ "titulo": "Full Kontroll",
+ "subtitulo": "Kegel for menn: 21 dager til å holde lenger",
+ "promesa": "7 minutter om dagen i 21 dager: mer kontroll, så natten varer så lenge dere vil. Uten piller, diskret, rett fra mobilen.",
+ "bullets": [
+  "Finn riktig muskel på 2 minutter",
+  "Plan dag for dag med guidet tidtaker",
+  "Puste- og pauseteknikk for øyeblikket"
+ ],
+ "intro": {
+  "encontrar": [
+   "Sitt eller ligg komfortabelt, med magen og beina avslappet.",
+   "Se for deg at du stopper strålen når du tisser: det er muskelen. Bruk det bare som pekepinn, ikke som øvelse.",
+   "Knip forsiktig i 2-3 sekunder og slipp. Det kjennes innvendig og langt nede, uten at du beveger rumpa eller beina."
+  ],
+  "errores": [
+   "Å holde pusten: pust normalt hele tiden.",
+   "Å stramme magen, rumpa eller lårene i stedet for bekkenbunnen.",
+   "Å ikke slippe helt mellom repetisjonene.",
+   "Å gjøre mer enn planen sier: mer er ikke bedre."
+  ],
+  "seguridad": "Kjenner du smerte eller ubehag, stopp og snakk med helsepersonell. Programmet erstatter ikke medisinsk råd."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Grunnlag",
+   "titulo": "Finn muskelen",
+   "nota": "Bli kjent med den først: rolige knip og rolig pust.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Grunnlag",
+   "titulo": "Langsomt knip",
+   "nota": "Knip i 3 sekunder, slipp i 3. Kvalitet foran kvantitet.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Grunnlag",
+   "titulo": "Å slippe teller også",
+   "nota": "Å slappe helt av er halve øvelsen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Grunnlag",
+   "titulo": "Jevn rytme",
+   "nota": "Samme tempo i hver repetisjon, uten å stresse.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Grunnlag",
+   "titulo": "Fire sekunder",
+   "nota": "Ett sekund til. Skuldre og mage avslappet.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Grunnlag",
+   "titulo": "De første raske",
+   "nota": "Korte pulser som vekker den raske reaksjonen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Grunnlag",
+   "titulo": "Uke én ferdig",
+   "nota": "Fem sekunders hold. Nå vet du hvor kontrollen sitter.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Styrke",
+   "titulo": "Lengre hold",
+   "nota": "Seks sekunders knip. Pust mens du kniper.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Styrke",
+   "titulo": "Heisen",
+   "nota": "Opp etasje for etasje, og ned i rolig tempo.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Styrke",
+   "titulo": "Raske sett",
+   "nota": "Kjappe pulser: knip, og slipp helt.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Styrke",
+   "titulo": "Sju sekunder",
+   "nota": "Styrke kommer av jevnhet, ikke av ekstra innsats.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Styrke",
+   "titulo": "Blandet økt",
+   "nota": "Langsomme, raske og heis i samme økt.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Styrke",
+   "titulo": "Åtte sekunder",
+   "nota": "Toppen av fasen. Fast, uten unødig spenning.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Styrke",
+   "titulo": "Halvveis",
+   "nota": "To uker unnagjort: mange merker allerede forskjellen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontroll",
+   "titulo": "Hold den",
+   "nota": "Ti sekunder med vanlig pust.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontroll",
+   "titulo": "Pause og kontroll",
+   "nota": "Knip, hold og slipp når du bestemmer.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontroll",
+   "titulo": "Lang heis",
+   "nota": "Lang vei opp, langsom og kontrollert vei ned.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontroll",
+   "titulo": "Utholdenhet",
+   "nota": "Lengre hold, fulle pauser.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontroll",
+   "titulo": "Presisjon",
+   "nota": "Bruk bare riktig muskel, ingenting annet.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontroll",
+   "titulo": "Alt sammen",
+   "nota": "Langsomme, raske, heis og hold.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontroll",
+   "titulo": "Full kontroll",
+   "nota": "Planen er fullført. Hold på med 3 økter i uka.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6-pust",
+   "texto": "Pust inn gjennom nesen i 4 sekunder og ut gjennom munnen i 6. Intensiteten synker, og du styrer tempoet igjen."
+  },
+  {
+   "titulo": "Pause og omstart",
+   "texto": "Når du kjenner at du nærmer deg grensen, stopp noen sekunder, pust, og fortsett når intensiteten synker. Med trening flytter grensen seg stadig lenger ut."
+  },
+  {
+   "titulo": "Kontrollknipet",
+   "texto": "I det mest intense øyeblikket kniper du den trente muskelen i 5-8 sekunder og slipper sakte. Det er planens øvelse, tatt med inn i natten."
+  },
+  {
+   "titulo": "Daglig vane",
+   "texto": "Knytt økta til noe du allerede gjør, som å pusse tennene. Sju minutter, hver dag, til samme tid."
+  }
+ ],
+ "ui": {
+  "empezar": "Start",
+  "pausa": "Pause",
+  "seguir": "Fortsett",
+  "apretar": "Knip",
+  "soltar": "Slipp",
+  "serie": "Sett",
+  "de": "av",
+  "dia": "Dag",
+  "completado": "Fullført!",
+  "racha": "Rekke",
+  "proximo": "Neste",
+  "hecho_hoy": "Gjort i dag",
+  "ver_tecnicas": "Se teknikker",
+  "como_encontrar": "Slik finner du muskelen"
+ }
+}

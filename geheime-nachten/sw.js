@@ -1,7 +1,7 @@
-const CACHE='geheime-pwa-v3';
-const SHELL=['./','./index.html','./app.js','./engine.js','./legacy.css','./pwa.css','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./config/pecado-nl.json','./content/nl.json',...Array.from({length:16},(_,i)=>`./assets/p${58+i}.png`)];
+const CACHE='pwa-pecado-nl-56c9f13c';
+const SHELL=["./", "./index.html", "./app.js", "./engine.js", "./legacy.css", "./pwa.css", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./config/pecado-nl.json", "./content/nl.json", "./content/kegel.json", "./assets/p58.png", "./assets/p59.png", "./assets/p60.png", "./assets/p61.png", "./assets/p62.png", "./assets/p63.png", "./assets/p64.png", "./assets/p65.png", "./assets/p66.png", "./assets/p67.png", "./assets/p68.png", "./assets/p69.png", "./assets/p70.png", "./assets/p71.png", "./assets/p72.png", "./assets/p73.png", "./assets/mock-kegel.jpg", "./assets/mock-secretos.jpg", "./assets/mock-sincensura.jpg", "./assets/mock-afterdark.jpg", "./assets/mock-sinlimites.jpg", "./assets/mock-duo-zonder-grenzen.jpg"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('geheime-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('pwa-pecado-nl-')||k.startsWith('geheime-pwa-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
   const url=new URL(event.request.url);
   if(url.origin!==self.location.origin||event.request.method!=='GET')return;

@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "pt",
+ "titulo": "Controlo Total",
+ "subtitulo": "Kegel para homens: 21 dias para durar mais",
+ "promesa": "7 minutos por dia durante 21 dias: mais controlo para que a noite dure o que vocês quiserem. Sem comprimidos, discreto, no telemóvel.",
+ "bullets": [
+  "Encontra o músculo certo em 2 minutos",
+  "Plano dia a dia com cronómetro guiado",
+  "Técnica de respiração e de pausa para o momento"
+ ],
+ "intro": {
+  "encontrar": [
+   "Senta-te ou deita-te confortável, com a barriga e as pernas relaxadas.",
+   "Imagina que queres interromper o jato ao urinar: é esse o músculo. Usa-o só como referência, não como exercício.",
+   "Contrai suavemente 2-3 segundos e relaxa. Sente-se por dentro e em baixo, sem mexer os glúteos nem as pernas."
+  ],
+  "errores": [
+   "Suster a respiração: respira normalmente o tempo todo.",
+   "Contrair a barriga, os glúteos ou as coxas em vez do pavimento pélvico.",
+   "Não relaxar por completo entre repetições.",
+   "Fazer mais do que o indicado: mais não é melhor."
+  ],
+  "seguridad": "Se sentires dor ou desconforto, para e fala com um profissional de saúde. Este programa não substitui uma consulta médica."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Base",
+   "titulo": "Encontra o músculo",
+   "nota": "Primeiro, conhecê-lo: contrações suaves e respiração calma.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Base",
+   "titulo": "Contração lenta",
+   "nota": "Contrai 3 segundos e relaxa 3. Qualidade antes de quantidade.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Base",
+   "titulo": "Relaxar também conta",
+   "nota": "Relaxar por completo é metade do exercício.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Base",
+   "titulo": "Ritmo constante",
+   "nota": "O mesmo ritmo em cada repetição, sem pressas.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Base",
+   "titulo": "Quatro segundos",
+   "nota": "Mais um segundo. Ombros e barriga soltos.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Base",
+   "titulo": "Primeiras rápidas",
+   "nota": "Impulsos curtos para despertar a resposta rápida.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Base",
+   "titulo": "Fecho da semana",
+   "nota": "Cinco segundos sustentados. Já sabes onde está o controlo.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Força",
+   "titulo": "Mais tempo",
+   "nota": "Seis segundos de contração. Respira enquanto contrais.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Força",
+   "titulo": "O elevador",
+   "nota": "Sobe andar a andar e desce devagar.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Força",
+   "titulo": "Rápidas em série",
+   "nota": "Impulsos ágeis: contrair e relaxar por completo.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Força",
+   "titulo": "Sete segundos",
+   "nota": "A força cresce com constância, não com esforço extra.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Força",
+   "titulo": "Combinado",
+   "nota": "Lentas, rápidas e elevador na mesma sessão.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Força",
+   "titulo": "Oito segundos",
+   "nota": "Chegaste ao máximo da fase. Firme e sem tensão a mais.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Força",
+   "titulo": "A meio caminho",
+   "nota": "Duas semanas feitas: muitos já notam a diferença.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Controlo",
+   "titulo": "Sustentar",
+   "nota": "Dez segundos com respiração normal.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Controlo",
+   "titulo": "Pausa e controlo",
+   "nota": "Contrair, sustentar e relaxar quando tu decides.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Controlo",
+   "titulo": "Elevador longo",
+   "nota": "Subida longa, descida lenta e controlada.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Controlo",
+   "titulo": "Resistência",
+   "nota": "Contrações mais longas, descansos completos.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Controlo",
+   "titulo": "Precisão",
+   "nota": "Ativa só o músculo certo, mais nada.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Controlo",
+   "titulo": "Tudo junto",
+   "nota": "Lentas, rápidas, elevador e sustentadas.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Controlo",
+   "titulo": "Controlo total",
+   "nota": "Terminaste o plano. Mantém 3 sessões por semana.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "Respiração 4-6",
+   "texto": "Inspira 4 segundos pelo nariz e expira 6 pela boca. Baixa a intensidade e devolve-te o comando do ritmo."
+  },
+  {
+   "titulo": "Pausa e recomeço",
+   "texto": "Quando sentires que estás perto do limite, para uns segundos, respira e retoma quando a intensidade baixar. Com prática, esse limite fica cada vez mais longe."
+  },
+  {
+   "titulo": "A contração de controlo",
+   "texto": "No momento de maior intensidade, contrai o músculo que treinaste durante 5-8 segundos e relaxa devagar. É o exercício do plano levado para a noite."
+  },
+  {
+   "titulo": "Hábito diário",
+   "texto": "Liga a sessão a algo que já fazes, como lavar os dentes. Sete minutos, todos os dias, à mesma hora."
+  }
+ ],
+ "ui": {
+  "empezar": "Começar",
+  "pausa": "Pausa",
+  "seguir": "Continuar",
+  "apretar": "Contrair",
+  "soltar": "Relaxar",
+  "serie": "Série",
+  "de": "de",
+  "dia": "Dia",
+  "completado": "Concluído!",
+  "racha": "Sequência",
+  "proximo": "Seguinte",
+  "hecho_hoy": "Feito hoje",
+  "ver_tecnicas": "Ver técnicas",
+  "como_encontrar": "Como encontrar o músculo"
+ }
+}

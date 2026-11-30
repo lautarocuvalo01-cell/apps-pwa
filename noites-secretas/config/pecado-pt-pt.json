@@ -1,0 +1,102 @@
+{
+ "id": "pecado-pt-pt",
+ "tienda": "noites-secretas",
+ "marca": "Noites Secretas",
+ "idioma": "pt-pt",
+ "locale": "pt-PT",
+ "sal": "pecado-pt-pt-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/pt-pt.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Controlo Total",
+   "lema": "Kegel para homens: 21 dias para durar mais",
+   "precio": "9,90 €",
+   "tachado": "34,90 €",
+   "link_pago": "https://buy.stripe.com/fZudR84XQ0dE0Tv9vSc7v1G",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 Segredos",
+   "precio": "5,90 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/dRm9AScqibWmau56jGc7u18",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Modo Sem Censura",
+   "precio": "10,90 €",
+   "tachado": "13,90 €",
+   "off": 22,
+   "link_pago": "https://buy.stripe.com/28E3cu0HAbWmby9gYkc7u19",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Baralho Luzes Apagadas",
+   "precio": "5,90 €",
+   "tachado": "7,90 €",
+   "off": 25,
+   "link_pago": "https://buy.stripe.com/7sY28q0HAgcC8lX9vSc7u1a",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Baralho Sem Limites",
+   "precio": "7,90 €",
+   "tachado": "9,90 €",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/6oU9AScqibWm9q1eQcc7u1b",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Os 4 baralhos juntos",
+   "precio": "25,90 €",
+   "tachado": "30,60 €",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/3cI28qdum1hIdGhazWc7u1c",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Escreve o teu e-mail",
+  "emailSub": "Usa o e-mail da compra. Os baralhos que compraste abrem sozinhos.",
+  "emailLabel": "E-mail",
+  "continue": "Abrir os meus baralhos",
+  "privacy": "Neste dispositivo guardamos apenas um código de verificação. O teu e-mail não é enviado.",
+  "refresh": "Atualizar compras",
+  "change": "Outro e-mail",
+  "offline": "Estás offline. Os baralhos que já abriste continuam disponíveis.",
+  "error": "Não foi possível carregar as tuas compras. Tenta outra vez.",
+  "empty": "Ainda não encontrámos compras. Acabaste de pagar? Atualiza as compras daqui a uns minutos.",
+  "pending": "Em breve",
+  "buy": "Desbloquear",
+  "open": "Jogar",
+  "shelf": "Baralhos extra para vocês",
+  "library": "A vossa biblioteca",
+  "install": "Adicionar ao ecrã principal",
+  "ios": "Toca no ícone de partilhar e escolhe ‘Adicionar ao ecrã principal’.",
+  "installOther": "Abre o menu do navegador e escolhe ‘Instalar aplicação’ ou ‘Adicionar ao ecrã principal’.",
+  "close": "Fechar",
+  "offer": "Só para vocês",
+  "programa": "Programa guiado",
+  "incluye": "Inclui"
+ }
+}

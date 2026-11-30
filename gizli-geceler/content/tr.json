@@ -1,0 +1,1807 @@
+{
+ "data": {
+  "lang": "tr",
+  "marca": "Gizli Geceler",
+  "mono": "GG",
+  "ui": {
+   "juego": "Çiftler için kart oyunu · 18+",
+   "idioma": "Dil",
+   "portada_lema": "Birbirinizi yeniden tanımak için bir gece.",
+   "empezar": "Geceye başlayın",
+   "empezar_sub": "Adım adım ilerleyen bir gece. Temponuzu siz belirlersiniz.",
+   "seguir_noche": "Kaldığınız yerden devam edin",
+   "libre": "Bir deste seçin",
+   "libre_sub": "Ne oynamak istediğinizi zaten biliyorsanız.",
+   "como": "Nasıl oynanır",
+   "imprimir": "Yazdırılabilir kartlar",
+   "imprimir_sub": "Tüm kartlar ({n}) · sayfa başına 9, kesmeye hazır",
+   "imprimir_btn": "Kartları yazdır",
+   "imprimir_ayuda": "Yazdırma penceresi açılacak. Yazıcını seç ve kesikli çizgiden kes.",
+   "paso": "Adım {n} / 4",
+   "siguiente": "İleri",
+   "atras": "Geri",
+   "nombres_tit": "Bu gece kimler oynuyor?",
+   "nombres_sub": "Böylece uygulama sıranın kimde olduğunu bilir. Takma ad da olur.",
+   "nombre1_ph": "Adınız",
+   "nombre2_ph": "Partnerinizin adı",
+   "nombre1_def": "Oyuncu 1",
+   "nombre2_def": "Oyuncu 2",
+   "ambiente_tit": "Ortamı hazırlayın",
+   "ambiente_sub": "Hiçbiri zorunlu değil ama gecenin havasını çok değiştirir.",
+   "ambiente": [
+    "Loş ışık ya da birkaç mum",
+    "Arkada sakin bir müzik",
+    "Güzel bir içki",
+    "Telefonlar sessizde",
+    "Acele etmeden, bol zaman"
+   ],
+   "pacto_tit": "Başlamadan önce bir anlaşma",
+   "pacto": [
+    "Sınırları siz belirlersiniz. Her kartı açıklama yapmadan geçebilirsiniz.",
+    "Sadece gönülden bir “evet” geçerli. Biriniz tereddüt ediyorsa cevap “hayır”dır.",
+    "Oyunda olan, oyunda kalır."
+   ],
+   "palabra_tit": "Güvenli kelimeniz",
+   "palabra_sub": "Biriniz bu kelimeyi söylerse her şey durur, soru sorulmaz. Birini seçin ya da kendinizinkini yazın.",
+   "palabras": [
+    "Mola",
+    "Mandalina",
+    "Kırmızı"
+   ],
+   "palabra_ph": "Başka bir kelime",
+   "pacto_ok": "Anlaştık",
+   "etapa_de": "Aşama {n} / {total}",
+   "empezar_etapa": "Başla",
+   "cartas_etapa": "Bu aşamada {n} kart var",
+   "turno_uno": "Sıra: {a}",
+   "turno_dos": "İkiniz birlikte",
+   "turno_turnos": "Önce {a}, sonra {b}",
+   "toca": "Çevirmek için karta dokunun",
+   "hecho": "Tamam, sıradaki",
+   "pasar": "Geç",
+   "pasada": "Açıklamaya gerek yok. Sıradaki gelsin.",
+   "timer_iniciar": "Başlat · {t}",
+   "timer_pausa": "Duraklat",
+   "timer_seguir": "Devam",
+   "timer_fin": "Süre doldu!",
+   "recordatorio": "Güvenli kelime: {p}",
+   "intensidad": "Yoğunluk",
+   "placer": "Zevk",
+   "dificultad": "Zorluk",
+   "check_tit": "Nasıl gidiyor?",
+   "check_sub": "“{etapa}” bitti. Seçmeden önce bir an birbirinize bakın.",
+   "subir": "Biraz daha ısıtalım",
+   "subir_sub": "“{siguiente}” aşamasına geçiyoruz",
+   "otra": "Bundan bir tane daha",
+   "otra_sub": "Şimdilik burada kalalım",
+   "bajar": "Biraz yavaşlayalım",
+   "bajar_sub": "Daha sakin bir şeye dönüyoruz",
+   "terminar": "Bu gecelik bu kadar",
+   "terminar_sub": "Kapanışa geçiyoruz",
+   "fin_tit": "İyi geceler",
+   "fin_sub": "{n} kart oynadınız ve “{etapa}” aşamasına kadar geldiniz.",
+   "fin_frase": "Oyunda olan, oyunda kalır.",
+   "otra_noche": "Bir gece daha oynayın",
+   "inicio": "Ana sayfaya dön",
+   "salir": "Çık",
+   "salir_tit": "Geceyi burada bitiriyor musunuz?",
+   "salir_si": "Evet, kapanışa geç",
+   "salir_no": "Oynamaya devam",
+   "mazos_tit": "Desteler",
+   "mazos_sub": "Birini seçin ve karıştırın. Sıra yok, ekstra kural yok.",
+   "n_cartas": "{n} kart",
+   "mezclar": "Karıştır",
+   "anterior": "Önceki",
+   "volver": "Geri dön",
+   "carta_de": "Kart {n} / {total}",
+   "instalar": "Hep elinizin altında olsun: iPhone'da Paylaş'a dokunun, ardından “Ana Ekrana Ekle” seçeneğini seçin. Android'de ⋮ menüsünü açın ve “Ana ekrana ekle” seçeneğine dokunun.",
+   "reglas": [
+    [
+     "h",
+     "Rehberli gece"
+    ],
+    [
+     "p",
+     "İlk kez oynuyorsanız en güzel yol bu. Uygulama hafif sorularla başlar ve ateşi aşama aşama, yavaş yavaş yükseltir. Her aşamanın sonunda nasıl gittiğinizi sorar: ısıtabilir, aynı yerde kalabilir, yavaşlayabilir ya da bitirebilirsiniz."
+    ],
+    [
+     "h",
+     "Sıra kimde?"
+    ],
+    [
+     "p",
+     "Her kart sıranın kimde olduğunu yazar. Bazıları biriniz için, bazıları ikiniz birlikte, bazıları da sırayla cevaplanır."
+    ],
+    [
+     "h",
+     "Kart geçmek"
+    ],
+    [
+     "p",
+     "Bir kart size uymuyorsa “Geç” düğmesine dokunun, yenisi gelsin. Hiçbir şey açıklamanıza gerek yok."
+    ],
+    [
+     "h",
+     "3 altın kural"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "Sınırları siz belirlersiniz. Her zaman."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Sadece gönülden bir “evet” geçerli. Biriniz tereddüt ediyorsa cevap “hayır”dır. Güvenli kelime her şeyi durdurur."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "Oyunda olan, oyunda kalır. Yargılamak yok, sonradan laf etmek yok."
+    ],
+    [
+     "h",
+     "Yardım mı lazım?"
+    ]
+   ],
+   "noche_tit": "Size göre bir gece",
+   "tiempo_tit": "Ne kadar vaktiniz var?",
+   "tiempos": [
+    [
+     "Kısa bir süre",
+     "Yaklaşık 30 dakika"
+    ],
+    [
+     "Bir saat",
+     "Saate bakmadan"
+    ],
+    [
+     "Bütün gece",
+     "Hiç acele yok"
+    ]
+   ],
+   "afuera_tit": "Bu gece dışarıda kalsın istediğiniz bir şey var mı?",
+   "afuera_sub": "İşaretledikleriniz bu gece karşınıza çıkmaz.",
+   "afuera": {
+    "oral": "Oral seks",
+    "roles": "Rol oyunları",
+    "accesorios": "Buz ve ayna",
+    "exigentes": "Zorlu pozisyonlar"
+   },
+   "nada_afuera": "Hiçbiri, her şey gelsin",
+   "extras_tit": "Ekstra desteler",
+   "extras_sub": "Daha ileri gitmek istediğinizde.",
+   "bloqueado": "Kilitli",
+   "desbloqueado": "Açık",
+   "codigo_tit": "Kilidi aç: {mazo}",
+   "codigo_sub": "Satın aldıysanız kod, satın alma e-postanızda.",
+   "codigo_ph": "Kodunuz",
+   "codigo_ok": "Kilidi aç",
+   "codigo_mal": "Bu kod çalışmıyor. Boşluk bırakmadan, doğru yazdığınızdan emin olun.",
+   "comprar": "Henüz bende yok",
+   "comprar_pronto": "Çok yakında buradan da alabileceksiniz.",
+   "cerrar": "Kapat",
+   "desbloquear_btn": "Kilidi aç · {precio}",
+   "pago_seguro": "Apple Pay, Google Pay veya kartla güvenli ödeme. Ödemeyi yapar yapmaz deste açılır.",
+   "ya_lo_tengo": "Zaten satın aldım",
+   "ya_lo_tengo_txt": "Satın alımlarını yenile ya da siparişindeki kilit açma bağlantısını aç.",
+   "desbloqueado_toast": "Destenin kilidi açıldı. Hadi oynayalım!",
+   "vista_previa": "Bir kart böyle görünüyor",
+   "mazo_extra": "Ekstra deste",
+   "fin_upsell_tit": "Bambaşka bir gece ister misiniz?",
+   "fin_upsell_sub": "“{mazo}” bir dahaki sefer için 30 yeni kart getiriyor.",
+   "ver_mazo": "Desteye göz atın",
+   "codigo_invalido_link": "Bu kilit açma bağlantısı geçerli değil. Bize yazın, hemen çözelim.",
+   "pdf_app_tit": "UYGULAMADA DA AÇIN",
+   "pdf_app_sub": "Kodu telefonunuzla okutun: “{mazo}” uygulamanızda kendiliğinden açılır.",
+   "up_tit": "Henüz oynamaya cesaret edemediğiniz şeyler",
+   "up_sub": "Oyununuzda olmayan kartlar. Bir dakikada açılır.",
+   "incluye": "Destedeki kartlardan birkaçı",
+   "y_mas": "ve {n} kart daha"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Buz Kırıcı",
+    "sub": "Gülerek başlamak için.",
+    "intro": "Havaya girmek için kolay sorular ve biraz oyun. Burada henüz kimse kızarmıyor."
+   },
+   "complicidad": {
+    "nombre": "Mahrem Yakınlık",
+    "sub": "Konuşmak da bir dokunuştur.",
+    "intro": "Anılar, arzular ve hiç söylenmemiş şeyler. Acele yok: birbirinizi dinleyin."
+   },
+   "confesiones": {
+    "nombre": "İtiraflar",
+    "sub": "Söylemeye hiç cesaret edemediğiniz şeyler.",
+    "intro": "Sorular daha mahrem bir hal alıyor. Biraz utandırsa da dürüstçe cevap verin."
+   },
+   "caricias": {
+    "nombre": "Dokunuşlar",
+    "sub": "Yavaşça, ten tene.",
+    "intro": "Şimdi beden de oyuna giriyor, ama acelesiz. Ne kadar yavaş, o kadar güzel."
+   },
+   "tension": {
+    "nombre": "Gerilim",
+    "sub": "Bakmak, hafifçe değmek ve sabretmek.",
+    "intro": "Bir yere varmadan birbirinizi kışkırtacağınız görevler. Bütün tadı beklemekte."
+   },
+   "fuego": {
+    "nombre": "Kısık Ateş",
+    "sub": "Eller, dudaklar ve hiç acele yok.",
+    "intro": "Arzu artık burada. Bu kartlar sırayla, zaman ayırarak ve konuşarak zevk vermek için."
+   },
+   "sinfrenos": {
+    "nombre": "Dizginsiz",
+    "sub": "Artık beklemeye gerek kalmadığında.",
+    "intro": "Ritim, rol ve teslimiyet oyunları. Güvenli kelimenizi unutmayın."
+   },
+   "posiciones": {
+    "nombre": "Pozisyonlar",
+    "sub": "Her birinin kendi zevki, kendi zorluğu var.",
+    "intro": "En basitlerinden en cesurlarına doğru gidiyor. Canınız hangisini çekerse onu deneyin."
+   },
+   "cierre": {
+    "nombre": "Kapanış",
+    "sub": "Yavaşça, birlikte dönmek.",
+    "intro": "Gece başladığı gibi bitiyor: konuşarak. Bu kartlar birbirinize iyi bakmanız için."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "İLK İZLENİM",
+    "b": "Partnerine, onunla tanıştığında aklından ilk ne geçtiğini anlat. Filtresiz.",
+    "n": "Gülmek serbest."
+   },
+   "h02": {
+    "t": "ÜÇ KELİME",
+    "b": "Partnerini üç kelimeyle anlat. Sonra sıra onda: o da seni anlatsın.",
+    "n": null
+   },
+   "h03": {
+    "t": "DOĞRU MU YALAN MI",
+    "b": "Kendinle ilgili partnerinin bilmediği iki şey söyle: biri doğru, biri uydurma. Hangisinin hangisi olduğunu o tahmin etsin.",
+    "n": null
+   },
+   "h04": {
+    "t": "GECENİN ŞARKISI",
+    "b": "Bu gecenin fon müziği olacak şarkıyı seç. Hemen açın.",
+    "n": null
+   },
+   "h05": {
+    "t": "FELAKET RANDEVU",
+    "b": "Yaşadığınız en felaket ya da en komik randevu hangisiydi? İkiniz birlikte anlatın, herkes kendi versiyonuyla.",
+    "n": null
+   },
+   "h06": {
+    "t": "GİZLİ SİLAH",
+    "b": "Partnerinin farkında bile olmadan yaptığı ve seni bitiren şey ne?",
+    "n": "Bir hareket, bir bakış, bir kelime."
+   },
+   "h07": {
+    "t": "YENİ İLTİFAT",
+    "b": "Partnerine daha önce hiç yapmadığın bir iltifat et.",
+    "n": "Gözlerinin içine bakarak."
+   },
+   "h08": {
+    "t": "ŞEREFE",
+    "b": "Kadehleri kaldırın. Her biriniz, diğerinde bayıldığı bir şeyin şerefine kadeh kaldırsın.",
+    "n": null
+   },
+   "h09": {
+    "t": "GÜLMEK YASAK",
+    "b": "30 saniye konuşmadan birbirinizin gözlerine bakın. İlk gülen, diğerine bir öpücük verir.",
+    "n": null
+   },
+   "h10": {
+    "t": "İLK ÖPÜCÜK",
+    "b": "Partnerini dudakları hariç istediğin bir yerinden öp. Sonra bir sonraki öpücüğün nereye gideceğini seç.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "İLK KIVILCIM",
+    "b": "Partnerine, ondan hoşlandığını tam olarak hangi anda fark ettiğini anlat: ne gördüğünü, ne düşündüğünü ve bedeninde ne hissettiğini.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "ZEVK HARİTASI",
+    "b": "Vücudunda dokunulmaya bayıldığın üç yeri söyle; belki de hiç yüksek sesle istemediğin yerleri.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "GİZLİ FANTEZİ",
+    "b": "Kimseye anlatmadığın bir fanteziyi paylaş. Bu gece yaşamak zorunda değilsin: yüksek sesle söylemek bile başlı başına bir yakınlık.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "BENİ TAHRİK EDEN",
+    "b": "Partnerinde seni tahrik eden üç şey söyle, fiziksel olsun ya da olmasın.",
+    "n": "Konuşurken gözlerinin içine bak."
+   },
+   "m1-05": {
+    "t": "ATEŞLİ BİR ANI",
+    "b": "Birlikte yaşadığınız en güzel mahrem anı seçin ve ayrıntılarıyla anlatın: nerede oldu, nasıl oldu ve onu eşsiz kılan neydi.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "EVET, HAYIR, BELKİ",
+    "b": "Her biriniz hep denemek istediği bir şeyi, onu hiç çekmeyen bir şeyi ve merakını uyandıran bir şeyi söyler.",
+    "n": "Yargılamak yok."
+   },
+   "m1-07": {
+    "t": "İTİRAF",
+    "b": "Bu hafta partnerin hakkında aklından geçen ama ona söylemediğin bir şeyi itiraf et.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "KUSURSUZ GECE",
+    "b": "İkiniz arasında kusursuz bir gecenin nasıl başlayacağını adım adım anlat, kapıdan girdiğiniz andan itibaren.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "YASAK İLTİFAT",
+    "b": "Partnerinin sana dokunuşunda ya da seni öpüşünde bayıldığın çok belirli bir şeyi söyle.",
+    "n": "Ayrıntıları kendine saklama."
+   },
+   "m1-10": {
+    "t": "BİLMEDİĞİN BİR ŞEY",
+    "b": "Partnerinin muhtemelen henüz bilmediği bir zevkini ya da arzunu anlat.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "GÜVENLİ KELİME",
+    "b": "Bu gece için birlikte bir güvenli kelime seçin ve oyun boyunca birbirinize iyi bakmanın ne demek olduğunu konuşun.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "SÖZLERLE BEDENİN",
+    "b": "Partnerinin bedenini, onu hiç görmemiş birine anlatıyormuş gibi yüksek sesle tarif et.",
+    "n": "Tüm hayranlığınla."
+   },
+   "m1-13": {
+    "t": "YENİ RİTÜEL",
+    "b": "Partnerinin hangi dokunuşu ya da hangi hareketi artık ikinizin alışkanlığı olsun isterdin?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "UTANMAK YOK",
+    "b": "Partnerinin gözlerinin içine bakarak şu cümleyi tamamla: “Seni o kadar çok istiyorum ki…”",
+    "n": null
+   },
+   "m1-15": {
+    "t": "İZİN",
+    "b": "Partnerine bu gece sana neler yapabileceğini söyle. Sonra ona, sana nelere izin verdiğini sor.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "NEFES",
+    "b": "Öpmeden: dudaklarını partnerinin boynuna, kulağına ya da omzuna yaklaştır ve 30 saniye boyunca çok yavaşça nefes ver. Dokunmak yok, sadece nefesinin sıcaklığı.",
+    "n": "Sonra yer değiştir."
+   },
+   "m2-02": {
+    "t": "BEŞ SANTİM",
+    "b": "Yüzlerinizi aranızda beş santim kalana kadar yaklaştırın. Öpüşmeden ve dokunmadan bu mesafeyi iki dakika koruyun. Sadece nefesler ve bakışlar.",
+    "n": "İlk dayanamayan kaybeder."
+   },
+   "m2-03": {
+    "t": "PUAN VER",
+    "b": "Biriniz mahrem bir şey söyler. Diğeri ne kadar istediğine göre 1'den 10'a kadar bir puan verir. 7 ya da üstüyse, sıra ne zaman olacağını konuşmakta.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "GÖRÜNMEZ İZ",
+    "b": "Dokunmadan, parmağınla havada partnerinin bedeninde gezinmek istediğin yolu çiz. Partnerin bu yolu gözleriyle takip eder ve her noktada ne hissettiğini söyler.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "SIRTIN TAMAMI",
+    "b": "Partnerin yüzüstü uzanır. Parmak uçlarınla, bastırmadan, resim çiziyormuş gibi bütün sırtında gezin. Omuzlarından beline kadar.",
+    "n": "Yavaşça, hiçbir köşeyi atlamadan."
+   },
+   "m2-06": {
+    "t": "SANDALYE OYUNU",
+    "b": "Partnerin oturur, sen karşısında ayakta durursun. Kucağına oturmadan ve dudaklarından öpmeden: üç dakika boyunca onu sadece yakınlığınla, boynuna ve kulaklarına dokunuşlarınla ve sözlerinle baştan çıkar.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "CANLI ANLATIM",
+    "b": "Partnerin gözlerini kapatır ve sen ona dokunurken ne hissettiğini yüksek sesle anlatır. Anında ve ayrıntılarıyla. Sen de duyduklarına göre yön bulursun.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "TERS YOL",
+    "b": "Partnerinin ayaklarından başla ve ellerinle yavaşça dizlerine kadar çık. Bir santim bile fazlası yok. Bunu üç kez tekrarla.",
+    "n": "Daha yukarı çıkmama kuralı oyunun bir parçası."
+   },
+   "m2-09": {
+    "t": "YASAK BÖLGE",
+    "b": "Her biriniz diğerinin bedeninde 15 dakika boyunca dokunulması yasak bir yer seçer. Oraya dokunulamayacağını bilmek her şeyi değiştirir.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "SICAKLIK",
+    "b": "Avuçların açık ve kapalıyken partnerinin farklı yerlerini keşfet: boynunu, sırtını, karnını, ellerini. En sıcak yer neresi?",
+    "n": "Farkları birlikte konuşun."
+   },
+   "m2-11": {
+    "t": "GÖZÜ KAPALI TAHMİN",
+    "b": "Partnerin gözlerini kapatır. Sen tek bir şey yaparsın: ne istersen, nerede istersen. O da bunun tam olarak ne olduğunu tahmin etmeli.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "AĞIR ÇEKİM",
+    "b": "Ayakta, sımsıkı sarılmış halde dans ediyormuş gibi hareket edin, ama ağır çekimde. Müzik yok: tek rehberiniz birbirinizin bedeni.",
+    "n": "Üç dakika boyunca."
+   },
+   "m2-13": {
+    "t": "SIFIR MESAFE",
+    "b": "Ten tene, sımsıkı ve kıpırdamadan, iki dakika. Bu teselli eden bir sarılma değil: tamamen birbiriniz için orada olmak.",
+    "n": "Aynı ritimde nefes almaya çalışın."
+   },
+   "m2-14": {
+    "t": "DUYU JOKERİ",
+    "b": "Partnerin bir duyu seçer: görme, işitme, dokunma ya da koku. Bu duyuyu aklına gelen en yaratıcı şekilde uyarmak için üç dakikan var.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "BÜYÜK İZİN",
+    "b": "Her biriniz diğerine, bu gece izin istemeden yapabileceği tek bir şey söyler.",
+    "n": "Güneş doğana kadar geçerli."
+   },
+   "m3-01": {
+    "t": "3 DAKİKA",
+    "b": "Tam üç dakika, ara vermeden oral seks. Sen ne tekniğini ne de yerini değiştirirsin. Partnerin de elleriyle yönlendirmez.",
+    "n": "Bitince yer değiştirin."
+   },
+   "m3-02": {
+    "t": "SADECE DUDAKLAR",
+    "b": "Elsiz oral seks: sadece dudaklar, dil ve nefes. Ellerin bastırmadan partnerinin kalçalarında durur. Kuralı bozmadan beş dakika.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "G NOKTASI",
+    "b": "Dört dakika boyunca elinle sadece partnerinin G noktasını ya da prostatını uyar. Başka hiçbir yeri değil. O da sana yol göstersin: daha sert, daha hafif, daha yavaş.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "KLİTORİS",
+    "b": "Beş dakika boyunca partnerinin klitorisini elinle uyar, söylediklerine harfiyen uyarak. Doğaçlama yok.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "GÖĞÜS UÇLARI",
+    "b": "On dakika sadece partnerinin göğüs uçlarına: dil, dudaklar ve parmaklarının hafif baskısı. Aşağı inmek yok, dikkatini dağıtmak yok.",
+    "n": "Püf noktası: baskıyı ve sıcaklığı değiştirmek."
+   },
+   "m3-06": {
+    "t": "PERİNE",
+    "b": "Partnerinin perinesini, yani cinsel organlar ile anüs arasındaki bölgeyi, dışarıdan nazik ve dairesel baskıyla uyar. Erkekte her şeyi yoğunlaştırır; kadında G noktasını dışarıdan uyandırır.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "KALÇALAR",
+    "b": "Her şeyin kalça hareketi etrafında döndüğü bir seks. Pozisyon değiştirmeden beş dakika: tempoyla, derinlikle ve açıyla oynayın.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "RİTMİN EFENDİSİ",
+    "b": "Seks sırasında altta ya da arkada olan, bütün ritmi kalçalarıyla belirler. Üstte ya da önde olan sadece eşlik eder.",
+    "n": "Kontrol hiçbir an geri alınmaz."
+   },
+   "m3-09": {
+    "t": "ÇİFT RİTİM",
+    "b": "Seks sırasında klitorisi elle uyarmayı da ekleyin. İki ritmi eşitleyin. Hedef: birlikte boşalmak.",
+    "n": "Baştan sona konuşun."
+   },
+   "m3-10": {
+    "t": "ALTIN DAKİKA",
+    "b": "60 saniye en yüksek yoğunluk: sınır yok, her şeyinizi verin. Sonra 60 saniye tam mola, birbirinize dokunmadan.",
+    "n": "Döngüyü üç kez tekrarlayın."
+   },
+   "m3-11": {
+    "t": "GERİ SAYIM",
+    "b": "İkinizin de orgazm olması için 15 dakikanız var. Başaramazsanız baştan başlarsınız. Başarırsanız, ilk boşalan bir sonraki kartı seçer.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "20 DAKİKA",
+    "b": "Sırayla 20 dakika oral seks: beş dakika biri için, beş dakika diğeri için ve yeniden baştan. Tek kural saat.",
+    "n": "Erken bırakmak yasak."
+   },
+   "m3-13": {
+    "t": "GEZİNEN BUZ",
+    "b": "Tam en ateşli anınızda bir buz küpünü partnerinin sırtında, boynunda ve göğsünde gezdir. Sıcakla soğuk arasındaki zıtlık her şeyi değiştirir.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "AĞZIN SICAKLIĞI",
+    "b": "Oral seksten önce ağzını yakmadan bir yudum buz gibi ya da ılık su al. Ağzının sıcaklığı hissi tamamen değiştirir.",
+    "n": "Arada bir değiştirin."
+   },
+   "m3-15": {
+    "t": "OTEL",
+    "b": "Kimsenin sizi tanımadığı bir şehirde, bir oteldesiniz ve sadece bu geceniz var. Sahneyi 15 dakika boyunca canlandırın. Mekân değişince beden kendine başka şeylere de izin verir.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "PATRON VE SEKRETERİ",
+    "b": "Biriniz diğeri üzerinde otorite sahibi. Her şeyi doğaçlayın: emirleri, direnişi, pazarlığı.",
+    "n": "Süre sınırı yok. Kostüm serbest."
+   },
+   "m3-17": {
+    "t": "YARIM KALAN ARZU",
+    "b": "Her biriniz bir zamanlar arzulayıp hiç yaşanmamış bir şeyi anlatır. Bu kart, onun şimdi yaşanması için izin.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "ADANMIŞLIK",
+    "b": "Partnerine verebileceğin en dolu deneyimi yaşatmak için 15 dakikan var. Kart yok, görünen saat yok, ara yok.",
+    "n": "Sadece ver."
+   },
+   "m3-19": {
+    "t": "AYNA",
+    "b": "Bir ayna bulun ve onun karşısında, istediğiniz pozisyonda devam edin; ama baştan sona yansımanıza bakarak.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "MİSYONER",
+    "b": "Alan kişi bacakları hafifçe aralık, sırtüstü uzanır. Giren kişi üstte, kollarına dayanır.",
+    "n": "Kalçanın altına bir yastık açıyı iyileştirir."
+   },
+   "m4-02": {
+    "t": "YEL DEĞİRMENİ",
+    "b": "Yüz yüze uzanın ve kalçalarınız buluşana kadar bacaklarınızı birbirinizin beline dolayın.",
+    "n": "Yavaş ve derin hareketler."
+   },
+   "m4-03": {
+    "t": "AMAZON",
+    "b": "Alan kişi partnerinin kucağına yüz yüze oturur. Sağlam bir sandalye ikinizin de oturmasına yardımcı olur.",
+    "n": "Sandalyenin kolçağı olmasın."
+   },
+   "m4-04": {
+    "t": "BİNİCİ",
+    "b": "Giren kişi sırtüstü uzanır. Alan kişi, ata biner gibi dizleri bükük şekilde üstüne oturur. G noktası için ideal.",
+    "n": "Ritmi üstteki belirler."
+   },
+   "m4-05": {
+    "t": "KÖPEK STİLİ",
+    "b": "Alan kişi dizlerinin ve ellerinin üzerinde durur. Giren kişi arkasında diz çöker ve derinliği kontrol eder.",
+    "n": "Boştaki bir el klitorisi uyarabilir."
+   },
+   "m4-06": {
+    "t": "MANCINIK",
+    "b": "Alan kişi sırtüstü uzanır ve bacaklarını havaya kaldırır. Giren kişi diz çöker ve bacaklarını tutar.",
+    "n": "Yavaş başlayın: çok derine iner."
+   },
+   "m4-07": {
+    "t": "YELPAZE",
+    "b": "Alan kişi kollarını masa gibi yüksek bir yere dayar ve sırtını hafifçe kavisler. Giren kişi arkasında ayakta durur.",
+    "n": "İkiniz için de rahat bir yükseklik bulun."
+   },
+   "m4-08": {
+    "t": "SİHİRLİ DAĞ",
+    "b": "Alan kişi diz çöker ve birkaç yastığa sarılır. Diğeri arkasında diz çöker ve göğsünü onun sırtına yaslar.",
+    "n": "Yastıklar çok önemli: ağırlığı dağıtırlar."
+   },
+   "m4-09": {
+    "t": "YÜKSEK UÇUŞ",
+    "b": "Giren kişi ayakta durur ve kollarını ve bacaklarını onun beline dolayan partnerini taşır.",
+    "n": "Duvardan destek alın. Kısa ama yoğun."
+   },
+   "m4-10": {
+    "t": "P NOKTASI",
+    "b": "Prostat masajıyla P noktası için ideal. Alan kişi sırtüstü uzanır, diğeri karşısına yerleşir.",
+    "n": "Kayganlaştırıcı ve bol iletişim."
+   },
+   "m4-11": {
+    "t": "69",
+    "b": "Biri sırtüstü uzanır, diğeri ters yönde üstüne; ağızlar birbirinin kasıklarının hizasında. Aynı anda hem vermek hem almak.",
+    "n": "İlk seferde yan yatarak deneyin."
+   },
+   "m4-12": {
+    "t": "TİRBUŞON",
+    "b": "Ağızla okşanan kişi ayakta durur. Diğeri önünde, yerde topuklarının üzerine oturur. Göz göze gelmek oyunun bir parçası.",
+    "n": "Ellerinizi başka yerler için kullanın."
+   },
+   "m4-13": {
+    "t": "KRALİÇENİN TAHTI",
+    "b": "Ağızla okşanan kişi, sırtüstü uzanan partnerinin yüzüne oturur, tüm ağırlığını vermeden.",
+    "n": "Dengeni korumak için dizlerine yaslan."
+   },
+   "m4-14": {
+    "t": "DENİZKIZI",
+    "b": "Ağızla okşanan kişi sırtüstü uzanır, kalçaları yatağın kenarında. Diğeri önünde oturur ya da diz çöker.",
+    "n": "Yatağın kenarı en iyi dostunuz."
+   },
+   "m4-15": {
+    "t": "FLÜTÇÜ",
+    "b": "Ağızla okşanan kişi sırtüstü uzanır. Diğeri onun bacaklarının arasında, dizleri bükük şekilde yüzüstü uzanır.",
+    "n": "Kalçanın altına bir yastık yardımcı olur."
+   },
+   "m4-16": {
+    "t": "MAKAS",
+    "b": "Bacaklarınız birbirine geçmiş halde yüz yüze uzanın; giren kişi biraz daha yukarıda. Kalçalarınızın ritmini eşleyin.",
+    "n": "Sürtünmeyle klitoris uyarımı için ideal."
+   },
+   "z01": {
+    "t": "ŞEFKAT",
+    "b": "Bir bardak su, bir battaniye, güzel bir şeyler. Partnerine şu an neye ihtiyacı olduğunu sor ve ona ver.",
+    "n": null
+   },
+   "z02": {
+    "t": "GECENİN EN GÜZELİ",
+    "b": "Her biriniz bu gece en çok neyi sevdiğini anlatsın.",
+    "n": "Ayrıntılarıyla: tadı iki kez çıkar."
+   },
+   "z03": {
+    "t": "BİR DAHAKİNE",
+    "b": "Birbirinize tekrar yaşamak istediğiniz bir şeyi ve bir dahaki sefere denemek istediğiniz bir şeyi söyleyin.",
+    "n": null
+   },
+   "z04": {
+    "t": "UZUN SARILMA",
+    "b": "Tam bir dakika, konuşmadan sarılın. Birlikte nefes alın ve gecenin yerine oturmasına izin verin.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10.000 Sır",
+    "sub": "Birbirinizi en ince ayrıntısına kadar tanımak için sorular."
+   },
+   "sincensura": {
+    "nombre": "Sansürsüz Mod",
+    "sub": "Aynı geceler, filtresiz."
+   },
+   "afterdark": {
+    "nombre": "Işıklar Sönünce Destesi",
+    "sub": "Işıklar söndükten sonrası için kartlar."
+   },
+   "sinlimites": {
+    "nombre": "Sınırsız Deste",
+    "sub": "Her şeyi denemiş çiftler için."
+   },
+   "kamasutra": {
+    "nombre": "Büyük Kamasutra",
+    "sub": "Adım adım anlatılan 30 pozisyon."
+   },
+   "reto30": {
+    "nombre": "30 Gecelik Meydan Okuma",
+    "sub": "Bir ay boyunca her gece bir kart."
+   }
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  },
+  "por_etapa_posiciones": {
+   "corto": 1,
+   "hora": 2,
+   "noche": 3
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "e1d98e392d0153aabad276e3d8901b10484380ce9a12fbc7ea6f5531a23a9a0d"
+   ],
+   "sincensura": [
+    "46493d608ef921233ed4e8bc09f6ffa6850bc25a9219c50dfb8edf1627ac2466"
+   ],
+   "afterdark": [
+    "79ac780cb40872daccfb0f54e274dd39f7c09f8eaf7177a10e2dd05845664738"
+   ],
+   "sinlimites": [
+    "067d5787dec2f1f9a8c95a67721cc7a44680dcd42939dfbc2fc2bdae03c9dd0e"
+   ]
+  },
+  "extras_visibles": false
+ },
+ "extras": {
+  "sincensura": {
+   "tit": "Sansürsüz Mod",
+   "lema": "3 desteniz, sınırlarına kadar.",
+   "jak": {
+    "p": [
+     "Bu deste; Isınma, Aksiyon ve Pozisyonlar destelerinizin sansürsüz yüzünün kilidini açar.",
+     "Tek başına oynayın ya da her bölümü kendi destesine karıştırın.",
+     "Bir kart çekin, yüksek sesle okuyun ve harfiyen uygulayın.",
+     "Önce bir güvenli kelime belirleyin. Söylendiği an her şey durur."
+    ],
+    "i": "Bildiğiniz oyun. Ama frensiz."
+   },
+   "cartas": [
+    {
+     "t": "ELLERSİZ|10 DAKİKA",
+     "c": "Isınma",
+     "p": [
+      "Tam on dakika öpüşün ve dokunun — elleri kullanmadan. Sadece dudaklar, ten ve nefes."
+     ],
+     "i": "Elini her kullanışın sana bir parça kıyafete mal olur."
+    },
+    {
+     "t": "SIFIR|SANTİM",
+     "c": "Isınma",
+     "p": [
+      "Yaklaşın. Daha da yaklaşın. Ten tene, dudaklar arasında bir nefeslik mesafe.",
+      "Öpüşmek yasak. Dokunmayı bırakmak da yasak."
+     ],
+     "i": "İlk öpen, partnerini soyar."
+    },
+    {
+     "t": "AĞIR ÇEKİMDE|SOYUNMA",
+     "c": "Isınma",
+     "p": [
+      "Birbirinizi soyun, her seferinde tek parça — her biri için tam bir dakika.",
+      "Açılan her santimi öpün."
+     ],
+     "i": "Acele etmek yasak."
+    },
+    {
+     "t": "YÜKSEK SESLE|FANTEZİ",
+     "c": "Isınma",
+     "p": [
+      "Bu gece partnerine tam olarak ne yapacağını ayrıntılarıyla anlat.",
+      "Sen bitirene kadar sana dokunamaz."
+     ],
+     "i": "Acele etme."
+    },
+    {
+     "t": "BÜTÜN VÜCUDUN|HARİTASI",
+     "c": "Isınma",
+     "p": [
+      "Partnerin kıpırdamadan uzanır. Onu ayak bileklerinden boynuna kadar, hiçbir yeri atlamadan öp…"
+     ],
+     "i": "…özellikle aradaki yerleri."
+    },
+    {
+     "t": "ACIMASIZ|KIZIŞTIRMA",
+     "c": "Isınma",
+     "p": [
+      "Her yerine dokun; en çok istediği yer hariç.",
+      "Beş dakika."
+     ],
+     "i": "Yalvarmaya başlarsa bir dakika daha ekle."
+    },
+    {
+     "t": "YAVAŞ|STRİPTİZ",
+     "c": "Isınma",
+     "p": [
+      "Bir şarkı açın. Partnerin için yavaşça, gözlerinin içine bakarak soyun."
+     ],
+     "i": "Bakmak serbest. Dokunmak yasak."
+    },
+    {
+     "t": "SICAK|NEFES",
+     "c": "Isınma",
+     "p": [
+      "Partnerinin gözlerini kapat. Nefesini yavaşça boynunda, göğsünde, karnında ve uyluklarında gezdir — tenine dokunmadan."
+     ],
+     "i": "Bırak beklenti işini yapsın."
+    },
+    {
+     "t": "DÜRÜST|CEVAP",
+     "c": "Isınma",
+     "p": [
+      "Birbirinize sorun: “Uzun zamandır denemek isteyip de söylemeye utandığın şey ne?”",
+      "Dürüstçe cevap verin."
+     ],
+     "i": "Sonra bunun bu gece olup olmayacağına karar verin."
+    },
+    {
+     "t": "İZLER",
+     "c": "Isınma",
+     "p": [
+      "Partnerinin vücudunda üç yer seç. Her birini, iz bırakacak kadar uzun ve yavaş öp."
+     ],
+     "i": "Sadece saklanabilecek yerlere."
+    },
+    {
+     "t": "ORAL|MARATON",
+     "c": "Aksiyon",
+     "p": [
+      "Sırayla birbirinizi ağzınızla şımartın. Her biriniz beş dakika, üç tur."
+     ],
+     "i": "Son tur bitmeden kimse boşalamaz."
+    },
+    {
+     "t": "DURMAK YOK:|ÇİFT UYARIM",
+     "c": "Aksiyon",
+     "p": [
+      "Sevişirken bir elinle de aralıksız uyar — aynı anda iki ritim."
+     ],
+     "i": "Biriniz dayanamayana kadar bir an bile durmayın."
+    },
+    {
+     "t": "GERİ SAYIM",
+     "c": "Aksiyon",
+     "p": [
+      "Yüzden başlayın. Her itişe bir sayı düşecek şekilde, yüksek sesle geri sayın.",
+      "Her on sayıda bir tempoyu değiştirin."
+     ],
+     "i": "Sıfıra varmak zorunlu."
+    },
+    {
+     "t": "TAM|SINIRDA",
+     "c": "Aksiyon",
+     "p": [
+      "Partnerini beş kez sınıra getir. Her seferinde tam öncesinde dur."
+     ],
+     "i": "Altıncıda… durma."
+    },
+    {
+     "t": "DAKİKADA|BİR EMİR",
+     "c": "Aksiyon",
+     "p": [
+      "Bir zamanlayıcı kurun. Her dakika alttaki yeni bir emir verir: daha hızlı, daha yavaş, daha derin, daha sert, dur."
+     ],
+     "i": "Anında uygulayın."
+    },
+    {
+     "t": "İKİNCİ|TUR",
+     "c": "Aksiyon",
+     "p": [
+      "İlk orgazmdan sonra iki dakikadan uzun ara vermeyin. Eller, dudaklar, ne olursa —"
+     ],
+     "i": "ikinci tura kadar."
+    },
+    {
+     "t": "HER ODA",
+     "c": "Aksiyon",
+     "p": [
+      "Üç oda. Her birinde üç dakika."
+     ],
+     "i": "Üçünü de dolaşmadan kimse boşalamaz."
+    },
+    {
+     "t": "TAM|GÖRÜŞ",
+     "c": "Aksiyon",
+     "p": [
+      "Bütün ışıklar açık. Yorgan yok, saklanmak yok, gözleri kapatmak yok.",
+      "Birbirinizi bütünüyle görerek sevişin."
+     ],
+     "i": "Her şeye bakın."
+    },
+    {
+     "t": "SESİNİZİ|KISMAYIN",
+     "c": "Aksiyon",
+     "p": [
+      "Bu gece hiçbir şeyi bastırmıyorsunuz. Her ses yüksek sesle. Aklınıza gelen her kelime — söylenecek."
+     ],
+     "i": "Bırakın duvarlar merak etsin."
+    },
+    {
+     "t": "BAĞLI ELLER,|TAM AKSİYON",
+     "c": "Aksiyon",
+     "p": [
+      "Birinizin ellerini başının üstünde gevşekçe bağlayın. Diğeri her şeyi kendisi yapar —"
+     ],
+     "i": "ve her kararı o verir."
+    },
+    {
+     "t": "SANSÜRSÜZ|YELPAZE",
+     "c": "Pozisyonlar",
+     "p": [
+      "Alan taraf, sırtını kavislendirerek bir sandalyenin arkalığına eğilir.",
+      "Bir el kalçalarda, diğeri saçlarda —"
+     ],
+     "i": "önce nazikçe, sonra o kadar da nazik değil."
+    },
+    {
+     "t": "LOTUS,|DAHA SIKI",
+     "c": "Pozisyonlar",
+     "p": [
+      "Yüz yüze oturup bacaklarınızla birbirinize sarılın. Aranızda hiç boşluk kalmayacak kadar sıkı tutunun.",
+      "Sadece kalçalarınızı oynatın."
+     ],
+     "i": "Gözler açık."
+    },
+    {
+     "t": "DUVARA|DAYALI",
+     "c": "Pozisyonlar",
+     "p": [
+      "Ayakta, duvara yaslanmış; bir bacak havada ve tutuluyor.",
+      "Yatak yok. Destek yok. Mola yok."
+     ],
+     "i": "Sıkı tutunun."
+    },
+    {
+     "t": "YATAĞIN|KENARI",
+     "c": "Pozisyonlar",
+     "p": [
+      "Alan taraf yatağın tam kenarına uzanır, bacakları partnerinin omuzlarında."
+     ],
+     "i": "Derin ve yavaş… sonra hiç de yavaş değil."
+    },
+    {
+     "t": "TERS|BİNİŞ",
+     "c": "Pozisyonlar",
+     "p": [
+      "Üstte, sırtın partnerine dönük. Alttaki sadece izler ve kalçaları tutar."
+     ],
+     "i": "Bütün kuralları üstteki koyar."
+    },
+    {
+     "t": "SANSÜRSÜZ|KAŞIK",
+     "c": "Pozisyonlar",
+     "p": [
+      "Yan yatın, biri diğerinin arkasında. Bacakların arasına bir el, kulağa bir fısıltı ekle."
+     ],
+     "i": "İkisini de bırakma."
+    },
+    {
+     "t": "DÖRT AYAK,|FİLTRESİZ",
+     "c": "Pozisyonlar",
+     "p": [
+      "Dört ayak üstünde. Eller kalçalarda, sıkı bir kavrayış.",
+      "Tempoyu alan taraf belirler —"
+     ],
+     "i": "istediği an daha hızlı."
+    },
+    {
+     "t": "TAHT",
+     "c": "Pozisyonlar",
+     "p": [
+      "Biri sandalyeye oturur. Diğeri yüz yüze, ata biner gibi kucağına oturur."
+     ],
+     "i": "Sandalye kımıldamaz. Geri kalan her şey kımıldar."
+    },
+    {
+     "t": "MUTFAK|TEZGÂHI",
+     "c": "Pozisyonlar",
+     "p": [
+      "Alan taraf tezgâhın ya da sağlam bir masanın kenarına oturur. Diğeri bacaklarının arasında ayakta durur."
+     ],
+     "i": "Akşam yemeği bekleyebilir."
+    },
+    {
+     "t": "DÜZ|VE DERİN",
+     "c": "Pozisyonlar",
+     "p": [
+      "Alan taraf bacakları bitişik, yüzüstü düz uzanır. Diğeri bütün vücuduyla üstüne uzanır."
+     ],
+     "i": "Yavaş. Derin. Sıkı."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "Sınırsız Deste",
+   "lema": "30 kart. Sıfır filtre.",
+   "jak": {
+    "p": [
+     "Desteyi karıştırın ve kapalı olarak bırakın.",
+     "Sırayla bir kart çekin ve yüksek sesle okuyun.",
+     "Tam olarak ne diyorsa onu yapın. Her biriniz gece başına bir kartı pas geçebilir.",
+     "Önce bir güvenli kelime belirleyin. Söylendiği an her şey durur."
+    ],
+    "i": "İkisi de oynamak isteyen yetişkinler için. Önce rıza. Her zaman."
+   },
+   "cartas": [
+    {
+     "t": "YASAK|FISILTI",
+     "c": "İtiraf",
+     "p": [
+      "Yaklaş. Kulağına, şu an sana tam olarak ne yapılmasını istediğini fısılda."
+     ],
+     "i": "Utanmadan. Filtresiz."
+    },
+    {
+     "t": "DİLEĞE|DİLEK",
+     "c": "Arzu",
+     "p": [
+      "Her biriniz bu gece istediği somut bir şeyin adını koyar.",
+      "İki dilek de gerçekleşir, sıra fark etmez."
+     ],
+     "i": "Şüpheye yer bırakmayacak şekilde söyle."
+    },
+    {
+     "t": "YASAK|SÖZLER",
+     "c": "İtiraf",
+     "p": [
+      "Daha önce kimsenin duymadığı bir fanteziyi yüksek sesle anlat.",
+      "Sonra birlikte karar verin: hemen canlandırmak mı…"
+     ],
+     "i": "…yoksa sonraya saklamak mı."
+    },
+    {
+     "t": "BUZ|VE ATEŞ",
+     "c": "His",
+     "p": [
+      "Bir buz küpünü yavaşça boyundan göğse doğru gezdir. Sonra aynı yolu sıcak dudaklarınla tekrar geç."
+     ],
+     "i": "Önce soğuk. Sonra ateş."
+    },
+    {
+     "t": "TATLAR",
+     "c": "His",
+     "p": [
+      "Tene tatlı bir şey — bal, çikolata, krem şanti. Yavaşça topla. Sadece dudaklarınla."
+     ],
+     "i": "Tatlıda acele yok."
+    },
+    {
+     "t": "GEZGİN|ÖPÜCÜK",
+     "c": "Adanmışlık",
+     "p": [
+      "Vücudun her santimini yukarıdan aşağı öp. Eller baştan sona arkanda."
+     ],
+     "i": "Aşağıya giden en uzun yolu seç."
+    },
+    {
+     "t": "GÖZ BAĞI",
+     "c": "His",
+     "p": [
+      "Birinizin gözleri bağlı. Diğeri dokunacağı ya da tadına bakacağı üç yer seçer, istediği sırayla."
+     ],
+     "i": "Uyarmadan."
+    },
+    {
+     "t": "GÖZLER BAĞLI,|ELLER BAĞLI",
+     "c": "Teslimiyet",
+     "p": [
+      "Birinizin gözleri bağlı, bilekleri bir kıyafet parçasıyla gevşekçe bağlı.",
+      "Tam beş dakika ağızla şımartma."
+     ],
+     "i": "Gizlice bakmak yok. Karşılık vermek yok."
+    },
+    {
+     "t": "BAĞLI ELLER,|ÖZGÜR ARZULAR",
+     "c": "Teslimiyet",
+     "p": [
+      "Ellerin bir kıyafet parçasıyla bağlı. Beş dakika boyunca sana nasıl ve nereden dokunacağına partnerin karar verir."
+     ],
+     "i": "Sana sadece hissetmek kalır."
+    },
+    {
+     "t": "ÇİFT|UYARIM",
+     "c": "Yoğunluk",
+     "p": [
+      "Dudaklar ve eller aynı anda. Her otuz saniyede bir odaklandığın yeri değiştir."
+     ],
+     "i": "Partnerin sırada ne olduğunu bilmesin."
+    },
+    {
+     "t": "SINIRDA|OYUN",
+     "c": "Doyumsuzluk",
+     "p": [
+      "Partnerini dudaklarınla sınıra getir… ve tam öncesinde dur.",
+      "Bekle. Nefes al. Baştan başla. Üç kez."
+     ],
+     "i": "Ancak o zaman zirveye ulaşmasına izin ver."
+    },
+    {
+     "t": "TAM|60 SANİYE",
+     "c": "Yoğunluk",
+     "p": [
+      "Karşılıklı oral — 69 — tam altmış saniye boyunca.",
+      "Erken bırakmak yok. Yavaşlamak yok."
+     ],
+     "i": "Becerebilirseniz yüksek sesle sayın."
+    },
+    {
+     "t": "SICAK|SU",
+     "c": "His",
+     "p": [
+      "Birlikte duşa girin. Sıcak suyun altında partnerini hiç acele etmeden ağzınla şımart."
+     ],
+     "i": "Bırakın zamanı su ölçsün."
+    },
+    {
+     "t": "TAM|KONTROL",
+     "c": "Kontrol",
+     "p": [
+      "Beş dakika boyunca biriniz emir verir: pozisyon, tempo, baskı. Diğeri itaat eder."
+     ],
+     "i": "Soru sormadan."
+    },
+    {
+     "t": "SENİN|RİTMİN DEĞİL",
+     "c": "Kontrol",
+     "p": [
+      "Sevişirken tempoyu alttaki belirler — partnerinin sırtına parmaklarıyla vurarak."
+     ],
+     "i": "İstediğiniz an değiştirin."
+    },
+    {
+     "t": "ROL|DEĞİŞİMİ",
+     "c": "Keşif",
+     "p": [
+      "Hep üstte olan… bu gece değil. En sevdiğiniz pozisyonda alışık olduğunuz rolleri tersine çevirin."
+     ],
+     "i": "Bakın neler değişecek."
+    },
+    {
+     "t": "KÖRLEMESİNE|POZİSYON",
+     "c": "Keşif",
+     "p": [
+      "Hiç denemediğiniz bir pozisyon seçin. Anlatma. Partnerini sadece ellerinle o pozisyona yerleştir."
+     ],
+     "i": "Tek kelime yok."
+    },
+    {
+     "t": "SESSİZLİK|OYUNU",
+     "c": "Cesaret",
+     "p": [
+      "Hiç ses çıkarmadan sevişin. Sessizliği ilk bozan, gecenin sonuna kadar dört ayak üstünde."
+     ],
+     "i": "Dudağını ısır."
+    },
+    {
+     "t": "KESİNTİSİZ|BAKIŞ",
+     "c": "Yakınlık",
+     "p": [
+      "Gözler açık. Baştan sona. Kapatmak yok, kaçırmak yok.",
+      "Bakışını ilk kaçıran bir sonraki kartı çeker."
+     ],
+     "i": "Dayanın."
+    },
+    {
+     "t": "BİTMEYEN|ÖPÜCÜK",
+     "c": "Yakınlık",
+     "p": [
+      "Sevişirken dudaklarınız birleşik kalır. Bitene kadar öpücüğü bozmayın."
+     ],
+     "i": "Birbirinizi soluyun."
+    },
+    {
+     "t": "AYNA",
+     "c": "Yansıma",
+     "p": [
+      "Bir ayna bulun. Önünde, yansımalarınızı izleyerek sevişin."
+     ],
+     "i": "Gözünüzü kaçırmayın."
+    },
+    {
+     "t": "YÜKSEK SESLE|SÖYLE",
+     "c": "Ses",
+     "p": [
+      "Her şeyi anlat. Yüksek sesle, ayrıntılarıyla: ne hissettiğini, nerede ve ne kadar."
+     ],
+     "i": "Her anını."
+    },
+    {
+     "t": "RİTMİ|BELİRLE",
+     "c": "Ritim",
+     "p": [
+      "Bir şarkı seçin. Sevişirken onun ritmine göre hareket edin.",
+      "Tempo yükseldikçe siz de."
+     ],
+     "i": "Bırakın müzik karar versin."
+    },
+    {
+     "t": "YAVAŞ|VE DERİN",
+     "c": "Ritim",
+     "p": [
+      "Tam beş dakika, olabildiğince yavaş sevişin. Hızlanmak yok."
+     ],
+     "i": "Her santimi hissedin."
+    },
+    {
+     "t": "ÇİFT|TEMPO",
+     "c": "Yoğunluk",
+     "p": [
+      "Yavaş başlayın. Tam iki dakika. Sonra, uyarmadan, yoğun bir tempoya geçin.",
+      "Ne zaman olacağına alan taraf karar verir."
+     ],
+     "i": "Hazır olun."
+    },
+    {
+     "t": "YÜKSELEN|RİTİM",
+     "c": "Ritim",
+     "p": [
+      "Çok yavaş başlayın. Her dakika biraz daha hızlı. İkiniz de zirveye ulaşana kadar tırmanın."
+     ],
+     "i": "Sonuna kadar."
+    },
+    {
+     "t": "ÜÇ POZİSYON,|TEK HEDEF",
+     "c": "Yoğunluk",
+     "p": [
+      "Her doksan saniyede bir pozisyon değiştirin. Aralarda mola yok.",
+      "Biriniz boşalana kadar durmayın."
+     ],
+     "i": "Hazır. Başla. Değiştir."
+    },
+    {
+     "t": "MEKÂN|DEĞİŞİKLİĞİ",
+     "c": "Keşif",
+     "p": [
+      "Yatak odasından çıkın. Salon, mutfak, duş, koridor — daha önce yapmadığınız herhangi bir yer."
+     ],
+     "i": "Bu gece tam orada."
+    },
+    {
+     "t": "UZATMALAR",
+     "c": "Huzur",
+     "p": [
+      "İlk orgazmdan sonra durmayın. Beş dakika daha nazik, yavaş dokunuş — ikincisini hedeflemeden."
+     ],
+     "i": "…tabii kendiliğinden gelmezse."
+    },
+    {
+     "t": "SON|İTİRAF",
+     "c": "Huzur",
+     "p": [
+      "Her şey bittiğinde birbirinize sokulun. Her biriniz bir dahaki sefere denemek istediği bir fanteziyi itiraf eder."
+     ],
+     "i": "Bir sonraki oyun burada başlar."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

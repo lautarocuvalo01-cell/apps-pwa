@@ -1,0 +1,102 @@
+{
+ "id": "pecado-ro",
+ "tienda": "nopti-secrete",
+ "marca": "Nopți Secrete",
+ "idioma": "ro",
+ "locale": "ro-RO",
+ "sal": "pecado-ro-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/ro.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Control Total",
+   "lema": "Kegel pentru bărbați: 21 de zile ca să reziști mai mult",
+   "precio": "49,90 lei",
+   "tachado": "174,90 lei",
+   "link_pago": "https://buy.stripe.com/4gM6oGcqi9Oe7hTcI4c7v1J",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 de secrete",
+   "precio": "30,90 lei",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/7sY8wO61Uf8yfOpdM8c7u1d",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Modul Fără Cenzură",
+   "precio": "54,90 lei",
+   "tachado": "69 lei",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/cNi28qaia7G6fOpgYkc7u1e",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Pachetul Lumini Stinse",
+   "precio": "30,90 lei",
+   "tachado": "39 lei",
+   "off": 21,
+   "link_pago": "https://buy.stripe.com/6oU5kC4XQbWm59L9vSc7u1f",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Pachetul Fără Limite",
+   "precio": "38,90 lei",
+   "tachado": "49 lei",
+   "off": 21,
+   "link_pago": "https://buy.stripe.com/5kQ8wOdum7G6fOp37uc7u1g",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Toate cele 4 pachete împreună",
+   "precio": "131,90 lei",
+   "tachado": "155,60 lei",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/14A6oG9e69Oe9q1bE0c7u1h",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Scrie adresa ta de e-mail",
+  "emailSub": "Folosește e-mailul de la cumpărare. Pachetele cumpărate se deschid singure.",
+  "emailLabel": "E-mail",
+  "continue": "Deschide pachetele mele",
+  "privacy": "Pe acest dispozitiv păstrăm doar un cod de verificare. E-mailul tău nu este trimis nicăieri.",
+  "refresh": "Actualizează cumpărăturile",
+  "change": "Alt e-mail",
+  "offline": "Ești offline. Pachetele deschise înainte rămân disponibile.",
+  "error": "Nu am putut încărca cumpărăturile. Încearcă din nou.",
+  "empty": "Încă nu am găsit cumpărături. Abia ai plătit? Actualizează peste câteva minute.",
+  "pending": "În curând",
+  "buy": "Deblochează",
+  "open": "Joacă",
+  "shelf": "Pachete extra pentru voi doi",
+  "library": "Biblioteca voastră",
+  "install": "Adaugă pe ecranul principal",
+  "ios": "Atinge pictograma de partajare și alege „Adaugă pe ecranul principal”.",
+  "installOther": "Deschide meniul browserului și alege „Instalează aplicația” sau „Adaugă pe ecranul principal”.",
+  "close": "Închide",
+  "offer": "Special pentru voi",
+  "programa": "Program ghidat",
+  "incluye": "Include"
+ }
+}

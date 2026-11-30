@@ -1,0 +1,11 @@
+#pwa-status{max-width:460px;margin:10px auto;padding:0 16px;font-size:.85rem;opacity:.8}#pwa-status:empty{display:none}
+#pwa-gate,#pwa-hoja{position:fixed;inset:0;z-index:9999;background:rgba(10,8,6,.96);display:grid;place-items:center;padding:20px;overflow:auto}
+.pwa-g{max-width:420px;width:100%;display:grid;gap:14px;color:#efe6d6;font-family:Georgia,serif}
+.pwa-g h1{font-size:1.9rem;line-height:1.15;color:#e3c27a;margin:0}.pwa-g p{margin:0;font-family:system-ui,sans-serif;line-height:1.45}
+.pwa-g-m{letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;color:#c9a96a}
+.pwa-g form{display:grid;gap:10px}.pwa-g label{font:600 .9rem system-ui,sans-serif}
+.pwa-g input{min-height:52px;border-radius:10px;border:1px solid #8b7251;background:#1d1712;color:#fff;padding:12px;font-size:1rem}
+.pwa-g button{min-height:52px;border-radius:12px;border:0;background:linear-gradient(180deg,#f0d28e,#c99a44);color:#2a1a08;font:700 1rem system-ui,sans-serif;cursor:pointer}
+.pwa-g .pwa-g-s{background:none;color:#c9a96a;text-decoration:underline;min-height:40px;font-weight:500}.pwa-g-p{font-size:.8rem!important;opacity:.75}
+#pwa-bar{max-width:460px;margin:24px auto 30px;padding:12px 16px 0;border-top:1px solid rgba(201,169,106,.3);display:grid;gap:4px}
+#pwa-bar button{background:none;border:0;color:#c9a96a;font:600 .95rem system-ui,sans-serif;min-height:44px;cursor:pointer}

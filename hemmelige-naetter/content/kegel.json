@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "da",
+ "titulo": "Total Kontrol",
+ "subtitulo": "Kegel for mænd: 21 dage til at holde længere",
+ "promesa": "7 minutter om dagen i 21 dage: mere kontrol, så natten varer, så længe I vil. Uden piller, diskret, direkte fra mobilen.",
+ "bullets": [
+  "Find den rigtige muskel på 2 minutter",
+  "Plan dag for dag med guidet timer",
+  "Vejrtræknings- og pauseteknik til øjeblikket"
+ ],
+ "intro": {
+  "encontrar": [
+   "Sid eller lig behageligt med maven og benene afslappede.",
+   "Forestil dig, at du stopper strålen, når du tisser: det er musklen. Brug det kun som pejlemærke, ikke som øvelse.",
+   "Spænd blidt i 2-3 sekunder og slip. Det mærkes indvendigt og nederst, uden at du bevæger balder eller ben."
+  ],
+  "errores": [
+   "At holde vejret: træk vejret normalt hele tiden.",
+   "At spænde maven, balderne eller lårene i stedet for bækkenbunden.",
+   "Ikke at slippe helt mellem gentagelserne.",
+   "At lave mere end planen siger: mere er ikke bedre."
+  ],
+  "seguridad": "Hvis du mærker smerte eller ubehag, så stop og tal med en sundhedsfaglig. Programmet erstatter ikke lægelig rådgivning."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Fundament",
+   "titulo": "Find musklen",
+   "nota": "Lær den først at kende: blide spænd og rolig vejrtrækning.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Fundament",
+   "titulo": "Langsomt spænd",
+   "nota": "Spænd i 3 sekunder, slip i 3. Kvalitet før kvantitet.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Fundament",
+   "titulo": "At slippe tæller også",
+   "nota": "At slappe helt af er halvdelen af øvelsen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Fundament",
+   "titulo": "Fast rytme",
+   "nota": "Samme tempo i hver gentagelse, uden at stresse.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Fundament",
+   "titulo": "Fire sekunder",
+   "nota": "Et sekund mere. Skuldre og mave afslappede.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Fundament",
+   "titulo": "De første hurtige",
+   "nota": "Korte pulser, der vækker den hurtige reaktion.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Fundament",
+   "titulo": "Uge et færdig",
+   "nota": "Fem sekunders hold. Nu ved du, hvor kontrollen sidder.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Styrke",
+   "titulo": "Længere hold",
+   "nota": "Seks sekunders spænd. Træk vejret, mens du spænder.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Styrke",
+   "titulo": "Elevatoren",
+   "nota": "Op etage for etage, og ned i roligt tempo.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Styrke",
+   "titulo": "Hurtige sæt",
+   "nota": "Kvikke pulser: spænd, og slip helt.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Styrke",
+   "titulo": "Syv sekunder",
+   "nota": "Styrke kommer af vedholdenhed, ikke af ekstra kræfter.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Styrke",
+   "titulo": "Blandet session",
+   "nota": "Langsomme, hurtige og elevator i samme session.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Styrke",
+   "titulo": "Otte sekunder",
+   "nota": "Fasens top. Fast, uden unødig spænding.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Styrke",
+   "titulo": "Halvvejs",
+   "nota": "To uger klaret: mange mærker allerede forskellen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontrol",
+   "titulo": "Hold den",
+   "nota": "Ti sekunder med normal vejrtrækning.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontrol",
+   "titulo": "Pause og kontrol",
+   "nota": "Spænd, hold og slip, når du bestemmer det.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontrol",
+   "titulo": "Lang elevator",
+   "nota": "Lang tur op, langsom og kontrolleret tur ned.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontrol",
+   "titulo": "Udholdenhed",
+   "nota": "Længere hold, fulde pauser.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontrol",
+   "titulo": "Præcision",
+   "nota": "Brug kun den rigtige muskel, intet andet.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontrol",
+   "titulo": "Det hele samlet",
+   "nota": "Langsomme, hurtige, elevator og hold.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontrol",
+   "titulo": "Total kontrol",
+   "nota": "Planen er gennemført. Hold fast i 3 sessioner om ugen.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6 vejrtrækning",
+   "texto": "Træk vejret ind gennem næsen i 4 sekunder og ud gennem munden i 6. Intensiteten falder, og du styrer tempoet igen."
+  },
+  {
+   "titulo": "Pause og genstart",
+   "texto": "Når du mærker, at du nærmer dig grænsen, så stop et par sekunder, træk vejret, og fortsæt, når intensiteten falder. Med øvelse rykker grænsen længere ud."
+  },
+  {
+   "titulo": "Kontrolspændet",
+   "texto": "I det mest intense øjeblik spænder du den trænede muskel i 5-8 sekunder og slipper langsomt. Det er planens øvelse, taget med ind i natten."
+  },
+  {
+   "titulo": "Daglig vane",
+   "texto": "Knyt sessionen til noget, du allerede gør, som at børste tænder. Syv minutter, hver dag, på samme tid."
+  }
+ ],
+ "ui": {
+  "empezar": "Start",
+  "pausa": "Pause",
+  "seguir": "Fortsæt",
+  "apretar": "Spænd",
+  "soltar": "Slip",
+  "serie": "Sæt",
+  "de": "af",
+  "dia": "Dag",
+  "completado": "Færdig!",
+  "racha": "Stime",
+  "proximo": "Næste",
+  "hecho_hoy": "Klaret i dag",
+  "ver_tecnicas": "Se teknikker",
+  "como_encontrar": "Sådan finder du musklen"
+ }
+}

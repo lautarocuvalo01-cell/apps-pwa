@@ -1,0 +1,3780 @@
+{
+ "data": {
+  "lang": "sk",
+  "marca": "Tajné noci",
+  "mono": "TN",
+  "ui": {
+   "juego": "Kartová hra pre páry · 18+",
+   "idioma": "Jazyk",
+   "portada_lema": "Noc, keď sa spoznáte znova.",
+   "empezar": "Začať noc",
+   "empezar_sub": "Noc so sprievodcom, krok za krokom. Tempo určujete vy.",
+   "seguir_noche": "Nadviazať na rozohranú noc",
+   "libre": "Vybrať balíček",
+   "libre_sub": "Keď už viete, na čo máte chuť.",
+   "como": "Ako hrať",
+   "imprimir": "Karty na vytlačenie",
+   "imprimir_sub": "Všetky karty ({n}) · 9 na stranu, pripravené na vystrihnutie",
+   "imprimir_btn": "Vytlačiť karty",
+   "imprimir_ayuda": "Otvorí sa okno tlače. Vyberte tlačiareň a strihajte pozdĺž bodkovanej čiary.",
+   "paso": "Krok {n} zo 4",
+   "siguiente": "Ďalej",
+   "atras": "Späť",
+   "nombres_tit": "Kto dnes večer hrá?",
+   "nombres_sub": "Aplikácia tak bude vedieť, kto je na rade. Pokojne použite prezývky.",
+   "nombre1_ph": "Tvoje meno",
+   "nombre2_ph": "Meno tvojej polovičky",
+   "nombre1_def": "Hráč 1",
+   "nombre2_def": "Hráč 2",
+   "ambiente_tit": "Navoďte atmosféru",
+   "ambiente_sub": "Nič z toho nie je povinné, ale noc to veľmi premení.",
+   "ambiente": [
+    "Tlmené svetlo alebo pár sviečok",
+    "Tichá hudba v pozadí",
+    "Niečo dobré na pitie",
+    "Stlmené telefóny",
+    "Čas a žiadny zhon"
+   ],
+   "pacto_tit": "Skôr ako začnete, jedna dohoda",
+   "pacto": [
+    "Hranice určujete vy. Ktorúkoľvek kartu môžete preskočiť bez vysvetľovania.",
+    "Platí len nadšené „áno“. Keď niekto váha, je to „nie“.",
+    "Čo sa stane v hre, zostane v hre."
+   ],
+   "palabra_tit": "Vaše bezpečnostné slovo",
+   "palabra_sub": "Keď ho jeden z vás povie, všetko sa zastaví, bez otázok. Vyberte si jedno, alebo napíšte vlastné.",
+   "palabras": [
+    "Pauza",
+    "Mandarínka",
+    "Červená"
+   ],
+   "palabra_ph": "Iné slovo",
+   "pacto_ok": "Dohodnuté",
+   "etapa_de": "Etapa {n} z {total}",
+   "empezar_etapa": "Začať",
+   "cartas_etapa": "Kariet v tejto etape: {n}",
+   "turno_uno": "Na rade je {a}",
+   "turno_dos": "Obaja spoločne",
+   "turno_turnos": "Začína {a}, potom {b}",
+   "toca": "Ťukni na kartu a otoč ju",
+   "hecho": "Hotovo, ďalšia",
+   "pasar": "Preskočiť",
+   "pasada": "Bez vysvetľovania. Ide sa ďalej.",
+   "timer_iniciar": "Spustiť {t}",
+   "timer_pausa": "Pozastaviť",
+   "timer_seguir": "Pokračovať",
+   "timer_fin": "Čas!",
+   "recordatorio": "Bezpečnostné slovo: {p}",
+   "intensidad": "Intenzita",
+   "placer": "Rozkoš",
+   "dificultad": "Náročnosť",
+   "check_tit": "Ako ste na tom?",
+   "check_sub": "Etapa „{etapa}“ je za vami. Skôr ako si vyberiete, pozrite sa chvíľu na seba.",
+   "subir": "Trochu pridáme",
+   "subir_sub": "Pokračujeme etapou „{siguiente}“",
+   "otra": "Ešte jednu odtiaľto",
+   "otra_sub": "Zatiaľ nechceme ďalej",
+   "bajar": "Spomalíme",
+   "bajar_sub": "Vrátime sa k niečomu pokojnejšiemu",
+   "terminar": "Na dnes stačí",
+   "terminar_sub": "Ideme na záver",
+   "fin_tit": "Dobrú noc",
+   "fin_sub": "Zahrané karty: {n}. Noc vás doviedla až k etape „{etapa}“.",
+   "fin_frase": "Čo sa stalo v hre, zostane v hre.",
+   "otra_noche": "Nová noc",
+   "inicio": "Späť na úvod",
+   "salir": "Ukončiť",
+   "salir_tit": "Na dnes končíte?",
+   "salir_si": "Áno, na záver",
+   "salir_no": "Hrať ďalej",
+   "mazos_tit": "Balíčky",
+   "mazos_sub": "Vyberte si jeden a zamiešajte. Bez poradia, bez ďalších pravidiel.",
+   "n_cartas": "Kariet: {n}",
+   "mezclar": "Zamiešať",
+   "anterior": "Predchádzajúca",
+   "volver": "Späť",
+   "carta_de": "Karta {n} z {total}",
+   "instalar": "Nech ju máš vždy poruke: na iPhone ťukni na Zdieľať a potom na „Pridať na plochu“. Na Androide otvor menu ⋮ a zvoľ „Pridať na plochu“.",
+   "reglas": [
+    [
+     "h",
+     "Noc so sprievodcom"
+    ],
+    [
+     "p",
+     "Najlepší spôsob, ako hrať prvýkrát. Aplikácia začne ľahkými otázkami a teplotu pridáva postupne, etapu po etape. Po každej etape sa vás opýta, ako ste na tom: môžete pridať, zostať, spomaliť, alebo skončiť."
+    ],
+    [
+     "h",
+     "Kto je na rade"
+    ],
+    [
+     "p",
+     "Na každej karte stojí, kto je na rade. Niektoré sú pre jedného, iné pre oboch spoločne a na ďalšie odpovedáte striedavo."
+    ],
+    [
+     "h",
+     "Preskočenie karty"
+    ],
+    [
+     "p",
+     "Keď vám karta nesedí, ťuknite na „Preskočiť“ a príde iná. Nič nemusíte vysvetľovať."
+    ],
+    [
+     "h",
+     "3 zlaté pravidlá"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "Hranice určujete vy. Vždy."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Platí len nadšené „áno“. Keď niekto váha, je to „nie“. Bezpečnostné slovo zastaví všetko."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "Čo sa stane v hre, zostane v hre. Žiadne súdy, žiadne výčitky potom."
+    ],
+    [
+     "h",
+     "Potrebuješ pomoc?"
+    ]
+   ],
+   "noche_tit": "Noc presne podľa vás",
+   "tiempo_tit": "Koľko máte času?",
+   "tiempos": [
+    [
+     "Chvíľku",
+     "Asi 30 minút"
+    ],
+    [
+     "Hodinku",
+     "Bez pozerania na hodinky"
+    ],
+    [
+     "Celú noc",
+     "Nikam sa neponáhľame"
+    ]
+   ],
+   "afuera_tit": "Chcete niečo vynechať?",
+   "afuera_sub": "Čo označíte, sa dnes v noci neobjaví.",
+   "afuera": {
+    "oral": "Orálny sex",
+    "roles": "Hranie rolí",
+    "accesorios": "Ľad a zrkadlá",
+    "exigentes": "Náročné polohy"
+   },
+   "nada_afuera": "Nič, chceme všetko",
+   "extras_tit": "Extra balíčky",
+   "extras_sub": "Keď budete chcieť zájsť ďalej.",
+   "bloqueado": "Zamknuté",
+   "desbloqueado": "Odomknuté",
+   "codigo_tit": "Odomknúť „{mazo}“",
+   "codigo_sub": "Po nákupe nájdeš kód v e-maile s objednávkou.",
+   "codigo_ph": "Tvoj kód",
+   "codigo_ok": "Odomknúť",
+   "codigo_mal": "Tento kód nefunguje. Skontroluj, či je napísaný správne a bez medzier.",
+   "comprar": "Zatiaľ nemám kúpené",
+   "comprar_pronto": "Čoskoro pôjde kúpiť priamo tu.",
+   "cerrar": "Zavrieť",
+   "desbloquear_btn": "Odomknúť · {precio}",
+   "pago_seguro": "Bezpečná platba cez Apple Pay, Google Pay alebo kartou. Balíček sa odomkne hneď po zaplatení.",
+   "ya_lo_tengo": "Už mám kúpené",
+   "ya_lo_tengo_txt": "Obnovte nákupy alebo otvorte odkaz na odomknutie z objednávky.",
+   "desbloqueado_toast": "Balíček odomknutý. Ideme hrať!",
+   "vista_previa": "Takto vyzerá karta",
+   "mazo_extra": "Extra balíček",
+   "fin_upsell_tit": "Máte chuť na úplne inú noc?",
+   "fin_upsell_sub": "„{mazo}“ prináša 30 nových kariet na nabudúce.",
+   "ver_mazo": "Pozrieť balíček",
+   "codigo_invalido_link": "Tento odkaz na odomknutie nie je platný. Napíš nám a vyriešime to.",
+   "pdf_app_tit": "OTVORTE SI HO AJ V APLIKÁCII",
+   "pdf_app_sub": "Naskenujte kód telefónom: „{mazo}“ sa vo vašej aplikácii odomkne sám.",
+   "up_tit": "Čo ste si ešte netrúfli hrať",
+   "up_sub": "Karty, ktoré vo vašej hre nie sú. Odomknete ich za minútu.",
+   "incluye": "Pár kariet z balíčka",
+   "y_mas": "a ďalších {n}",
+   "combo_tit": "Všetky {n} balíčky spolu",
+   "combo_sub": "Všetky extra balíčky naraz, lacnejšie ako jednotlivo.",
+   "combo_btn": "Odomknúť všetky {n} · {precio}",
+   "hasta_off": "až −{n} %",
+   "off_badge": "−{n} %",
+   "ya_compraste": "Už máte kúpené? Obnovte nákupy a balíček sa otvorí.",
+   "noche_n": "Noc {n}",
+   "juega_1": "Hrá sa na jednom mobile, vo dvojici.",
+   "juega_2": "Nič netreba tlačiť: podávajte si telefón a otáčajte kartu po karte.",
+   "juega_3": "Máte radšej papier? Všetky karty sú pripravené na tlač.",
+   "pdf_btn": "Stiahnuť na tlač",
+   "pdf_sub": "{n} kariet · 9 na stranu A4",
+   "fav_si": "Pridať do obľúbených",
+   "fav_no": "Odobrať z obľúbených",
+   "favs_tit": "Obľúbené",
+   "favs_sub": "Karty, ktoré ste označili srdiečkom.",
+   "sorpresa": "Režim prekvapenia",
+   "sorpresa_sub": "Náhodné karty z tých, ktoré ste ešte nehrali.",
+   "ctrl_otra": "Ešte jednu",
+   "ctrl_bajar": "Spomaliť",
+   "ctrl_terminar": "Ukončiť",
+   "toast_otra": "Pridávame ešte jednu kartu",
+   "toast_bajar": "Vraciame sa k niečomu pokojnejšiemu"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Prelomiť ľady",
+    "sub": "Na začiatok s úsmevom.",
+    "intro": "Ľahké otázky a trochu hry na naladenie. Tu sa ešte nikto nečervená."
+   },
+   "complicidad": {
+    "nombre": "Dôvernosť",
+    "sub": "Aj rozhovor je dotyk.",
+    "intro": "Spomienky, túžby a nevyslovené veci. Bez zhonu: počúvajte sa."
+   },
+   "confesiones": {
+    "nombre": "Priznania",
+    "sub": "Čo ešte nikdy nezaznelo nahlas.",
+    "intro": "Otázky sú čoraz intímnejšie. Odpovedajte pravdivo, aj keď sa trochu hanbíte."
+   },
+   "caricias": {
+    "nombre": "Dotyky",
+    "sub": "Pomaly, koža na kožu.",
+    "intro": "Teraz prichádza na rad telo, ale bez zhonu. Čím pomalšie, tým lepšie."
+   },
+   "tension": {
+    "nombre": "Napätie",
+    "sub": "Pozerať sa, dráždiť a vydržať.",
+    "intro": "Výzvy na vzájomné provokovanie, ale ešte bez finále. Celé čaro je v čakaní."
+   },
+   "fuego": {
+    "nombre": "Pomalý oheň",
+    "sub": "Ruky, ústa a žiadny zhon.",
+    "intro": "Túžba už je tu. Rozkoš teraz dáva vždy jeden druhému: v pokoji, s časom a so slovami."
+   },
+   "sinfrenos": {
+    "nombre": "Bez bŕzd",
+    "sub": "Keď už nie je na čo čakať.",
+    "intro": "Hry s rytmom, s rolami a s odovzdaním. Pamätajte na svoje bezpečnostné slovo."
+   },
+   "posiciones": {
+    "nombre": "Polohy",
+    "sub": "Každá s vlastnou rozkošou a náročnosťou.",
+    "intro": "Od najjednoduchších po najodvážnejšie. Skúste tie, na ktoré dostanete chuť."
+   },
+   "cierre": {
+    "nombre": "Záver",
+    "sub": "Pomalý návrat, spolu.",
+    "intro": "Noc končí tak, ako začala: rozhovorom. Tieto karty sú o starostlivosti jeden o druhého."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "PRVÝ DOJEM",
+    "b": "Prezraď svojej polovičke svoju úplne prvú myšlienku z vášho zoznámenia. Bez prikrášľovania.",
+    "n": "Smiať sa je povolené."
+   },
+   "h02": {
+    "t": "TRI SLOVÁ",
+    "b": "Opíš svoju polovičku tromi slovami. Potom sa roly vymenia.",
+    "n": null
+   },
+   "h03": {
+    "t": "PRAVDA, ALEBO LOŽ",
+    "b": "Povedz o sebe dve veci, ktoré tvoja polovička nevie: jednu pravdivú a jednu vymyslenú. Musí uhádnuť, ktorá je ktorá.",
+    "n": null
+   },
+   "h04": {
+    "t": "SOUNDTRACK NOCI",
+    "b": "Vyber pesničku, ktorá by dnes v noci hrala v pozadí. Pustite si ju hneď.",
+    "n": null
+   },
+   "h05": {
+    "t": "KATASTROFÁLNE RANDE",
+    "b": "Aké bolo vaše najkatastrofálnejšie alebo najvtipnejšie rande? Rozprávajte ho spolu, každý svoju verziu.",
+    "n": null
+   },
+   "h06": {
+    "t": "TAJNÁ ZBRAŇ",
+    "b": "Čím ťa tvoja polovička úplne odzbrojí, aj keď o tom vôbec nevie?",
+    "n": "Gesto, pohľad, slovo."
+   },
+   "h07": {
+    "t": "NOVÝ KOMPLIMENT",
+    "b": "Vymysli pre svoju polovičku kompliment, aký od teba ešte nikdy nezaznel.",
+    "n": "Z očí do očí."
+   },
+   "h08": {
+    "t": "PRÍPITOK",
+    "b": "Zdvihnite poháre. Každý pripije na niečo, čo na tom druhom miluje.",
+    "n": null
+   },
+   "h09": {
+    "t": "SMIAŤ SA ZAKÁZANÉ",
+    "b": "Pozerajte sa 30 sekúnd bez slova do očí. Kto sa prvý zasmeje, dá tomu druhému pusu.",
+    "n": null
+   },
+   "h10": {
+    "t": "PRVÝ BOZK",
+    "b": "Daj svojej polovičke pusu kamkoľvek okrem úst. Potom vyber, kam pôjde tá ďalšia.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "PRVÁ ISKRA",
+    "b": "Opíš svojej polovičke presný okamih, keď ti došlo, že sa ti páči: čo sa okolo dialo, čo ti behalo hlavou a čo to urobilo s tvojím telom.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "MAPA POTEŠENIA",
+    "b": "Vymenuj tri miesta na svojom tele, kde zbožňuješ dotyky. Pokojne aj tie, o ktoré si teraz hovoríš prvýkrát.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "TAJNÁ FANTÁZIA",
+    "b": "Prezraď fantáziu, o ktorej ešte nikto nevie. Nemusíte ju prežiť dnes: už to, že ju vyslovíš nahlas, je intimita.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "ČO MA VZRUŠUJE",
+    "b": "Vymenuj tri veci na svojej polovičke, ktoré ťa rozpaľujú. Telesné aj úplne iné.",
+    "n": "Pozerajte sa pri tom do očí."
+   },
+   "m1-05": {
+    "t": "HORÚCA SPOMIENKA",
+    "b": "Vyberte spolu svoju najkrajšiu intímnu chvíľu a opíšte ju do detailu: kde to bolo, ako to bolo a čím bola výnimočná.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "ÁNO, NIE, MOŽNO",
+    "b": "Povedzte každý jednu vec, ktorú túžite skúsiť, jednu, ktorá vás neláka, a jednu, ktorá vo vás budí zvedavosť.",
+    "n": "Bez súdenia."
+   },
+   "m1-07": {
+    "t": "PRIZNANIE",
+    "b": "Priznaj jednu myšlienku na svoju polovičku, ktorá ti tento týždeň behala hlavou a nahlas nezaznela.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "DOKONALÁ NOC",
+    "b": "Opíš, ako by sa začala vaša dokonalá noc vo dvojici. Krok za krokom, od chvíle, keď vojdete do dverí.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "ZAKÁZANÝ KOMPLIMENT",
+    "b": "Povedz svojej polovičke jednu úplne konkrétnu vec, ktorú zbožňuješ na tom, ako sa ťa dotýka alebo ako bozkáva.",
+    "n": "Nešetri detailmi."
+   },
+   "m1-10": {
+    "t": "ČO O MNE NEVIEŠ",
+    "b": "Prezraď jednu svoju chuť alebo túžbu, o ktorej tvoja polovička asi ešte nevie.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "BEZPEČNOSTNÉ SLOVO",
+    "b": "Dohodnite sa spolu na bezpečnostnom slove na dnešnú noc a preberte, čo znamená dávať na seba počas hry pozor.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "TELO SLOVAMI",
+    "b": "Opíš nahlas telo svojej polovičky tak, aby si ho dokázal predstaviť aj niekto, kto ho nikdy nevidel.",
+    "n": "S úplným obdivom."
+   },
+   "m1-13": {
+    "t": "NOVÝ RITUÁL",
+    "b": "Ktorý dotyk alebo gesto tvojej polovičky sa má odteraz stať vaším spoločným zvykom?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "BEZ HANBY",
+    "b": "Pozri sa svojej polovičke do očí a dokonči vetu: „Tak veľmi po tebe túžim, že…“",
+    "n": null
+   },
+   "m1-15": {
+    "t": "POVOLENIE",
+    "b": "Povedz svojej polovičke, čo s tebou dnes v noci smie robiť. Potom sa opýtaj, čo smieš ty.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "DYCH",
+    "b": "Bez bozku: priblíž pery ku krku, uchu alebo plecu svojej polovičky a 30 sekúnd veľmi pomaly vydychuj. Žiadny dotyk, len teplo tvojho dychu.",
+    "n": "Potom sa presuň inam."
+   },
+   "m2-02": {
+    "t": "PÄŤ CENTIMETROV",
+    "b": "Priblížte k sebe tváre na päť centimetrov. Túto vzdialenosť vydržte dve minúty, bez bozku a bez dotyku. Len dych a pohľady.",
+    "n": "Kto nevydrží prvý, prehráva."
+   },
+   "m2-03": {
+    "t": "OHODNOŤ TO!",
+    "b": "Jeden z vás pomenuje niečo intímne. Druhý odpovie číslom od 1 do 10 podľa toho, akú má na to chuť. Pri 7 a viac príde reč na to, kedy.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "NEVIDITEĽNÁ STOPA",
+    "b": "Bez dotyku kresli prstom vo vzduchu cestu, kadiaľ by tvoje ruky najradšej putovali po tele tvojej polovičky. Tvoja polovička ju sleduje očami a pri každom bode hovorí, čo cíti.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "CELÝ CHRBÁT",
+    "b": "Tvoja polovička si ľahne na brucho. Prechádzaj končekmi prstov po celom chrbte, bez tlaku, ako pri kreslení. Od pliec až k pásu.",
+    "n": "Pomaly, bez jediného vynechaného miesta."
+   },
+   "m2-06": {
+    "t": "HRA NA STOLIČKU",
+    "b": "Tvoja polovička si sadne a ty stojíš oproti. Bez sadania na kolená a bez bozku na ústa: tri minúty zvádzaš len blízkosťou, dotykmi na krku a ušiach a slovami.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "PRIAMY PRENOS",
+    "b": "Tvoja polovička zavrie oči a pod tvojimi dotykmi nahlas opisuje, čo cíti. Naživo a do detailu. Ty sa riadiš tým, čo počuješ.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "VYŠŠIE SA NESMIE",
+    "b": "Začni pri chodidlách svojej polovičky a rukami pomaly stúpaj až ku kolenám. Ani o centimeter vyššie. Zopakuj to trikrát.",
+    "n": "Pravidlo, že vyššie sa nesmie, je súčasťou hry."
+   },
+   "m2-09": {
+    "t": "ZAKÁZANÁ ZÓNA",
+    "b": "Každý z vás vyberie na tele toho druhého jedno miesto, kam sa 15 minút nesmie siahnuť. Vedomie, že tam sa nesmie, zmení úplne všetko.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "TEPLOTA",
+    "b": "Otvorenou aj zovretou dlaňou preskúmaj rôzne miesta na tele svojej polovičky: krk, chrbát, brucho, ruky. Kde je najteplejšie?",
+    "n": "Preberte spolu, aké rozdiely cítite."
+   },
+   "m2-11": {
+    "t": "ZAVRETÉ OČI",
+    "b": "Tvoja polovička zavrie oči. Ty urobíš jedinú vec: akú chceš a kde chceš. Musí presne uhádnuť, čo to bolo.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "SPOMALENE",
+    "b": "V stoji, pevne v objatí, sa hýbte ako pri tanci, lenže spomalene. Bez hudby: jediným vodidlom je telo toho druhého.",
+    "n": "Tri minúty."
+   },
+   "m2-13": {
+    "t": "NULOVÁ VZDIALENOSŤ",
+    "b": "Tesne pri sebe, telo na telo, bez pohnutia, dve minúty. Toto nie je utešujúce objatie: ste tu naplno jeden pre druhého.",
+    "n": "Skúste dýchať v rovnakom rytme."
+   },
+   "m2-14": {
+    "t": "ŽOLÍK ZMYSLOV",
+    "b": "Tvoja polovička vyberie zmysel: zrak, sluch, hmat, alebo čuch. Máš tri minúty na čo najnápaditejšie dráždenie práve tohto zmyslu.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "VEĽKÉ POVOLENIE",
+    "b": "Každý z vás povie tomu druhému jednu jedinú vec, ktorú smie dnes v noci urobiť bez pýtania.",
+    "n": "Platí až do svitania."
+   },
+   "m3-01": {
+    "t": "3 MINÚTY",
+    "b": "Presne tri minúty orálneho sexu bez prestávky. Ty nemeníš techniku ani miesto. Tvoja polovička nič neriadi rukami.",
+    "n": "Potom sa vymeňte."
+   },
+   "m3-02": {
+    "t": "LEN PERY",
+    "b": "Orálny sex bez rúk: len pery, jazyk a dych. Ruky nechaj voľne ležať na bokoch svojej polovičky, bez tlaku. Päť minút bez porušenia pravidla.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "BOD G",
+    "b": "Štyri minúty rukami dráždi len bod G alebo prostatu svojej polovičky. Nikde inde. Nech ti priebežne hovorí: silnejšie, jemnejšie, pomalšie.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "KLITORIS",
+    "b": "Päť minút dráždi rukou klitoris svojej polovičky a do bodky plň každý pokyn, ktorý dostaneš. Žiadna improvizácia.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "BRADAVKY",
+    "b": "Desať minút len pre bradavky tvojej polovičky: jazyk, pery a jemný tlak prstov. Nižšie nezísť, nenechať sa rozptýliť.",
+    "n": "Tajomstvo: striedaj tlak a teplotu."
+   },
+   "m3-06": {
+    "t": "HRÁDZA",
+    "b": "Zvonku dráždi hrádzu svojej polovičky, miesto medzi genitáliami a konečníkom, jemným krúživým tlakom. U muža všetko zosilní, u ženy zvonku prebudí bod G.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "BOKY",
+    "b": "Sex, pri ktorom sa všetko točí okolo pohybu bokov. Päť minút bez zmeny polohy: hrajte sa s tempom, hĺbkou a uhlom.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "PÁN RYTMU",
+    "b": "Pri sexe udáva celý rytmus bokmi ten, kto je dole alebo vzadu. Kto je hore alebo vpredu, len sa prispôsobí.",
+    "n": "Kontrolu nepreberať ani na chvíľu."
+   },
+   "m3-09": {
+    "t": "DVOJITÝ RYTMUS",
+    "b": "Pri sexe pridajte dráždenie klitorisu rukou. Zlaďte oba rytmy. Cieľ: vyvrcholiť spoločne.",
+    "n": "Celý čas sa spolu rozprávajte."
+   },
+   "m3-10": {
+    "t": "ZLATÁ MINÚTA",
+    "b": "Šesťdesiat sekúnd maximálnej intenzity, bez hraníc a naplno. Potom šesťdesiat sekúnd úplnej pauzy, bez dotykov.",
+    "n": "Zopakujte to trikrát."
+   },
+   "m3-11": {
+    "t": "ODPOČÍTAVANIE",
+    "b": "Na orgazmus pre oboch máte 15 minút. Keď to nevyjde, začínate znova. Keď to vyjde, ďalšiu kartu vyberá ten, kto vyvrcholí prvý.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "20 MINÚT",
+    "b": "Dvadsať minút orálneho sexu striedavo: päť minút pre jedného, päť pre druhého a znova dookola. Jediným pravidlom sú hodinky.",
+    "n": "Skončiť skôr sa nesmie."
+   },
+   "m3-13": {
+    "t": "PUTUJÚCI ĽAD",
+    "b": "Uprostred milovania prechádzaj kockou ľadu po chrbte, krku a hrudi svojej polovičky. Kontrast horúčavy a chladu zmení všetko.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "TEPLO ÚST",
+    "b": "Pred orálnym sexom sa napi veľmi studenej, alebo veľmi teplej vody, len nech sa nespáliš. Teplota tvojich úst úplne zmení pocit.",
+    "n": "Teploty striedajte."
+   },
+   "m3-15": {
+    "t": "HOTEL",
+    "b": "Ste v hoteli v meste, kde vás nikto nepozná, a máte len túto jedinú noc. Hrajte tú scénu 15 minút. Na cudzom mieste si telo dovolí viac.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "ŠÉF A SEKRETÁRKA",
+    "b": "Jeden z vás má nad tým druhým moc. Všetko improvizujte: rozkazy, odpor, vyjednávanie.",
+    "n": "Bez časového limitu. Prezlečenie povolené."
+   },
+   "m3-17": {
+    "t": "NESPLNENÁ TÚŽBA",
+    "b": "Každý z vás prezradí túžbu, ktorá sa zatiaľ nikdy nesplnila. Táto karta je povolenie, aby sa splnila teraz.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "ODOVZDANIE",
+    "b": "Máš 15 minút a jedinú úlohu: dopriať svojej polovičke ten najúplnejší zážitok, aký dokážeš. Žiadne karty, žiadne hodinky na očiach, nič, čo by vyrušilo.",
+    "n": "Len dávaj."
+   },
+   "m3-19": {
+    "t": "ZRKADLO",
+    "b": "Nájdite zrkadlo a pokračujte pred ním v akejkoľvek polohe, ale celý čas sa pozerajte na svoj odraz.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "MISIONÁRSKA",
+    "b": "Kto prijíma, leží na chrbte s mierne roztiahnutými nohami. Kto preniká, je hore a opiera sa o ruky.",
+    "n": "Vankúš pod bokmi zlepší uhol."
+   },
+   "m4-02": {
+    "t": "VETERNÝ MLYN",
+    "b": "Ľahnite si tvárou k sebe a obtočte nohy okolo pása toho druhého, až sa vaše boky stretnú.",
+    "n": "Pomalé a hlboké pohyby."
+   },
+   "m4-03": {
+    "t": "AMAZONKA",
+    "b": "Kto prijíma, sedí tomu druhému na kolenách, tvárou v tvár. S pevnou stoličkou sedíte obaja pohodlne.",
+    "n": "Ideálne stolička bez opierok."
+   },
+   "m4-04": {
+    "t": "JAZDKYŇA",
+    "b": "Kto preniká, leží na chrbte. Kto prijíma, sedí hore s pokrčenými kolenami ako pri jazde na koni. Ideálne pre bod G.",
+    "n": "Rytmus udáva ten hore."
+   },
+   "m4-05": {
+    "t": "ZOZADU",
+    "b": "Kto prijíma, je na všetkých štyroch. Kto preniká, kľačí vzadu a riadi hĺbku.",
+    "n": "Voľná ruka môže dráždiť aj klitoris."
+   },
+   "m4-06": {
+    "t": "KATAPULT",
+    "b": "Kto prijíma, leží na chrbte s nohami hore. Kto preniká, kľačí a nohy toho druhého drží.",
+    "n": "Začnite pomaly: je veľmi hlboká."
+   },
+   "m4-07": {
+    "t": "VEJÁR",
+    "b": "Kto prijíma, oprie sa rukami o vyššiu plochu, napríklad o stôl, a mierne sa prehne v chrbte. Kto preniká, stojí vzadu.",
+    "n": "Nájdite výšku pohodlnú pre oboch."
+   },
+   "m4-08": {
+    "t": "ČAROVNÁ HORA",
+    "b": "Kto prijíma, kľačí a objíma kôpku vankúšov. Druhý kľačí vzadu a opiera sa hruďou o chrbát toho prvého.",
+    "n": "Vankúše sú kľúčové: rozložia váhu."
+   },
+   "m4-09": {
+    "t": "VYSOKÝ LET",
+    "b": "Kto preniká, stojí a nesie toho druhého, ktorý mu nohami a rukami objíma pás.",
+    "n": "Oprite sa o stenu. Krátke, ale intenzívne."
+   },
+   "m4-10": {
+    "t": "BOD P",
+    "b": "Ideálne pre bod P a masáž prostaty. Kto prijíma, leží na chrbte, druhý sa pohodlne usadí oproti.",
+    "n": "Lubrikant a veľa komunikácie."
+   },
+   "m4-11": {
+    "t": "69",
+    "b": "Jeden leží na chrbte, druhý na ňom v opačnom smere, ústa každého pri lone toho druhého. Dávať a dostávať zároveň.",
+    "n": "Prvýkrát to skúste poležiačky na boku."
+   },
+   "m4-12": {
+    "t": "VÝVRTKA",
+    "b": "Kto dostáva orálny sex, stojí. Druhý sedí oproti na zemi, na pätách. Pohľady z očí do očí sú súčasťou hry.",
+    "n": "Ruky môžu pracovať aj inde."
+   },
+   "m4-13": {
+    "t": "KRÁĽOVNIN TRÓN",
+    "b": "Kto dostáva orálny sex, sadá si na tvár toho druhého, ktorý leží na chrbte, ale nikdy nie celou váhou.",
+    "n": "Pre rovnováhu sa opieraj o kolená."
+   },
+   "m4-14": {
+    "t": "MORSKÁ PANNA",
+    "b": "Kto dostáva orálny sex, leží na chrbte s bokmi na samom okraji postele. Druhý pred ním sedí alebo kľačí.",
+    "n": "Okraj postele je váš spojenec."
+   },
+   "m4-15": {
+    "t": "FLAUTA",
+    "b": "Kto dostáva orálny sex, leží na chrbte. Druhý leží na bruchu medzi jeho nohami s pokrčenými kolenami.",
+    "n": "Vankúš pod bokmi pomôže."
+   },
+   "m4-16": {
+    "t": "NOŽNICE",
+    "b": "Ľahnite si tvárou k sebe s prepletenými nohami. Kto preniká, je o kúsok vyššie. Zlaďte rytmus bokov.",
+    "n": "Trenie je ideálne na dráždenie klitorisu."
+   },
+   "z01": {
+    "t": "STAROSTLIVOSŤ",
+    "b": "Pohár vody, deka, niečo dobré. Opýtaj sa svojej polovičky, čo teraz potrebuje, a postaraj sa o to.",
+    "n": null
+   },
+   "z02": {
+    "t": "TO NAJLEPŠIE Z DNEŠKA",
+    "b": "Povedzte si každý, čo vás dnes v noci bavilo najviac.",
+    "n": "S detailmi. Užijete si to druhýkrát."
+   },
+   "z03": {
+    "t": "NABUDÚCE",
+    "b": "Povedzte si jednu vec, ktorá si pýta zopakovanie, a jednu, ktorú nabudúce vyskúšate.",
+    "n": null
+   },
+   "z04": {
+    "t": "DLHÉ OBJATIE",
+    "b": "Objímte sa na celú minútu, bez slova. Dýchajte spolu a nechajte noc doznieť.",
+    "n": null
+   },
+   "w01": {
+    "t": "V PREDSIENI. HNEĎ.",
+    "b": "Pritlač ma k stene. Jednou rukou ma chyť za zátylok, druhou mi stiahni nohavičky. Šaty mi nevyzliekaj.",
+    "n": null
+   },
+   "w02": {
+    "t": "10 MINÚT",
+    "b": "Zastav seriál. Ty na chrbte, ja na tebe. Pomaly ťa jazdím a ty sa nesmieš pohnúť. Kto prvý zastoná, prehráva.",
+    "n": null
+   },
+   "w03": {
+    "t": "5 MINÚT",
+    "b": "Zviaž mi ruky nad hlavou. Nemôžem sa pohnúť. Ty rozhoduješ kde, ako tvrdo a ako dlho ma šukáš. Ja smiem povedať len: ešte.",
+    "n": null
+   },
+   "w04": {
+    "t": "3 MINÚTY SO ZAVIAZANÝMI OČAMI",
+    "b": "3 minúty zostaneš so zaviazanými očami a bez pohnutia, kým ti ho fajčím.",
+    "n": null
+   },
+   "w05": {
+    "t": "KÝM SA NEZAHMLIA OKNÁ",
+    "b": "Zaparkuj niekde, kde je tma. Prelez dozadu. Sadnem si na teba a neprestanem, kým sa neudeláš.",
+    "n": null
+   },
+   "w06": {
+    "t": "45 SEKÚND",
+    "b": "Sadni si na mňa, so mnou v sebe, a hýb sa 45 sekúnd. Udelať sa je zakázané.",
+    "n": null
+   },
+   "w07": {
+    "t": "POSTOJAČKY",
+    "b": "Ošukaj ma postojačky a zdvihni mi jednu nohu.",
+    "n": null
+   },
+   "w08": {
+    "t": "2 MINÚTY",
+    "b": "Masturbuj mi nad tvárou 2 minúty.",
+    "n": null
+   },
+   "h11": {
+    "t": "SUPERSCHOPNOSŤ",
+    "b": "Keby mala tvoja polovička v každodennom živote tajnú superschopnosť, aká by to bola? Vysvetli prečo, na skutočnom príklade.",
+    "n": null
+   },
+   "h12": {
+    "t": "KRESBA NASLEPO",
+    "b": "Každý nakreslí na papier tvár toho druhého, so zatvorenými očami a za minútu. Potom si výsledky ukážte.",
+    "n": "Vyhráva najškaredšia kresba."
+   },
+   "h13": {
+    "t": "FILM",
+    "b": "Keby bol váš ľúbostný príbeh film, ako by sa volal a kto by hral teba?",
+    "n": null
+   },
+   "h14": {
+    "t": "ROZKOŠNÝ ZVYK",
+    "b": "Napodobni nejaký zvyk alebo typické gesto svojej polovičky. Musí uhádnuť, čo to je.",
+    "n": "S láskou, ale bez zľutovania."
+   },
+   "h15": {
+    "t": "VÝLET",
+    "b": "Vyber miesto na svete, kam spolu na víkend utečiete, a opíš prvý deň, od rána do noci.",
+    "n": null
+   },
+   "h16": {
+    "t": "PRIŤUKNITE SI",
+    "b": "Na tri povedzte obaja naraz, ktorú časť tela toho druhého máte najradšej. Keď sa zhodnete, dvojitá pusa.",
+    "n": null
+   },
+   "h17": {
+    "t": "TAJNÁ ÚCHYLKA",
+    "b": "Priznaj svoj zvláštny zvyk, ktorý tvoja polovička ešte neodhalila, alebo robí, že ho nevidí.",
+    "n": null
+   },
+   "h18": {
+    "t": "PESNIČKA DO UCHA",
+    "b": "Zamrmlaj alebo zašepkaj svojej polovičke do ucha kúsok pesničky, ktorá ti ju pripomína. Musí uhádnuť, ktorá to je.",
+    "n": null
+   },
+   "m1-16": {
+    "t": "DEŇ, KEĎ ŤA ĽÚBIM NAJVIAC",
+    "b": "Rozprávaj o obyčajnom dni, keď bola tvoja láska k polovičke silnejšia ako kedykoľvek predtým. Čo práve robila a prečo ťa to tak zasiahlo.",
+    "n": null
+   },
+   "m1-17": {
+    "t": "RUKY",
+    "b": "Chyťte sa za ruky a minútu zostaňte potichu, pozerajte sa len na ruky toho druhého. Potom každý povie, čo objavil.",
+    "n": null
+   },
+   "m1-18": {
+    "t": "ČO MI DÁVA POKOJ",
+    "b": "Povedz svojej polovičke o jednej veci, ktorú robí a ktorá ti dáva pokoj, aj keď je úplne drobná.",
+    "n": "Aj maličkosti sa rátajú."
+   },
+   "m1-19": {
+    "t": "PRVÁ SPRÁVA",
+    "b": "Skúste si spolu vybaviť prvú správu, ktorú ste si poslali, alebo prvý dlhý rozhovor. Kto si pamätá viac?",
+    "n": null
+   },
+   "m1-20": {
+    "t": "MALÝ SĽUB",
+    "b": "Sľúb svojej polovičke niečo malé a konkrétne na tento týždeň. Niečo, čo určite splníš.",
+    "n": null
+   },
+   "m1-21": {
+    "t": "FOTKA V HLAVE",
+    "b": "Opíš obraz svojej polovičky, ktorý nosíš v hlave a o ktorom jej nikdy nehovoríš. Kde bola, čo mala na sebe, ako sa na teba pozrela.",
+    "n": null
+   },
+   "m1-22": {
+    "t": "TELO MI HOVORÍ",
+    "b": "Ktorá časť tela si tento týždeň pýta najviac pozornosti: chrbát, chodidlá, hlava, pokožka? Tvoja polovička si to zapamätá.",
+    "n": "Dá sa vybrať neskôr."
+   },
+   "m1-23": {
+    "t": "ZOZNAM TROCH",
+    "b": "Zostavte spolu zoznam troch vecí, ktoré chcete ako pár urobiť do konca roka. Jedna musí byť odvážna.",
+    "n": null
+   },
+   "m1-24": {
+    "t": "ČO OBDIVUJEM",
+    "b": "Povedz svojej polovičke, čo obdivuješ na tom, ako čelí životu. S konkrétnym príkladom.",
+    "n": null
+   },
+   "m1-25": {
+    "t": "TEPLOMER",
+    "b": "Na stupnici od 1 do 10: aká silná bola tento týždeň tvoja túžba po polovičke? Povedz, v ktorej chvíli bola najvyššie.",
+    "n": null
+   },
+   "m1-26": {
+    "t": "ČELO NA ČELO",
+    "b": "Oprite sa o seba čelami, so zatvorenými očami, na dve minúty. Len dýchajte a vnímajte váhu hlavy toho druhého.",
+    "n": null
+   },
+   "m1-27": {
+    "t": "NÁŠ PRVÝ RAZ",
+    "b": "Rozprávaj, aké myšlienky a pocity v tebe boli, keď ste spolu boli prvýkrát intímne. To, čo nikdy nezaznelo nahlas.",
+    "n": null
+   },
+   "m1-28": {
+    "t": "STRACH",
+    "b": "Je niečo v intimite, o čo sa bojíš alebo hanbíš požiadať? Povedz to teraz. Tvoja polovička smie odpovedať len: „Ďakujem, že mi to hovoríš.“",
+    "n": "Bez debát, len počúvať."
+   },
+   "m1-29": {
+    "t": "SEN",
+    "b": "Vyrozprávaj erotický sen, ktorý sa ti sníval, či už s polovičkou, alebo nie. So všetkými detailmi, na ktoré si trúfneš.",
+    "n": null
+   },
+   "m1-30": {
+    "t": "ČO MI CHÝBA",
+    "b": "Čo ste robili na začiatku vzťahu a tebe to teraz chýba? Čo by bolo treba, aby ste sa k tomu vrátili?",
+    "n": null
+   },
+   "m1-31": {
+    "t": "TÁ PRESNÁ CHVÍĽA",
+    "b": "Opíš presnú chvíľu jednej spoločnej noci, keď bola tvoja túžba najsilnejšia. Čo tvoja polovička urobila, že ju tak rozpálila.",
+    "n": null
+   },
+   "m1-32": {
+    "t": "BYŤ ŽIADUCI",
+    "b": "Kedy najviac cítiš, že ťa tvoja polovička chce? A čo potrebuješ, aby to prichádzalo častejšie?",
+    "n": null
+   },
+   "m1-33": {
+    "t": "TO SLOVO",
+    "b": "Aké slovo túžiš počuť od polovičky do ucha, priamo uprostred tej chvíle? Povedz jej ho najprv ty a uvidíte, ako znie.",
+    "n": null
+   },
+   "m1-34": {
+    "t": "PRVÁ FANTÁZIA",
+    "b": "Aká je najstaršia fantázia, ktorú si zo svojho života pamätáš? Stále tam je, alebo sa zmenila?",
+    "n": null
+   },
+   "m1-35": {
+    "t": "NEVYSLOVENÉ",
+    "b": "Prezraď niečo, čo ťa v posteli strašne bavilo, ale vtedy to pre hanbu zostalo nevyslovené.",
+    "n": "Lepšie neskoro ako nikdy."
+   },
+   "m1-36": {
+    "t": "TO MIESTO",
+    "b": "Na akom mieste mimo domova ťa niekedy napadla fantázia s tvojou polovičkou? Opíš tú scénu.",
+    "n": null
+   },
+   "m1-37": {
+    "t": "VLASTNÉ TELO",
+    "b": "Ktorú časť svojho tela len ťažko prijímaš? Tvoja polovička ti s pohľadom upretým na teba povie, čo si o nej myslí.",
+    "n": "S nehou."
+   },
+   "m1-38": {
+    "t": "SPOJENIE",
+    "b": "Čo ťa s polovičkou najviac spája: rozhovory, dotyky, smiech, alebo sex? Prečo?",
+    "n": null
+   },
+   "m1-39": {
+    "t": "HRANICA",
+    "b": "Povedz jednu vec, ktorú dnes za nič robiť nechceš. Tvoja polovička to rešpektuje a nepýta sa prečo.",
+    "n": "Povedať nie je tiež intimita."
+   },
+   "m1-40": {
+    "t": "MYŠLIENKA DŇA",
+    "b": "Priznaj, kedy naposledy ťa počas dňa napadlo niečo sexuálne o tvojej polovičke. Kde to bolo a čo ti bežalo hlavou.",
+    "n": null
+   },
+   "m1-41": {
+    "t": "ČO MA NAUČILA",
+    "b": "Čo vieš o svojej vlastnej rozkoši vďaka svojej polovičke?",
+    "n": null
+   },
+   "m1-42": {
+    "t": "OTVORENÝ LIST",
+    "b": "Keby sa dala zmeniť jediná vec vo vašom intímnom živote bez toho, aby sa ktokoľvek urazil, čo by to bolo?",
+    "n": "Hovorí sa to s láskou a počúva v pokoji."
+   },
+   "m1-43": {
+    "t": "RYTMUS",
+    "b": "Máš radšej pomaly a dlho, alebo rýchlo a intenzívne? A závisí to od dňa? Vysvetli, kedy máš chuť na čo.",
+    "n": null
+   },
+   "m1-44": {
+    "t": "NEISTOTA",
+    "b": "Čo ťa v intimite núti o sebe pochybovať? Tvoja polovička odpovie tromi vecami, ktoré na tebe vidí a zbožňuje.",
+    "n": null
+   },
+   "m1-45": {
+    "t": "TAJOMSTVO ZRKADLA",
+    "b": "Stalo sa ti niekedy, že ti pohľad do zrkadla povedal „dnes som na zjedenie“? Povedz polovičke, kedy to bolo a v čom.",
+    "n": null
+   },
+   "m1-46": {
+    "t": "ZAKÁZANÁ OTÁZKA",
+    "b": "Polož svojej polovičke intímnu otázku, na ktorú ti doteraz chýbala odvaha. Smie ju preskočiť, ale nesmie klamať.",
+    "n": null
+   },
+   "m2-16": {
+    "t": "VLASY",
+    "b": "Tvoja polovička si položí hlavu do tvojho lona. Dve minúty jej hlaď vlasy a pokožku hlavy končekmi prstov.",
+    "n": "Pomaly, od čela k zátylku."
+   },
+   "m2-17": {
+    "t": "RUKY TOHO DRUHÉHO",
+    "b": "Tri minúty masíruj ruky svojej polovičky: každý prst, dlaň, zápästie. Bez náhlenia.",
+    "n": null
+   },
+   "m2-18": {
+    "t": "KRK",
+    "b": "Prechádzaj po krku svojej polovičky len perami, bez bozkávania, len zľahka. Od ucha ku kľúčnej kosti, z jednej aj z druhej strany.",
+    "n": null
+   },
+   "m2-19": {
+    "t": "CHODIDLÁ",
+    "b": "Tvoja polovička si ľahne a ty jej tri minúty masíruješ chodidlá. Pevný tlak na chodidlo, jemne medzi prstami.",
+    "n": "Krém alebo olej, ak máte."
+   },
+   "m2-20": {
+    "t": "PIERKO",
+    "b": "Niečím jemným, pierkom, šatkou alebo končekmi vlasov, prechádzaj polovičke po rukách a chrbte. Ona má zatvorené oči.",
+    "n": null
+   },
+   "m2-21": {
+    "t": "PÍSMENÁ NA CHRBTE",
+    "b": "Napíš prstom slovo na chrbát svojej polovičky. Musí ho uhádnuť. Keď sa trafí, vyberie si, kam ju pobozkáš.",
+    "n": null
+   },
+   "m2-22": {
+    "t": "NA LYŽIČKU",
+    "b": "Ľahnite si na bok, jeden za druhým. Ten vzadu tri minúty hladí bruško, ruky a hruď toho vpredu, nižšie nezíde.",
+    "n": null
+   },
+   "m2-23": {
+    "t": "TVÁR",
+    "b": "Tvoja polovička zatvorí oči. Prechádzaj bruškami prstov po jej tvári, akoby sa ti mala vryť do pamäti: obočie, viečka, pery, brada.",
+    "n": null
+   },
+   "m2-24": {
+    "t": "MASÁŽ RAMIEN",
+    "b": "Štyri minúty masáže ramien a šije svojej polovičky. Dvakrát sa opýtaj, či silnejšie, alebo jemnejšie.",
+    "n": null
+   },
+   "m2-25": {
+    "t": "RÁTANÉ BOZKY",
+    "b": "Daj svojej polovičke desať pomalých bozkov na desať rôznych miest. Rátaj nahlas. Desiaty si vyberie ona.",
+    "n": null
+   },
+   "m2-26": {
+    "t": "LEN BRUŠKÁ PRSTOV",
+    "b": "Obaja so zatvorenými očami. Dve minúty bez slova objavujte tvár a ruky toho druhého len končekmi prstov.",
+    "n": null
+   },
+   "m2-27": {
+    "t": "TEPLÝ DYCH",
+    "b": "Veď pootvorené pery centimeter nad pokožkou svojej polovičky, od zápästia k ramenu, a vydychuj teplý vzduch. Bez dotyku.",
+    "n": null
+   },
+   "m2-28": {
+    "t": "SPODNÁ ČASŤ CHRBTA",
+    "b": "Tri minúty masíruj polovičke spodnú časť chrbta otvorenými dlaňami, pomalými krúžkami.",
+    "n": "Tam sa ukladá napätie celého dňa."
+   },
+   "m2-29": {
+    "t": "MAPA PERAMI",
+    "b": "Pomaly pobozkaj tri miesta, ktoré tvoja polovička označila za svoje najobľúbenejšie. Ak ich ešte nepovedala, nech to urobí teraz.",
+    "n": null
+   },
+   "m2-30": {
+    "t": "KOŽA NA KOŽI",
+    "b": "Vyzlečte si vršok a dve minúty sa bez pohnutia objímajte. Len vnímajte teplo toho druhého.",
+    "n": null
+   },
+   "m2-31": {
+    "t": "ŠEPOT",
+    "b": "Dve minúty šepkaj polovičke do ucha, čo všetko by sa s ňou dalo robiť, keby neplatili žiadne pravidlá. Bez dotyku.",
+    "n": "Tvoja polovička nesmie odpovedať."
+   },
+   "m2-32": {
+    "t": "KÚSOK OBLEČENIA",
+    "b": "Vyzleč zo svojej polovičky jeden kus oblečenia, aký chceš, čo najpomalšie vieš. Bez bozkávania.",
+    "n": null
+   },
+   "m2-33": {
+    "t": "NEHYBNÝ BOZK",
+    "b": "Bozkávajte sa celú minútu bez toho, aby ste pohli perami alebo rukami. Len dotyk.",
+    "n": "Ťažšie, ako sa zdá."
+   },
+   "m2-34": {
+    "t": "RUKY ZA CHRBTOM",
+    "b": "Tvoja polovička dá ruky za chrbát a nesmie ich použiť. Máš tri minúty na bozky, kam chceš, len nie na ústa.",
+    "n": null
+   },
+   "m2-35": {
+    "t": "ROZKAZ",
+    "b": "Daj svojej polovičke jednoduchý, zmyselný rozkaz: nech príde bližšie, otočí sa, pozrie sa na teba. Musí ho splniť pomaly.",
+    "n": null
+   },
+   "m2-36": {
+    "t": "DLHÝ POHĽAD",
+    "b": "Pozerajte si dve minúty do očí, na vzdialenosť dlane. Smiete sa dotýkať len rukami, nič viac.",
+    "n": null
+   },
+   "m2-37": {
+    "t": "KRÁTKY STRIPTÍZ",
+    "b": "Minúta striptízu pre tvoju polovičku, s hudbou alebo bez. Nemusíš to dotiahnuť do konca: stačí provokovať.",
+    "n": "Smiať sa je povolené."
+   },
+   "m2-38": {
+    "t": "CESTA BEZ CIEĽA",
+    "b": "Bozkávaj svoju polovičku od úst smerom nadol, pomaly. Keď budeš skoro v cieli, vráť sa hore. Dvakrát.",
+    "n": null
+   },
+   "m2-39": {
+    "t": "HORÚCA PRAVDA",
+    "b": "Polož otázku na áno, alebo nie o tom, čo tvoja polovička dnes v noci chce. Za každé „áno“ zo seba vyzlečieš jeden kus oblečenia.",
+    "n": null
+   },
+   "m2-40": {
+    "t": "ZAVIAZANÉ OČI",
+    "b": "Zaviaž svojej polovičke oči šatkou. Tri minúty bozkov a dotykov na miestach, kde ich nečaká.",
+    "n": "Najprv sa opýtaj, či je jej to príjemné."
+   },
+   "m2-41": {
+    "t": "DAR",
+    "b": "Vyber jednu časť tela svojej polovičky a venuj jej celú minútu, akoby to bol dar. Tvoja polovička sa nesmie hýbať.",
+    "n": null
+   },
+   "m2-42": {
+    "t": "ZRKADLO RÚK",
+    "b": "Jeden pomaly hladí svoje vlastné telo. Druhý musí každý pohyb presne zopakovať na jeho tele.",
+    "n": null
+   },
+   "m2-43": {
+    "t": "CEZ OBLEČENIE",
+    "b": "Dve minúty hladenia cez oblečenie, kde chceš. Strkať ruku pod látku je zakázané.",
+    "n": "Aj látka vie rozpáliť."
+   },
+   "m2-44": {
+    "t": "SPRÁVA",
+    "b": "Napíš svojej polovičke do mobilu správu o tom, čo sa má stať potom. Musí ju prečítať nahlas.",
+    "n": null
+   },
+   "m2-45": {
+    "t": "TANEC TESNE",
+    "b": "Pusti pomalú pesničku a tancuj tesne pri svojej polovičke, boky sa obtierajú. Nikto nesmie použiť ruky.",
+    "n": null
+   },
+   "m2-46": {
+    "t": "ĽAD V ÚSTACH",
+    "b": "Vezmi si do úst kocku ľadu a bozkávaj polovičke krk, hruď a pupok. Chlad a teplo.",
+    "n": null
+   },
+   "m2-47": {
+    "t": "ZAŠEPKANÝ SĽUB",
+    "b": "Zašepkaj svojej polovičke, čo urobíš ako prvé, keď sa táto etapa skončí. A potom to splň.",
+    "n": null
+   },
+   "m3-20": {
+    "t": "OLEJ",
+    "b": "Päť minút masáže olejom po celom tele tvojej polovičky. Najprv chrbát, potom spredu. Žiadne skratky k tomu najzrejmejšiemu.",
+    "n": "O konci rozhodne tvoja polovička."
+   },
+   "m3-21": {
+    "t": "STEHNÁ",
+    "b": "Tri minúty bozkávaj a hlaď vnútornú stranu stehien svojej polovičky. Až do stredu nedôjdi.",
+    "n": "Čakanie je súčasť rozkoše."
+   },
+   "m3-22": {
+    "t": "VEDÚCA RUKA",
+    "b": "Tvoja polovička vezme tvoju ruku a vedie ju po svojom tele, aby ti presne ukázala, ako sa rada nechá dotýkať. Štyri minúty. Ty sa len učíš.",
+    "n": null
+   },
+   "m3-23": {
+    "t": "POZERAJ SA NA MŇA",
+    "b": "Päť minút sa pred svojou polovičkou dotýkaj. Ona sa len pozerá, bez dotyku.",
+    "n": "Je to dar, nie skúška."
+   },
+   "m3-24": {
+    "t": "POMALÝ JAZYK",
+    "b": "Tri minúty veľmi pomalého orálneho sexu: plochý jazyk, dlhé ťahy, žiadne zrýchľovanie, ani keď ťa prosí.",
+    "n": null
+   },
+   "m3-25": {
+    "t": "ABECEDA",
+    "b": "Jazykom alebo prstami kresli písmená abecedy na najcitlivejšie miesto svojej polovičky. Nech ti dá vedieť, keď nájdeš jej obľúbené.",
+    "n": "Víťazné písmeno používaj až do konca."
+   },
+   "m3-26": {
+    "t": "DVE MIESTA",
+    "b": "Štyri minúty dráždi svoju polovičku na dvoch miestach naraz, oboma rukami. Nech ti povie, ktorá kombinácia je jej najpríjemnejšia.",
+    "n": null
+   },
+   "m3-27": {
+    "t": "NA HRANE",
+    "b": "Priveď svoju polovičku rukami alebo ústami skoro k orgazmu a zastav. Zopakuj to trikrát. Po štvrtý raz nezastavuj.",
+    "n": "V každom kole sa opýtaj."
+   },
+   "m3-28": {
+    "t": "STON",
+    "b": "Tri minúty intímneho hladenia. Pravidlo: kto prijíma, musí nahlas hovoriť, čo cíti. Nič nezamlčať.",
+    "n": null
+   },
+   "m3-29": {
+    "t": "LEN PERY",
+    "b": "Dve minúty orálneho sexu len perami, bez jazyka. Potom dve minúty len jazykom. Tvoja polovička vyberie víťaza.",
+    "n": null
+   },
+   "m3-30": {
+    "t": "CELÉ TELO",
+    "b": "Bozkávaj svoju polovičku od chodidiel až po hlavu, bez vynechania jediného úseku. Päť minút. Intímne miesta nie sú skratka.",
+    "n": null
+   },
+   "m3-31": {
+    "t": "PREKRÍŽENÉ RUKY",
+    "b": "Hlaďte sa obaja naraz, tvárou v tvár, tri minúty. Celý čas si hľaďte do očí.",
+    "n": null
+   },
+   "m3-32": {
+    "t": "HRAČKA",
+    "b": "Ak máte hračku, použi ju na svoju polovičku štyri minúty podľa jej pokynov. Ak nie, použi ruky a zapíšte si nákup na nabudúce.",
+    "n": null
+   },
+   "m3-33": {
+    "t": "TLAK",
+    "b": "Vyskúšaj rukou na intímnych miestach svojej polovičky tri rôzne tlaky: veľmi jemný, stredný a pevný. Ona vyberie, s ktorým pokračuješ.",
+    "n": null
+   },
+   "m3-34": {
+    "t": "BRUČANIE",
+    "b": "Pri orálnom sexe si so zatvorenými ústami bruč pesničku. Vibrácie urobia zvyšok. Tri minúty.",
+    "n": null
+   },
+   "m3-35": {
+    "t": "KÚPEĽ Z BOZKOV",
+    "b": "Tvoja polovička si ľahne na brucho. Bozkávaj jej celý chrbát, zadoček a zadnú stranu nôh, bez náhlenia.",
+    "n": null
+   },
+   "m3-36": {
+    "t": "PRESÝPACIE HODINY",
+    "b": "Tri minúty veľmi pomalého intímneho hladenia. Každú minútu trochu zrýchli. Tú poslednú naplno.",
+    "n": null
+   },
+   "m3-37": {
+    "t": "KOLOTOČ PIER",
+    "b": "Jeden minútu hladí toho druhého ústami a potom sa vymeníte. Striedajte sa, kým niekto nepoprosí, nech neprestávate.",
+    "n": null
+   },
+   "m3-38": {
+    "t": "ZATVORENÉ OČI",
+    "b": "Tvoja polovička sa štyri minúty nechá dotýkať so zatvorenými očami. Ty bez varovania striedaš ruky, ústa a dych.",
+    "n": null
+   },
+   "m3-39": {
+    "t": "PRIANIE",
+    "b": "Tvoja polovička ti nahlas a jasnými slovami povie, čo jej teraz máš urobiť. Ty to urobíš presne tak.",
+    "n": "Ak sa hanbí, nech ti to pošepká."
+   },
+   "m3-40": {
+    "t": "BEZ NÁHLENIA",
+    "b": "Desať minút sexu v slimačom tempe, akoby ste mali všetok čas sveta. Zrýchľovať je zakázané.",
+    "n": "Dýchajte spolu."
+   },
+   "m3-41": {
+    "t": "TRI POLOHY",
+    "b": "Milujte sa v troch rôznych polohách. Každý vyberie jednu, tretiu vyberiete spolu.",
+    "n": null
+   },
+   "m3-42": {
+    "t": "CUDZINCI",
+    "b": "Práve ste sa zoznámili v bare. Jeden pozve druhého k sebe domov. Hrajte tú scénu 15 minút, pod inými menami.",
+    "n": "Nikto nesmie vypadnúť z roly."
+   },
+   "m3-43": {
+    "t": "VIAC, ALEBO POMALY",
+    "b": "Pri sexe zakaždým, keď jeden povie „viac“, druhý pridá na intenzite. Keď povie „pomaly“, spomalí. Len tieto dve slová.",
+    "n": null
+   },
+   "m3-44": {
+    "t": "KTO VELÍ",
+    "b": "Táto karta ti dáva kontrolu: rozhoduješ o polohe, rytme a o tom, kedy je koniec. Tvoja polovička smie povedať len áno, alebo bezpečnostné slovo.",
+    "n": null
+   },
+   "m3-45": {
+    "t": "MIMO SPÁLNE",
+    "b": "Pokračujte inde v byte: kuchyňa, gauč, sprcha. Vyberte spolu a choďte hneď.",
+    "n": "Poriadne zatiahnite závesy."
+   },
+   "m3-46": {
+    "t": "ANI HLÁSOK",
+    "b": "Dve minúty sexu v úplnom tichu, akoby vás niekto mohol počuť. Kto prvý vydá zvuk, vyberie si pre seba sladký trest.",
+    "n": null
+   },
+   "m3-47": {
+    "t": "MASÉR",
+    "b": "Jeden je masér a druhý klient, ktorý chce špeciálnu službu. Improvizujte od masážneho stola, kam až to zájde.",
+    "n": null
+   },
+   "m3-48": {
+    "t": "SPROSTÉ SLOVÁ",
+    "b": "Pri sexe musí každý nahlas povedať tri veci, ktoré zbožňuje, keď mu ich ten druhý robí. Bez obalu.",
+    "n": null
+   },
+   "m3-49": {
+    "t": "SO ZAVIAZANÝMI OČAMI",
+    "b": "Kto prijíma, má počas piatich minút sexu zaviazané oči. Nevie, čo príde.",
+    "n": "Vopred si zopakujte bezpečnostné slovo."
+   },
+   "m3-50": {
+    "t": "RÝCHLOVKA",
+    "b": "Máte päť minút, ani o minútu viac, akoby mal niekto každú chvíľu prísť. Platí všetko, len sa nevyzliecť úplne.",
+    "n": null
+   },
+   "m3-51": {
+    "t": "DVA ORGAZMY",
+    "b": "Cieľ: kto prijíma, dnes vyvrcholí dvakrát. Druhýkrát inou technikou ako prvýkrát.",
+    "n": "Bez tlaku: ráta sa aj cesta."
+   },
+   "m3-52": {
+    "t": "PAUZA V STREDE",
+    "b": "Uprostred sexu sa na minútu úplne zastavte, bez toho, aby ste sa od seba odtiahli, len sa bozkávajte. Keď minúta uplynie, pokračujte s ešte väčšou chuťou.",
+    "n": "Pauza zvyšuje teplotu."
+   },
+   "m3-53": {
+    "t": "UČITEĽ",
+    "b": "Jeden učí druhého krok za krokom, ako mu robiť dobre, akoby to bola prvá hodina. Žiak si robí poznámky rukami.",
+    "n": null
+   },
+   "m3-54": {
+    "t": "STRIEDANIE VELENIA",
+    "b": "Každé dve minúty sa vystrieda ten, kto velí. Kto velí, vyberá polohu a rytmus. Pokračujte, kým sa niekto nevzdá.",
+    "n": null
+   },
+   "m3-55": {
+    "t": "ROZSVIETENÉ",
+    "b": "Tentoraz pri rozsvietenom svetle a s pohľadom upretým na seba celý čas. Žiadne schovávanie.",
+    "n": "Ak je to ťažké, začnite s tlmeným svetlom."
+   },
+   "m3-56": {
+    "t": "PRI DVERÁCH",
+    "b": "Postojačky, pri dverách alebo pri stene, kým vydržia nohy. Potom to dokončíte v posteli.",
+    "n": null
+   },
+   "m3-57": {
+    "t": "ODMENA",
+    "b": "Kto pri predchádzajúcej karte vyvrcholil prvý, alebo koho si vyžrebujete, dostane desať minút len pre svoju rozkoš.",
+    "n": "Ten druhý za to nič nechce."
+   },
+   "m3-58": {
+    "t": "ZRKADLO NA SKRINI",
+    "b": "Postavte sa pred veľké zrkadlo a milujte sa s pohľadom na svoj odraz, oči do očí priamo v ňom.",
+    "n": null
+   },
+   "m3-59": {
+    "t": "STÁLE ÁNO",
+    "b": "Desať minút, keď jediné povolené slovo je „áno“. Každé áno chce viac. Bezpečnostné slovo stále platí.",
+    "n": null
+   },
+   "m3-60": {
+    "t": "DNEŠNÁ FANTÁZIA",
+    "b": "Vyberte jednu z fantázií, ktoré ste prezradili v Spovediach, a preneste ju teraz do postele, vo verzii, ktorá sedí vám obom.",
+    "n": null
+   },
+   "m3-61": {
+    "t": "AŽ DO KONCA",
+    "b": "Bez kariet, bez pravidiel, bez hodín. Tentoraz, kým neskončíte obaja. Potom dlhé objatie.",
+    "n": null
+   },
+   "m4-17": {
+    "t": "LYŽIČKA",
+    "b": "Ležíte na boku, jeden za druhým. Kto preniká, vstupuje zozadu a objíma toho druhého okolo pása.",
+    "n": "Ideálne na pomalé tempo a bozky na krk."
+   },
+   "m4-18": {
+    "t": "LOTOS",
+    "b": "Kto preniká, sedí so skríženými nohami. Kto prijíma, si mu sadne na kolená, tvárou v tvár, a objíme ho nohami.",
+    "n": "Veľmi intímna: pozerajte si do očí."
+   },
+   "m4-19": {
+    "t": "OBRÁTENÁ AMAZONKA",
+    "b": "Kto preniká, leží na chrbte. Kto prijíma, na ňom sedí chrbtom k nemu a udáva rytmus, rukami opretý o jeho stehná.",
+    "n": "Ten dole má voľné ruky na chrbát a zadoček."
+   },
+   "m4-20": {
+    "t": "NÁKOVA",
+    "b": "Kto prijíma, leží na chrbte a pritiahne si kolená k hrudi. Kto preniká, sa uloží navrch, čelom k nemu.",
+    "n": "Veľmi hlboká: začnite pomaly."
+   },
+   "m4-21": {
+    "t": "HVIEZDA",
+    "b": "Kto prijíma, leží na chrbte, jednu nohu vystretú a druhú pokrčenú. Kto preniká, vstupuje z boku, šikmo.",
+    "n": "Pohodlná a ľahko vydrží dlho."
+   },
+   "m4-22": {
+    "t": "NA KRAJI POSTELE",
+    "b": "Kto prijíma, leží na chrbte s bokmi na kraji postele a nohami na pleciach toho druhého, ktorý stojí.",
+    "n": "Výška postele je kľúčová."
+   },
+   "m4-23": {
+    "t": "ŽABKA",
+    "b": "Kto prijíma, leží na bruchu s nohami len mierne od seba. Kto preniká, si ľahne naňho a opiera sa o predlaktia.",
+    "n": "Vankúš pod bokmi zmení všetko."
+   },
+   "m4-24": {
+    "t": "FÚRIK",
+    "b": "Kto prijíma, sa opiera rukami o zem. Kto preniká, stojí a drží mu nohy vo výške svojho pása.",
+    "n": "Krátka a zábavná. Lepšia na koberci."
+   },
+   "m4-25": {
+    "t": "STOLIČKA",
+    "b": "Kto preniká, sedí na pevnej stoličke. Kto prijíma, si naňho sadne chrbtom k nemu, chodidlá na zemi.",
+    "n": "Ten vzadu môže hladiť celú prednú stranu."
+   },
+   "m4-26": {
+    "t": "MOTÝĽ",
+    "b": "Kto prijíma, leží na kraji stola alebo postele so zdvihnutými bokmi. Kto preniká, stojí a drží ho za boky.",
+    "n": "Podložte si uterák alebo vankúš."
+   },
+   "m4-27": {
+    "t": "MOST",
+    "b": "Kto preniká, leží na chrbte s pokrčenými kolenami. Kto prijíma, na ňom sedí čelom k jeho chodidlám a opiera sa rukami dozadu.",
+    "n": "Uhol meňte prenášaním váhy."
+   },
+   "m4-28": {
+    "t": "OBJATIE",
+    "b": "Sedíte na posteli tvárou v tvár. Kto prijíma, si sadne tomu druhému na stehná a obaja sa pevne objímete.",
+    "n": "Viac trenia ako pohybu: ideálne pre klitoris."
+   },
+   "m4-29": {
+    "t": "OBLÚK",
+    "b": "Kto preniká, kľačí a sedí na pätách. Kto prijíma, si naňho sadne chrbtom k nemu a zakloní sa, opretý o jeho hruď.",
+    "n": "Ruky vzadu majú voľnosť na všetko."
+   },
+   "m4-30": {
+    "t": "VÝŤAH",
+    "b": "Postojačky: kto prijíma, si oprie jednu nohu o stoličku alebo o kraj postele. Kto preniká, vstupuje spredu.",
+    "n": "Pomáha vyrovnať rozdiel výšok."
+   },
+   "m4-31": {
+    "t": "BOZK NA GAUČI",
+    "b": "Kto dostáva orál, sedí na kraji gauča s roztiahnutými nohami. Druhý kľačí na zemi na vankúši.",
+    "n": "Pohodlie predovšetkým: šetrite kolená."
+   },
+   "m4-32": {
+    "t": "ZOZADU POSTOJAČKY",
+    "b": "Kto prijíma, stojí a predkloní sa, rukami opretý o posteľ. Kto preniká, stojí za ním.",
+    "n": "Jedna ruka na boku, druhá voľná na hladenie."
+   },
+   "m4-33": {
+    "t": "SVIEČKA",
+    "b": "Kto prijíma, leží na chrbte a obe vystreté nohy si oprie o jedno plece toho druhého, ktorý kľačí.",
+    "n": "Spojené nohy zvyšujú trenie."
+   },
+   "m4-34": {
+    "t": "69 NA BOKU",
+    "b": "Ležíte na boku, každý opačným smerom, hlavou v úrovni lona toho druhého. Jeho stehno vám slúži ako vankúš.",
+    "n": "Pohodlnejšie a dlhšie ako klasická 69."
+   },
+   "m4-35": {
+    "t": "RIMANKA",
+    "b": "Kto preniká, leží na chrbte. Kto prijíma, na ňom sedí čelom k nemu a nakloní sa, až sa hruďou oprie o jeho hruď.",
+    "n": "Bozky, trenie a krátke pohyby."
+   },
+   "m4-36": {
+    "t": "AKROBACIA",
+    "b": "Kto prijíma, leží na chrbte a dvíha boky, rukami podopretý v krížoch. Kto preniká, kľačí a pridržiava ho.",
+    "n": "Len keď máte obaja energiu. Krátka, ale intenzívna."
+   },
+   "z05": {
+    "t": "DNEŠNÉ SLOVO",
+    "b": "Každý zhrnie dnešnú noc jediným slovom. Potom vysvetlite, prečo ste ho vybrali.",
+    "n": null
+   },
+   "z06": {
+    "t": "POSLEDNÉ MAZNANIE",
+    "b": "Opýtaj sa svojej polovičky, kam chce poslednú pusu pred spaním, a daj jej ju.",
+    "n": null
+   },
+   "z07": {
+    "t": "ĎAKUJEM ZA",
+    "b": "Povedz svojej polovičke „ďakujem za…“ a doplň to niečím konkrétnym z dnešnej noci.",
+    "n": "S pohľadom do očí."
+   },
+   "z08": {
+    "t": "ĎALŠIA NOC",
+    "b": "Vyberte hneď deň vašej ďalšej noci a zapíšte si ho do mobilu. Dajte tej udalosti tajné meno.",
+    "n": null
+   },
+   "z09": {
+    "t": "DÝCHAŤ SPOLU",
+    "b": "Ľahnite si v objatí a dve minúty dýchajte v rovnakom rytme, bez slova. Nechajte telo upokojiť sa vedľa toho druhého.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10 000 tajomstiev",
+    "sub": "Otázky, vďaka ktorým sa spoznáte do posledného kútika."
+   },
+   "sincensura": {
+    "nombre": "Necenzurovaný režim",
+    "sub": "Tie isté noci, bez filtra."
+   },
+   "afterdark": {
+    "nombre": "Balíček Potme",
+    "sub": "Karty na chvíle, keď zhasnú svetlá."
+   },
+   "sinlimites": {
+    "nombre": "Balíček Bez hraníc",
+    "sub": "Pre páry, ktoré už skúsili všetko."
+   },
+   "kamasutra": {
+    "nombre": "Veľká kámasútra",
+    "sub": "30 polôh vysvetlených krok za krokom."
+   },
+   "reto30": {
+    "nombre": "Výzva 30 nocí",
+    "sub": "Jedna karta na každú noc, celý mesiac."
+   }
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "por_etapa_posiciones": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11",
+     "m1-16",
+     "m1-17",
+     "m1-18",
+     "m1-19",
+     "m1-20",
+     "m1-21",
+     "m1-22",
+     "m1-23",
+     "m1-24",
+     "m1-25",
+     "m1-26"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15",
+     "m1-27",
+     "m1-28",
+     "m1-29",
+     "m1-30",
+     "m1-31",
+     "m1-32",
+     "m1-33",
+     "m1-34",
+     "m1-35",
+     "m1-36",
+     "m1-37",
+     "m1-38",
+     "m1-39",
+     "m1-40",
+     "m1-41",
+     "m1-42",
+     "m1-43",
+     "m1-44",
+     "m1-45",
+     "m1-46"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07",
+     "m2-16",
+     "m2-17",
+     "m2-18",
+     "m2-19",
+     "m2-20",
+     "m2-21",
+     "m2-22",
+     "m2-23",
+     "m2-24",
+     "m2-25",
+     "m2-26",
+     "m2-27",
+     "m2-28",
+     "m2-29",
+     "m2-30"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15",
+     "w01",
+     "m2-31",
+     "m2-32",
+     "m2-33",
+     "m2-34",
+     "m2-35",
+     "m2-36",
+     "m2-37",
+     "m2-38",
+     "m2-39",
+     "m2-40",
+     "m2-41",
+     "m2-42",
+     "m2-43",
+     "m2-44",
+     "m2-45",
+     "m2-46",
+     "m2-47"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12",
+     "w04",
+     "m3-20",
+     "m3-21",
+     "m3-22",
+     "m3-23",
+     "m3-24",
+     "m3-25",
+     "m3-26",
+     "m3-27",
+     "m3-28",
+     "m3-29",
+     "m3-30",
+     "m3-31",
+     "m3-32",
+     "m3-33",
+     "m3-34",
+     "m3-35",
+     "m3-36",
+     "m3-37",
+     "m3-38",
+     "m3-39"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16",
+     "w02",
+     "w03",
+     "w05",
+     "w06",
+     "w07",
+     "w08",
+     "m3-40",
+     "m3-41",
+     "m3-42",
+     "m3-43",
+     "m3-44",
+     "m3-45",
+     "m3-46",
+     "m3-47",
+     "m3-48",
+     "m3-49",
+     "m3-50",
+     "m3-51",
+     "m3-52",
+     "m3-53",
+     "m3-54",
+     "m3-55",
+     "m3-56",
+     "m3-57",
+     "m3-58",
+     "m3-59",
+     "m3-60",
+     "m3-61"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09",
+     "m4-17",
+     "m4-18",
+     "m4-19",
+     "m4-20",
+     "m4-21",
+     "m4-22",
+     "m4-23",
+     "m4-24",
+     "m4-25",
+     "m4-26",
+     "m4-27",
+     "m4-28",
+     "m4-29",
+     "m4-30",
+     "m4-31",
+     "m4-32",
+     "m4-33",
+     "m4-34",
+     "m4-35",
+     "m4-36"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z05",
+     "z06",
+     "z07",
+     "z08",
+     "z09",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   },
+   "w01": {
+    "q": "A"
+   },
+   "w02": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "w03": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "w04": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral",
+     "accesorios"
+    ]
+   },
+   "w05": {
+    "q": "D",
+    "fl": 3
+   },
+   "w06": {
+    "q": "D",
+    "s": 45,
+    "fl": 3
+   },
+   "w07": {
+    "q": "A",
+    "fl": 3
+   },
+   "w08": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "h11": {
+    "q": "T"
+   },
+   "h12": {
+    "q": "D",
+    "s": 60
+   },
+   "h13": {
+    "q": "T"
+   },
+   "h14": {
+    "q": "A"
+   },
+   "h15": {
+    "q": "T"
+   },
+   "h16": {
+    "q": "D"
+   },
+   "h17": {
+    "q": "T"
+   },
+   "h18": {
+    "q": "A"
+   },
+   "m1-16": {
+    "q": "T"
+   },
+   "m1-17": {
+    "q": "D"
+   },
+   "m1-18": {
+    "q": "T"
+   },
+   "m1-19": {
+    "q": "T"
+   },
+   "m1-20": {
+    "q": "A"
+   },
+   "m1-21": {
+    "q": "T"
+   },
+   "m1-22": {
+    "q": "T"
+   },
+   "m1-23": {
+    "q": "D"
+   },
+   "m1-24": {
+    "q": "T"
+   },
+   "m1-25": {
+    "q": "A"
+   },
+   "m1-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m1-27": {
+    "q": "T"
+   },
+   "m1-28": {
+    "q": "T"
+   },
+   "m1-29": {
+    "q": "T"
+   },
+   "m1-30": {
+    "q": "T"
+   },
+   "m1-31": {
+    "q": "A"
+   },
+   "m1-32": {
+    "q": "T"
+   },
+   "m1-33": {
+    "q": "T"
+   },
+   "m1-34": {
+    "q": "T"
+   },
+   "m1-35": {
+    "q": "A"
+   },
+   "m1-36": {
+    "q": "T"
+   },
+   "m1-37": {
+    "q": "T"
+   },
+   "m1-38": {
+    "q": "T"
+   },
+   "m1-39": {
+    "q": "T"
+   },
+   "m1-40": {
+    "q": "T"
+   },
+   "m1-41": {
+    "q": "T"
+   },
+   "m1-42": {
+    "q": "T"
+   },
+   "m1-43": {
+    "q": "T"
+   },
+   "m1-44": {
+    "q": "T"
+   },
+   "m1-45": {
+    "q": "A"
+   },
+   "m1-46": {
+    "q": "T"
+   },
+   "m2-16": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-17": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-18": {
+    "q": "A"
+   },
+   "m2-19": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-20": {
+    "q": "A"
+   },
+   "m2-21": {
+    "q": "A"
+   },
+   "m2-22": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-23": {
+    "q": "A"
+   },
+   "m2-24": {
+    "q": "A",
+    "s": 240
+   },
+   "m2-25": {
+    "q": "A"
+   },
+   "m2-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-27": {
+    "q": "A"
+   },
+   "m2-28": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-29": {
+    "q": "A"
+   },
+   "m2-30": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-31": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-32": {
+    "q": "A"
+   },
+   "m2-33": {
+    "q": "D",
+    "s": 60
+   },
+   "m2-34": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-35": {
+    "q": "A"
+   },
+   "m2-36": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-37": {
+    "q": "A",
+    "s": 60
+   },
+   "m2-38": {
+    "q": "A"
+   },
+   "m2-39": {
+    "q": "T"
+   },
+   "m2-40": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-41": {
+    "q": "A"
+   },
+   "m2-42": {
+    "q": "D"
+   },
+   "m2-43": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-44": {
+    "q": "A"
+   },
+   "m2-45": {
+    "q": "A",
+    "s": 90
+   },
+   "m2-46": {
+    "q": "A",
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m2-47": {
+    "q": "A"
+   },
+   "m3-20": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-21": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-22": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-23": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-24": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-25": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-26": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-27": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-28": {
+    "q": "T",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-29": {
+    "q": "A",
+    "s": 120,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-30": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-31": {
+    "q": "D",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-32": {
+    "q": "A",
+    "s": 240,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-33": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-34": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-35": {
+    "q": "A",
+    "fl": 2
+   },
+   "m3-36": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-37": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-38": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-39": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-40": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "m3-41": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-42": {
+    "q": "D",
+    "s": 900,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-43": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-44": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-45": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-46": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "m3-47": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-48": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-49": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-50": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-51": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-52": {
+    "q": "D",
+    "s": 60,
+    "fl": 3
+   },
+   "m3-53": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-54": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-55": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-56": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m3-57": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-58": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-59": {
+    "q": "D",
+    "s": 600,
+    "fl": 4
+   },
+   "m3-60": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-61": {
+    "q": "D",
+    "fl": 4
+   },
+   "m4-17": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-18": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-19": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-20": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-21": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-22": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-23": {
+    "q": "D",
+    "pl": 3,
+    "df": 1
+   },
+   "m4-24": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-25": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-26": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-27": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-28": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-29": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-30": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-31": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-32": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-33": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-34": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-35": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-36": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "z05": {
+    "q": "T"
+   },
+   "z06": {
+    "q": "A"
+   },
+   "z07": {
+    "q": "T"
+   },
+   "z08": {
+    "q": "D"
+   },
+   "z09": {
+    "q": "D",
+    "s": 120
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "c4a87305848a61169f7e3ae270561c64d37042663e7d802656b721fc873fb2d9"
+   ],
+   "sincensura": [
+    "58543ca56c4281a96cc779ad5dda3dfd9d4dcf3074e5ecbbae2dfeb069ddd23a"
+   ],
+   "afterdark": [
+    "777ea02e981c4a73d9aa007ff33d8898c057b96d78d4fa6f60b152fd19ef974b"
+   ],
+   "sinlimites": [
+    "038d00277e7897a63140ea0d6bf9c8564ee4c9a7796993d7a16ef84c06dd502b"
+   ],
+   "todo": [
+    "fbf5e66f77a05e748cc704d57d1dea25d09d6e9c60621d702a523e0af4baa99b"
+   ]
+  },
+  "extras_visibles": false,
+  "por_etapa_cierre": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  }
+ },
+ "extras": {
+  "secretos": {
+   "tit": "10 000 tajomstiev",
+   "lema": "30 tajomstiev. 30 úloh.",
+   "jak": {
+    "p": [
+     "Každá karta skrýva tajomstvo – také, aké si páry nechávajú len pre seba.",
+     "Čítajte ich nahlas, striedavo a pomaly.",
+     "Potom príde úloha: splňte ju ešte dnes v noci, alebo si na ňu určte konkrétny deň.",
+     "Najprv sa dohodnite na bezpečnostnom slove. Hneď ako zaznie, všetko okamžite končí."
+    ],
+    "i": "Čítajte. Vnímajte. A robte to po svojom."
+   },
+   "cartas": [
+    {
+     "t": "HOTEL|V NAŠOM MESTE",
+     "q": "Vzali sme si hotelovú izbu desať minút od domova. Prihlásili sme sa každý zvlášť. Stretli sme sa na bare ako dvaja cudzí ľudia.",
+     "d": "Naplánujte si tento mesiac vlastný večer cudzincov."
+    },
+    {
+     "t": "LIST",
+     "q": "Napísala som mu list o všetkom, čo chcem, aby so mnou robil. Prečítal ho nahlas… a potom všetko splnil.",
+     "d": "Napíš ten svoj ešte dnes v noci."
+    },
+    {
+     "t": "ZRKADLO",
+     "q": "Nikdy sme sa nevideli zvonku. Prvýkrát som z toho obrazu nemohla spustiť oči. Teraz visí oproti posteli zrkadlo.",
+     "d": "Nájdite zrkadlo."
+    },
+    {
+     "t": "CESTA DOMOV",
+     "q": "Po jednej svadbe mi pošepkal do ucha, čo so mnou urobí, keď prídeme domov. Bolo to najdlhších dvadsať minút môjho života.",
+     "d": "Pošepkaj svojej polovičke do ucha sľub. A potom ju nechaj hodinu čakať."
+    },
+    {
+     "t": "ZOZNAM",
+     "q": "Obaja sme napísali päť vecí, po ktorých sme túžili, ale nikdy sme sa k nim nepriznali. Tri sa zhodovali.",
+     "d": "Napíšte si svoje zoznamy. Vymeňte si ich. Zakrúžkujte tie spoločné."
+    },
+    {
+     "t": "BUDÍČEK",
+     "q": "Skôr ako zazvonil budík, zobudila ma pomaly svojimi perami. Odvtedy mi to nejde z hlavy.",
+     "d": "Nastav si budík o dvadsať minút skôr."
+    },
+    {
+     "t": "PARA",
+     "q": "V kúpeľni sa zahmlili všetky zrkadlá. Voda vychladla. Ani sme si to nevšimli.",
+     "d": "Dnes v noci sa osprchujte spolu. Bez akéhokoľvek ponáhľania."
+    },
+    {
+     "t": "FOTKA",
+     "q": "O tretej popoludní mi poslala jedinú fotku. Len svoju kľúčnu kosť. Zvyšok dňa som sa nedokázal na nič sústrediť.",
+     "d": "Zajtra pošli dráždivú fotku. Len toľko, koľko stačí."
+    },
+    {
+     "t": "POD|STOLOM",
+     "q": "Celú večeru mal ruku na mojom kolene. Dezertu sa nikto z nás ani nedotkol.",
+     "d": "Pri ďalšej spoločnej večeri v reštaurácii: jedna ruka, celý večer."
+    },
+    {
+     "t": "PRVÁ PÁSKA|CEZ OČI",
+     "q": "Keď mi prvýkrát zaviazal oči, bol každý dotyk ako ten úplne prvý.",
+     "d": "Noste pásku cez oči striedavo."
+    },
+    {
+     "t": "NAŠA|PESNIČKA",
+     "q": "Máme jednu pesničku, ktorú už nemôžeme počúvať pred ostatnými. Hádajte prečo.",
+     "d": "Dnes v noci si vyberte svoju vlastnú pesničku."
+    },
+    {
+     "t": "HLASOVÁ|SPRÁVA",
+     "q": "Bol na cestách. Poslala som mu hlasovú správu, ktorú si na letisku rozhodne nemohol pustiť.",
+     "d": "Nahraj jednu. Pošli ju, keď tvoja polovička nebude medzi ľuďmi."
+    },
+    {
+     "t": "NIEKTO|INÝ",
+     "q": "Na jednu noc som sa stala niekým iným. Nové meno, nový hlas, nové pravidlá. Bol nadšený, že ma môže spoznať znova.",
+     "d": "Predstav sa ako nový človek."
+    },
+    {
+     "t": "KUCHYŇA",
+     "q": "Večera sa pripálila. Úplne to stálo za to.",
+     "d": "Začni s niečím počas varenia."
+    },
+    {
+     "t": "EŠTE NIE",
+     "q": "Prvýkrát som povedala nie. Nikdy na mňa netlačil. O pol roka neskôr som si o to povedala sama.",
+     "d": "Priznajte si navzájom jedno svoje „ešte nie“ – bez akéhokoľvek tlaku."
+    },
+    {
+     "t": "SVIEČKA",
+     "q": "Teplý olej z masážnej sviečky po kvapkách po celom chrbte. Netušila som, že si to tak užijem.",
+     "d": "Vyskúšajte masážnu sviečku – najprv ju otestujte na zápästí."
+    },
+    {
+     "t": "BALKÓN",
+     "q": "Spočiatku sme sa len bozkávali. Pod nami svetlá mesta. Ten pocit, že nás niekto takmer uvidí, nás nenechal prestať.",
+     "d": "Dnes v noci na novom mieste – súkromnom, ale nie vo vašej posteli."
+    },
+    {
+     "t": "TÝŽDEŇ|ČAKANIA",
+     "q": "Dohodli sme sa: týždeň bez sexu. Len dotyky a dráždenie. Siedmy deň bola najkrajšia noc nášho života.",
+     "d": "Skúste to tri dni. Len dráždenie."
+    },
+    {
+     "t": "V TME",
+     "q": "V tme som mu konečne povedala svoju fantáziu. Rozsvietil lampu a povedal: ‚Ukáž mi to.‘",
+     "d": "Zhasnite. Priznajte si každý jednu fantáziu."
+    },
+    {
+     "t": "JEHO|KRAVATA",
+     "q": "Jeho kravata na mojom zápästí. Dosť voľne na to, aby som sa mohla vyslobodiť. Nechcela som.",
+     "d": "Vyberte niečo mäkké. Zviažte to voľne."
+    },
+    {
+     "t": "O DRUHEJ|RÁNO",
+     "q": "Prenajatá chata na víkend. O druhej ráno súkromný bazén. Bez plaviek. Stále sa o tom rozprávame.",
+     "d": "Naplánujte víkendový výlet s jediným tajným pravidlom."
+    },
+    {
+     "t": "POKYNY",
+     "q": "Povedala mi presne, kde, ako rýchlo a ako silno to chce. Najlepší sex nášho manželstva – lebo som to konečne vedel.",
+     "d": "Dnes v noci dávaš pokyny ty. Nahlas."
+    },
+    {
+     "t": "ĽAD",
+     "q": "Kocka ľadu. Jeho pery. Potom znova ľad. Prestala som počítať.",
+     "d": "Vytiahnite formu na ľad."
+    },
+    {
+     "t": "VRAJ|MASÁŽ",
+     "q": "Začalo to skutočnou masážou. Po desiatich minútach sme na masáž obaja dávno zabudli.",
+     "d": "Ponúkni skutočnú masáž. Uvidíme, ako dlho vydrží."
+    },
+    {
+     "t": "PRVÉ|SPRÁVY",
+     "q": "Znova sme si prečítali naše prvé správy z čias, keď sme sa spoznávali. Potom sme znova prežili našu prvú noc.",
+     "d": "Vráťte sa spolu na začiatok."
+    },
+    {
+     "t": "POD TÝM|NIČ",
+     "q": "Obliekla som si šaty a pod nimi nič. Uprostred večierka som mu to povedala.",
+     "d": "Schovaj si pod oblečenie tajomstvo. V správnej chvíli ho prezraď."
+    },
+    {
+     "t": "ODOVZDAŤ|KONTROLU",
+     "q": "Vždy to riadim ja. Jednu noc som mu odovzdala opraty – úplne. Nikdy som sa necítila taká slobodná.",
+     "d": "Kto obvykle vedie, nech sa dnes v noci nechá viesť."
+    },
+    {
+     "t": "21:00",
+     "q": "Na obed mi napísal: ‚Dnes večer. 21:00. Buď pripravená.‘ Nič viac. Bolo to najdlhšie popoludnie môjho života.",
+     "d": "Pošli pozvánku. Bez podrobností."
+    },
+    {
+     "t": "KONEČNE|SAMI",
+     "q": "Vždy sme boli potichu – deti, susedia, zvyk. Prvú noc, keď sme zostali sami, sme nič nedržali v sebe.",
+     "d": "Dnes v noci nedržte v sebe ani jeden zvuk."
+    },
+    {
+     "t": "DENNÍK",
+     "q": "Píšeme si denník. Zakaždým, keď vyskúšame niečo nové, zapíšeme to tam. Už je takmer plný.",
+     "d": "Začnite dnes v noci svoj vlastný denník. Prvá strana: táto hra."
+    }
+   ]
+  },
+  "sincensura": {
+   "tit": "Necenzurovaný režim",
+   "lema": "Všetky 3 balíčky až na hranu.",
+   "jak": {
+    "p": [
+     "Tento balíček odomyká necenzurovanú stranu balíčkov Rozohriatie, Akcia a Polohy.",
+     "Hrajte ho samostatne, alebo každú jeho časť zamiešajte do príslušného balíčka.",
+     "Vytiahnite si spolu kartu, prečítajte ju nahlas a riaďte sa ňou doslova.",
+     "Najprv sa dohodnite na bezpečnostnom slove. Hneď ako zaznie, všetko okamžite končí."
+    ],
+    "i": "Známa hra. Len bez bŕzd."
+   },
+   "cartas": [
+    {
+     "t": "BEZ RÚK|10 MINÚT",
+     "c": "Rozohriatie",
+     "p": [
+      "Presne desať minút sa bozkávajte a dotýkajte – bez rúk. Len pery, koža a dych."
+     ],
+     "i": "Keď použiješ ruky, stojí ťa to jeden kus oblečenia."
+    },
+    {
+     "t": "NULA|CENTIMETROV",
+     "c": "Rozohriatie",
+     "p": [
+      "Bližšie. Ešte bližšie. Koža na kožu, medzi perami len kúsok dychu.",
+      "Bozkávať sa nesmie. Prestať sa dotýkať tiež nie."
+     ],
+     "i": "Kto pobozká prvý, vyzlečie toho druhého."
+    },
+    {
+     "t": "VYZLIEKANIE|SPOMALENE",
+     "c": "Rozohriatie",
+     "p": [
+      "Vyzliekajte sa navzájom po jednom kuse – na každý si dajte celú minútu.",
+      "Pobozkajte každý odhalený centimeter."
+     ],
+     "i": "Ponáhľať sa nesmie."
+    },
+    {
+     "t": "FANTÁZIA|NAHLAS",
+     "c": "Rozohriatie",
+     "p": [
+      "Povedz svojej polovičke do detailu, čo presne s ňou dnes v noci urobíš.",
+      "Kým nedohovoríš, nesmie sa ťa dotknúť."
+     ],
+     "i": "Neponáhľaj sa."
+    },
+    {
+     "t": "MAPA|CELÉHO TELA",
+     "c": "Rozohriatie",
+     "p": [
+      "Tvoja polovička leží bez pohnutia. Bozkávaj ju od členkov až po krk a nevynechaj ani jedno miesto…"
+     ],
+     "i": "…hlavne tie medzi tým."
+    },
+    {
+     "t": "NEMILOSRDNÉ|DRÁŽDENIE",
+     "c": "Rozohriatie",
+     "p": [
+      "Dotýkaj sa všade, okrem miesta, kde po tom tvoja polovička túži najviac.",
+      "Päť minút."
+     ],
+     "i": "Keď začne prosiť, pridaj ešte minútu."
+    },
+    {
+     "t": "POMALÝ|STRIPTÍZ",
+     "c": "Rozohriatie",
+     "p": [
+      "Pustite si pesničku. Vyzleč sa pre svoju polovičku pomaly a pozeraj sa jej do očí."
+     ],
+     "i": "Pozerať sa smie. Dotýkať nie."
+    },
+    {
+     "t": "HORÚCI|DYCH",
+     "c": "Rozohriatie",
+     "p": [
+      "Požiadaj svoju polovičku, nech zavrie oči. Veď pomaly svoj dych po krku, hrudi, bruchu a stehnách – bez jediného dotyku kože."
+     ],
+     "i": "Nechaj očakávanie robiť svoju prácu."
+    },
+    {
+     "t": "ÚPRIMNÁ|ODPOVEĎ",
+     "c": "Rozohriatie",
+     "p": [
+      "Opýtajte sa jeden druhého: „Čo už dlho túžiš vyskúšať, ale hanbíš sa to povedať nahlas?“",
+      "Odpovedzte úprimne."
+     ],
+     "i": "Potom sa rozhodnite, či sa to stane dnes v noci."
+    },
+    {
+     "t": "STOPY",
+     "c": "Rozohriatie",
+     "p": [
+      "Vyber na tele svojej polovičky tri miesta. Každé bozkávaj tak dlho a pomaly, až zostane stopa."
+     ],
+     "i": "Len na miestach, ktoré sa dajú zakryť."
+    },
+    {
+     "t": "ORÁLNY|MARATÓN",
+     "c": "Akcia",
+     "p": [
+      "Striedavo sa hýčkajte ústami. Pre každého päť minút, tri kolá."
+     ],
+     "i": "Pred koncom posledného kola nesmie nikto vyvrcholiť."
+    },
+    {
+     "t": "BEZ PRESTÁVKY:|DVOJITÉ DRÁŽDENIE",
+     "c": "Akcia",
+     "p": [
+      "Pri milovaní rukou neprestajne dráždi aj ďalej – dva rytmy naraz."
+     ],
+     "i": "Nezastavujte ani na sekundu, kým to jeden z vás nevzdá."
+    },
+    {
+     "t": "ODPOČÍ-|TAVANIE",
+     "c": "Akcia",
+     "p": [
+      "Začnite od sto. Každý príraz jedno číslo, počítajte nahlas odzadu.",
+      "Pri každej desiatke zmeňte tempo."
+     ],
+     "i": "Musíte dôjsť až k nule."
+    },
+    {
+     "t": "PRESNE|NA HRANE",
+     "c": "Akcia",
+     "p": [
+      "Priveď svoju polovičku päťkrát až tesne k vrcholu. Zakaždým sa zastav tesne pred ním."
+     ],
+     "i": "Šiesty raz… neprestávaj."
+    },
+    {
+     "t": "KAŽDÚ MINÚTU|JEDEN ROZKAZ",
+     "c": "Akcia",
+     "p": [
+      "Nastavte časovač. Každú minútu dáva ten, kto je dole, nový rozkaz: rýchlejšie, pomalšie, hlbšie, silnejšie, stop."
+     ],
+     "i": "Plňte ho okamžite."
+    },
+    {
+     "t": "DRUHÉ|KOLO",
+     "c": "Akcia",
+     "p": [
+      "Po prvom orgazme nerobte pauzu dlhšiu ako dve minúty. Ruky, pery, čokoľvek –"
+     ],
+     "i": "až do druhého kola."
+    },
+    {
+     "t": "KAŽDÁ|IZBA",
+     "c": "Akcia",
+     "p": [
+      "Tri izby. V každej tri minúty."
+     ],
+     "i": "Kým neprejdete všetky tri, nikto nesmie vyvrcholiť."
+    },
+    {
+     "t": "PLNÝ|VÝHĽAD",
+     "c": "Akcia",
+     "p": [
+      "Všetky svetlá svietia. Žiadna deka, žiadne schovávanie, žiadne zatváranie očí.",
+      "Milujte sa tak, aby ste na seba celý čas videli."
+     ],
+     "i": "Pozerajte sa na všetko."
+    },
+    {
+     "t": "NEDRŽTE|SA SPÄŤ",
+     "c": "Akcia",
+     "p": [
+      "Dnes v noci nič nedržíte v sebe. Každý zvuk nahlas. Každé slovo, ktoré vám príde na um – zaznie."
+     ],
+     "i": "Nech majú steny čo počúvať."
+    },
+    {
+     "t": "ZVIAZANÉ RUKY,|PLNÁ AKCIA",
+     "c": "Akcia",
+     "p": [
+      "Jednému z vás voľne zviažte ruky nad hlavou. Ten druhý robí všetko sám –"
+     ],
+     "i": "a rozhoduje o všetkom."
+    },
+    {
+     "t": "NECENZUROVANÝ|VEJÁR",
+     "c": "Polohy",
+     "p": [
+      "Kto prijíma, opiera sa prehnutým chrbtom o operadlo stoličky.",
+      "Jedna ruka na boku, druhá vo vlasoch –"
+     ],
+     "i": "najprv jemne, potom už nie tak veľmi."
+    },
+    {
+     "t": "LOTOS,|TESNEJŠIE",
+     "c": "Polohy",
+     "p": [
+      "Sadnite si oproti sebe a obtočte sa navzájom nohami. Držte sa tak pevne, aby medzi vami nezostalo žiadne miesto.",
+      "Hýbu sa len boky."
+     ],
+     "i": "S otvorenými očami."
+    },
+    {
+     "t": "PRI STENE",
+     "c": "Polohy",
+     "p": [
+      "V stoji, opretí o stenu; jedna noha vo vzduchu, podopretá.",
+      "Žiadna posteľ. Žiadna opora. Žiadna pauza."
+     ],
+     "i": "Držte sa pevne."
+    },
+    {
+     "t": "NA KRAJI|POSTELE",
+     "c": "Polohy",
+     "p": [
+      "Kto prijíma, leží na samom kraji postele, nohy na pleciach toho druhého."
+     ],
+     "i": "Hlboko a pomaly… a potom vôbec nie pomaly."
+    },
+    {
+     "t": "OBRÁTENÁ|JAZDKYŇA",
+     "c": "Polohy",
+     "p": [
+      "Hore, chrbtom k svojej polovičke. Kto je dole, len sa pozerá a drží ťa za boky."
+     ],
+     "i": "Všetky pravidlá určuje ten, kto je hore."
+    },
+    {
+     "t": "NECENZUROVANÁ|LYŽIČKA",
+     "c": "Polohy",
+     "p": [
+      "Ľahnite si na bok, jeden za druhým. Pridaj ruku medzi nohy toho druhého a šepot do ucha."
+     ],
+     "i": "Neprestávaj ani s jedným."
+    },
+    {
+     "t": "NA ŠTYROCH,|BEZ FILTRA",
+     "c": "Polohy",
+     "p": [
+      "Na všetkých štyroch. Ruky na bokoch, pevný stisk.",
+      "Tempo udáva ten, kto prijíma –"
+     ],
+     "i": "a kedykoľvek chce, rýchlejšie."
+    },
+    {
+     "t": "TRÓN",
+     "c": "Polohy",
+     "p": [
+      "Jeden z vás si sadne na stoličku. Druhý si mu obkročmo sadne na kolená, tvárou k nemu."
+     ],
+     "i": "Stolička sa nepohne. Všetko ostatné áno."
+    },
+    {
+     "t": "KUCHYNSKÁ|LINKA",
+     "c": "Polohy",
+     "p": [
+      "Kto prijíma, sedí na kraji kuchynskej linky alebo pevného stola. Druhý stojí medzi jeho nohami."
+     ],
+     "i": "Večera počká."
+    },
+    {
+     "t": "NAPLOCHO|A HLBOKO",
+     "c": "Polohy",
+     "p": [
+      "Kto prijíma, leží na bruchu so zovretými nohami. Druhý na ňom leží celým telom."
+     ],
+     "i": "Pomaly. Hlboko. Tesne."
+    }
+   ]
+  },
+  "afterdark": {
+   "tit": "Balíček Potme",
+   "lema": "30 fantázií a scén vo dvojici.",
+   "jak": {
+    "p": [
+     "Vytiahnite si spolu kartu a prečítajte scénu nahlas.",
+     "Rekvizity vyriešte tým, čo máte doma.",
+     "Nevystupujte z roly, kým ju jeden z vás nepreruší.",
+     "Hrajte spolu so semaforom: zelená – ideme ďalej, žltá – pomalšie, červená – všetko končí."
+    ],
+    "i": "Každá scéna sa odohráva v hraniciach, s ktorými ste obaja súhlasili."
+   },
+   "cartas": [
+    {
+     "t": "CUDZINEC|PRI BARE",
+     "c": "Scéna",
+     "p": [
+      "Stretnite sa v kuchyni, akoby ste sa nikdy nevideli. Jeden z vás už tam je, s pohárom v ruke."
+     ],
+     "lab": "PRVÁ VETA",
+     "lt": "„Je tu voľné?“"
+    },
+    {
+     "t": "IZBOVÁ|SLUŽBA",
+     "c": "Scéna",
+     "p": [
+      "Jeden z vás je hotelový hosť. Druhý klope na dvere s podnosom v ruke."
+     ],
+     "lab": "REKVIZITY",
+     "lt": "Uterák, župan, čokoľvek je na tanieri.",
+     "i": "„Želáte si ešte niečo?“"
+    },
+    {
+     "t": "HODINA|TANCA",
+     "c": "Scéna",
+     "p": [
+      "Pustite si pomalú pesničku. Jeden z vás učí, druhému sa pletú nohy.",
+      "Každú chybu treba opraviť – veľmi zblízka."
+     ],
+     "i": "„Nie… takto.“"
+    },
+    {
+     "t": "MALIAR|A MÚZA",
+     "c": "Fantázia",
+     "p": [
+      "Jeden z vás pózuje. Druhý kreslí – alebo robí, že kreslí – a riadi každý detail.",
+      "Bradu hore. Ramienko dole. Ešte kúsok…"
+     ],
+     "i": "Umenie chce čas."
+    },
+    {
+     "t": "VÝSLUCH",
+     "c": "Dominancia",
+     "p": [
+      "Jeden z vás je podozrivý, ruky za chrbtom. Druhý kladie otázky.",
+      "Každá lož stojí jeden kus oblečenia."
+     ],
+     "i": "„Včerajšia noc. Hodinu po hodine. Počúvam.“"
+    },
+    {
+     "t": "WELLNESS|VÍKEND",
+     "c": "Scéna",
+     "p": [
+      "Uterák, olej, tlmené svetlo. Jeden z vás je hosť, druhý masér s veľmi prísnymi pravidlami."
+     ],
+     "i": "„Uvoľnite sa, prosím. Kedy sa smiete otočiť, poviem ja.“"
+    },
+    {
+     "t": "PO PRACOVNOM|ČASE",
+     "c": "Scéna",
+     "p": [
+      "Kancelária je prázdna. Jeden z vás zostal do neskorého večera, „aby dokončil správu“."
+     ],
+     "lab": "REKVIZITY",
+     "lt": "Košeľa, kravata, okuliare; namiesto pracovného stola jedálenský stôl.",
+     "i": "„Zatvor dvere.“"
+    },
+    {
+     "t": "ZLÉ|ČÍSLO",
+     "c": "Fantázia",
+     "p": [
+      "Píšte si z rôznych izieb ako dvaja cudzí ľudia, ktorí si pomýlili číslo.",
+      "Flirtujte, kým jeden z vás nevojde."
+     ],
+     "i": "V správach nikdy nevystupujte z roly."
+    },
+    {
+     "t": "UNIFORMA",
+     "c": "Kostým",
+     "p": [
+      "Z toho, čo je poruke, dajte dokopy uniformu: biela košeľa, čiapka, opasok, odznak.",
+      "Kto ju nosí, ten dnes v noci velí."
+     ],
+     "i": "Pravidlo je pravidlo."
+    },
+    {
+     "t": "MAŠKARNÝ|PLES",
+     "c": "Kostým",
+     "p": [
+      "Improvizujte masku – z čipky, šatky, z čohokoľvek. Stlmte svetlá, pustite pomalú hudbu.",
+      "Nepoznáte sa."
+     ],
+     "i": "Viete len, že sa chcete spoznať."
+    },
+    {
+     "t": "ÁNO, PANE.|ÁNO, PANI.",
+     "c": "Dominancia",
+     "p": [
+      "Desať minút smie jeden z vás odpovedať len „Áno, pane“ alebo „Áno, pani“.",
+      "Na každú prosbu „áno“ – v rámci vašich hraníc."
+     ],
+     "i": "Bezpečnostné slovo platí aj tu."
+    },
+    {
+     "t": "STOLIČKA",
+     "c": "Dominancia",
+     "p": [
+      "Jeden z vás si sadne a nesmie sa pohnúť. Druhý ho dráždi, nakláňa sa blízko, predvádza sa…",
+      "…a o každom dotyku rozhoduje sám."
+     ],
+     "i": "Ruky zostávajú na stoličke."
+    },
+    {
+     "t": "TRI|PRAVIDLÁ",
+     "c": "Dominancia",
+     "p": [
+      "Kto vedie, dá tri rozkazy. Druhý ich postupne a bez otázok splní."
+     ],
+     "i": "Potom si roly vymeňte."
+    },
+    {
+     "t": "POVOLENIE",
+     "c": "Dominancia",
+     "p": [
+      "Dnes v noci musí jeden z vás žiadať o povolenie na všetko: na dotyk, na bozk, na vyzliekanie."
+     ],
+     "i": "Požiadaj pekne."
+    },
+    {
+     "t": "FOTOGRAF",
+     "c": "Fantázia",
+     "p": [
+      "Jeden z vás je model. Druhý riadi fotenie pomyselným fotoaparátom.",
+      "Každá nová póza chce o kúsok menej oblečenia."
+     ],
+     "i": "„Dokonalé. Takto zostaň.“"
+    },
+    {
+     "t": "SUSED|KLOPE",
+     "c": "Scéna",
+     "p": [
+      "Zaklopte na vlastné dvere, aby ste si niečo požičali. Druhý otvorí v tom, čo má práve na sebe."
+     ],
+     "i": "Rozhovor trvá presne tak dlho, ako dlho vydržíte."
+    },
+    {
+     "t": "BODYGUARD",
+     "c": "Scéna",
+     "p": [
+      "Jeden z vás je VIP. Druhý je bodyguard, ktorý nesmie prekročiť hranicu…",
+      "…kým nedostane rozkaz."
+     ],
+     "i": "Chráň za každú cenu."
+    },
+    {
+     "t": "DRESS|CODE",
+     "c": "Kostým",
+     "p": [
+      "Každý vyberiete jeden kus, ktorý musí ten druhý nosiť až do konca noci. Nič iné."
+     ],
+     "i": "Sťažnosti sa neprijímajú."
+    },
+    {
+     "t": "VYZLIEKACÍ|POKER",
+     "c": "Hra",
+     "p": [
+      "Rozdajte si po karte. Kto má vyššiu, vyberá: kus oblečenia, alebo rozkaz."
+     ],
+     "i": "Hrajte, kým jednému z vás nedôjde oboje."
+    },
+    {
+     "t": "HODVÁBNE|PUTO",
+     "c": "Dominancia",
+     "p": [
+      "Šatka alebo kravata; zápästia zviazané voľne – nikdy pevne, vždy ľahko rozviazateľné.",
+      "Kto je voľný, robí desať minút, čo chce."
+     ],
+     "i": "Často sa pýtajte, či je všetko v poriadku."
+    },
+    {
+     "t": "KONKURZ",
+     "c": "Scéna",
+     "p": [
+      "Jeden z vás hľadá herca pre veľmi zvláštnu rolu. Druhý si ju musí zaslúžiť.",
+      "V rámci vašich hraníc je dovolené všetko."
+     ],
+     "i": "„Ukáž, čo vieš.“"
+    },
+    {
+     "t": "PRVÉ RANDE,|ZNOVA",
+     "c": "Fantázia",
+     "p": [
+      "Zahrajte si znova svoje prvé rande, akoby ste sa ešte len spoznávali. Rovnaké otázky, rovnaké vzrušenie."
+     ],
+     "i": "Len tentoraz to skončí inak."
+    },
+    {
+     "t": "KĽÚČ|OD IZBY",
+     "c": "Fantázia",
+     "p": [
+      "Vaša spálňa je teraz hotelová izba v meste, kde vás nikto nepozná. Nové mená. Nové pravidlá."
+     ],
+     "i": "Čo sa tu stane, tu zostane."
+    },
+    {
+     "t": "VYŠETRENIE",
+     "c": "Scéna",
+     "p": [
+      "Biela košeľa poslúži ako plášť. Jeden z vás hrá veľmi dôkladného lekára. Druhý opisuje, kde to „bolí“."
+     ],
+     "i": "„Pozrieme sa na to zblízka.“"
+    },
+    {
+     "t": "NA ROZKAZ",
+     "c": "Dominancia",
+     "p": [
+      "Pätnásť minút jeden z vás obsluhuje: pitie, masáž, čokoľvek si ten druhý povie."
+     ],
+     "i": "Kto je obsluhovaný, len rozkazuje."
+    },
+    {
+     "t": "ŠPIÓN",
+     "c": "Hra",
+     "p": [
+      "Jeden z vás ukryje na svojom tele tajomstvo – slovo, lístoček, odtlačok rúžu. Druhý ho musí nájsť"
+     ],
+     "i": "len rukami a perami."
+    },
+    {
+     "t": "NEMÝ FILM",
+     "c": "Fantázia",
+     "p": [
+      "Hovoriť sa nesmie. Fantáziu zahrajte len pohybmi."
+     ],
+     "i": "Keď ju tvoja polovička uhádne, prežijete ju spolu."
+    },
+    {
+     "t": "SÚKROMNÁ|PREHLIADKA",
+     "c": "Kostým",
+     "p": [
+      "Predveďte, čo máte v skrini. Ten druhý je zákazník a vyberá, čo na vás zostane…"
+     ],
+     "i": "…a čo pôjde dole."
+    },
+    {
+     "t": "TMA|AKO VO VRECI",
+     "c": "Fantázia",
+     "p": [
+      "Svetlá zhasnúť. Telefóny preč. Buď niekým iným – nové meno, nový hlas."
+     ],
+     "i": "Tvoja polovička musí zviesť toho cudzinca, ktorým teraz si."
+    },
+    {
+     "t": "VÝMENA|ROLÍ",
+     "c": "Dominancia",
+     "p": [
+      "Kto dnes v noci viedol, teraz počúva. Kto počúval, teraz velí."
+     ],
+     "i": "Rovnaká hra. Moc zmenila majiteľa."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "Balíček Bez hraníc",
+   "lema": "30 kariet. Žiadny filter.",
+   "jak": {
+    "p": [
+     "Zamiešajte balíček a položte ho lícom nadol.",
+     "Striedajte sa: jeden z vás vytiahne kartu a prečíta ju nahlas.",
+     "Urobte presne to, čo hovorí. Každý z vás smie za noc jednu kartu preskočiť.",
+     "Najprv sa dohodnite na bezpečnostnom slove. Hneď ako zaznie, všetko okamžite končí."
+    ],
+    "i": "Pre dospelých, ktorí chcú hrať obaja. Najprv súhlas. Vždy."
+   },
+   "cartas": [
+    {
+     "t": "ZAKÁZANÝ|ŠEPOT",
+     "c": "Vyznanie",
+     "p": [
+      "Nakloň sa blízko. Pošepkaj svojej polovičke do ucha, čo presne s tebou má teraz robiť."
+     ],
+     "i": "Bez hanby. Bez filtra."
+    },
+    {
+     "t": "PRIANIE|ZA PRIANIE",
+     "c": "Túžba",
+     "p": [
+      "Každý z vás povie jednu konkrétnu vec, ktorú si dnes v noci želá.",
+      "Obe priania sa splnia, na poradí nezáleží."
+     ],
+     "i": "Povedz to tak, aby nezostali pochybnosti."
+    },
+    {
+     "t": "ZAKÁZANÉ|SLOVÁ",
+     "c": "Vyznanie",
+     "p": [
+      "Rozprávaj nahlas fantáziu, ktorú ešte nikdy nikto nepočul.",
+      "Potom sa spolu rozhodnite: zahráte ju hneď…"
+     ],
+     "i": "…alebo si ju schováte na neskôr."
+    },
+    {
+     "t": "ĽAD|A OHEŇ",
+     "c": "Zmysly",
+     "p": [
+      "Veď pomaly kocku ľadu od krku až k hrudi. Potom prejdi tú istú cestu horúcimi perami."
+     ],
+     "i": "Najprv chlad. Potom oheň."
+    },
+    {
+     "t": "CHUTE",
+     "c": "Zmysly",
+     "p": [
+      "Niečo sladké na kožu – med, čokoláda, šľahačka. Zbieraj to pomaly. Len perami."
+     ],
+     "i": "Pri dezerte sa neponáhľa."
+    },
+    {
+     "t": "PUTUJÚCI|BOZK",
+     "c": "Oddanosť",
+     "p": [
+      "Bozkávaj celé telo svojej polovičky centimeter po centimetri, zhora nadol. Ruky celý čas za chrbtom."
+     ],
+     "i": "Vyber si tú najdlhšiu cestu nadol."
+    },
+    {
+     "t": "PÁSKA|CEZ OČI",
+     "c": "Zmysly",
+     "p": [
+      "Jeden z vás má zaviazané oči. Druhý vyberie tri miesta, ktorých sa dotkne alebo ktoré ochutná, v ľubovoľnom poradí."
+     ],
+     "i": "Bez varovania."
+    },
+    {
+     "t": "ZAVIAZANÉ OČI,|ZVIAZANÉ RUKY",
+     "c": "Odovzdanie",
+     "p": [
+      "Jeden z vás má zaviazané oči a zápästia voľne zviazané kusom oblečenia.",
+      "Presne päť minút hýčkania ústami."
+     ],
+     "i": "Pozerať sa nesmie. Oplácať tiež nie."
+    },
+    {
+     "t": "ZVIAZANÉ RUKY,|VOĽNÉ TÚŽBY",
+     "c": "Odovzdanie",
+     "p": [
+      "Tvoje ruky sú zviazané kusom oblečenia. Päť minút rozhoduje tvoja polovička, ako a kde sa ťa dotkne."
+     ],
+     "i": "Tebe zostáva len cítiť."
+    },
+    {
+     "t": "DVOJITÉ|DRÁŽDENIE",
+     "c": "Intenzita",
+     "p": [
+      "Pery a ruky zároveň. Každých tridsať sekúnd zmeň, kam sa sústredíš."
+     ],
+     "i": "Nech tvoja polovička nevie, čo príde."
+    },
+    {
+     "t": "HRA|NA HRANE",
+     "c": "Nenásytnosť",
+     "p": [
+      "Priveď svoju polovičku perami až tesne k vrcholu… a tesne predtým prestaň.",
+      "Počkaj. Dýchaj. Začni znova. Trikrát."
+     ],
+     "i": "Až potom ju nechaj vyvrcholiť."
+    },
+    {
+     "t": "PRESNE|60 SEKÚND",
+     "c": "Intenzita",
+     "p": [
+      "Vzájomný orál – 69 – presne šesťdesiat sekúnd.",
+      "Skončiť skôr sa nesmie. Spomaliť tiež nie."
+     ],
+     "i": "Ak to zvládnete, počítajte nahlas."
+    },
+    {
+     "t": "HORÚCA|VODA",
+     "c": "Zmysly",
+     "p": [
+      "Vlezte si spolu pod sprchu. Pod horúcou vodou hýčkaj svoju polovičku ústami, bez akéhokoľvek ponáhľania."
+     ],
+     "i": "Nech čas meria voda."
+    },
+    {
+     "t": "ÚPLNÁ|KONTROLA",
+     "c": "Kontrola",
+     "p": [
+      "Päť minút jeden z vás velí: poloha, tempo, tlak. Druhý poslúcha."
+     ],
+     "i": "Bez otázok."
+    },
+    {
+     "t": "NIE TVOJ|RYTMUS",
+     "c": "Kontrola",
+     "p": [
+      "Pri milovaní udáva tempo ten, kto je dole – ťukaním prstov na chrbát toho druhého."
+     ],
+     "i": "Kedykoľvek sa môžete vystriedať."
+    },
+    {
+     "t": "VÝMENA|ROLÍ",
+     "c": "Objavovanie",
+     "p": [
+      "Kto je vždy hore… dnes v noci nie. Vo vašej obľúbenej polohe otočte zvyčajné roly."
+     ],
+     "i": "Sledujte, čo sa zmení."
+    },
+    {
+     "t": "NASLEPO|DO POLOHY",
+     "c": "Objavovanie",
+     "p": [
+      "Vyberte polohu, ktorú ste ešte nikdy neskúšali. Nevysvetľuj ju. Len do nej svoju polovičku nasmeruj rukami."
+     ],
+     "i": "Ani slovo."
+    },
+    {
+     "t": "HRA|NA TICHO",
+     "c": "Odvaha",
+     "p": [
+      "Milujte sa v úplnom tichu. Kto prvý prehovorí alebo vydá zvuk, je po zvyšok noci na všetkých štyroch."
+     ],
+     "i": "Hryzni si do pery."
+    },
+    {
+     "t": "NEPRERUŠENÝ|POHĽAD",
+     "c": "Blízkosť",
+     "p": [
+      "S otvorenými očami. Od začiatku do konca. Zavrieť oči sa nesmie, uhnúť pohľadom tiež nie.",
+      "Kto prvý uhne, vytiahne ďalšiu kartu."
+     ],
+     "i": "Vydržte to."
+    },
+    {
+     "t": "NEKONEČNÝ|BOZK",
+     "c": "Blízkosť",
+     "p": [
+      "Pri milovaní zostávajú vaše pery spojené. Kým nie je koniec, bozk neprerušujte."
+     ],
+     "i": "Dýchajte jeden druhého."
+    },
+    {
+     "t": "ZRKADLO",
+     "c": "Odraz",
+     "p": [
+      "Nájdite zrkadlo. Milujte sa pred ním a sledujte svoj odraz."
+     ],
+     "i": "Nepozerajte sa inam."
+    },
+    {
+     "t": "HOVOR TO|NAHLAS",
+     "c": "Hlas",
+     "p": [
+      "Hovor všetko. Nahlas a do detailu: čo cítiš, kde a ako veľmi."
+     ],
+     "i": "Každý okamih."
+    },
+    {
+     "t": "UDÁVAJ|RYTMUS",
+     "c": "Rytmus",
+     "p": [
+      "Vyberte si pesničku. Pri milovaní sa hýbte do jej rytmu.",
+      "Ako sa tempo zrýchľuje, zrýchľujete aj vy."
+     ],
+     "i": "Nech rozhoduje hudba."
+    },
+    {
+     "t": "POMALY|A HLBOKO",
+     "c": "Rytmus",
+     "p": [
+      "Presne päť minút sa milujte tak pomaly, ako sa len dá. Zrýchliť sa nesmie."
+     ],
+     "i": "Vnímajte každý centimeter."
+    },
+    {
+     "t": "DVOJITÉ|TEMPO",
+     "c": "Intenzita",
+     "p": [
+      "Začnite pomaly. Presne dve minúty. Potom bez varovania prejdite do intenzívneho tempa.",
+      "Kedy, o tom rozhoduje ten, kto prijíma."
+     ],
+     "i": "Buďte pripravení."
+    },
+    {
+     "t": "ZRÝCHĽUJÚCI|RYTMUS",
+     "c": "Rytmus",
+     "p": [
+      "Začnite veľmi pomaly. Každú minútu o kúsok rýchlejšie. Stupňujte to, kým obaja nedosiahnete vrchol."
+     ],
+     "i": "Až do úplného konca."
+    },
+    {
+     "t": "TRI POLOHY,|JEDEN CIEĽ",
+     "c": "Intenzita",
+     "p": [
+      "Každých deväťdesiat sekúnd zmeňte polohu. Medzitým žiadna pauza.",
+      "Neprestávajte, kým jeden z vás nevyvrcholí."
+     ],
+     "i": "Pripraviť. Pozor. Zmena."
+    },
+    {
+     "t": "INÉ|MIESTO",
+     "c": "Objavovanie",
+     "p": [
+      "Odíďte zo spálne. Obývačka, kuchyňa, sprcha, chodba – akékoľvek miesto, kde ste to ešte nerobili."
+     ],
+     "i": "Dnes v noci práve tam."
+    },
+    {
+     "t": "PREDĹŽE-|NIE",
+     "c": "Pokoj",
+     "p": [
+      "Po prvom orgazme neprestávajte. Ešte päť minút jemných, pomalých dotykov – bez honby za druhým."
+     ],
+     "i": "…pokiaľ nepríde sám."
+    },
+    {
+     "t": "POSLEDNÉ|VYZNANIE",
+     "c": "Pokoj",
+     "p": [
+      "Keď je po všetkom, pritúľte sa k sebe. Každý priznáte fantáziu, ktorú chcete skúsiť nabudúce."
+     ],
+     "i": "Tu sa začína ďalšia hra."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

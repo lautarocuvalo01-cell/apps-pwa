@@ -1,0 +1,3780 @@
+{
+ "data": {
+  "lang": "pl",
+  "marca": "Sekretne Noce",
+  "mono": "SN",
+  "ui": {
+   "juego": "Gra karciana dla par · 18+",
+   "idioma": "Język",
+   "portada_lema": "Jedna noc, by poznać się na nowo.",
+   "empezar": "Zaczynamy noc",
+   "empezar_sub": "Noc z przewodnikiem, krok po kroku. Tempo wyznaczacie wy.",
+   "seguir_noche": "Kontynuuj noc",
+   "libre": "Wybierz talię",
+   "libre_sub": "Na chwilę, gdy już wiecie, na co macie ochotę.",
+   "como": "Jak grać",
+   "imprimir": "Karty do wydruku",
+   "imprimir_sub": "Wszystkie karty ({n}) · 9 na stronę, gotowe do wycięcia",
+   "imprimir_btn": "Wydrukuj karty",
+   "imprimir_ayuda": "Otworzy się okno drukowania. Wybierz drukarkę i wytnij karty wzdłuż kropkowanej linii.",
+   "paso": "Krok {n} z 4",
+   "siguiente": "Dalej",
+   "atras": "Wstecz",
+   "nombres_tit": "Kto dziś gra?",
+   "nombres_sub": "Dzięki temu aplikacja wie, czyja kolej. Możecie wpisać ksywki.",
+   "nombre1_ph": "Twoje imię",
+   "nombre2_ph": "Imię twojej drugiej połówki",
+   "nombre1_def": "Gracz 1",
+   "nombre2_def": "Gracz 2",
+   "ambiente_tit": "Przygotujcie nastrój",
+   "ambiente_sub": "Nic z tego nie jest obowiązkowe, ale potrafi odmienić całą noc.",
+   "ambiente": [
+    "Przygaszone światło albo świece",
+    "Spokojna muzyka w tle",
+    "Coś dobrego do picia",
+    "Wyciszone telefony",
+    "Czas bez pośpiechu"
+   ],
+   "pacto_tit": "Najpierw mała umowa",
+   "pacto": [
+    "To wy wyznaczacie granice. Każdą kartę można pominąć bez tłumaczenia się.",
+    "Liczy się tylko „tak” z ochotą. Jeśli ktoś się waha, to znaczy „nie”.",
+    "Co dzieje się w grze, zostaje w grze."
+   ],
+   "palabra_tit": "Wasze hasło bezpieczeństwa",
+   "palabra_sub": "Gdy któreś z was je wypowie, wszystko się zatrzymuje, bez pytań. Wybierzcie jedno albo wpiszcie własne.",
+   "palabras": [
+    "Pauza",
+    "Mandarynka",
+    "Czerwone"
+   ],
+   "palabra_ph": "Inne hasło",
+   "pacto_ok": "Umowa stoi",
+   "etapa_de": "Etap {n} z {total}",
+   "empezar_etapa": "Zaczynamy",
+   "cartas_etapa": "Kart w tym etapie: {n}",
+   "turno_uno": "Teraz kolej: {a}",
+   "turno_dos": "We dwoje",
+   "turno_turnos": "Zaczyna {a}, potem {b}",
+   "toca": "Dotknij karty, żeby ją odwrócić",
+   "hecho": "Gotowe, następna",
+   "pasar": "Pomiń",
+   "pasada": "Bez tłumaczenia. Lecimy dalej.",
+   "timer_iniciar": "Start {t}",
+   "timer_pausa": "Pauza",
+   "timer_seguir": "Wznów",
+   "timer_fin": "Czas minął!",
+   "recordatorio": "Hasło bezpieczeństwa: {p}",
+   "intensidad": "Intensywność",
+   "placer": "Przyjemność",
+   "dificultad": "Trudność",
+   "check_tit": "Jak się czujecie?",
+   "check_sub": "Koniec etapu „{etapa}”. Spójrzcie na siebie przez chwilę, zanim wybierzecie.",
+   "subir": "Podkręcamy",
+   "subir_sub": "Przechodzimy do etapu „{siguiente}”",
+   "otra": "Jeszcze jedna z tego etapu",
+   "otra_sub": "Na razie nie chcecie zmieniać",
+   "bajar": "Zwolnijmy trochę",
+   "bajar_sub": "Wracamy do czegoś spokojniejszego",
+   "terminar": "Na dziś wystarczy",
+   "terminar_sub": "Przechodzimy do zakończenia",
+   "fin_tit": "Dobranoc",
+   "fin_sub": "Zagranych kart: {n}. Ostatni etap: „{etapa}”.",
+   "fin_frase": "Co wydarzyło się w grze, zostaje w grze.",
+   "otra_noche": "Kolejna noc",
+   "inicio": "Wróć na start",
+   "salir": "Wyjdź",
+   "salir_tit": "Kończycie noc tutaj?",
+   "salir_si": "Tak, do zakończenia",
+   "salir_no": "Gramy dalej",
+   "mazos_tit": "Talie",
+   "mazos_sub": "Wybierzcie jedną i potasujcie. Bez kolejności, bez dodatkowych zasad.",
+   "n_cartas": "Kart: {n}",
+   "mezclar": "Tasuj",
+   "anterior": "Poprzednia",
+   "volver": "Wróć",
+   "carta_de": "Karta {n} z {total}",
+   "instalar": "Żeby mieć ją zawsze pod ręką: na iPhonie dotknij Udostępnij, a potem „Do ekranu początkowego”. Na Androidzie otwórz menu ⋮ i wybierz „Dodaj do ekranu głównego”.",
+   "reglas": [
+    [
+     "h",
+     "Noc z przewodnikiem"
+    ],
+    [
+     "p",
+     "To najlepszy sposób na pierwszą grę. Aplikacja zaczyna od lekkich pytań i etap po etapie podnosi temperaturę. Po każdym etapie pyta, jak się czujecie: możecie podkręcić, zostać przy tym, co jest, zwolnić albo skończyć."
+    ],
+    [
+     "h",
+     "Kolejki"
+    ],
+    [
+     "p",
+     "Każda karta mówi, czyja jest kolej. Niektóre są dla jednej osoby, inne dla was dwojga, a na jeszcze inne odpowiadacie po kolei."
+    ],
+    [
+     "h",
+     "Pomijanie karty"
+    ],
+    [
+     "p",
+     "Jeśli karta wam nie pasuje, dotknijcie „Pomiń” i pojawi się następna. Nie trzeba niczego tłumaczyć."
+    ],
+    [
+     "h",
+     "3 złote zasady"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "To wy wyznaczacie granice. Zawsze."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Liczy się tylko „tak” z ochotą. Jeśli ktoś się waha, to znaczy „nie”. Hasło bezpieczeństwa zatrzymuje wszystko."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "Co dzieje się w grze, zostaje w grze. Bez ocen i bez wyrzutów potem."
+    ],
+    [
+     "h",
+     "Potrzebujesz pomocy?"
+    ]
+   ],
+   "noche_tit": "Noc skrojona na waszą miarę",
+   "tiempo_tit": "Ile macie czasu?",
+   "tiempos": [
+    [
+     "Chwilkę",
+     "Około 30 minut"
+    ],
+    [
+     "Godzinkę",
+     "Bez zerkania na zegarek"
+    ],
+    [
+     "Całą noc",
+     "Zero pośpiechu"
+    ]
+   ],
+   "afuera_tit": "Coś, co wolicie dziś pominąć?",
+   "afuera_sub": "To, co zaznaczycie, nie pojawi się tej nocy.",
+   "afuera": {
+    "oral": "Seks oralny",
+    "roles": "Odgrywanie ról",
+    "accesorios": "Lód i lustra",
+    "exigentes": "Wymagające pozycje"
+   },
+   "nada_afuera": "Nic, bierzemy wszystko",
+   "extras_tit": "Dodatkowe talie",
+   "extras_sub": "Gdy zechcecie pójść dalej.",
+   "bloqueado": "Zablokowane",
+   "desbloqueado": "Odblokowane",
+   "codigo_tit": "Odblokuj „{mazo}”",
+   "codigo_sub": "Kod znajdziesz w e-mailu z potwierdzeniem zakupu.",
+   "codigo_ph": "Twój kod",
+   "codigo_ok": "Odblokuj",
+   "codigo_mal": "Ten kod nie działa. Sprawdź, czy jest wpisany poprawnie, bez spacji.",
+   "comprar": "Nie mam jeszcze kodu",
+   "comprar_pronto": "Już wkrótce kupisz to prosto tutaj.",
+   "cerrar": "Zamknij",
+   "desbloquear_btn": "Odblokuj · {precio}",
+   "pago_seguro": "Bezpieczna płatność przez Apple Pay, Google Pay lub kartą. Talia odblokuje się zaraz po zapłacie.",
+   "ya_lo_tengo": "Mam już tę talię",
+   "ya_lo_tengo_txt": "Odśwież zakupy albo otwórz link odblokowujący z zamówienia.",
+   "desbloqueado_toast": "Talia odblokowana. Gramy!",
+   "vista_previa": "Tak wygląda karta",
+   "mazo_extra": "Dodatkowa talia",
+   "fin_upsell_tit": "Macie ochotę na zupełnie inną noc?",
+   "fin_upsell_sub": "„{mazo}” to 30 nowych kart na następny raz.",
+   "ver_mazo": "Zobacz talię",
+   "codigo_invalido_link": "Ten link do odblokowania jest nieprawidłowy. Napisz do nas, a wszystko załatwimy.",
+   "pdf_app_tit": "OTWÓRZCIE TEŻ W APLIKACJI",
+   "pdf_app_sub": "Zeskanujcie kod telefonem: talia „{mazo}” odblokuje się sama w waszej aplikacji.",
+   "up_tit": "W co jeszcze nie odważyliście się zagrać",
+   "up_sub": "Karty, których nie ma w waszej grze. Odblokujecie je w minutę.",
+   "incluye": "Kilka kart z tej talii",
+   "y_mas": "i jeszcze {n}",
+   "combo_tit": "Wszystkie {n} talie razem",
+   "combo_sub": "Wszystkie dodatkowe talie naraz, taniej niż osobno.",
+   "combo_btn": "Odblokuj wszystkie {n} · {precio}",
+   "hasta_off": "nawet −{n}%",
+   "off_badge": "−{n}%",
+   "ya_compraste": "Już kupione? Odśwież zakupy, aby otworzyć talię.",
+   "noche_n": "Noc {n}",
+   "juega_1": "Gracie na jednym telefonie, we dwoje.",
+   "juega_2": "Nie trzeba niczego drukować: podawajcie sobie telefon i odkrywajcie kolejne karty.",
+   "juega_3": "Wolicie papier? Wszystkie karty czekają gotowe do druku.",
+   "pdf_btn": "Pobierz do druku",
+   "pdf_sub": "{n} kart · 9 na stronie A4",
+   "fav_si": "Dodaj do ulubionych",
+   "fav_no": "Usuń z ulubionych",
+   "favs_tit": "Ulubione",
+   "favs_sub": "Karty, które oznaczyliście serduszkiem.",
+   "sorpresa": "Tryb niespodzianki",
+   "sorpresa_sub": "Losowe karty spośród tych, których jeszcze nie graliście.",
+   "ctrl_otra": "Jeszcze jedna",
+   "ctrl_bajar": "Zwolnij",
+   "ctrl_terminar": "Zakończ",
+   "toast_otra": "Dokładamy jeszcze jedną kartę",
+   "toast_bajar": "Wracamy do czegoś spokojniejszego"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Przełamanie lodów",
+    "sub": "Na start, ze śmiechem.",
+    "intro": "Łatwe pytania i trochę zabawy, żeby złapać klimat. Tu jeszcze nikt się nie rumieni."
+   },
+   "complicidad": {
+    "nombre": "Bliskość",
+    "sub": "Rozmowa też jest dotykiem.",
+    "intro": "Wspomnienia, pragnienia i rzeczy, które nigdy nie padły na głos. Bez pośpiechu: słuchajcie się nawzajem."
+   },
+   "confesiones": {
+    "nombre": "Wyznania",
+    "sub": "To, na co dotąd brakowało odwagi.",
+    "intro": "Pytania robią się bardziej intymne. Odpowiadajcie szczerze, nawet jeśli trochę się wstydzicie."
+   },
+   "caricias": {
+    "nombre": "Pieszczoty",
+    "sub": "Powoli, skóra przy skórze.",
+    "intro": "Teraz do gry wchodzi ciało, ale bez pośpiechu. Im wolniej, tym lepiej."
+   },
+   "tension": {
+    "nombre": "Napięcie",
+    "sub": "Patrzeć, muskać i wytrzymać.",
+    "intro": "Wyzwania, żeby się drażnić, ale jeszcze nie ulegać. Cała zabawa polega na czekaniu."
+   },
+   "fuego": {
+    "nombre": "Na wolnym ogniu",
+    "sub": "Dłonie, usta i zero pośpiechu.",
+    "intro": "Pożądanie już jest. Te karty służą temu, żeby dawać sobie rozkosz po kolei: spokojnie i rozmawiając."
+   },
+   "sinfrenos": {
+    "nombre": "Bez hamulców",
+    "sub": "Kiedy nie trzeba już czekać.",
+    "intro": "Gry rytmu, ról i oddania. Pamiętajcie o haśle bezpieczeństwa."
+   },
+   "posiciones": {
+    "nombre": "Pozycje",
+    "sub": "Każda z własną dawką rozkoszy i trudności.",
+    "intro": "Od najprostszych po najśmielsze. Próbujcie tych, na które macie ochotę."
+   },
+   "cierre": {
+    "nombre": "Wyciszenie",
+    "sub": "Powolny powrót, razem.",
+    "intro": "Noc kończy się tak, jak się zaczęła: rozmową. Te karty są po to, żeby o siebie zadbać."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "PIERWSZE WRAŻENIE",
+    "b": "Jaka myśl przyszła ci do głowy przy waszym pierwszym spotkaniu? Opowiedz drugiej osobie, bez filtra.",
+    "n": "Śmiech dozwolony."
+   },
+   "h02": {
+    "t": "TRZY SŁOWA",
+    "b": "Opisz drugą osobę trzema słowami. Potem jej kolej, żeby opisać ciebie.",
+    "n": null
+   },
+   "h03": {
+    "t": "PRAWDA CZY FAŁSZ",
+    "b": "Powiedz dwie rzeczy o sobie, o których druga osoba nie wie: jedną prawdziwą i jedną zmyśloną. Jej zadanie: zgadnąć, która jest która.",
+    "n": null
+   },
+   "h04": {
+    "t": "ŚCIEŻKA DŹWIĘKOWA",
+    "b": "Wybierz piosenkę, która ma grać w tle tej nocy. Włączcie ją teraz.",
+    "n": null
+   },
+   "h05": {
+    "t": "RANDKA KATASTROFA",
+    "b": "Wasza najbardziej katastrofalna albo najzabawniejsza randka? Opowiedzcie ją na dwa głosy, w dwóch wersjach.",
+    "n": null
+   },
+   "h06": {
+    "t": "TAJNA BROŃ",
+    "b": "Co takiego robi twoja druga połówka, że rozbraja cię całkowicie, nawet o tym nie wiedząc?",
+    "n": "Gest, spojrzenie, słowo."
+   },
+   "h07": {
+    "t": "NOWY KOMPLEMENT",
+    "b": "Powiedz drugiej osobie komplement, którego jeszcze nigdy od ciebie nie usłyszała.",
+    "n": "Patrząc jej w oczy."
+   },
+   "h08": {
+    "t": "TOAST",
+    "b": "Unieście kieliszki. Niech każde z was wzniesie toast za coś, co uwielbia w drugiej osobie.",
+    "n": null
+   },
+   "h09": {
+    "t": "ZAKAZ ŚMIECHU",
+    "b": "Patrzcie sobie w oczy przez 30 sekund bez słowa. Kto pierwszy się zaśmieje, daje buziaka.",
+    "n": null
+   },
+   "h10": {
+    "t": "PIERWSZY POCAŁUNEK",
+    "b": "Pocałuj drugą osobę gdziekolwiek, byle nie w usta. Potem zdecyduj, gdzie trafi następny.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "PIERWSZA ISKRA",
+    "b": "Opowiedz drugiej osobie o tej dokładnej chwili, kiedy do ciebie dotarło, że ci się podoba. Co było widać, jakie myśli krążyły w głowie i co działo się w ciele.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "MAPA ROZKOSZY",
+    "b": "Wymień trzy miejsca na swoim ciele, gdzie uwielbiasz dotyk, a o które może nigdy nie prosisz na głos.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "SEKRETNA FANTAZJA",
+    "b": "Podziel się fantazją, której nikt jeszcze od ciebie nie usłyszał. Nie musisz jej dziś przeżyć: wypowiedzenie jej na głos to już intymność.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "CO MNIE KRĘCI",
+    "b": "Wymień trzy rzeczy w drugiej osobie, fizyczne lub nie, które cię rozpalają.",
+    "n": "Mów, patrząc jej w oczy."
+   },
+   "m1-05": {
+    "t": "GORĄCE WSPOMNIENIE",
+    "b": "Wybierzcie razem najpiękniejszą intymną chwilę, jaką macie za sobą, i opowiedzcie ją ze szczegółami: gdzie, jak i co uczyniło ją wyjątkową.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "TAK, NIE, MOŻE",
+    "b": "Każde z was wymienia jedną rzecz, której od dawna chce spróbować, jedną, która nie kusi, i jedną, która budzi ciekawość.",
+    "n": "Bez oceniania."
+   },
+   "m1-07": {
+    "t": "WYZNANIE",
+    "b": "Wyznaj, co w tym tygodniu przyszło ci do głowy o drugiej osobie, a nie padło na głos.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "IDEALNA NOC",
+    "b": "Opisz krok po kroku, jak zaczęłaby się wasza idealna noc, od chwili, gdy przekraczacie próg.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "ZAKAZANY KOMPLEMENT",
+    "b": "Powiedz coś bardzo konkretnego, co uwielbiasz w tym, jak druga osoba cię dotyka albo całuje.",
+    "n": "Nie oszczędzaj szczegółów."
+   },
+   "m1-10": {
+    "t": "CZEGO O MNIE NIE WIESZ",
+    "b": "Zdradź upodobanie albo pragnienie, którego druga osoba pewnie jeszcze nie zna.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "HASŁO BEZPIECZEŃSTWA",
+    "b": "Ustalcie razem hasło bezpieczeństwa na dzisiejszą noc i porozmawiajcie o tym, co znaczy dbać o siebie nawzajem podczas gry.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "TWOJE CIAŁO W SŁOWACH",
+    "b": "Opisz na głos ciało drugiej osoby, tak jakby słuchał cię ktoś, kto nigdy go nie widział.",
+    "n": "Z pełnym zachwytem."
+   },
+   "m1-13": {
+    "t": "NOWY RYTUAŁ",
+    "b": "Jaki dotyk albo gest drugiej osoby ma stać się waszym zwyczajem?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "ZERO WSTYDU",
+    "b": "Dokończ zdanie, patrząc drugiej osobie w oczy: „Tak bardzo cię pragnę, że…”",
+    "n": null
+   },
+   "m1-15": {
+    "t": "POZWOLENIE",
+    "b": "Powiedz drugiej osobie, co może dziś z tobą zrobić. Potem zapytaj, na co ona pozwala tobie.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "ODDECH",
+    "b": "Bez całowania: zbliż usta do szyi, ucha albo ramienia drugiej osoby i wypuszczaj powietrze bardzo powoli przez 30 sekund. Bez dotyku, tylko ciepło twojego oddechu.",
+    "n": "Potem zmień miejsce."
+   },
+   "m2-02": {
+    "t": "PIĘĆ CENTYMETRÓW",
+    "b": "Zbliżcie twarze na pięć centymetrów. Wytrzymajcie w tej odległości dwie minuty, bez całowania i bez dotyku. Tylko oddech i spojrzenia.",
+    "n": "Kto pierwszy ulegnie, przegrywa."
+   },
+   "m2-03": {
+    "t": "SKALA",
+    "b": "Jedno z was rzuca coś intymnego. Drugie odpowiada liczbą od 1 do 10, zależnie od tego, jak bardzo ma na to ochotę. Przy 7 lub więcej trzeba ustalić, kiedy.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "NIEWIDZIALNY ŚLAD",
+    "b": "Bez dotyku narysuj palcem w powietrzu drogę, którą chcesz przejść po ciele drugiej osoby. Ona śledzi ją wzrokiem i mówi, co czuje w każdym miejscu.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "CAŁE PLECY",
+    "b": "Druga osoba kładzie się na brzuchu. Przesuwaj opuszki palców po całych jej plecach, bez nacisku, jakby to był rysunek. Od ramion aż do talii.",
+    "n": "Powoli, nie pomijaj żadnego zakątka."
+   },
+   "m2-06": {
+    "t": "WYZWANIE NA KRZEŚLE",
+    "b": "Druga osoba siada, a ty stoisz naprzeciwko. Nie siadaj na niej i nie całuj w usta: uwodź ją przez trzy minuty samą bliskością, dotykiem szyi i uszu oraz słowami.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "OPIS",
+    "b": "Druga osoba zamyka oczy i na głos opowiada, co czuje, gdy ją dotykasz. Na żywo i ze szczegółami. Kieruj się tym, co słyszysz.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "ODWROTNA DROGA",
+    "b": "Zacznij od stóp drugiej osoby i powoli wędruj dłońmi w górę, aż do kolan. Ani centymetra wyżej. Powtórz to trzy razy.",
+    "n": "Zakaz pójścia wyżej to część gry."
+   },
+   "m2-09": {
+    "t": "ZAKAZANA STREFA",
+    "b": "Każde z was wybiera miejsce na ciele drugiej osoby, które przez 15 minut jest zakazane. Świadomość, że tam nie wolno, zmienia wszystko.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "TEMPERATURA",
+    "b": "Otwartymi i zamkniętymi dłońmi zbadaj różne miejsca drugiej osoby: szyję, plecy, brzuch, dłonie. Gdzie jest najcieplej?",
+    "n": "Omówcie razem różnice."
+   },
+   "m2-11": {
+    "t": "ZGADNIJ NA ŚLEPO",
+    "b": "Druga osoba zamyka oczy. Ty robisz tylko jedną rzecz: jaką chcesz i gdzie chcesz. Ona musi dokładnie zgadnąć, co to było.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "POWOLNY RUCH",
+    "b": "Na stojąco, w mocnym uścisku, poruszajcie się jak w tańcu, ale w zwolnionym tempie. Bez muzyki: prowadzi tylko ciało drugiej osoby.",
+    "n": "Przez trzy minuty."
+   },
+   "m2-13": {
+    "t": "ZERO DYSTANSU",
+    "b": "Ciało przy ciele, bardzo blisko, bez ruchu, przez dwie minuty. To nie jest uścisk na pocieszenie: chodzi o to, by w pełni być ze sobą.",
+    "n": "Spróbujcie oddychać w jednym rytmie."
+   },
+   "m2-14": {
+    "t": "JOKER ZMYSŁÓW",
+    "b": "Druga osoba wybiera zmysł: wzrok, słuch, dotyk albo węch. Masz trzy minuty, żeby pobudzić go najbardziej kreatywnie, jak potrafisz.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "WIELKIE POZWOLENIE",
+    "b": "Każde z was mówi drugiej osobie jedną jedyną rzecz, którą może dziś zrobić bez pytania o zgodę.",
+    "n": "Ważne aż do wschodu słońca."
+   },
+   "m3-01": {
+    "t": "3 MINUTY",
+    "b": "Seks oralny dokładnie przez trzy minuty, bez przerwy. Ty nie zmieniasz ani techniki, ani miejsca. Druga osoba nie prowadzi rękami.",
+    "n": "Potem zamiana."
+   },
+   "m3-02": {
+    "t": "TYLKO USTA",
+    "b": "Seks oralny bez rąk: tylko usta, język i oddech. Twoje dłonie spoczywają na biodrach drugiej osoby, bez nacisku. Pięć minut bez łamania zasady.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "PUNKT G",
+    "b": "Przez cztery minuty pieść dłonią wyłącznie punkt G albo prostatę drugiej osoby. Nigdzie indziej. Niech na bieżąco mówi: mocniej, słabiej, wolniej.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "ŁECHTACZKA",
+    "b": "Przez pięć minut pieść dłonią łechtaczkę drugiej osoby, co do joty według jej wskazówek. Zero improwizacji.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "SUTKI",
+    "b": "Dziesięć minut tylko dla sutków drugiej osoby: język, usta i delikatny nacisk palców. Nie schodź niżej, nie rozpraszaj się.",
+    "n": "Sekret: zmieniaj nacisk i temperaturę."
+   },
+   "m3-06": {
+    "t": "KROCZE",
+    "b": "Pieść od zewnątrz krocze drugiej osoby, czyli obszar między genitaliami a odbytem, delikatnym, okrężnym naciskiem. U niego wzmacnia wszystkie doznania; u niej budzi punkt G od zewnątrz.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "BIODRA",
+    "b": "Seks, w którym wszystko kręci się wokół ruchu bioder. Pięć minut bez zmiany pozycji: bawcie się tempem, głębokością i kątem.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "PAN RYTMU",
+    "b": "Podczas seksu osoba na dole albo z tyłu nadaje cały rytm biodrami. Osoba na górze albo z przodu tylko podąża.",
+    "n": "Bez przejmowania kontroli, ani na chwilę."
+   },
+   "m3-09": {
+    "t": "PODWÓJNY RYTM",
+    "b": "Podczas seksu dołóżcie pieszczenie łechtaczki dłonią. Zgrajcie oba rytmy. Cel: dojść razem.",
+    "n": "Rozmawiajcie cały czas."
+   },
+   "m3-10": {
+    "t": "ZŁOTA MINUTA",
+    "b": "Sześćdziesiąt sekund maksymalnej intensywności, bez ograniczeń, na całość. Potem sześćdziesiąt sekund pełnej przerwy, bez dotykania się.",
+    "n": "Powtórzcie cykl trzy razy."
+   },
+   "m3-11": {
+    "t": "ODLICZANIE",
+    "b": "Macie 15 minut na dwa orgazmy, po jednym dla każdej osoby. Jeśli się nie uda, zaczynacie od nowa. Jeśli się uda, osoba, która szczytuje pierwsza, wybiera następną kartę.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "20 MINUT",
+    "b": "Dwadzieścia minut seksu oralnego na zmianę: pięć dla jednej osoby, pięć dla drugiej i znowu od początku. Minutnik to jedyna zasada.",
+    "n": "Nie wolno przerwać wcześniej."
+   },
+   "m3-13": {
+    "t": "LÓD W RUCHU",
+    "b": "W samym środku zbliżenia przesuwaj kostkę lodu po plecach, szyi i piersi drugiej osoby. Kontrast ciepła i zimna zmienia wszystko.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "TEMPERATURA UST",
+    "b": "Przed seksem oralnym weź łyk bardzo zimnej albo ciepłej wody, ale nie gorącej. Temperatura ust całkowicie zmienia doznania.",
+    "n": "Zmieniajcie na przemian."
+   },
+   "m3-15": {
+    "t": "HOTEL",
+    "b": "Jesteście w hotelu, w mieście, w którym nikt was nie zna, i macie tylko tę jedną noc. Odegrajcie tę scenę przez 15 minut. Sceneria zmienia to, na co ciało sobie pozwala.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "SZEF I PRACOWNICA",
+    "b": "Jedno z was ma władzę nad drugim. Improwizujcie wszystko: polecenia, opór, negocjacje.",
+    "n": "Bez limitu czasu. Przebranie dozwolone."
+   },
+   "m3-17": {
+    "t": "OTWARTE PRAGNIENIE",
+    "b": "Opowiedzcie sobie po kolei o pragnieniu, które nigdy się nie spełniło. Ta karta to pozwolenie, żeby spełniło się teraz.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "ODDANIE",
+    "b": "Masz 15 minut, żeby dać drugiej osobie najpełniejsze przeżycie, na jakie cię stać. Bez kart, bez zegara na widoku, bez przerw.",
+    "n": "Tylko dawać."
+   },
+   "m3-19": {
+    "t": "LUSTRO",
+    "b": "Znajdźcie lustro i kontynuujcie przed nim, w dowolnej pozycji, ale przez cały czas patrząc na swoje odbicie.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "MISJONARZ",
+    "b": "Osoba przyjmująca leży na plecach, z lekko rozchylonymi nogami. Osoba penetrująca jest na górze, oparta na rękach.",
+    "n": "Poduszka pod biodrami poprawia kąt."
+   },
+   "m4-02": {
+    "t": "WIATRAK",
+    "b": "Leżycie twarzą w twarz i oplatacie się nogami w talii, aż wasze biodra się spotkają.",
+    "n": "Ruchy powolne i głębokie."
+   },
+   "m4-03": {
+    "t": "AMAZONKA",
+    "b": "Osoba przyjmująca siada na drugiej, twarzą w twarz. Stabilne krzesło pomaga, żeby obie osoby siedziały wygodnie.",
+    "n": "Najlepiej krzesło bez podłokietników."
+   },
+   "m4-04": {
+    "t": "JEŹDŹCZYNI",
+    "b": "Osoba penetrująca leży na plecach. Osoba przyjmująca siada na górze ze zgiętymi kolanami, jak w siodle. Idealna na punkt G.",
+    "n": "Rytm nadaje osoba na górze."
+   },
+   "m4-05": {
+    "t": "NA PIESKA",
+    "b": "Osoba przyjmująca opiera się na kolanach i dłoniach. Osoba penetrująca klęczy z tyłu i kontroluje głębokość.",
+    "n": "Wolna dłoń może pieścić łechtaczkę."
+   },
+   "m4-06": {
+    "t": "KATAPULTA",
+    "b": "Osoba przyjmująca leży na plecach z nogami w górze. Osoba penetrująca klęczy i trzyma jej nogi.",
+    "n": "Zacznijcie powoli: jest bardzo głęboko."
+   },
+   "m4-07": {
+    "t": "WACHLARZ",
+    "b": "Osoba przyjmująca opiera ręce na wysokiej powierzchni, na przykład na stole, i lekko wygina plecy. Osoba penetrująca stoi z tyłu.",
+    "n": "Dobierzcie wysokość tak, żeby było wygodnie."
+   },
+   "m4-08": {
+    "t": "CZARODZIEJSKA GÓRA",
+    "b": "Osoba przyjmująca klęczy, obejmując kilka poduszek. Druga osoba klęczy za nią i przykłada pierś do jej pleców.",
+    "n": "Poduszki to podstawa: rozkładają ciężar."
+   },
+   "m4-09": {
+    "t": "LOT WYSOKO",
+    "b": "Osoba penetrująca stoi i trzyma drugą osobę, która oplata ją nogami i rękami w talii.",
+    "n": "Oprzyjcie się o ścianę. Krótko, ale intensywnie."
+   },
+   "m4-10": {
+    "t": "PODWÓJNE P",
+    "b": "Idealna dla punktu P, z masażem prostaty. Osoba przyjmująca leży na plecach, a druga układa się naprzeciwko.",
+    "n": "Lubrykant i dużo rozmowy."
+   },
+   "m4-11": {
+    "t": "69",
+    "b": "Jedna osoba na plecach, druga na niej w przeciwną stronę, usta każdej na wysokości łona drugiej. Dawać i brać jednocześnie.",
+    "n": "Na początek spróbujcie na boku."
+   },
+   "m4-12": {
+    "t": "KORKOCIĄG",
+    "b": "Osoba pieszczona ustami stoi. Druga siedzi naprzeciwko na podłodze, na piętach. Spojrzenia są częścią gry.",
+    "n": "Dłońmi zajmijcie się innymi miejscami."
+   },
+   "m4-13": {
+    "t": "TRON KRÓLOWEJ",
+    "b": "Osoba pieszczona ustami siada na twarzy drugiej, która leży na plecach, nie opierając na niej całego ciężaru.",
+    "n": "Dla równowagi oprzyj się na kolanach."
+   },
+   "m4-14": {
+    "t": "SYRENA",
+    "b": "Osoba pieszczona ustami leży na plecach, z biodrami na krawędzi łóżka. Druga siada albo klęka naprzeciwko.",
+    "n": "Krawędź łóżka to wasz sprzymierzeniec."
+   },
+   "m4-15": {
+    "t": "FLECISTA",
+    "b": "Osoba pieszczona ustami leży na plecach. Druga leży na brzuchu między jej nogami, z ugiętymi kolanami.",
+    "n": "Poduszka pod biodrami pomaga."
+   },
+   "m4-16": {
+    "t": "NOŻYCE",
+    "b": "Leżycie twarzą w twarz ze splecionymi nogami, osoba penetrująca nieco wyżej. Zgrajcie rytm bioder.",
+    "n": "Tarcie idealnie pobudza łechtaczkę."
+   },
+   "z01": {
+    "t": "TROSKA",
+    "b": "Szklanka wody, koc, coś pysznego. Zapytaj drugą osobę, czego teraz potrzebuje, i daj jej to.",
+    "n": null
+   },
+   "z02": {
+    "t": "NAJLEPSZE Z TEJ NOCY",
+    "b": "Opowiedzcie po kolei, co tej nocy było dla was najlepsze.",
+    "n": "Ze szczegółami, bo wtedy cieszy podwójnie."
+   },
+   "z03": {
+    "t": "NA NASTĘPNY RAZ",
+    "b": "Powiedzcie sobie jedną rzecz, którą chcecie powtórzyć, i jedną, której chcecie spróbować następnym razem.",
+    "n": null
+   },
+   "z04": {
+    "t": "DŁUGI UŚCISK",
+    "b": "Przytulcie się na całą minutę, bez słowa. Oddychajcie razem i pozwólcie nocy spokojnie się ułożyć.",
+    "n": null
+   },
+   "w01": {
+    "t": "W PRZEDPOKOJU. TERAZ.",
+    "b": "Przyprzyj mnie do ściany. Jedną ręką trzymaj mnie za kark, drugą zsuń mi majtki. Sukienki nie zdejmuj.",
+    "n": null
+   },
+   "w02": {
+    "t": "10 MINUT",
+    "b": "Zatrzymaj serial. Ty na plecach, ja na tobie. Ujeżdżam cię powoli, a tobie nie wolno się ruszyć. Kto pierwszy jęknie, przegrywa.",
+    "n": null
+   },
+   "w03": {
+    "t": "5 MINUT",
+    "b": "Zwiąż mi ręce nad głową. Nie mogę się ruszyć. Ty decydujesz, gdzie, jak mocno i jak długo mnie pieprzysz. Mogę powiedzieć tylko: jeszcze.",
+    "n": null
+   },
+   "w04": {
+    "t": "3 MINUTY Z ZAWIĄZANYMI OCZAMI",
+    "b": "Przez 3 minuty masz zawiązane oczy i nie możesz się ruszyć, a ja w tym czasie ssę twojego kutasa.",
+    "n": null
+   },
+   "w05": {
+    "t": "AŻ ZAPARUJĄ SZYBY",
+    "b": "Zaparkuj tam, gdzie jest ciemno. Przejdź do tyłu. Siadam na tobie i nie przestanę, dopóki nie dojdziesz.",
+    "n": null
+   },
+   "w06": {
+    "t": "45 SEKUND",
+    "b": "Usiądź na mnie, kiedy jestem w tobie, i ruszaj się przez 45 sekund. Nie wolno ci dojść.",
+    "n": null
+   },
+   "w07": {
+    "t": "NA STOJĄCO",
+    "b": "Przeleć mnie na stojąco i unieś mi jedną nogę.",
+    "n": null
+   },
+   "w08": {
+    "t": "2 MINUTY",
+    "b": "Masturbuj się nad moją twarzą przez 2 minuty.",
+    "n": null
+   },
+   "h11": {
+    "t": "SUPERMOC",
+    "b": "Gdyby druga osoba miała tajną supermoc w codziennym życiu, jaka by to była? Wyjaśnij dlaczego, na prawdziwym przykładzie.",
+    "n": null
+   },
+   "h12": {
+    "t": "PORTRET NA ŚLEPO",
+    "b": "Każde z was rysuje twarz drugiej osoby na kartce, z zamkniętymi oczami, w minutę. Potem pokażcie sobie efekty.",
+    "n": "Wygrywa najbrzydszy rysunek."
+   },
+   "h13": {
+    "t": "FILM",
+    "b": "Gdyby wasza historia miłosna była filmem, jaki miałaby tytuł i kto zagrałby ciebie?",
+    "n": null
+   },
+   "h14": {
+    "t": "UROCZY NAWYK",
+    "b": "Naśladuj jakiś zwyczaj albo typowy gest drugiej osoby. Jej zadanie: zgadnąć, co to jest.",
+    "n": "Z czułością, ale bez litości."
+   },
+   "h15": {
+    "t": "PODRÓŻ",
+    "b": "Wybierz miejsce na świecie, do którego uciekniecie we dwoje na weekend, i opisz pierwszy dzień, od rana do nocy.",
+    "n": null
+   },
+   "h16": {
+    "t": "STUKNIJCIE SIĘ KIELISZKAMI",
+    "b": "Na trzy powiedzcie jednocześnie, którą część ciała drugiej osoby lubicie najbardziej. Jeśli się zgadza, podwójny pocałunek.",
+    "n": null
+   },
+   "h17": {
+    "t": "TAJNE DZIWACTWO",
+    "b": "Wyznaj swoje dziwactwo, którego druga osoba jeszcze nie odkryła albo udaje, że go nie widzi.",
+    "n": null
+   },
+   "h18": {
+    "t": "PIOSENKA DO UCHA",
+    "b": "Zanuć albo wyszepcz drugiej osobie do ucha fragment piosenki, która ci ją przypomina. Musi zgadnąć, co to za utwór.",
+    "n": null
+   },
+   "m1-16": {
+    "t": "DZIEŃ, W KTÓRYM KOCHAM CIĘ NAJBARDZIEJ",
+    "b": "Opowiedz o zwykłym dniu, w którym kochanie drugiej osoby było silniejsze niż kiedykolwiek. Co wtedy robiła i dlaczego to cię poruszyło.",
+    "n": null
+   },
+   "m1-17": {
+    "t": "DŁONIE",
+    "b": "Weźcie się za ręce i posiedźcie minutę w ciszy, patrząc tylko na dłonie drugiej osoby. Potem każde mówi, co odkryło.",
+    "n": null
+   },
+   "m1-18": {
+    "t": "TO, CO DAJE MI SPOKÓJ",
+    "b": "Powiedz drugiej osobie o jednej rzeczy, którą robi i która daje ci spokój, nawet drobnej.",
+    "n": "Małe rzeczy też się liczą."
+   },
+   "m1-19": {
+    "t": "PIERWSZA WIADOMOŚĆ",
+    "b": "Spróbujcie razem przypomnieć sobie pierwszą wiadomość, jaką do siebie wysłaliście, albo pierwszą długą rozmowę. Kto pamięta więcej?",
+    "n": null
+   },
+   "m1-20": {
+    "t": "MAŁA OBIETNICA",
+    "b": "Obiecaj drugiej osobie coś małego i konkretnego na ten tydzień. Coś, co na pewno dasz radę spełnić.",
+    "n": null
+   },
+   "m1-21": {
+    "t": "ZDJĘCIE W GŁOWIE",
+    "b": "Opisz obraz drugiej osoby, który nosisz w głowie i o którym nigdy jej nie wspominasz. Gdzie była, co miała na sobie, jak na ciebie spojrzała.",
+    "n": null
+   },
+   "m1-22": {
+    "t": "CIAŁO MI MÓWI",
+    "b": "Która część ciała domaga się w tym tygodniu najwięcej uwagi: plecy, stopy, głowa, skóra? Druga osoba to zapamiętuje.",
+    "n": "Do odebrania później."
+   },
+   "m1-23": {
+    "t": "LISTA TRZECH",
+    "b": "Zróbcie razem listę trzech rzeczy, które chcecie zrobić jako para przed końcem roku. Jedna ma być odważna.",
+    "n": null
+   },
+   "m1-24": {
+    "t": "TO, CO PODZIWIAM",
+    "b": "Powiedz drugiej osobie, co podziwiasz w tym, jak radzi sobie z życiem. Podaj konkretny przykład.",
+    "n": null
+   },
+   "m1-25": {
+    "t": "TERMOMETR",
+    "b": "W skali od 1 do 10: jak mocne było w tym tygodniu twoje pożądanie drugiej osoby? Opowiedz, w którym momencie wskaźnik był najwyżej.",
+    "n": null
+   },
+   "m1-26": {
+    "t": "CZOŁO DO CZOŁA",
+    "b": "Oprzyjcie się o siebie czołami, z zamkniętymi oczami, na dwie minuty. Tylko oddychajcie i czujcie ciężar głowy drugiej osoby.",
+    "n": null
+   },
+   "m1-27": {
+    "t": "NASZ PIERWSZY RAZ",
+    "b": "Opowiedz, jakie myśli i uczucia towarzyszyły ci, kiedy pierwszy raz byliście ze sobą blisko. To, co do dziś zostało niewypowiedziane.",
+    "n": null
+   },
+   "m1-28": {
+    "t": "STRACH",
+    "b": "Czy jest coś w sferze intymnej, o co boisz się albo wstydzisz poprosić? Powiedz to teraz. Druga osoba może odpowiedzieć tylko: „dziękuję, że mi to mówisz”.",
+    "n": "Bez dyskusji, tylko słuchanie."
+   },
+   "m1-29": {
+    "t": "SEN",
+    "b": "Opowiedz erotyczny sen, który ci się przyśnił, z drugą osobą albo nie. Ze wszystkimi szczegółami, na jakie się odważysz.",
+    "n": null
+   },
+   "m1-30": {
+    "t": "TĘSKNIĘ ZA TYM",
+    "b": "Co robiliście na początku związku, za czym tęsknisz? Czego by trzeba, żeby do tego wrócić?",
+    "n": null
+   },
+   "m1-31": {
+    "t": "TEN MOMENT",
+    "b": "Opowiedz o momencie wspólnej nocy, w którym pożądanie było najsilniejsze. Co zrobiła druga osoba, że tak cię rozpaliła.",
+    "n": null
+   },
+   "m1-32": {
+    "t": "BYĆ CZYIMŚ PRAGNIENIEM",
+    "b": "W jakim momencie najmocniej czujesz, że druga osoba cię pragnie? I czego potrzebujesz, żeby czuć to częściej?",
+    "n": null
+   },
+   "m1-33": {
+    "t": "TO SŁOWO",
+    "b": "Jakie słowo marzy ci się usłyszeć od drugiej osoby do ucha, w samym środku chwili? Powiedz je jako pierwsze, zobaczymy, jak brzmi.",
+    "n": null
+   },
+   "m1-34": {
+    "t": "PIERWSZA FANTAZJA",
+    "b": "Jaką najwcześniejszą fantazję pamiętasz ze swojego życia? Nadal w tobie jest, czy się zmieniła?",
+    "n": null
+   },
+   "m1-35": {
+    "t": "TEGO NIE BYŁO SŁYCHAĆ",
+    "b": "Opowiedz o czymś, co w łóżku sprawiło ci ogromną przyjemność, a co wtedy zostało przemilczane ze wstydu.",
+    "n": "Lepiej późno niż wcale."
+   },
+   "m1-36": {
+    "t": "TO MIEJSCE",
+    "b": "W jakim miejscu poza domem zdarzyło ci się fantazjować o drugiej osobie? Opisz tę scenę.",
+    "n": null
+   },
+   "m1-37": {
+    "t": "WŁASNE CIAŁO",
+    "b": "Którą część swojego ciała trudno ci polubić? Druga osoba, patrząc na ciebie, mówi, co o niej myśli.",
+    "n": "Z czułością."
+   },
+   "m1-38": {
+    "t": "BLISKOŚĆ",
+    "b": "Co najbardziej zbliża cię do drugiej osoby: rozmowa, dotyk, śmiech czy seks? Dlaczego?",
+    "n": null
+   },
+   "m1-39": {
+    "t": "GRANICA",
+    "b": "Powiedz jedną rzecz, której dziś za nic nie chcesz robić. Druga osoba to szanuje i nie pyta o powody.",
+    "n": "Mówienie „nie” to też bliskość."
+   },
+   "m1-40": {
+    "t": "MYŚL W CIĄGU DNIA",
+    "b": "Wyznaj, kiedy ostatnio w ciągu dnia przyszła ci do głowy erotyczna myśl o drugiej osobie. Gdzie to było i co sobie wyobrażasz.",
+    "n": null
+   },
+   "m1-41": {
+    "t": "TWOJA LEKCJA",
+    "b": "Co wiesz dziś o własnej przyjemności dzięki drugiej osobie?",
+    "n": null
+   },
+   "m1-42": {
+    "t": "OTWARTY LIST",
+    "b": "Gdyby dało się zmienić jedną rzecz w waszym życiu intymnym, nikogo nie urażając, co by to było?",
+    "n": "Mówi się z czułością, słucha ze spokojem."
+   },
+   "m1-43": {
+    "t": "RYTM",
+    "b": "Wolisz powoli i długo czy szybko i intensywnie? A może to zależy od dnia? Opowiedz, kiedy masz ochotę na co.",
+    "n": null
+   },
+   "m1-44": {
+    "t": "NIEPEWNOŚĆ",
+    "b": "Co sprawia, że w łóżku wątpisz w siebie? Druga osoba odpowiada trzema rzeczami, które w tobie widzi i uwielbia.",
+    "n": null
+   },
+   "m1-45": {
+    "t": "SEKRET LUSTRA",
+    "b": "Czy zdarzyło ci się spojrzeć w lustro z myślą: „dziś siebie pragnę”? Powiedz drugiej osobie, kiedy to było i co wtedy było na tobie.",
+    "n": null
+   },
+   "m1-46": {
+    "t": "ZAKAZANE PYTANIE",
+    "b": "Zadaj drugiej osobie intymne pytanie, na które dotąd brakowało ci odwagi. Może spasować, ale nie może skłamać.",
+    "n": null
+   },
+   "m2-16": {
+    "t": "WŁOSY",
+    "b": "Druga osoba kładzie głowę na twoich kolanach. Przez dwie minuty głaszcz jej włosy i skórę głowy opuszkami palców.",
+    "n": "Powoli, od czoła do karku."
+   },
+   "m2-17": {
+    "t": "JEJ DŁONIE",
+    "b": "Masuj dłonie drugiej osoby przez trzy minuty: każdy palec, wnętrze dłoni, nadgarstek. Bez pośpiechu.",
+    "n": null
+   },
+   "m2-18": {
+    "t": "SZYJA",
+    "b": "Przesuń same usta po szyi drugiej osoby, bez całowania, tylko muskając. Od ucha do obojczyka, z jednej i z drugiej strony.",
+    "n": null
+   },
+   "m2-19": {
+    "t": "STOPY",
+    "b": "Druga osoba się kładzie, a ty przez trzy minuty masujesz jej stopy. Mocny nacisk na podeszwy, delikatnie między palcami.",
+    "n": "Krem albo olejek, jeśli macie."
+   },
+   "m2-20": {
+    "t": "PIÓRKO",
+    "b": "Czymś miękkim, piórkiem, apaszką albo końcówkami włosów, przesuwaj po ramionach i plecach drugiej osoby. Ona ma zamknięte oczy.",
+    "n": null
+   },
+   "m2-21": {
+    "t": "LITERY NA PLECACH",
+    "b": "Napisz palcem słowo na plecach drugiej osoby. Musi je odgadnąć. Jeśli trafi, wybiera, gdzie ją pocałujesz.",
+    "n": null
+   },
+   "m2-22": {
+    "t": "NA ŁYŻECZKĘ",
+    "b": "Połóżcie się na boku, jedno za drugim. Osoba z tyłu przez trzy minuty gładzi brzuch, ramiona i pierś osoby z przodu, nie schodząc niżej.",
+    "n": null
+   },
+   "m2-23": {
+    "t": "TWARZ",
+    "b": "Druga osoba zamyka oczy. Przesuwaj opuszkami po jej twarzy, jakby trzeba było ją zapamiętać: brwi, powieki, usta, podbródek.",
+    "n": null
+   },
+   "m2-24": {
+    "t": "MASAŻ RAMION",
+    "b": "Cztery minuty masażu ramion i karku drugiej osoby. Dwa razy zapytaj, czy mocniej, czy delikatniej.",
+    "n": null
+   },
+   "m2-25": {
+    "t": "POLICZONE POCAŁUNKI",
+    "b": "Daj drugiej osobie dziesięć powolnych pocałunków w dziesięciu różnych miejscach. Licz na głos. Miejsce dziesiątego wybiera ona.",
+    "n": null
+   },
+   "m2-26": {
+    "t": "TYLKO OPUSZKI",
+    "b": "Oboje z zamkniętymi oczami. Przez dwie minuty, bez słowa, poznawajcie twarz i ramiona drugiej osoby samymi koniuszkami palców.",
+    "n": null
+   },
+   "m2-27": {
+    "t": "CIEPŁY ODDECH",
+    "b": "Prowadź rozchylone usta centymetr nad skórą drugiej osoby, od nadgarstka do ramienia, wypuszczając ciepłe powietrze. Bez dotykania.",
+    "n": null
+   },
+   "m2-28": {
+    "t": "DÓŁ PLECÓW",
+    "b": "Masuj dół pleców drugiej osoby otwartymi dłońmi, powolnymi kółkami, przez trzy minuty.",
+    "n": "Tam zbiera się całe napięcie dnia."
+   },
+   "m2-29": {
+    "t": "MAPA USTAMI",
+    "b": "Pocałuj powoli trzy miejsca, które druga osoba wskazała jako ulubione. Jeśli jeszcze ich nie wskazała, niech zrobi to teraz.",
+    "n": null
+   },
+   "m2-30": {
+    "t": "SKÓRA DO SKÓRY",
+    "b": "Zdejmijcie górę i przytulcie się na dwie minuty, bez ruchu. Tylko czujcie ciepło drugiej osoby.",
+    "n": null
+   },
+   "m2-31": {
+    "t": "SZEPT",
+    "b": "Przez dwie minuty szepcz drugiej osobie do ucha, co można by z nią zrobić, gdyby nie było żadnych zasad. Bez dotykania.",
+    "n": "Druga osoba nie może odpowiadać."
+   },
+   "m2-32": {
+    "t": "UBRANIE",
+    "b": "Zdejmij z drugiej osoby jedną rzecz, jaką chcesz, najwolniej, jak potrafisz. Bez całowania.",
+    "n": null
+   },
+   "m2-33": {
+    "t": "NIERUCHOMY POCAŁUNEK",
+    "b": "Całujcie się przez całą minutę, nie ruszając ani ustami, ani rękami. Sam dotyk.",
+    "n": "Trudniejsze, niż się wydaje."
+   },
+   "m2-34": {
+    "t": "RĘCE ZA PLECAMI",
+    "b": "Druga osoba trzyma ręce za plecami i nie może ich używać. Masz trzy minuty, żeby całować ją, gdzie chcesz, oprócz ust.",
+    "n": null
+   },
+   "m2-35": {
+    "t": "POLECENIE",
+    "b": "Wydaj drugiej osobie proste, zmysłowe polecenie: żeby podeszła, odwróciła się, spojrzała na ciebie. Ma je wykonać powoli.",
+    "n": null
+   },
+   "m2-36": {
+    "t": "DŁUGIE SPOJRZENIE",
+    "b": "Patrzcie sobie w oczy przez dwie minuty, z odległości dłoni. Możecie dotykać się tylko dłońmi.",
+    "n": null
+   },
+   "m2-37": {
+    "t": "KRÓTKI STRIPTIZ",
+    "b": "Minuta striptizu dla drugiej osoby, z muzyką albo bez. Nie trzeba kończyć: wystarczy prowokować.",
+    "n": "Śmiech dozwolony."
+   },
+   "m2-38": {
+    "t": "PRAWIE NA MIEJSCU",
+    "b": "Całuj drugą osobę od ust w dół, powoli. Kiedy już prawie dotrzesz, wróć w górę. Dwa razy.",
+    "n": null
+   },
+   "m2-39": {
+    "t": "GORĄCA PRAWDA",
+    "b": "Zadaj pytanie „tak albo nie” o to, czego druga osoba chce tej nocy. Za każde „tak” zdejmujesz jedną rzecz.",
+    "n": null
+   },
+   "m2-40": {
+    "t": "ZAWIĄZANE OCZY",
+    "b": "Zawiąż drugiej osobie oczy apaszką. Trzy minuty pocałunków i pieszczot w miejscach, których się nie spodziewa.",
+    "n": "Najpierw zapytaj, czy jest jej z tym dobrze."
+   },
+   "m2-41": {
+    "t": "PREZENT",
+    "b": "Wybierz jedną część ciała drugiej osoby i poświęć jej całą minutę, jakby to był prezent. Druga osoba nie może się ruszać.",
+    "n": null
+   },
+   "m2-42": {
+    "t": "LUSTRO DŁONI",
+    "b": "Jedno z was powoli pieści własne ciało. Drugie musi dokładnie powtarzać każdy ruch na jego ciele.",
+    "n": null
+   },
+   "m2-43": {
+    "t": "PRZEZ UBRANIE",
+    "b": "Dwie minuty pieszczot przez ubranie, gdzie tylko chcesz. Wsuwanie ręki pod spód zabronione.",
+    "n": "Materiał też rozpala."
+   },
+   "m2-44": {
+    "t": "WIADOMOŚĆ",
+    "b": "Napisz drugiej osobie SMS-a o tym, co ma się wydarzyć potem. Ona musi przeczytać go na głos.",
+    "n": null
+   },
+   "m2-45": {
+    "t": "WOLNY TANIEC",
+    "b": "Włącz wolną piosenkę i tańcz przytulając się do drugiej osoby, ocierając się biodrami. Nikomu nie wolno używać rąk.",
+    "n": null
+   },
+   "m2-46": {
+    "t": "LÓD W USTACH",
+    "b": "Weź kostkę lodu do ust i całuj szyję, pierś i pępek drugiej osoby. Zimno i ciepło.",
+    "n": null
+   },
+   "m2-47": {
+    "t": "SZEPTANA OBIETNICA",
+    "b": "Wyszepcz drugiej osobie, co zrobisz najpierw, kiedy ten etap się skończy. A potem dotrzymaj słowa.",
+    "n": null
+   },
+   "m3-20": {
+    "t": "OLEJEK",
+    "b": "Pięć minut masażu olejkiem po całym ciele drugiej osoby. Najpierw plecy, potem przód. Bez skrótów do oczywistego.",
+    "n": "Finał wybiera druga osoba."
+   },
+   "m3-21": {
+    "t": "UDA",
+    "b": "Trzy minuty całowania i pieszczenia wewnętrznej strony ud drugiej osoby. Bez docierania do środka.",
+    "n": "Czekanie to część przyjemności."
+   },
+   "m3-22": {
+    "t": "PROWADZĄCA DŁOŃ",
+    "b": "Druga osoba bierze twoją dłoń i prowadzi ją po swoim ciele, pokazując dokładnie, jak lubi być dotykana. Cztery minuty. Ty tylko się uczysz.",
+    "n": null
+   },
+   "m3-23": {
+    "t": "PATRZ NA MNIE",
+    "b": "Dotykaj się na oczach drugiej osoby przez pięć minut. Ona tylko patrzy, bez dotykania.",
+    "n": "To prezent, nie egzamin."
+   },
+   "m3-24": {
+    "t": "POWOLNY JĘZYK",
+    "b": "Bardzo powolny seks oralny przez trzy minuty: płaski język, długie ruchy, bez przyspieszania, nawet jeśli druga osoba prosi.",
+    "n": null
+   },
+   "m3-25": {
+    "t": "ALFABET",
+    "b": "Językiem albo palcami rysuj litery alfabetu na najwrażliwszym miejscu drugiej osoby. Ona daje znać, kiedy trafisz na jej ulubioną.",
+    "n": "Zostań przy zwycięskiej literze do końca."
+   },
+   "m3-26": {
+    "t": "DWA MIEJSCA",
+    "b": "Pobudzaj drugą osobę w dwóch miejscach naraz, obiema rękami, przez cztery minuty. Niech powie, które połączenie lubi najbardziej.",
+    "n": null
+   },
+   "m3-27": {
+    "t": "NA KRAWĘDZI",
+    "b": "Doprowadź drugą osobę dłońmi albo ustami prawie do orgazmu i przerwij. Powtórz trzy razy. Za czwartym razem nie przerywaj.",
+    "n": "Pytaj przy każdej rundzie."
+   },
+   "m3-28": {
+    "t": "JĘK",
+    "b": "Trzy minuty intymnych pieszczot. Zasada: osoba, która je dostaje, mówi na głos, co czuje. Niczego nie przemilcza.",
+    "n": null
+   },
+   "m3-29": {
+    "t": "SAME USTA",
+    "b": "Dwie minuty seksu oralnego samymi wargami, bez języka. Potem dwie minuty samym językiem. Druga osoba wybiera zwycięzcę.",
+    "n": null
+   },
+   "m3-30": {
+    "t": "CAŁE CIAŁO",
+    "b": "Całuj drugą osobę od stóp do głowy, nie pomijając żadnego odcinka. Pięć minut. Miejsca intymne nie są skrótem.",
+    "n": null
+   },
+   "m3-31": {
+    "t": "SKRZYŻOWANE DŁONIE",
+    "b": "Pieśćcie się nawzajem w tym samym czasie, twarzą w twarz, przez trzy minuty. Cały czas patrzcie sobie w oczy.",
+    "n": null
+   },
+   "m3-32": {
+    "t": "ZABAWKA",
+    "b": "Jeśli macie zabawkę, użyj jej na drugiej osobie przez cztery minuty, zgodnie z jej wskazówkami. Jeśli nie macie, użyj rąk i zapiszcie zakup na następny raz.",
+    "n": null
+   },
+   "m3-33": {
+    "t": "NACISK",
+    "b": "Wypróbuj dłonią trzy różne naciski na intymnych miejscach drugiej osoby: bardzo delikatny, średni i mocny. Ona wybiera, przy którym zostajesz.",
+    "n": null
+   },
+   "m3-34": {
+    "t": "MRUCZENIE",
+    "b": "Podczas seksu oralnego nuć piosenkę z zamkniętymi ustami. Wibracja zrobi resztę. Trzy minuty.",
+    "n": null
+   },
+   "m3-35": {
+    "t": "KĄPIEL Z POCAŁUNKÓW",
+    "b": "Druga osoba kładzie się na brzuchu. Całuj całe jej plecy, pośladki i tył nóg, bez pośpiechu.",
+    "n": null
+   },
+   "m3-36": {
+    "t": "KLEPSYDRA",
+    "b": "Trzy minuty bardzo powolnych intymnych pieszczot. Co minutę trochę przyspieszaj. Ostatnią na pełnych obrotach.",
+    "n": null
+   },
+   "m3-37": {
+    "t": "RUNDA UST",
+    "b": "Jedno pieści drugie ustami przez minutę, potem zamiana. Zmieniajcie się, aż ktoś poprosi, żeby nie przestawać.",
+    "n": null
+   },
+   "m3-38": {
+    "t": "ZAMKNIĘTE OCZY",
+    "b": "Druga osoba przez cztery minuty pozwala się dotykać z zamkniętymi oczami. Ty bez uprzedzenia zmieniasz dłonie, usta i oddech.",
+    "n": null
+   },
+   "m3-39": {
+    "t": "PROŚBA",
+    "b": "Druga osoba mówi na głos, jasnymi słowami, co masz jej teraz zrobić. Ty robisz dokładnie to.",
+    "n": "Jeśli się wstydzi, niech powie to na ucho."
+   },
+   "m3-40": {
+    "t": "BEZ POŚPIECHU",
+    "b": "Dziesięć minut seksu w żółwim tempie, jakbyście mieli cały czas świata. Przyspieszanie zabronione.",
+    "n": "Oddychajcie razem."
+   },
+   "m3-41": {
+    "t": "TRZY POZYCJE",
+    "b": "Kochajcie się w trzech różnych pozycjach. Każde wybiera jedną, trzecią wybieracie razem.",
+    "n": null
+   },
+   "m3-42": {
+    "t": "NIEZNAJOMI",
+    "b": "Właśnie poznaliście się w barze. Jedno zaprasza drugie do siebie. Odegrajcie tę scenę przez 15 minut, pod innymi imionami.",
+    "n": "Nikt nie wychodzi z roli."
+   },
+   "m3-43": {
+    "t": "WIĘCEJ ALBO WOLNIEJ",
+    "b": "Podczas seksu za każdym razem, gdy jedno powie „więcej”, drugie zwiększa intensywność. Gdy powie „wolniej”, zwalnia. Tylko te dwa słowa.",
+    "n": null
+   },
+   "m3-44": {
+    "t": "KTO RZĄDZI",
+    "b": "Ta karta daje ci kontrolę: decydujesz o pozycji, rytmie i o tym, kiedy koniec. Druga osoba może powiedzieć tylko „tak” albo hasło bezpieczeństwa.",
+    "n": null
+   },
+   "m3-45": {
+    "t": "POZA SYPIALNIĄ",
+    "b": "Przenieście się w inne miejsce w domu: kuchnia, kanapa, prysznic. Wybierzcie razem i idźcie od razu.",
+    "n": "Dobrze zasłońcie okna."
+   },
+   "m3-46": {
+    "t": "ANI DŹWIĘKU",
+    "b": "Dwie minuty seksu w absolutnej ciszy, jakby ktoś mógł was usłyszeć. Kto pierwszy wyda dźwięk, wybiera dla siebie słodką karę.",
+    "n": null
+   },
+   "m3-47": {
+    "t": "MASAŻYSTA",
+    "b": "Jedno jest masażystą, drugie klientem, który prosi o specjalną usługę. Improwizujcie od stołu do masażu, dokąd zajdziecie.",
+    "n": null
+   },
+   "m3-48": {
+    "t": "ŚWIŃSKIE SŁÓWKA",
+    "b": "Podczas seksu każde z was mówi na głos trzy rzeczy, które uwielbia, gdy robi mu je druga osoba. Bez łagodzenia.",
+    "n": null
+   },
+   "m3-49": {
+    "t": "Z ZASŁONIĘTYMI OCZAMI",
+    "b": "Osoba, która przyjmuje, ma zawiązane oczy przez pięć minut seksu. Nie wie, co będzie dalej.",
+    "n": "Wcześniej ustalcie hasło bezpieczeństwa."
+   },
+   "m3-50": {
+    "t": "SZYBKI NUMEREK",
+    "b": "Macie pięć minut, ani minuty więcej, jakby ktoś zaraz miał wrócić. Wszystko wolno, tylko nie rozbierać się do końca.",
+    "n": null
+   },
+   "m3-51": {
+    "t": "DWA ORGAZMY",
+    "b": "Cel: osoba, która przyjmuje, dochodzi tej nocy dwa razy. Za drugim razem inną techniką niż za pierwszym.",
+    "n": "Bez presji: droga też się liczy."
+   },
+   "m3-52": {
+    "t": "PRZERWA W POŁOWIE",
+    "b": "W samym środku seksu zatrzymajcie się całkiem na minutę, nie odrywając się od siebie, tylko się całując. Gdy minuta minie, wróćcie z większą ochotą niż wcześniej.",
+    "n": "Przerwa podnosi temperaturę."
+   },
+   "m3-53": {
+    "t": "NAUCZYCIEL",
+    "b": "Jedno uczy drugie krok po kroku, jak sprawiać mu przyjemność, jakby to była pierwsza lekcja. Uczeń robi notatki dłońmi.",
+    "n": null
+   },
+   "m3-54": {
+    "t": "ZMIANA WARTY",
+    "b": "Co dwie minuty zmienia się osoba, która rządzi. Ona wybiera pozycję i rytm. Grajcie, aż ktoś się podda.",
+    "n": null
+   },
+   "m3-55": {
+    "t": "ZAPALONE ŚWIATŁO",
+    "b": "Tym razem przy zapalonym świetle, patrząc na siebie przez cały czas. Żadnego chowania się.",
+    "n": "Jeśli to trudne, zacznijcie od przyciemnionego światła."
+   },
+   "m3-56": {
+    "t": "POD DRZWIAMI",
+    "b": "Na stojąco, przy drzwiach albo ścianie, tak długo, jak wytrzymają nogi. Potem kończycie w łóżku.",
+    "n": null
+   },
+   "m3-57": {
+    "t": "NAGRODA",
+    "b": "Kto doszedł pierwszy przy poprzedniej karcie, albo kogo wylosujecie, dostaje dziesięć minut poświęconych tylko jego przyjemności.",
+    "n": "Druga osoba nie prosi o nic w zamian."
+   },
+   "m3-58": {
+    "t": "LUSTRO W SZAFIE",
+    "b": "Stańcie przed dużym lustrem i kochajcie się, patrząc na swoje odbicie i nie spuszczając tam z siebie wzroku.",
+    "n": null
+   },
+   "m3-59": {
+    "t": "CIĄGŁE TAK",
+    "b": "Dziesięć minut, w których jedyne dozwolone słowo to „tak”. Każde „tak” prosi o więcej. Hasło bezpieczeństwa nadal obowiązuje.",
+    "n": null
+   },
+   "m3-60": {
+    "t": "DZISIEJSZA FANTAZJA",
+    "b": "Wybierzcie jedną z fantazji, które wyznaliście w Wyznaniach, i przenieście ją teraz do łóżka, w wersji, która pasuje wam obojgu.",
+    "n": null
+   },
+   "m3-61": {
+    "t": "DO SAMEGO KOŃCA",
+    "b": "Bez kart, bez zasad, bez zegara. Tym razem, aż oboje skończycie. Potem długi przytulas.",
+    "n": null
+   },
+   "m4-17": {
+    "t": "ŁYŻECZKA",
+    "b": "Leżycie na boku, jedno za drugim. Osoba penetrująca wchodzi od tyłu i obejmuje drugą w talii.",
+    "n": "Idealna, żeby iść powoli i całować szyję."
+   },
+   "m4-18": {
+    "t": "LOTOS",
+    "b": "Osoba penetrująca siedzi po turecku. Osoba przyjmująca siada na niej, twarzą w twarz, oplatając ją nogami.",
+    "n": "Bardzo intymna: patrzcie sobie w oczy."
+   },
+   "m4-19": {
+    "t": "ODWRÓCONA AMAZONKA",
+    "b": "Osoba penetrująca leży na plecach. Osoba przyjmująca siada na niej tyłem i nadaje rytm, opierając dłonie na jej udach.",
+    "n": "Osoba na dole ma wolne ręce do pleców i pośladków."
+   },
+   "m4-20": {
+    "t": "KOWADŁO",
+    "b": "Osoba przyjmująca leży na plecach i przyciąga kolana do piersi. Osoba penetrująca układa się na niej, przodem.",
+    "n": "Bardzo głęboka: zacznijcie powoli."
+   },
+   "m4-21": {
+    "t": "GWIAZDA",
+    "b": "Osoba przyjmująca leży na plecach, jedna noga wyprostowana, druga zgięta. Osoba penetrująca wchodzi z boku, po skosie.",
+    "n": "Wygodna i łatwa do utrzymania długo."
+   },
+   "m4-22": {
+    "t": "NA KRAWĘDZI ŁÓŻKA",
+    "b": "Osoba przyjmująca leży na plecach z biodrami na krawędzi łóżka i nogami na ramionach drugiej, która stoi.",
+    "n": "Wysokość łóżka to podstawa."
+   },
+   "m4-23": {
+    "t": "ŻABKA",
+    "b": "Osoba przyjmująca leży na brzuchu z lekko rozchylonymi nogami. Osoba penetrująca kładzie się na niej, oparta na przedramionach.",
+    "n": "Poduszka pod biodrami zmienia wszystko."
+   },
+   "m4-24": {
+    "t": "TACZKA",
+    "b": "Osoba przyjmująca opiera dłonie o podłogę. Osoba penetrująca, na stojąco, trzyma jej nogi na wysokości swojej talii.",
+    "n": "Krótka i zabawna. Lepiej na dywanie."
+   },
+   "m4-25": {
+    "t": "KRZESŁO",
+    "b": "Osoba penetrująca siada na stabilnym krześle. Osoba przyjmująca siada na niej tyłem, ze stopami na podłodze.",
+    "n": "Osoba z tyłu może pieścić cały przód."
+   },
+   "m4-26": {
+    "t": "MOTYL",
+    "b": "Osoba przyjmująca leży na krawędzi stołu albo łóżka, z uniesionymi biodrami. Osoba penetrująca, na stojąco, przytrzymuje jej biodra.",
+    "n": "Podłóżcie ręcznik albo poduszkę."
+   },
+   "m4-27": {
+    "t": "MOSTEK",
+    "b": "Osoba penetrująca leży na plecach ze zgiętymi kolanami. Osoba przyjmująca siada na niej przodem do jej stóp i opiera ręce z tyłu.",
+    "n": "Zmieniajcie kąt, przenosząc ciężar."
+   },
+   "m4-28": {
+    "t": "UŚCISK",
+    "b": "Siedzicie na łóżku, twarzą w twarz. Osoba przyjmująca siada na udach drugiej i mocno się obejmujecie.",
+    "n": "Więcej tarcia niż ruchu: idealna dla łechtaczki."
+   },
+   "m4-29": {
+    "t": "ŁUK",
+    "b": "Osoba penetrująca klęczy, siedząc na piętach. Osoba przyjmująca siada na niej tyłem i odchyla się, opierając o jej pierś.",
+    "n": "Ręce z tyłu mają pełną swobodę."
+   },
+   "m4-30": {
+    "t": "WINDA",
+    "b": "Na stojąco osoba przyjmująca stawia jedną stopę na krześle albo krawędzi łóżka. Osoba penetrująca wchodzi od przodu.",
+    "n": "Pomaga wyrównać różnicę wzrostu."
+   },
+   "m4-31": {
+    "t": "POCAŁUNEK NA KANAPIE",
+    "b": "Osoba, która dostaje pieszczoty ustami, siada na brzegu kanapy z rozchylonymi nogami. Druga klęka na podłodze, na poduszce.",
+    "n": "Najpierw wygoda: chrońcie kolana."
+   },
+   "m4-32": {
+    "t": "NA PIESKA NA STOJĄCO",
+    "b": "Osoba przyjmująca stoi i pochyla się do przodu, dłońmi opierając się o łóżko. Osoba penetrująca stoi za nią.",
+    "n": "Jedna dłoń na biodrze, druga wolna do pieszczot."
+   },
+   "m4-33": {
+    "t": "ŚWIECA",
+    "b": "Osoba przyjmująca leży na plecach i opiera obie wyprostowane nogi na jednym ramieniu drugiej, która klęczy.",
+    "n": "Złączone nogi wzmacniają tarcie."
+   },
+   "m4-34": {
+    "t": "69 NA BOKU",
+    "b": "Leżycie na boku, w przeciwnych kierunkach, każde z głową na wysokości intymnych miejsc drugiego. Udo drugiej osoby służy za poduszkę.",
+    "n": "Wygodniejsza i dłuższa niż klasyczna 69."
+   },
+   "m4-35": {
+    "t": "RZYMIANKA",
+    "b": "Osoba penetrująca leży na plecach. Osoba przyjmująca siada na niej przodem i pochyla się, aż oprze pierś o jej pierś.",
+    "n": "Pocałunki, tarcie i krótkie ruchy."
+   },
+   "m4-36": {
+    "t": "AKROBACJA",
+    "b": "Osoba przyjmująca leży na plecach i unosi biodra, podpierając dłońmi dół pleców. Osoba penetrująca klęczy i ją przytrzymuje.",
+    "n": "Tylko jeśli oboje macie energię. Krótka, ale intensywna."
+   },
+   "z05": {
+    "t": "SŁOWO NA DZIŚ",
+    "b": "Każde z was streszcza tę noc jednym słowem. Potem wyjaśnijcie, dlaczego je wybraliście.",
+    "n": null
+   },
+   "z06": {
+    "t": "OSTATNIA CZUŁOŚĆ",
+    "b": "Zapytaj drugą osobę, gdzie chce dostać ostatniego całusa przed snem, i daj go jej.",
+    "n": null
+   },
+   "z07": {
+    "t": "DZIĘKUJĘ ZA",
+    "b": "Powiedz drugiej osobie „dziękuję za…” i dokończ czymś konkretnym z tej nocy.",
+    "n": "Patrząc jej w oczy."
+   },
+   "z08": {
+    "t": "NASTĘPNA NOC",
+    "b": "Wybierzcie od razu dzień następnej nocy i zapiszcie go w telefonie. Nadajcie wydarzeniu sekretną nazwę.",
+    "n": null
+   },
+   "z09": {
+    "t": "WSPÓLNY ODDECH",
+    "b": "Połóżcie się przytuleni i oddychajcie w tym samym rytmie przez dwie minuty, bez słowa. Pozwólcie ciałom uspokoić się razem.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10 000 Sekretów",
+    "sub": "Pytania, by poznać się do ostatniego zakamarka."
+   },
+   "sincensura": {
+    "nombre": "Tryb Bez Cenzury",
+    "sub": "Te same noce, zero filtra."
+   },
+   "afterdark": {
+    "nombre": "Talia Po Zmroku",
+    "sub": "Karty na chwilę, gdy gasną światła."
+   },
+   "sinlimites": {
+    "nombre": "Talia Bez Granic",
+    "sub": "Dla par, które mają już za sobą wszystko."
+   },
+   "kamasutra": {
+    "nombre": "Kamasutra Premium",
+    "sub": "30 pozycji wyjaśnionych krok po kroku."
+   },
+   "reto30": {
+    "nombre": "Wyzwanie 30 nocy",
+    "sub": "Jedna karta na każdą noc przez cały miesiąc."
+   }
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "por_etapa_posiciones": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11",
+     "m1-16",
+     "m1-17",
+     "m1-18",
+     "m1-19",
+     "m1-20",
+     "m1-21",
+     "m1-22",
+     "m1-23",
+     "m1-24",
+     "m1-25",
+     "m1-26"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15",
+     "m1-27",
+     "m1-28",
+     "m1-29",
+     "m1-30",
+     "m1-31",
+     "m1-32",
+     "m1-33",
+     "m1-34",
+     "m1-35",
+     "m1-36",
+     "m1-37",
+     "m1-38",
+     "m1-39",
+     "m1-40",
+     "m1-41",
+     "m1-42",
+     "m1-43",
+     "m1-44",
+     "m1-45",
+     "m1-46"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07",
+     "m2-16",
+     "m2-17",
+     "m2-18",
+     "m2-19",
+     "m2-20",
+     "m2-21",
+     "m2-22",
+     "m2-23",
+     "m2-24",
+     "m2-25",
+     "m2-26",
+     "m2-27",
+     "m2-28",
+     "m2-29",
+     "m2-30"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15",
+     "w01",
+     "m2-31",
+     "m2-32",
+     "m2-33",
+     "m2-34",
+     "m2-35",
+     "m2-36",
+     "m2-37",
+     "m2-38",
+     "m2-39",
+     "m2-40",
+     "m2-41",
+     "m2-42",
+     "m2-43",
+     "m2-44",
+     "m2-45",
+     "m2-46",
+     "m2-47"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12",
+     "w04",
+     "m3-20",
+     "m3-21",
+     "m3-22",
+     "m3-23",
+     "m3-24",
+     "m3-25",
+     "m3-26",
+     "m3-27",
+     "m3-28",
+     "m3-29",
+     "m3-30",
+     "m3-31",
+     "m3-32",
+     "m3-33",
+     "m3-34",
+     "m3-35",
+     "m3-36",
+     "m3-37",
+     "m3-38",
+     "m3-39"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16",
+     "w02",
+     "w03",
+     "w05",
+     "w06",
+     "w07",
+     "w08",
+     "m3-40",
+     "m3-41",
+     "m3-42",
+     "m3-43",
+     "m3-44",
+     "m3-45",
+     "m3-46",
+     "m3-47",
+     "m3-48",
+     "m3-49",
+     "m3-50",
+     "m3-51",
+     "m3-52",
+     "m3-53",
+     "m3-54",
+     "m3-55",
+     "m3-56",
+     "m3-57",
+     "m3-58",
+     "m3-59",
+     "m3-60",
+     "m3-61"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09",
+     "m4-17",
+     "m4-18",
+     "m4-19",
+     "m4-20",
+     "m4-21",
+     "m4-22",
+     "m4-23",
+     "m4-24",
+     "m4-25",
+     "m4-26",
+     "m4-27",
+     "m4-28",
+     "m4-29",
+     "m4-30",
+     "m4-31",
+     "m4-32",
+     "m4-33",
+     "m4-34",
+     "m4-35",
+     "m4-36"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z05",
+     "z06",
+     "z07",
+     "z08",
+     "z09",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   },
+   "w01": {
+    "q": "A"
+   },
+   "w02": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "w03": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "w04": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral",
+     "accesorios"
+    ]
+   },
+   "w05": {
+    "q": "D",
+    "fl": 3
+   },
+   "w06": {
+    "q": "D",
+    "s": 45,
+    "fl": 3
+   },
+   "w07": {
+    "q": "A",
+    "fl": 3
+   },
+   "w08": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "h11": {
+    "q": "T"
+   },
+   "h12": {
+    "q": "D",
+    "s": 60
+   },
+   "h13": {
+    "q": "T"
+   },
+   "h14": {
+    "q": "A"
+   },
+   "h15": {
+    "q": "T"
+   },
+   "h16": {
+    "q": "D"
+   },
+   "h17": {
+    "q": "T"
+   },
+   "h18": {
+    "q": "A"
+   },
+   "m1-16": {
+    "q": "T"
+   },
+   "m1-17": {
+    "q": "D"
+   },
+   "m1-18": {
+    "q": "T"
+   },
+   "m1-19": {
+    "q": "T"
+   },
+   "m1-20": {
+    "q": "A"
+   },
+   "m1-21": {
+    "q": "T"
+   },
+   "m1-22": {
+    "q": "T"
+   },
+   "m1-23": {
+    "q": "D"
+   },
+   "m1-24": {
+    "q": "T"
+   },
+   "m1-25": {
+    "q": "A"
+   },
+   "m1-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m1-27": {
+    "q": "T"
+   },
+   "m1-28": {
+    "q": "T"
+   },
+   "m1-29": {
+    "q": "T"
+   },
+   "m1-30": {
+    "q": "T"
+   },
+   "m1-31": {
+    "q": "A"
+   },
+   "m1-32": {
+    "q": "T"
+   },
+   "m1-33": {
+    "q": "T"
+   },
+   "m1-34": {
+    "q": "T"
+   },
+   "m1-35": {
+    "q": "A"
+   },
+   "m1-36": {
+    "q": "T"
+   },
+   "m1-37": {
+    "q": "T"
+   },
+   "m1-38": {
+    "q": "T"
+   },
+   "m1-39": {
+    "q": "T"
+   },
+   "m1-40": {
+    "q": "T"
+   },
+   "m1-41": {
+    "q": "T"
+   },
+   "m1-42": {
+    "q": "T"
+   },
+   "m1-43": {
+    "q": "T"
+   },
+   "m1-44": {
+    "q": "T"
+   },
+   "m1-45": {
+    "q": "A"
+   },
+   "m1-46": {
+    "q": "T"
+   },
+   "m2-16": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-17": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-18": {
+    "q": "A"
+   },
+   "m2-19": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-20": {
+    "q": "A"
+   },
+   "m2-21": {
+    "q": "A"
+   },
+   "m2-22": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-23": {
+    "q": "A"
+   },
+   "m2-24": {
+    "q": "A",
+    "s": 240
+   },
+   "m2-25": {
+    "q": "A"
+   },
+   "m2-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-27": {
+    "q": "A"
+   },
+   "m2-28": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-29": {
+    "q": "A"
+   },
+   "m2-30": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-31": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-32": {
+    "q": "A"
+   },
+   "m2-33": {
+    "q": "D",
+    "s": 60
+   },
+   "m2-34": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-35": {
+    "q": "A"
+   },
+   "m2-36": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-37": {
+    "q": "A",
+    "s": 60
+   },
+   "m2-38": {
+    "q": "A"
+   },
+   "m2-39": {
+    "q": "T"
+   },
+   "m2-40": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-41": {
+    "q": "A"
+   },
+   "m2-42": {
+    "q": "D"
+   },
+   "m2-43": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-44": {
+    "q": "A"
+   },
+   "m2-45": {
+    "q": "A",
+    "s": 90
+   },
+   "m2-46": {
+    "q": "A",
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m2-47": {
+    "q": "A"
+   },
+   "m3-20": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-21": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-22": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-23": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-24": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-25": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-26": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-27": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-28": {
+    "q": "T",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-29": {
+    "q": "A",
+    "s": 120,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-30": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-31": {
+    "q": "D",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-32": {
+    "q": "A",
+    "s": 240,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-33": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-34": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-35": {
+    "q": "A",
+    "fl": 2
+   },
+   "m3-36": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-37": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-38": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-39": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-40": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "m3-41": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-42": {
+    "q": "D",
+    "s": 900,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-43": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-44": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-45": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-46": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "m3-47": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-48": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-49": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-50": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-51": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-52": {
+    "q": "D",
+    "s": 60,
+    "fl": 3
+   },
+   "m3-53": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-54": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-55": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-56": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m3-57": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-58": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-59": {
+    "q": "D",
+    "s": 600,
+    "fl": 4
+   },
+   "m3-60": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-61": {
+    "q": "D",
+    "fl": 4
+   },
+   "m4-17": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-18": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-19": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-20": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-21": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-22": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-23": {
+    "q": "D",
+    "pl": 3,
+    "df": 1
+   },
+   "m4-24": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-25": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-26": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-27": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-28": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-29": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-30": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-31": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-32": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-33": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-34": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-35": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-36": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "z05": {
+    "q": "T"
+   },
+   "z06": {
+    "q": "A"
+   },
+   "z07": {
+    "q": "T"
+   },
+   "z08": {
+    "q": "D"
+   },
+   "z09": {
+    "q": "D",
+    "s": 120
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "8fa2005dbc23920001f1acadc7fa77b069311a5b222d23738fa39e34ca88ec51"
+   ],
+   "sincensura": [
+    "fe9b6925d6d89c984c1043347f2cf9b87208494157b917616ef1b4f8f2591cc9"
+   ],
+   "afterdark": [
+    "3006b6c1fc0628f8d0c1c0352ee81f537972fd013d286bab201a4ec712750ad1"
+   ],
+   "sinlimites": [
+    "bfd337fb4a3a9c5ac4f7293dfc9f3eb604f458172dfc1b5240f6f7fba6c08ef2"
+   ],
+   "todo": [
+    "8bfaa28e62c8a5a1e63bc7d4da023604d0fe9cdca6f9c0d1664f6cf13bf555d5"
+   ]
+  },
+  "extras_visibles": false,
+  "por_etapa_cierre": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  }
+ },
+ "extras": {
+  "secretos": {
+   "tit": "10 000 Sekretów",
+   "lema": "30 sekretów. 30 wyzwań.",
+   "jak": {
+    "p": [
+     "Każda karta skrywa sekret — taki, jaki pary zachowują tylko dla siebie.",
+     "Czytajcie je na zmianę, na głos i powoli.",
+     "Potem wyzwanie: zróbcie je jeszcze dziś albo umówcie się na konkretny dzień.",
+     "Najpierw ustalcie hasło bezpieczeństwa. Gdy padnie, wszystko się zatrzymuje."
+    ],
+    "i": "Przeczytaj. Poczuj. I zrób to po swojemu."
+   },
+   "cartas": [
+    {
+     "t": "HOTEL|WE WŁASNYM|MIEŚCIE",
+     "q": "Zarezerwowaliśmy hotel dziesięć minut od domu. Zameldowaliśmy się osobno. Spotkaliśmy się przy barze jak nieznajomi.",
+     "d": "Zaplanujcie własną noc nieznajomych jeszcze w tym miesiącu."
+    },
+    {
+     "t": "LIST",
+     "q": "Napisałam mu list, w którym opisałam wszystko, co chciałam, żeby mi zrobił. Przeczytał go na głos… a potem zrobił to wszystko.",
+     "d": "Napisz swój jeszcze dziś."
+    },
+    {
+     "t": "LUSTRO",
+     "q": "Nigdy wcześniej nie patrzyłam na nas z boku. Za pierwszym razem nie mogłam oderwać wzroku. Dziś naprzeciw naszego łóżka wisi lustro.",
+     "d": "Znajdźcie lustro."
+    },
+    {
+     "t": "POWRÓT|DO DOMU",
+     "q": "Po weselu wyszeptała mi do ucha, co zrobi, kiedy wrócimy do domu. Najdłuższe dwadzieścia minut mojego życia.",
+     "d": "Wyszeptaj obietnicę. I każ czekać godzinę."
+    },
+    {
+     "t": "LISTA",
+     "q": "Każde z nas zapisało pięć rzeczy, których pragnęło, ale nigdy się do tego nie przyznało. Trzy były takie same.",
+     "d": "Napiszcie swoje listy. Zamieńcie się nimi. Zakreślcie to, co się powtarza."
+    },
+    {
+     "t": "BUDZIK",
+     "q": "Obudził mnie powoli, ustami, zanim zadzwonił budzik. Wciąż o tym myślę.",
+     "d": "Nastaw budzik dwadzieścia minut wcześniej."
+    },
+    {
+     "t": "PARA",
+     "q": "Zaparowaliśmy każde lustro w łazience. Woda zrobiła się zimna. Nawet tego nie zauważyliśmy.",
+     "d": "Weźcie dziś razem prysznic. Bez pośpiechu."
+    },
+    {
+     "t": "ZDJĘCIE",
+     "q": "O piętnastej wysłała mi jedno zdjęcie. Tylko obojczyk. Do końca dnia nie mogłem się skupić.",
+     "d": "Jutro wyślij subtelne zdjęcie. Akurat tyle, ile trzeba."
+    },
+    {
+     "t": "POD STOŁEM",
+     "q": "Jego dłoń na moim kolanie przez całą kolację. Żadne z nas nie tknęło deseru.",
+     "d": "Na następnej kolacji na mieście: jedna dłoń, cały wieczór."
+    },
+    {
+     "t": "PIERWSZA|OPASKA",
+     "q": "Kiedy pierwszy raz zasłoniła mi oczy, każdy dotyk był jak ten pierwszy.",
+     "d": "Zakładajcie opaskę na zmianę."
+    },
+    {
+     "t": "NASZA|PIOSENKA",
+     "q": "Jest jedna piosenka, której nie możemy już słuchać przy ludziach. Wiecie dlaczego.",
+     "d": "Wybierzcie dziś swoją piosenkę."
+    },
+    {
+     "t": "WIADOMOŚĆ|GŁOSOWA",
+     "q": "Był w podróży. Wysłałam mu wiadomość głosową, której nie mógł odsłuchać na lotnisku.",
+     "d": "Nagraj taką. Wyślij, kiedy druga osoba będzie sama."
+    },
+    {
+     "t": "KTOŚ INNY",
+     "q": "Na jedną noc byłam kimś innym. Nowe imię, nowy głos, nowe zasady. Był zachwycony, że mógł ją poznać.",
+     "d": "Przedstaw się jako ktoś nowy."
+    },
+    {
+     "t": "KUCHNIA",
+     "q": "Kolacja się spaliła. Zdecydowanie było warto.",
+     "d": "Zacznij coś, kiedy gotujecie."
+    },
+    {
+     "t": "JESZCZE NIE",
+     "q": "Za pierwszym razem odmówiłem. Nigdy nie naciskała. Pół roku później to ja poprosiłem.",
+     "d": "Wyznajcie sobie po jednym „jeszcze nie” — bez żadnej presji."
+    },
+    {
+     "t": "ŚWIECA",
+     "q": "Ciepły wosk ze świecy do masażu, kropla po kropli, wzdłuż moich pleców. Nie wiedziałam, że tak bardzo mi się to spodoba.",
+     "d": "Spróbujcie świecy do masażu — najpierw sprawdźcie ją na nadgarstku."
+    },
+    {
+     "t": "BALKON",
+     "q": "Na początku tylko pocałunki. Pod nami światła miasta. To uczucie, że ktoś prawie nas widzi, sprawiło, że nie mogliśmy przestać.",
+     "d": "Dziś w nowym miejscu — prywatnie, ale nie w waszym łóżku."
+    },
+    {
+     "t": "TYDZIEŃ|CZEKANIA",
+     "q": "Umówiliśmy się: tydzień bez seksu. Tylko dotyk i drażnienie się. Siódmy dzień był najlepszą nocą naszego życia.",
+     "d": "Spróbujcie przez trzy dni. Tylko drażnienie."
+    },
+    {
+     "t": "ZGASZONE|ŚWIATŁO",
+     "q": "W ciemności w końcu opowiedziałam mu o swojej fantazji. Zapalił światło i powiedział: pokaż mi.",
+     "d": "Zgaście światło. Wyznajcie jedną."
+    },
+    {
+     "t": "JEGO KRAWAT",
+     "q": "Jego krawat na moich nadgarstkach. Na tyle luźno, że mogłam się uwolnić. Nie chciałam.",
+     "d": "Wybierzcie coś miękkiego. Zawiążcie luźno."
+    },
+    {
+     "t": "DRUGA W NOCY",
+     "q": "Dom wynajęty na weekend. Prywatny basen o drugiej w nocy. Bez strojów kąpielowych. Do dziś o tym mówimy.",
+     "d": "Zaplanujcie wyjazd na weekend z jedną sekretną zasadą."
+    },
+    {
+     "t": "WSKAZÓWKI",
+     "q": "Powiedziała mi dokładnie gdzie, jak szybko i jak mocno. Najlepszy seks w naszym małżeństwie — bo w końcu wiedziałem.",
+     "d": "Dziś ty dajesz wskazówki. Na głos."
+    },
+    {
+     "t": "LÓD",
+     "q": "Kostka lodu. Jego usta. I znowu lód. Straciłam rachubę, ile razy.",
+     "d": "Sięgnijcie po pojemnik z lodem."
+    },
+    {
+     "t": "MASAŻ, KTÓRY|NIM NIE BYŁ",
+     "q": "Zaczęło się od prawdziwego masażu. Po dziesięciu minutach żadne z nas już o tym nie pamiętało.",
+     "d": "Zaproponuj prawdziwy masaż. Zobaczcie, ile wytrzyma."
+    },
+    {
+     "t": "PIERWSZE|WIADOMOŚCI",
+     "q": "Przeczytaliśmy jeszcze raz nasze pierwsze wiadomości z czasów, kiedy się poznaliśmy. A potem odtworzyliśmy naszą pierwszą noc.",
+     "d": "Przewińcie razem do samego początku."
+    },
+    {
+     "t": "NIC POD SPODEM",
+     "q": "Założyłam sukienkę, a pod nią nic. Powiedziałam mu o tym w połowie przyjęcia.",
+     "d": "Ukryj sekret pod ubraniem. Zdradź go we właściwej chwili."
+    },
+    {
+     "t": "ODPUŚCIĆ",
+     "q": "Zawsze to ja mam kontrolę. Pewnej nocy pozwoliłam mu prowadzić — całkowicie. Nigdy nie czułam się tak wolna.",
+     "d": "Kto zwykle prowadzi, dziś daje się prowadzić."
+    },
+    {
+     "t": "21:00",
+     "q": "W południe napisała do mnie: „Dziś. 21:00. Bądź gotowy”. Nic więcej. Najdłuższe popołudnie mojego życia.",
+     "d": "Wyślij zaproszenie. Bez szczegółów."
+    },
+    {
+     "t": "W KOŃCU SAMI",
+     "q": "Zawsze byliśmy cicho — dzieci, sąsiedzi, przyzwyczajenie. Pierwszej nocy, kiedy zostaliśmy sami, nie powstrzymywaliśmy niczego.",
+     "d": "Dziś nie tłumcie ani jednego dźwięku."
+    },
+    {
+     "t": "ZESZYT",
+     "q": "Prowadzimy zeszyt. Za każdym razem, gdy próbujemy czegoś nowego, zapisujemy to. Jest już prawie pełny.",
+     "d": "Zacznijcie swój dziś. Strona pierwsza: ta gra."
+    }
+   ]
+  },
+  "sincensura": {
+   "tit": "Tryb Bez Cenzury",
+   "lema": "Twoje 3 talie, doprowadzone do granic.",
+   "jak": {
+    "p": [
+     "Ta talia odblokowuje nieocenzurowaną stronę waszych talii Rozgrzewka, Akcja i Pozycje.",
+     "Grajcie nią osobno albo wtasujcie każdą część do jej talii.",
+     "Wyciągnij kartę, przeczytaj ją na głos i wykonaj co do joty.",
+     "Najpierw ustalcie hasło bezpieczeństwa. Gdy padnie, wszystko się zatrzymuje."
+    ],
+    "i": "Ta sama gra, którą znacie. Bez żadnych hamulców."
+   },
+   "cartas": [
+    {
+     "t": "10 MINUT|BEZ RĄK",
+     "c": "Rozgrzewka",
+     "p": [
+      "Pełne dziesięć minut pocałunków i dotyku — bez użycia rąk. Tylko usta, skóra i oddech."
+     ],
+     "i": "Każde użycie rąk kosztuje jedną część garderoby."
+    },
+    {
+     "t": "ZERO|CENTYMETRÓW",
+     "c": "Rozgrzewka",
+     "p": [
+      "Podejdźcie blisko. Jeszcze bliżej. Skóra przy skórze, usta o oddech od siebie.",
+      "Nie wolno się całować. Nie wolno przestać się dotykać."
+     ],
+     "i": "Kto pierwszy pocałuje, rozbiera drugą osobę."
+    },
+    {
+     "t": "ROZBIERANIE|W ZWOLNIONYM|TEMPIE",
+     "c": "Rozgrzewka",
+     "p": [
+      "Rozbierajcie się nawzajem, jedna rzecz naraz — pełna minuta na każdą.",
+      "Całujcie każdy odsłonięty centymetr."
+     ],
+     "i": "Niczego nie wolno przyspieszać."
+    },
+    {
+     "t": "FANTAZJA|NA GŁOS",
+     "c": "Rozgrzewka",
+     "p": [
+      "Opisz ze szczegółami, co dokładnie zrobisz dziś drugiej osobie.",
+      "Nie może cię dotknąć, dopóki nie skończysz."
+     ],
+     "i": "Nie spiesz się."
+    },
+    {
+     "t": "MAPA|CAŁEGO CIAŁA",
+     "c": "Rozgrzewka",
+     "p": [
+      "Druga osoba leży nieruchomo. Całuj ją od kostek aż po szyję, nie omijając żadnego miejsca…"
+     ],
+     "i": "…zwłaszcza tych pomiędzy."
+    },
+    {
+     "t": "DRAŻNIENIE|BEZ LITOŚCI",
+     "c": "Rozgrzewka",
+     "p": [
+      "Dotykaj wszędzie, tylko nie tam, gdzie druga osoba pragnie najbardziej.",
+      "Pięć minut."
+     ],
+     "i": "Jeśli zacznie błagać, dodaj jeszcze jedną."
+    },
+    {
+     "t": "POWOLNY|STRIPTIZ",
+     "c": "Rozgrzewka",
+     "p": [
+      "Włączcie piosenkę. Rozbierz się dla drugiej osoby, powoli, patrząc jej w oczy."
+     ],
+     "i": "Patrzeć wolno. Dotykać — nie."
+    },
+    {
+     "t": "GORĄCY|ODDECH",
+     "c": "Rozgrzewka",
+     "p": [
+      "Zasłoń drugiej osobie oczy. Oddychaj powoli nad jej szyją, piersią, brzuchem i udami — nie dotykając skóry."
+     ],
+     "i": "Niech oczekiwanie zrobi swoje."
+    },
+    {
+     "t": "SZCZERA|ODPOWIEDŹ",
+     "c": "Rozgrzewka",
+     "p": [
+      "Zapytajcie się nawzajem: „Czego od dawna chcesz spróbować, ale wstydzisz się o to poprosić?”",
+      "Odpowiedzcie szczerze."
+     ],
+     "i": "A potem zdecydujcie, czy to dziś."
+    },
+    {
+     "t": "ŚLADY",
+     "c": "Rozgrzewka",
+     "p": [
+      "Wybierz trzy miejsca na ciele drugiej osoby. Całuj każde powoli, na tyle długo, by zostało wspomnienie."
+     ],
+     "i": "Tylko tam, gdzie da się je ukryć."
+    },
+    {
+     "t": "MARATON|ORALNY",
+     "c": "Akcja",
+     "p": [
+      "Pieśćcie się ustami na zmianę. Pięć minut każde, trzy rundy."
+     ],
+     "i": "Nikt nie kończy przed ostatnią rundą."
+    },
+    {
+     "t": "PODWÓJNA|STYMULACJA|BEZ PRZERWY",
+     "c": "Akcja",
+     "p": [
+      "Podczas penetracji dodaj ciągłą stymulację dłonią — dwa rytmy naraz."
+     ],
+     "i": "Nie przestawajcie ani na chwilę, dopóki któreś z was nie wytrzyma."
+    },
+    {
+     "t": "ODLICZANIE",
+     "c": "Akcja",
+     "p": [
+      "Zacznijcie od stu. Odliczajcie na głos, jedna liczba na jedno pchnięcie.",
+      "Co dziesięć zmieńcie tempo."
+     ],
+     "i": "Zero jest obowiązkowe."
+    },
+    {
+     "t": "NA SAMEJ|KRAWĘDZI",
+     "c": "Akcja",
+     "p": [
+      "Doprowadź drugą osobę na krawędź pięć razy. Za każdym razem przerwij tuż przed."
+     ],
+     "i": "Za szóstym razem… nie przerywaj."
+    },
+    {
+     "t": "JEDEN ROZKAZ|NA MINUTĘ",
+     "c": "Akcja",
+     "p": [
+      "Nastawcie minutnik. Co minutę osoba na dole wydaje nowy rozkaz: szybciej, wolniej, głębiej, mocniej, stop."
+     ],
+     "i": "Wykonujcie natychmiast."
+    },
+    {
+     "t": "DRUGA|RUNDA",
+     "c": "Akcja",
+     "p": [
+      "Po pierwszym orgazmie nie róbcie przerwy dłuższej niż dwie minuty. Dłonie, usta, cokolwiek —"
+     ],
+     "i": "aż do drugiej rundy."
+    },
+    {
+     "t": "KAŻDY POKÓJ",
+     "c": "Akcja",
+     "p": [
+      "Trzy pokoje. Trzy minuty w każdym."
+     ],
+     "i": "Nikt nie kończy, dopóki nie przejdziecie przez wszystkie trzy."
+    },
+    {
+     "t": "PEŁNY WIDOK",
+     "c": "Akcja",
+     "p": [
+      "Wszystkie światła zapalone. Bez kołdry, bez ukrywania się, bez zamykania oczu.",
+      "Kochajcie się, widząc siebie w całości."
+     ],
+     "i": "Patrzcie na wszystko."
+    },
+    {
+     "t": "GŁOŚNO",
+     "c": "Akcja",
+     "p": [
+      "Dziś niczego nie tłumicie. Każdy dźwięk na głos. Każde słowo, które przyjdzie wam do głowy — wypowiedziane."
+     ],
+     "i": "Niech ściany się zastanawiają."
+    },
+    {
+     "t": "ZWIĄZANE RĘCE,|PEŁNA AKCJA",
+     "c": "Akcja",
+     "p": [
+      "Zwiąż luźno ręce jednej osoby nad jej głową. Druga robi wszystko sama —"
+     ],
+     "i": "i podejmuje każdą decyzję."
+    },
+    {
+     "t": "WACHLARZ|BEZ CENZURY",
+     "c": "Pozycje",
+     "p": [
+      "Osoba przyjmująca pochyla się nad oparciem krzesła, z wygiętymi plecami.",
+      "Jedna dłoń na biodrach, druga we włosach —"
+     ],
+     "i": "najpierw delikatnie, potem mniej delikatnie."
+    },
+    {
+     "t": "LOTOS,|CIAŚNIEJ",
+     "c": "Pozycje",
+     "p": [
+      "Siedząc twarzą w twarz, oplećcie się nogami. Trzymajcie się tak mocno, żeby nie zostało między wami ani trochę miejsca.",
+      "Ruszajcie tylko biodrami."
+     ],
+     "i": "Oczy otwarte."
+    },
+    {
+     "t": "POD ŚCIANĄ",
+     "c": "Pozycje",
+     "p": [
+      "Na stojąco, pod ścianą, jedna noga uniesiona i przytrzymana.",
+      "Bez łóżka. Bez podparcia. Bez przerw."
+     ],
+     "i": "Trzymajcie się mocno."
+    },
+    {
+     "t": "KRAWĘDŹ|ŁÓŻKA",
+     "c": "Pozycje",
+     "p": [
+      "Osoba przyjmująca leży na samej krawędzi łóżka, z nogami na ramionach drugiej osoby."
+     ],
+     "i": "Głęboko i powoli… a potem wcale nie powoli."
+    },
+    {
+     "t": "JAZDA|TYŁEM",
+     "c": "Pozycje",
+     "p": [
+      "Na górze, tyłem do drugiej osoby. Osoba na dole tylko patrzy i trzyma biodra."
+     ],
+     "i": "Osoba na górze ustala wszystkie zasady."
+    },
+    {
+     "t": "ŁYŻECZKI|BEZ CENZURY",
+     "c": "Pozycje",
+     "p": [
+      "Leżąc na boku, jedno za drugim. Dodaj dłoń między nogami i szept do ucha."
+     ],
+     "i": "Nie przerywaj ani jednego, ani drugiego."
+    },
+    {
+     "t": "NA CZWORAKA,|BEZ FILTRA",
+     "c": "Pozycje",
+     "p": [
+      "Na czworaka. Dłonie na biodrach, mocny chwyt.",
+      "Tempo nadaje osoba przyjmująca —"
+     ],
+     "i": "szybciej, kiedy tylko o to poprosi."
+    },
+    {
+     "t": "TRON",
+     "c": "Pozycje",
+     "p": [
+      "Jedna osoba siada na krześle. Druga siada na niej okrakiem, twarzą w twarz."
+     ],
+     "i": "Krzesło nie może się ruszyć. Wszystko inne — tak."
+    },
+    {
+     "t": "KUCHENNY|BLAT",
+     "c": "Pozycje",
+     "p": [
+      "Osoba przyjmująca siada na krawędzi blatu albo solidnego stołu. Druga stoi między jej nogami."
+     ],
+     "i": "Kolacja poczeka."
+    },
+    {
+     "t": "PŁASKO|I GŁĘBOKO",
+     "c": "Pozycje",
+     "p": [
+      "Osoba przyjmująca leży płasko na brzuchu, z nogami razem. Druga kładzie się na niej, całym ciałem."
+     ],
+     "i": "Powoli. Głęboko. Ciasno."
+    }
+   ]
+  },
+  "afterdark": {
+   "tit": "Talia Po Zmroku",
+   "lema": "30 fantazji i scenek dla dwojga.",
+   "jak": {
+    "p": [
+     "Wyciągnij kartę i przeczytaj scenę na głos.",
+     "Rekwizyty zróbcie z tego, co macie w domu.",
+     "Zostańcie w roli, dopóki któreś z was jej nie przerwie.",
+     "Grajcie ze światłami: zielone — dalej, żółte — zwolnij, czerwone — wszystko się zatrzymuje."
+    ],
+    "i": "Każda scena dzieje się w granicach, na które oboje się zgadzacie."
+   },
+   "cartas": [
+    {
+     "t": "NIEZNAJOMY|PRZY BARZE",
+     "c": "Scenka",
+     "p": [
+      "Spotkajcie się w kuchni, jakbyście nigdy się nie poznali. Jedno z was już tam jest, z drinkiem w dłoni."
+     ],
+     "lab": "PIERWSZE ZDANIE",
+     "lt": "„Czy to miejsce jest wolne?”"
+    },
+    {
+     "t": "OBSŁUGA|POKOJU",
+     "c": "Scenka",
+     "p": [
+      "Jedno z was jest gościem. Drugie puka do drzwi, trzymając tacę."
+     ],
+     "lab": "REKWIZYTY",
+     "lt": "Ręcznik, szlafrok, cokolwiek na talerzu.",
+     "i": "„Czy mogę jeszcze w czymś pomóc?”"
+    },
+    {
+     "t": "LEKCJA|TAŃCA",
+     "c": "Scenka",
+     "p": [
+      "Włączcie wolną piosenkę. Jedno uczy, drugie ma dwie lewe nogi.",
+      "Każdy błąd wymaga poprawki — z bardzo bliska."
+     ],
+     "i": "„Nie… tak.”"
+    },
+    {
+     "t": "ARTYSTA|I MUZA",
+     "c": "Fantazja",
+     "p": [
+      "Jedno pozuje. Drugie szkicuje — albo tylko udaje — i reżyseruje każdy szczegół.",
+      "Broda wyżej. Ramiączko niżej. Jeszcze trochę…"
+     ],
+     "i": "Sztuka wymaga czasu."
+    },
+    {
+     "t": "PRZESŁUCHANIE",
+     "c": "Dominacja",
+     "p": [
+      "Jedno z was jest podejrzanym, z rękami za plecami. Drugie zadaje pytania.",
+      "Każde kłamstwo kosztuje jedną część garderoby."
+     ],
+     "i": "„Wczoraj w nocy. Godzina po godzinie. Słucham.”"
+    },
+    {
+     "t": "WIZYTA|W SPA",
+     "c": "Scenka",
+     "p": [
+      "Ręcznik, olejek, przygaszone światło. Jedno z was jest klientem, drugie terapeutą o bardzo surowych zasadach."
+     ],
+     "i": "„Proszę się rozluźnić. Powiem, kiedy się odwrócić.”"
+    },
+    {
+     "t": "PO GODZINACH",
+     "c": "Scenka",
+     "p": [
+      "Biuro jest puste. Jedno z was zostało dłużej, „żeby skończyć raport”."
+     ],
+     "lab": "REKWIZYTY",
+     "lt": "Koszula, krawat, okulary, stół zamiast biurka.",
+     "i": "„Zamknij drzwi.”"
+    },
+    {
+     "t": "POMYŁKA",
+     "c": "Fantazja",
+     "p": [
+      "Piszcie do siebie z różnych pokoi jako dwoje nieznajomych, którzy pomylili numer.",
+      "Flirtujcie, dopóki któreś z was nie wejdzie."
+     ],
+     "i": "W wiadomościach nigdy nie wychodźcie z roli."
+    },
+    {
+     "t": "MUNDUR",
+     "c": "Przebranie",
+     "p": [
+      "Złóżcie mundur z tego, co macie: biała koszula, czapka, pasek, odznaka.",
+      "Kto go nosi, ten dziś rządzi."
+     ],
+     "i": "Zasady to zasady."
+    },
+    {
+     "t": "BAL|MASKOWY",
+     "c": "Przebranie",
+     "p": [
+      "Zaimprowizujcie maski — koronka, apaszka, cokolwiek. Przygaście światło, włączcie wolną muzykę.",
+      "Nie znacie się."
+     ],
+     "i": "Wiecie tylko, że chcecie się poznać."
+    },
+    {
+     "t": "TAK, PROSZĘ PANA.|TAK, PROSZĘ PANI.",
+     "c": "Dominacja",
+     "p": [
+      "Przez dziesięć minut jedno z was może odpowiadać tylko: „Tak, proszę pana” albo „Tak, proszę pani”.",
+      "Każda prośba dostaje „tak” — w waszych granicach."
+     ],
+     "i": "Hasło bezpieczeństwa nadal obowiązuje."
+    },
+    {
+     "t": "KRZESŁO",
+     "c": "Dominacja",
+     "p": [
+      "Jedno z was siada i nie wolno mu się ruszać. Drugie drażni, podchodzi blisko, daje pokaz…",
+      "…i decyduje o każdym dotyku."
+     ],
+     "i": "Ręce zostają na krześle."
+    },
+    {
+     "t": "ZASADA|TRZECH",
+     "c": "Dominacja",
+     "p": [
+      "Osoba, która rządzi, wydaje trzy polecenia. Druga wykonuje je po kolei, bez pytań."
+     ],
+     "i": "Potem zamieńcie się rolami."
+    },
+    {
+     "t": "POZWOLENIE",
+     "c": "Dominacja",
+     "p": [
+      "Dziś jedno z was potrzebuje pozwolenia na wszystko: żeby dotknąć, pocałować, rozebrać."
+     ],
+     "i": "Poproś ładnie."
+    },
+    {
+     "t": "FOTOGRAF",
+     "c": "Fantazja",
+     "p": [
+      "Jedno z was jest modelem. Drugie prowadzi sesję wyimaginowanym aparatem.",
+      "Każda nowa poza wymaga trochę mniej ubrania."
+     ],
+     "i": "„Idealnie. Tak zostań.”"
+    },
+    {
+     "t": "WIZYTA|SĄSIEDZKA",
+     "c": "Scenka",
+     "p": [
+      "Zapukaj do własnych drzwi, żeby coś pożyczyć. Druga osoba otwiera w tym, co akurat ma na sobie."
+     ],
+     "i": "Pogawędka trwa dokładnie tak długo, jak długo wytrzymacie."
+    },
+    {
+     "t": "OCHRONIARZ",
+     "c": "Scenka",
+     "p": [
+      "Jedno z was jest VIP-em. Drugie ochroniarzem, któremu nie wolno przekroczyć granicy…",
+      "…dopóki nie dostanie rozkazu."
+     ],
+     "i": "Chronić za wszelką cenę."
+    },
+    {
+     "t": "KOD|UBIORU",
+     "c": "Przebranie",
+     "p": [
+      "Każde z was wybiera jedną rzecz, którą druga osoba musi nosić do końca nocy. Nic więcej."
+     ],
+     "i": "Żadnych narzekań."
+    },
+    {
+     "t": "ROZBIERANY|POKER",
+     "c": "Gra",
+     "p": [
+      "Rozdajcie po jednej karcie. Wyższa karta wybiera: jedną część garderoby albo jeden rozkaz."
+     ],
+     "i": "Gracie, aż komuś zabraknie jednego i drugiego."
+    },
+    {
+     "t": "JEDWABNE|WIĘZY",
+     "c": "Dominacja",
+     "p": [
+      "Apaszka albo krawat, nadgarstki związane luźno — nigdy ciasno, zawsze łatwe do rozwiązania.",
+      "Wolna osoba ma dziesięć minut, by robić, co zechce."
+     ],
+     "i": "Często pytajcie, czy wszystko gra."
+    },
+    {
+     "t": "CASTING",
+     "c": "Scenka",
+     "p": [
+      "Jedno z was obsadza bardzo wyjątkową rolę. Drugie musi na nią zasłużyć.",
+      "Wszystko wolno, w waszych granicach."
+     ],
+     "i": "„Pokaż, co potrafisz.”"
+    },
+    {
+     "t": "PIERWSZA RANDKA,|JESZCZE RAZ",
+     "c": "Fantazja",
+     "p": [
+      "Odtwórzcie waszą pierwszą randkę, jakbyście dopiero się poznali. Te same pytania, ta sama trema."
+     ],
+     "i": "Ale tym razem kończy się inaczej."
+    },
+    {
+     "t": "KLUCZ|DO POKOJU",
+     "c": "Fantazja",
+     "p": [
+      "Wasza sypialnia to teraz pokój hotelowy w mieście, w którym nikt was nie zna. Nowe imiona. Nowe zasady."
+     ],
+     "i": "Co dzieje się tutaj, zostaje tutaj."
+    },
+    {
+     "t": "BADANIE",
+     "c": "Scenka",
+     "p": [
+      "Biała koszula staje się fartuchem. Jedno z was gra bardzo dokładnego lekarza. Drugie opisuje, gdzie „boli”."
+     ],
+     "i": "„Przyjrzyjmy się temu z bliska.”"
+    },
+    {
+     "t": "DO USŁUG",
+     "c": "Dominacja",
+     "p": [
+      "Przez piętnaście minut jedno z was usługuje: drinki, masaż, cokolwiek zostanie zamówione."
+     ],
+     "i": "Osoba obsługiwana tylko wydaje polecenia."
+    },
+    {
+     "t": "SZPIEG",
+     "c": "Gra",
+     "p": [
+      "Jedno z was ukrywa na swoim ciele sekret — słowo, liścik, ślad szminki. Drugie musi go znaleźć,"
+     ],
+     "i": "używając tylko dłoni i ust."
+    },
+    {
+     "t": "NIEMY FILM",
+     "c": "Fantazja",
+     "p": [
+      "Żadnych słów. Odegrajcie fantazję wyłącznie gestami."
+     ],
+     "i": "Jeśli druga osoba zgadnie, przeżyjecie ją oboje."
+    },
+    {
+     "t": "PRYWATNY|POKAZ MODY",
+     "c": "Przebranie",
+     "p": [
+      "Prezentujcie wszystko, co macie w szafie. Druga osoba jest kupcem i wybiera, co zostaje…"
+     ],
+     "i": "…a co spada."
+    },
+    {
+     "t": "CAŁKOWITA|CIEMNOŚĆ",
+     "c": "Fantazja",
+     "p": [
+      "Światło zgaszone. Telefony odłożone. Stań się kimś innym — nowe imię, nowy głos."
+     ],
+     "i": "Druga osoba musi uwieść nieznajomą osobę, którą się stajesz."
+    },
+    {
+     "t": "ZAMIANA",
+     "c": "Dominacja",
+     "p": [
+      "Kto dziś prowadził, teraz podąża. Kto słuchał, teraz wydaje rozkazy."
+     ],
+     "i": "Ta sama gra. Nowa władza."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "Talia Bez Granic",
+   "lema": "30 kart. Zero filtra.",
+   "jak": {
+    "p": [
+     "Potasujcie talię i połóżcie ją zakrytą.",
+     "Na zmianę wyciągajcie kartę i czytajcie ją na głos.",
+     "Zróbcie dokładnie to, co mówi. Każde z was może pominąć jedną kartę na noc.",
+     "Najpierw ustalcie hasło bezpieczeństwa. Gdy padnie, wszystko się zatrzymuje."
+    ],
+    "i": "Dla dorosłych, którzy oboje chcą grać. Zgoda przede wszystkim. Zawsze."
+   },
+   "cartas": [
+    {
+     "t": "ZAKAZANY|SZEPT",
+     "c": "Wyznanie",
+     "p": [
+      "Pochyl się blisko. Wyszeptaj do ucha dokładnie to, co chcesz, żeby ci teraz zrobiono."
+     ],
+     "i": "Bez wstydu. Bez filtra."
+    },
+    {
+     "t": "ŻYCZENIE|ZA ŻYCZENIE",
+     "c": "Pragnienie",
+     "p": [
+      "Każde z was nazywa jedną konkretną rzecz, której chce dziś.",
+      "Oba życzenia się spełniają, w dowolnej kolejności."
+     ],
+     "i": "Powiedz to tak, żeby nie było wątpliwości."
+    },
+    {
+     "t": "ZAKAZANE|SŁOWA",
+     "c": "Wyznanie",
+     "p": [
+      "Opowiedz na głos fantazję, o której nikt jeszcze nie słyszał.",
+      "Potem zdecydujcie razem: odegrać ją od razu…"
+     ],
+     "i": "…czy zostawić na później."
+    },
+    {
+     "t": "LÓD|I OGIEŃ",
+     "c": "Doznanie",
+     "p": [
+      "Powoli prowadź kostkę lodu po szyi i w dół piersi. Potem przejdź tę samą drogę ciepłymi ustami."
+     ],
+     "i": "Zimno. Potem ogień."
+    },
+    {
+     "t": "SMAKI",
+     "c": "Doznanie",
+     "p": [
+      "Coś słodkiego — miód, czekolada, bita śmietana — na skórze. Zbieraj powoli. Tylko ustami."
+     ],
+     "i": "Z deserem się nie spiesz."
+    },
+    {
+     "t": "WĘDRUJĄCY|POCAŁUNEK",
+     "c": "Oddanie",
+     "p": [
+      "Całuj każdy centymetr ciała, od góry do dołu. Przez cały czas ręce za plecami."
+     ],
+     "i": "Wybierz najdłuższą drogę w dół."
+    },
+    {
+     "t": "OPASKA",
+     "c": "Doznanie",
+     "p": [
+      "Jedno z was ma zasłonięte oczy. Drugie wybiera trzy miejsca, których dotknie lub posmakuje, w dowolnej kolejności."
+     ],
+     "i": "Bez ostrzeżenia."
+    },
+    {
+     "t": "ZASŁONIĘTE OCZY,|ZWIĄZANE RĘCE",
+     "c": "Uległość",
+     "p": [
+      "Jedno z was ma zasłonięte oczy i luźno związane nadgarstki częścią garderoby.",
+      "Pięć pełnych minut pieszczot ustami."
+     ],
+     "i": "Bez podglądania. Bez odwzajemniania dotyku."
+    },
+    {
+     "t": "ZWIĄZANE RĘCE,|WOLNE PRAGNIENIA",
+     "c": "Uległość",
+     "p": [
+      "Twoje ręce są związane częścią garderoby. Przez pięć minut druga osoba decyduje, jak i gdzie cię dotyka."
+     ],
+     "i": "Tobie zostaje tylko czuć."
+    },
+    {
+     "t": "PODWÓJNA|STYMULACJA",
+     "c": "Intensywność",
+     "p": [
+      "Usta i dłonie jednocześnie. Co trzydzieści sekund zmieniaj miejsce, na którym się skupiasz."
+     ],
+     "i": "Niech druga osoba nie wie, co dalej."
+    },
+    {
+     "t": "GRA|NA KRAWĘDZI",
+     "c": "Niedosyt",
+     "p": [
+      "Doprowadź drugą osobę ustami na krawędź… i przerwij tuż przed.",
+      "Czekaj. Oddychaj. Zacznij od nowa. Trzy razy."
+     ],
+     "i": "Dopiero wtedy pozwól jej spaść."
+    },
+    {
+     "t": "RÓWNO|60 SEKUND",
+     "c": "Intensywność",
+     "p": [
+      "Wzajemne pieszczoty ustami — 69 — przez dokładnie sześćdziesiąt sekund.",
+      "Bez przerywania wcześniej. Bez zwalniania."
+     ],
+     "i": "Jeśli dacie radę, odliczajcie na głos."
+    },
+    {
+     "t": "CIEPŁA|WODA",
+     "c": "Doznanie",
+     "p": [
+      "Wejdźcie razem pod prysznic. Pod ciepłą wodą pieść drugą osobę ustami, zupełnie bez pośpiechu."
+     ],
+     "i": "Niech woda odmierza czas."
+    },
+    {
+     "t": "PEŁNA|KONTROLA",
+     "c": "Kontrola",
+     "p": [
+      "Przez pięć minut jedno z was wydaje polecenia: pozycja, tempo, nacisk. Drugie słucha."
+     ],
+     "i": "Bez pytań."
+    },
+    {
+     "t": "NIE TWÓJ|RYTM",
+     "c": "Kontrola",
+     "p": [
+      "Podczas penetracji tempo nadaje osoba na dole — wystukując je na plecach drugiej osoby."
+     ],
+     "i": "Zmieniajcie je, kiedy tylko chcecie."
+    },
+    {
+     "t": "ZAMIANA|RÓL",
+     "c": "Odkrywanie",
+     "p": [
+      "Kto zawsze jest na górze… dziś nie jest. Odwróćcie swoje zwykłe role w ulubionej pozycji."
+     ],
+     "i": "Zobaczcie, co się zmieni."
+    },
+    {
+     "t": "POZYCJA|NA ŚLEPO",
+     "c": "Odkrywanie",
+     "p": [
+      "Wybierzcie pozycję, której nigdy nie próbowaliście. Nie tłumacz jej. Wprowadź w nią drugą osobę samymi dłońmi."
+     ],
+     "i": "Ani jednego słowa."
+    },
+    {
+     "t": "GRA|W CISZĘ",
+     "c": "Wyzwanie",
+     "p": [
+      "Kochajcie się bez wydawania żadnego dźwięku. Kto pierwszy przerwie ciszę, do końca nocy jest na czworaka."
+     ],
+     "i": "Zagryź wargę."
+    },
+    {
+     "t": "NIEPRZERWANE|SPOJRZENIE",
+     "c": "Bliskość",
+     "p": [
+      "Oczy otwarte. Cały czas. Bez zamykania, bez odwracania wzroku.",
+      "Kto pierwszy odwróci wzrok, wyciąga następną kartę."
+     ],
+     "i": "Wytrzymajcie."
+    },
+    {
+     "t": "POCAŁUNEK|BEZ KOŃCA",
+     "c": "Bliskość",
+     "p": [
+      "Podczas penetracji wasze usta pozostają złączone. Nie przerywajcie pocałunku, dopóki się nie skończy."
+     ],
+     "i": "Oddychajcie sobą nawzajem."
+    },
+    {
+     "t": "LUSTRO",
+     "c": "Odbicie",
+     "p": [
+      "Znajdźcie lustro. Kochajcie się przed nim, patrząc na swoje odbicia."
+     ],
+     "i": "Nie odwracajcie wzroku."
+    },
+    {
+     "t": "POWIEDZ TO|NA GŁOS",
+     "c": "Głos",
+     "p": [
+      "Opowiadaj wszystko. Na głos, ze szczegółami: co czujesz, gdzie i jak bardzo."
+     ],
+     "i": "Każdą chwilę."
+    },
+    {
+     "t": "WYZNACZ|RYTM",
+     "c": "Rytm",
+     "p": [
+      "Wybierzcie piosenkę. Poruszajcie się w jej rytmie podczas penetracji.",
+      "Gdy tempo rośnie, wy też."
+     ],
+     "i": "Niech muzyka decyduje."
+    },
+    {
+     "t": "POWOLI|I GŁĘBOKO",
+     "c": "Rytm",
+     "p": [
+      "Pięć pełnych minut penetracji, tak powoli, jak tylko potraficie. Bez przyspieszania."
+     ],
+     "i": "Poczujcie każdy centymetr."
+    },
+    {
+     "t": "PODWÓJNE|TEMPO",
+     "c": "Intensywność",
+     "p": [
+      "Zacznijcie powoli. Dwie pełne minuty. Potem, bez ostrzeżenia, przejdźcie na intensywne tempo.",
+      "Kiedy — decyduje osoba przyjmująca."
+     ],
+     "i": "Przygotujcie się."
+    },
+    {
+     "t": "NARASTAJĄCY|RYTM",
+     "c": "Rytm",
+     "p": [
+      "Zacznijcie bardzo powoli. Co minutę trochę szybciej. Wspinajcie się, dopóki oboje nie dojdziecie na szczyt."
+     ],
+     "i": "Do samego końca."
+    },
+    {
+     "t": "TRZY POZYCJE,|JEDEN CEL",
+     "c": "Intensywność",
+     "p": [
+      "Zmieniajcie pozycję co dziewięćdziesiąt sekund. Bez przerw pomiędzy.",
+      "Nie przestawajcie, dopóki któreś z was nie skończy."
+     ],
+     "i": "Gotowi. Start. Zmiana."
+    },
+    {
+     "t": "ZMIANA|SCENERII",
+     "c": "Odkrywanie",
+     "p": [
+      "Wyjdźcie z sypialni. Salon, kuchnia, prysznic, korytarz — gdziekolwiek, gdzie jeszcze tego nie robiliście."
+     ],
+     "i": "Dziś właśnie tam."
+    },
+    {
+     "t": "DOGRYWKA",
+     "c": "Błogość",
+     "p": [
+      "Po pierwszym orgazmie nie przestawajcie. Jeszcze pięć minut delikatnego, powolnego dotyku — bez celu, by był drugi."
+     ],
+     "i": "…chyba że się zdarzy."
+    },
+    {
+     "t": "OSTATNIE|WYZNANIE",
+     "c": "Błogość",
+     "p": [
+      "Kiedy jest po wszystkim, zostańcie blisko. Każde z was wyznaje jedną fantazję, której chce spróbować następnym razem."
+     ],
+     "i": "Następna gra zaczyna się tutaj."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

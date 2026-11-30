@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "tr",
+ "titulo": "Tam Kontrol",
+ "subtitulo": "Erkekler için Kegel: daha uzun dayanmak için 21 gün",
+ "promesa": "21 gün boyunca günde 7 dakika: gece ikiniz ne kadar isterseniz o kadar sürsün diye daha fazla kontrol. Hapsız, gizli, doğrudan telefonundan.",
+ "bullets": [
+  "Doğru kası 2 dakikada bul",
+  "Rehberli zamanlayıcıyla gün gün plan",
+  "O an için nefes ve duraklama tekniği"
+ ],
+ "intro": {
+  "encontrar": [
+   "Karnın ve bacakların gevşek şekilde rahatça otur ya da uzan.",
+   "İdrar yaparken akışı durdurduğunu hayal et: işte o kas. Bunu yalnızca referans olarak kullan, egzersiz olarak değil.",
+   "2-3 saniye hafifçe sık ve bırak. İçeride ve aşağıda hissedersin; kalçanı ya da bacaklarını oynatmadan."
+  ],
+  "errores": [
+   "Nefesini tutmak: her zaman normal nefes al.",
+   "Pelvik taban yerine karnı, kalçayı ya da uylukları sıkmak.",
+   "Tekrarlar arasında tamamen gevşememek.",
+   "Plandan fazlasını yapmak: fazlası daha iyi değil."
+  ],
+  "seguridad": "Ağrı ya da rahatsızlık hissedersen dur ve bir sağlık uzmanına danış. Bu program tıbbi tavsiyenin yerini tutmaz."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Temel",
+   "titulo": "Kası bul",
+   "nota": "Önce onu tanı: hafif sıkmalar, sakin nefes.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Temel",
+   "titulo": "Yavaş sıkma",
+   "nota": "3 saniye sık, 3 saniye bırak. Önce kalite, sonra miktar.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Temel",
+   "titulo": "Bırakmak da önemli",
+   "nota": "Tamamen gevşemek egzersizin yarısıdır.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Temel",
+   "titulo": "Sabit ritim",
+   "nota": "Her tekrarda aynı tempo, acele etmeden.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Temel",
+   "titulo": "Dört saniye",
+   "nota": "Bir saniye daha. Omuzlar ve karın gevşek.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Temel",
+   "titulo": "İlk hızlılar",
+   "nota": "Hızlı tepkiyi uyandırmak için kısa vuruşlar.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Temel",
+   "titulo": "Haftanın kapanışı",
+   "nota": "Beş saniye tutuş. Artık kontrolün nerede olduğunu biliyorsun.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Güç",
+   "titulo": "Daha uzun",
+   "nota": "Altı saniye sıkma. Sıkarken nefes al.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Güç",
+   "titulo": "Asansör",
+   "nota": "Kat kat yukarı çık, sonra yavaşça in.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Güç",
+   "titulo": "Hızlı setler",
+   "nota": "Çevik vuruşlar: sık ve tamamen bırak.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Güç",
+   "titulo": "Yedi saniye",
+   "nota": "Güç fazladan zorlamayla değil, düzenle gelir.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Güç",
+   "titulo": "Karma seans",
+   "nota": "Yavaş, hızlı ve asansör aynı seansta.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Güç",
+   "titulo": "Sekiz saniye",
+   "nota": "Bu evrenin zirvesi. Sıkı ama gereksiz gerginlik yok.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Güç",
+   "titulo": "Yolun yarısı",
+   "nota": "İki hafta tamam: birçoğu farkı şimdiden hissediyor.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontrol",
+   "titulo": "Tut",
+   "nota": "Normal nefesle on saniye.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontrol",
+   "titulo": "Duraklama ve kontrol",
+   "nota": "Sık, tut ve sen karar verdiğinde bırak.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontrol",
+   "titulo": "Uzun asansör",
+   "nota": "Uzun çıkış, yavaş ve kontrollü iniş.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontrol",
+   "titulo": "Dayanıklılık",
+   "nota": "Daha uzun tutuşlar, tam dinlenmeler.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontrol",
+   "titulo": "Hassasiyet",
+   "nota": "Sadece doğru kası çalıştır, başka hiçbirini değil.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontrol",
+   "titulo": "Hepsi bir arada",
+   "nota": "Yavaş, hızlı, asansör ve tutuşlar.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontrol",
+   "titulo": "Tam kontrol",
+   "nota": "Planı tamamladın. Haftada 3 seansla devam et.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6 nefesi",
+   "texto": "Burnundan 4 saniye nefes al, ağzından 6 saniye ver. Yoğunluk düşer ve ritmin kontrolü yeniden sende olur."
+  },
+  {
+   "titulo": "Dur ve yeniden başla",
+   "texto": "Sınıra yaklaştığını hissettiğinde birkaç saniye dur, nefes al ve yoğunluk düşünce devam et. Pratikle o sınır giderek uzaklaşır."
+  },
+  {
+   "titulo": "Kontrol sıkışı",
+   "texto": "En yoğun anda çalıştırdığın kası 5-8 saniye sık ve yavaşça bırak. Bu, planın egzersizinin geceye taşınmış hâli."
+  },
+  {
+   "titulo": "Günlük alışkanlık",
+   "texto": "Seansı zaten yaptığın bir şeye bağla, örneğin diş fırçalamaya. Yedi dakika, her gün, aynı saatte."
+  }
+ ],
+ "ui": {
+  "empezar": "Başla",
+  "pausa": "Duraklat",
+  "seguir": "Devam",
+  "apretar": "Sık",
+  "soltar": "Bırak",
+  "serie": "Set",
+  "de": "/",
+  "dia": "Gün",
+  "completado": "Tamamlandı!",
+  "racha": "Seri",
+  "proximo": "Sonraki",
+  "hecho_hoy": "Bugün yapıldı",
+  "ver_tecnicas": "Teknikleri gör",
+  "como_encontrar": "Kas nasıl bulunur"
+ }
+}

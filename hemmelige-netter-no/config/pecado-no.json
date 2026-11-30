@@ -1,0 +1,102 @@
+{
+ "id": "pecado-no",
+ "tienda": "hemmelige-netter-no",
+ "marca": "Hemmelige Netter",
+ "idioma": "no",
+ "locale": "nb-NO",
+ "sal": "pecado-no-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/no.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Full Kontroll",
+   "lema": "Kegel for menn: 21 dager til å holde lenger",
+   "precio": "119 kr",
+   "tachado": "419 kr",
+   "link_pago": "https://buy.stripe.com/00w4gy9e6bWm8lX7nKc7v1N",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 Hemmeligheter",
+   "precio": "69 kr",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/8x200i1LE0dE9q19vSc7u1s",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Usensurert – kortstokk",
+   "precio": "119 kr",
+   "tachado": "149 kr",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/aFa00i4XQd0qdGh4byc7u1t",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Kortstokken Lyset Av",
+   "precio": "69 kr",
+   "tachado": "89 kr",
+   "off": 22,
+   "link_pago": "https://buy.stripe.com/7sY6oG75Yf8y31D0Zmc7u1u",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Kortstokken Uten Grenser",
+   "precio": "89 kr",
+   "tachado": "109 kr",
+   "off": 18,
+   "link_pago": "https://buy.stripe.com/00w9AS8a22lMfOpeQcc7u1v",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Alle 4 kortstokkene samlet",
+   "precio": "299 kr",
+   "tachado": "346 kr",
+   "off": 14,
+   "link_pago": "https://buy.stripe.com/fZu4gy4XQe4uau5dM8c7u1w",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Skriv inn e-posten din",
+  "emailSub": "Bruk e-posten fra kjøpet. Kjøpte sett åpnes av seg selv.",
+  "emailLabel": "E-post",
+  "continue": "Åpne settene mine",
+  "privacy": "Vi lagrer bare en kontrollkode på denne enheten. E-posten din sendes ingen steder.",
+  "refresh": "Oppdater kjøp",
+  "change": "Annen e-post",
+  "offline": "Du er frakoblet. Sett du har åpnet før, er fortsatt her.",
+  "error": "Vi fikk ikke hentet kjøpene dine. Prøv igjen.",
+  "empty": "Ingen kjøp funnet ennå. Har du nettopp betalt? Oppdater kjøpene om noen minutter.",
+  "pending": "Kommer snart",
+  "buy": "Lås opp",
+  "open": "Spill",
+  "shelf": "Ekstra sett for dere to",
+  "library": "Biblioteket deres",
+  "install": "Legg til på startskjermen",
+  "ios": "Trykk på del-ikonet og velg «Legg til på Hjem-skjerm».",
+  "installOther": "Åpne nettlesermenyen og velg «Installer app» eller «Legg til på startskjermen».",
+  "close": "Lukk",
+  "offer": "Bare for dere",
+  "programa": "Guidet program",
+  "incluye": "Inneholder"
+ }
+}

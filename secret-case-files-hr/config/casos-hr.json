@@ -1,0 +1,41 @@
+{
+ "id": "casos-hr",
+ "tienda": "secret-case-files-hr",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "hr",
+ "sal": "casos-hr-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "qHFXT1Q-0axa",
+  "pistas": "zn-IsBvsMz7R",
+  "kit": "x-ZjHrdL0cxS",
+  "acertijos": "CTqIqLUc2GuL",
+  "t2": "bE0jbpFUzSbp",
+  "combo": "TGvVC6j-yuC7"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Upiši svoj e-mail",
+  "emailSub": "Koristi e-mail s kupnje. Kupljeni dodaci otključat će se sami.",
+  "emailLabel": "E-mail",
+  "continue": "Otvori moje spise",
+  "privacy": "Na ovom uređaju čuvamo samo kontrolni kod. Tvoj e-mail se nikamo ne šalje.",
+  "refresh": "Osvježi kupnje",
+  "change": "Drugi e-mail",
+  "offline": "Nisi na mreži. Ranije otvoreno ostaje dostupno.",
+  "error": "Kupnje se nisu mogle učitati. Pokušaj ponovno.",
+  "empty": "Još nema pronađenih kupnji. Upravo si platio? Osvježi za nekoliko minuta.",
+  "install": "Dodaj na početni zaslon",
+  "ios": "Dodirni ikonu dijeljenja i odaberi „Dodaj na početni zaslon”.",
+  "installOther": "Otvori izbornik preglednika i odaberi „Instaliraj aplikaciju” ili „Dodaj na početni zaslon”.",
+  "close": "Zatvori",
+  "skip": "Nastavi bez e-maila"
+ }
+}

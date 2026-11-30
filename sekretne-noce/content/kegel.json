@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "pl",
+ "titulo": "Pełna Kontrola",
+ "subtitulo": "Kegel dla mężczyzn: 21 dni, by wytrzymać dłużej",
+ "promesa": "7 minut dziennie przez 21 dni: więcej kontroli, by noc trwała tyle, ile chcecie. Bez tabletek, dyskretnie, prosto z telefonu.",
+ "bullets": [
+  "Znajdź właściwy mięsień w 2 minuty",
+  "Plan dzień po dniu z prowadzącym minutnikiem",
+  "Technika oddechu i pauzy na właściwy moment"
+ ],
+ "intro": {
+  "encontrar": [
+   "Usiądź lub połóż się wygodnie, z rozluźnionym brzuchem i nogami.",
+   "Wyobraź sobie, że zatrzymujesz strumień podczas oddawania moczu: to ten mięsień. Traktuj to tylko jako punkt odniesienia, nie jako ćwiczenie.",
+   "Napnij delikatnie na 2-3 sekundy i rozluźnij. Czujesz to w środku i nisko, bez ruszania pośladkami ani nogami."
+  ],
+  "errores": [
+   "Wstrzymywanie oddechu: oddychaj normalnie przez cały czas.",
+   "Napinanie brzucha, pośladków lub ud zamiast dna miednicy.",
+   "Brak pełnego rozluźnienia między powtórzeniami.",
+   "Robienie więcej, niż zaleca plan: więcej nie znaczy lepiej."
+  ],
+  "seguridad": "Jeśli czujesz ból lub dyskomfort, przerwij i skonsultuj się ze specjalistą. Ten program nie zastępuje porady lekarskiej."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Podstawy",
+   "titulo": "Znajdź mięsień",
+   "nota": "Najpierw go poznaj: delikatne napięcia i spokojny oddech.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Podstawy",
+   "titulo": "Powolne napięcie",
+   "nota": "Napnij na 3 sekundy, rozluźnij na 3. Jakość przed ilością.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Podstawy",
+   "titulo": "Rozluźnienie też się liczy",
+   "nota": "Pełne rozluźnienie to połowa ćwiczenia.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Podstawy",
+   "titulo": "Stałe tempo",
+   "nota": "To samo tempo w każdym powtórzeniu, bez pośpiechu.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Podstawy",
+   "titulo": "Cztery sekundy",
+   "nota": "Sekunda więcej. Barki i brzuch luźno.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Podstawy",
+   "titulo": "Pierwsze szybkie",
+   "nota": "Krótkie impulsy, by obudzić szybką reakcję.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Podstawy",
+   "titulo": "Koniec tygodnia",
+   "nota": "Pięć sekund utrzymania. Już wiesz, gdzie jest kontrola.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Siła",
+   "titulo": "Dłużej",
+   "nota": "Sześć sekund napięcia. Oddychaj podczas napinania.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Siła",
+   "titulo": "Winda",
+   "nota": "Wjeżdżaj piętro po piętrze i zjeżdżaj powoli.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Siła",
+   "titulo": "Szybkie serie",
+   "nota": "Szybkie impulsy: napnij i rozluźnij do końca.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Siła",
+   "titulo": "Siedem sekund",
+   "nota": "Siła rośnie z regularności, nie z dodatkowego wysiłku.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Siła",
+   "titulo": "Trening łączony",
+   "nota": "Wolne, szybkie i winda w jednej sesji.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Siła",
+   "titulo": "Osiem sekund",
+   "nota": "Szczyt tej fazy. Mocno, bez zbędnego napięcia.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Siła",
+   "titulo": "Połowa drogi",
+   "nota": "Dwa tygodnie za tobą: wielu już czuje różnicę.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontrola",
+   "titulo": "Utrzymaj",
+   "nota": "Dziesięć sekund przy normalnym oddechu.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontrola",
+   "titulo": "Pauza i kontrola",
+   "nota": "Napnij, utrzymaj i rozluźnij, kiedy sam zdecydujesz.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontrola",
+   "titulo": "Długa winda",
+   "nota": "Długi wjazd, powolny i kontrolowany zjazd.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontrola",
+   "titulo": "Wytrzymałość",
+   "nota": "Dłuższe utrzymania, pełne przerwy.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontrola",
+   "titulo": "Precyzja",
+   "nota": "Włączaj tylko właściwy mięsień, nic więcej.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontrola",
+   "titulo": "Wszystko razem",
+   "nota": "Wolne, szybkie, winda i utrzymania.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontrola",
+   "titulo": "Pełna kontrola",
+   "nota": "Plan ukończony. Trzymaj 3 sesje w tygodniu.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "Oddech 4-6",
+   "texto": "Wdech nosem przez 4 sekundy, wydech ustami przez 6. Intensywność spada, a ty znów przejmujesz kontrolę nad tempem."
+  },
+  {
+   "titulo": "Pauza i powrót",
+   "texto": "Gdy czujesz, że zbliżasz się do granicy, zatrzymaj się na kilka sekund, oddychaj i wróć, gdy intensywność opadnie. Z czasem ta granica przesuwa się coraz dalej."
+  },
+  {
+   "titulo": "Napięcie kontrolne",
+   "texto": "W najbardziej intensywnym momencie napnij wytrenowany mięsień na 5-8 sekund i powoli rozluźnij. To ćwiczenie z planu przeniesione w noc."
+  },
+  {
+   "titulo": "Codzienny nawyk",
+   "texto": "Połącz sesję z czymś, co już robisz, na przykład z myciem zębów. Siedem minut, codziennie, o tej samej porze."
+  }
+ ],
+ "ui": {
+  "empezar": "Zacznij",
+  "pausa": "Pauza",
+  "seguir": "Wznów",
+  "apretar": "Napnij",
+  "soltar": "Rozluźnij",
+  "serie": "Seria",
+  "de": "z",
+  "dia": "Dzień",
+  "completado": "Gotowe!",
+  "racha": "Seria dni",
+  "proximo": "Dalej",
+  "hecho_hoy": "Zrobione dziś",
+  "ver_tecnicas": "Zobacz techniki",
+  "como_encontrar": "Jak znaleźć mięsień"
+ }
+}

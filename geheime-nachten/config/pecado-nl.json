@@ -12,32 +12,47 @@
  "contenido": "content/nl.json",
  "mazos": [
   {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Totale Controle",
+   "lema": "Kegel voor mannen: in 21 dagen langer volhouden",
+   "precio": "€ 9,90",
+   "tachado": "€ 34,90",
+   "link_pago": "https://buy.stripe.com/dRmaEW2PI5xYcCdazWc7v1K",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10.000 Geheimen",
    "precio": "€ 5,90",
    "tachado": "",
-   "link_pago": "https://buy.stripe.com/7sY5kCaiad0qdGhdM8c7u1i"
+   "link_pago": "https://buy.stripe.com/7sY5kCaiad0qdGhdM8c7u1i",
+   "mock": "assets/mock-secretos.jpg"
   },
   {
    "id": "sincensura",
    "nombre": "Ongecensureerde modus",
    "precio": "€ 10,90",
    "tachado": "€ 13,90",
-   "link_pago": "https://buy.stripe.com/cNiaEW2PIe4ueKl6jGc7u1j"
+   "link_pago": "https://buy.stripe.com/cNiaEW2PIe4ueKl6jGc7u1j",
+   "mock": "assets/mock-sincensura.jpg"
   },
   {
    "id": "afterdark",
    "nombre": "Set Lichten Uit",
    "precio": "€ 5,90",
    "tachado": "€ 7,90",
-   "link_pago": "https://buy.stripe.com/8x29AS0HAf8y45HgYkc7u1k"
+   "link_pago": "https://buy.stripe.com/8x29AS0HAf8y45HgYkc7u1k",
+   "mock": "assets/mock-afterdark.jpg"
   },
   {
    "id": "sinlimites",
    "nombre": "Set Zonder Grenzen",
    "precio": "€ 7,90",
    "tachado": "€ 9,90",
-   "link_pago": "https://buy.stripe.com/eVqfZg61U3pQ45HbE0c7u1l"
+   "link_pago": "https://buy.stripe.com/eVqfZg61U3pQ45HbE0c7u1l",
+   "mock": "assets/mock-sinlimites.jpg"
   },
   {
    "id": "duo-zonder-grenzen",
@@ -48,7 +63,8 @@
    "incluye": [
     "sincensura",
     "sinlimites"
-   ]
+   ],
+   "mock": "assets/mock-duo-zonder-grenzen.jpg"
   }
  ],
  "ui": {
@@ -70,6 +86,9 @@
   "ios": "Tik op het deelicoon en kies ‘Zet op beginscherm’.",
   "installOther": "Open het browsermenu en kies ‘App installeren’ of ‘Toevoegen aan startscherm’.",
   "close": "Sluiten",
-  "offer": "Speciaal voor jullie"
+  "offer": "Speciaal voor jullie",
+  "library": "Jullie bibliotheek",
+  "programa": "Begeleid programma",
+  "incluye": "Bevat"
  }
 }

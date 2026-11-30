@@ -1,0 +1,35 @@
+{
+ "id": "casos-no",
+ "tienda": "casefiles-no",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "no",
+ "sal": "casos-no-pwa-v1-public-salt",
+ "llaves": {
+  "pistas": "BRCccx6_xcsf",
+  "kit": "uH5ZqxZOq9j2",
+  "acertijos": "uARe1hGZEEH4"
+ },
+ "extras": [
+  "pistas",
+  "kit",
+  "acertijos"
+ ],
+ "ui": {
+  "emailTitle": "Skriv inn e-posten din",
+  "emailSub": "Bruk e-posten fra kjøpet. Kjøpte sett åpnes av seg selv.",
+  "emailLabel": "E-post",
+  "continue": "Åpne settene mine",
+  "privacy": "Vi lagrer bare en kontrollkode på denne enheten. E-posten din sendes ingen steder.",
+  "refresh": "Oppdater kjøp",
+  "change": "Annen e-post",
+  "offline": "Du er frakoblet. Sett du har åpnet før, er fortsatt her.",
+  "error": "Vi fikk ikke hentet kjøpene dine. Prøv igjen.",
+  "empty": "Ingen kjøp funnet ennå. Har du nettopp betalt? Oppdater kjøpene om noen minutter.",
+  "install": "Legg til på startskjermen",
+  "ios": "Trykk på del-ikonet og velg «Legg til på Hjem-skjerm».",
+  "installOther": "Åpne nettlesermenyen og velg «Installer app» eller «Legg til på startskjermen».",
+  "close": "Lukk",
+  "skip": "Fortsett uten e-post"
+ }
+}

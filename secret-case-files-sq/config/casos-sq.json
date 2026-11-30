@@ -1,0 +1,39 @@
+{
+ "id": "casos-sq",
+ "tienda": "secret-case-files-sq",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "sq",
+ "sal": "casos-sq-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "nm_HhHVQ9P3I",
+  "pistas": "vllklyECQ8-S",
+  "kit": "MvpabZ8zIZEm",
+  "t2": "Xrmx2Vkx0Rhi",
+  "combo": "xBr4PF2_Tpph"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Shkruaj email-in tënd",
+  "emailSub": "Përdor email-in e blerjes. Shtesat e blera hapen vetë.",
+  "emailLabel": "Email",
+  "continue": "Hap dosjet e mia",
+  "privacy": "Në këtë pajisje ruajmë vetëm një kod kontrolli. Email-i yt nuk dërgohet askund.",
+  "refresh": "Rifresko blerjet",
+  "change": "Email tjetër",
+  "offline": "Je jashtë linje. Ato që ke hapur më parë mbeten në dispozicion.",
+  "error": "Blerjet nuk u ngarkuan. Provo sërish.",
+  "empty": "Ende nuk u gjet asnjë blerje. Sapo pagove? Rifresko pas pak minutash.",
+  "install": "Shto në ekranin kryesor",
+  "ios": "Prek ikonën e ndarjes dhe zgjidh “Shto në ekranin bazë”.",
+  "installOther": "Hap menunë e shfletuesit dhe zgjidh “Instalo aplikacionin” ose “Shto në ekranin kryesor”.",
+  "close": "Mbyll",
+  "skip": "Vazhdo pa email"
+ }
+}

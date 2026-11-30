@@ -1,0 +1,41 @@
+{
+ "id": "casos-hu",
+ "tienda": "titkos-aktak",
+ "familia": "casos",
+ "marca": "Titkos Akták",
+ "idioma": "hu",
+ "sal": "casos-hu-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "DAqzpmkRaZB1",
+  "pistas": "81BkuI4IpP_C",
+  "kit": "LazWLXmN2UAx",
+  "acertijos": "9_Bg8NiWlfKL",
+  "t2": "QMUv9i9mFqjA",
+  "combo": "wPfXvLSU3Ll5"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Add meg az e-mail-címed",
+  "emailSub": "A vásárláskor megadott címet használd. A megvett paklik maguktól megnyílnak.",
+  "emailLabel": "E-mail-cím",
+  "continue": "Pakliim megnyitása",
+  "privacy": "Ezen az eszközön csak egy ellenőrző kódot tárolunk. Az e-mail-címedet nem küldjük el sehova.",
+  "refresh": "Vásárlások frissítése",
+  "change": "Másik e-mail-cím",
+  "offline": "Nincs internet. A korábban megnyitott paklik elérhetők maradnak.",
+  "error": "Nem sikerült betölteni a vásárlásokat. Próbáld újra.",
+  "empty": "Még nem találtunk vásárlást. Most fizettél? Frissítsd a vásárlásokat pár perc múlva.",
+  "install": "Hozzáadás a kezdőképernyőhöz",
+  "ios": "Koppints a megosztás ikonra, és válaszd a „Főképernyőhöz adás” lehetőséget.",
+  "installOther": "Nyisd meg a böngésző menüjét, és válaszd az „Alkalmazás telepítése” vagy „Hozzáadás a kezdőképernyőhöz” pontot.",
+  "close": "Bezárás",
+  "skip": "Tovább e-mail nélkül"
+ }
+}

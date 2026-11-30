@@ -1,0 +1,3971 @@
+{
+ "data": {
+  "lang": "hu",
+  "marca": "Titkos Éjszakák",
+  "mono": "TÉ",
+  "ui": {
+   "juego": "Kártyajáték pároknak · 18+",
+   "idioma": "Nyelv",
+   "portada_lema": "Egy éjszaka, hogy újra felfedezzétek egymást.",
+   "empezar": "Indulhat az éjszaka",
+   "empezar_sub": "Vezetett éjszaka, lépésről lépésre. A tempót ti diktáljátok.",
+   "seguir_noche": "Folytassátok, ahol abbahagytátok",
+   "libre": "Válasszatok paklit",
+   "libre_sub": "Ha már tudjátok, mihez van kedvetek.",
+   "como": "A játék menete",
+   "imprimir": "Nyomtatható kártyák",
+   "imprimir_sub": "Az összes kártya ({n}) · oldalanként 9, kivágásra készen",
+   "imprimir_btn": "Kártyák nyomtatása",
+   "imprimir_ayuda": "Megnyílik a nyomtatási ablak. Válaszd ki a nyomtatót, és vágd ki a kártyákat a szaggatott vonal mentén.",
+   "paso": "Lépés: {n}/4",
+   "siguiente": "Tovább",
+   "atras": "Vissza",
+   "nombres_tit": "Kik játszanak ma éjjel?",
+   "nombres_sub": "Így az app tudja, ki következik. Becenév is lehet.",
+   "nombre1_ph": "A neved",
+   "nombre2_ph": "A párod neve",
+   "nombre1_def": "1. játékos",
+   "nombre2_def": "2. játékos",
+   "ambiente_tit": "Teremtsetek hangulatot",
+   "ambiente_sub": "Egyik sem kötelező, de sokat hozzátesz az éjszakához.",
+   "ambiente": [
+    "Tompa fény vagy néhány gyertya",
+    "Halk zene a háttérben",
+    "Valami finom ital",
+    "Lenémított telefonok",
+    "Idő, sietség nélkül"
+   ],
+   "pacto_tit": "Kezdés előtt egy megállapodás",
+   "pacto": [
+    "A határokat ti szabjátok meg. Bármelyik kártyát kihagyhatjátok, magyarázkodás nélkül.",
+    "Csak a lelkes igen számít. Ha valamelyikőtök habozik, az nem.",
+    "Ami a játékban történik, a játékban marad."
+   ],
+   "palabra_tit": "A biztonsági szavatok",
+   "palabra_sub": "Ha valamelyikőtök kimondja, minden megáll, kérdés nélkül. Válasszatok egyet, vagy írjátok be a sajátotokat.",
+   "palabras": [
+    "Szünet",
+    "Ananász",
+    "Piros lámpa"
+   ],
+   "palabra_ph": "Saját szó",
+   "pacto_ok": "Megállapodtunk",
+   "etapa_de": "Szakasz: {n}/{total}",
+   "empezar_etapa": "Kezdjük",
+   "cartas_etapa": "{n} kártya ebben a szakaszban",
+   "turno_uno": "{a} következik",
+   "turno_dos": "Mindketten, együtt",
+   "turno_turnos": "Először {a}, aztán {b}",
+   "toca": "Koppints a kártyára, és fordítsd meg",
+   "hecho": "Kész, jöhet a következő",
+   "pasar": "Passz",
+   "pasada": "Nem kell magyarázni. Jöhet a következő.",
+   "timer_iniciar": "Indítás: {t}",
+   "timer_pausa": "Szünet",
+   "timer_seguir": "Folytatás",
+   "timer_fin": "Lejárt az idő!",
+   "recordatorio": "Biztonsági szó: {p}",
+   "intensidad": "Intenzitás",
+   "placer": "Élvezet",
+   "dificultad": "Nehézség",
+   "check_tit": "Hogy vagytok?",
+   "check_sub": "Véget ért: „{etapa}”. Nézzetek egymásra egy pillanatra, mielőtt döntötök.",
+   "subir": "Fokozzuk egy kicsit",
+   "subir_sub": "Jöhet: „{siguiente}”",
+   "otra": "Még egyet ebből",
+   "otra_sub": "Még nem akartok váltani",
+   "bajar": "Vegyünk vissza",
+   "bajar_sub": "Jöhet valami nyugodtabb",
+   "terminar": "Mára ennyi",
+   "terminar_sub": "Jöhet a levezetés",
+   "fin_tit": "Jó éjszakát",
+   "fin_sub": "{n} kártyát játszottatok, és idáig jutottatok: „{etapa}”.",
+   "fin_frase": "Ami a játékban történt, a játékban marad.",
+   "otra_noche": "Újabb éjszaka",
+   "inicio": "Vissza a kezdőlapra",
+   "salir": "Kilépés",
+   "salir_tit": "Itt zárjátok az éjszakát?",
+   "salir_si": "Igen, jöhet a levezetés",
+   "salir_no": "Játszunk tovább",
+   "mazos_tit": "A paklik",
+   "mazos_sub": "Válasszatok egyet, és keverjetek. Nincs sorrend, nincsenek extra szabályok.",
+   "n_cartas": "{n} kártya",
+   "mezclar": "Keverés",
+   "anterior": "Előző",
+   "volver": "Vissza",
+   "carta_de": "Kártya: {n}/{total}",
+   "instalar": "Hogy mindig kéznél legyen: iPhone-on koppints a Megosztás gombra, majd a „Főképernyőhöz adás” lehetőségre. Androidon nyisd meg a ⋮ menüt, és válaszd a „Hozzáadás a kezdőképernyőhöz” pontot.",
+   "reglas": [
+    [
+     "h",
+     "A vezetett éjszaka"
+    ],
+    [
+     "p",
+     "Első alkalommal így a legjobb játszani. Az app könnyed kérdésekkel indít, és szakaszról szakaszra, fokozatosan emeli a hőfokot. Minden szakasz végén megkérdezi, hogy vagytok: fokozhatjátok, maradhattok, visszavehettek, vagy be is fejezhetitek."
+    ],
+    [
+     "h",
+     "Ki következik?"
+    ],
+    [
+     "p",
+     "Minden kártyán ott áll, ki jön. Van, amelyik egyikőtöknek szól, van, amelyik kettőtöknek együtt, és van, amelyre felváltva feleltek."
+    ],
+    [
+     "h",
+     "Kártya kihagyása"
+    ],
+    [
+     "p",
+     "Ha egy kártya nem jön be, koppintsatok a „Passz” gombra, és jön a következő. Semmit sem kell megmagyarázni."
+    ],
+    [
+     "h",
+     "A 3 aranyszabály"
+    ],
+    [
+     "n",
+     "I"
+    ],
+    [
+     "p",
+     "A határokat ti szabjátok meg. Mindig."
+    ],
+    [
+     "n",
+     "II"
+    ],
+    [
+     "p",
+     "Csak a lelkes igen számít. Ha valamelyikőtök habozik, az nem. A biztonsági szó mindent megállít."
+    ],
+    [
+     "n",
+     "III"
+    ],
+    [
+     "p",
+     "Ami a játékban történik, a játékban marad. Nincs ítélkezés, nincs utólagos szemrehányás."
+    ],
+    [
+     "h",
+     "Segítség kell?"
+    ]
+   ],
+   "noche_tit": "Szabjátok magatokra az éjszakát",
+   "tiempo_tit": "Mennyi időtök van?",
+   "tiempos": [
+    [
+     "Rövid kör",
+     "Nagyjából 30 perc"
+    ],
+    [
+     "Egy óra",
+     "Óranézés nélkül"
+    ],
+    [
+     "Egész éjszaka",
+     "Semmi sietség"
+    ]
+   ],
+   "afuera_tit": "Van valami, amit inkább kihagynátok?",
+   "afuera_sub": "Amit bejelöltök, az ma éjjel nem kerül elő.",
+   "afuera": {
+    "oral": "Orális szex",
+    "roles": "Szerepjátékok",
+    "accesorios": "Jég és tükör",
+    "exigentes": "Megerőltető pózok"
+   },
+   "nada_afuera": "Semmit, jöhet minden",
+   "extras_tit": "Extra paklik",
+   "extras_sub": "Amikor még messzebb mennétek.",
+   "bloqueado": "Zárolva",
+   "desbloqueado": "Feloldva",
+   "codigo_tit": "Feloldás: „{mazo}”",
+   "codigo_sub": "Ha már megvetted, a kódot a vásárlásról kapott e-mailben találod.",
+   "codigo_ph": "A kódod",
+   "codigo_ok": "Feloldás",
+   "codigo_mal": "Ez a kód nem működik. Ellenőrizd, hogy pontosan, szóköz nélkül írtad-e be.",
+   "comprar": "Még nincs meg",
+   "comprar_pronto": "Hamarosan itt is beszerezheted.",
+   "cerrar": "Bezárás",
+   "desbloquear_btn": "Feloldás · {precio}",
+   "pago_seguro": "Biztonságos fizetés Apple Pay-jel, Google Pay-jel vagy kártyával. A pakli a fizetés után azonnal megnyílik.",
+   "ya_lo_tengo": "Már megvettem",
+   "ya_lo_tengo_txt": "Frissítsd a vásárlásokat, vagy nyisd meg a rendelésed feloldó linkjét.",
+   "desbloqueado_toast": "A pakli feloldva. Indulhat a játék!",
+   "vista_previa": "Így néz ki egy kártya",
+   "mazo_extra": "Extra pakli",
+   "fin_upsell_tit": "Kipróbálnátok egy egészen más éjszakát?",
+   "fin_upsell_sub": "Új pakli a következő alkalomra: „{mazo}”, 30 új kártyával.",
+   "ver_mazo": "Megnézem a paklit",
+   "codigo_invalido_link": "Ez a feloldó link nem érvényes. Írj nekünk, és megoldjuk.",
+   "pdf_app_tit": "NYISSÁTOK MEG AZ APPBAN IS",
+   "pdf_app_sub": "Olvassátok be a kódot a telefonotokkal, és az appotokban magától feloldódik ez a pakli: „{mazo}”.",
+   "up_tit": "Amit még nem mertetek kipróbálni",
+   "up_sub": "Kártyák, amelyek nincsenek a játékotokban. Egy perc alatt feloldhatók.",
+   "incluye": "Néhány kártya a pakliból",
+   "y_mas": "és még {n}",
+   "combo_tit": "Mind a {n} pakli egyben",
+   "combo_sub": "Az összes extra pakli egyszerre, olcsóbban, mint külön-külön.",
+   "combo_btn": "Mind a {n} feloldása · {precio}",
+   "hasta_off": "akár −{n}%",
+   "off_badge": "−{n}%",
+   "ya_compraste": "Már megvetted? Frissítsd a vásárlásokat, és megnyílik.",
+   "noche_n": "{n}. éjszaka",
+   "juega_1": "Egyetlen telefonon játsszátok, kettesben.",
+   "juega_2": "Nem kell semmit kinyomtatni: adjátok körbe a telefont, és fordítsátok fel a lapokat egymás után.",
+   "juega_3": "Inkább papíron? Minden kártya nyomtatásra készen vár.",
+   "pdf_btn": "Letöltés nyomtatáshoz",
+   "pdf_sub": "{n} kártya · 9 egy A4-es lapon",
+   "fav_si": "Mentés a kedvencek közé",
+   "fav_no": "Törlés a kedvencek közül",
+   "favs_tit": "Kedvencek",
+   "favs_sub": "A kártyák, amelyeket szívvel jelöltetek meg.",
+   "sorpresa": "Meglepetés mód",
+   "sorpresa_sub": "Véletlen kártyák azok közül, amelyeket még nem játszottatok.",
+   "ctrl_otra": "Még egyet",
+   "ctrl_bajar": "Lassítás",
+   "ctrl_terminar": "Befejezés",
+   "toast_otra": "Jön még egy kártya",
+   "toast_bajar": "Visszatérünk valami nyugodtabbhoz"
+  },
+  "etapas": {
+   "hielo": {
+    "nombre": "Jégtörő",
+    "sub": "Hogy nevetéssel induljatok.",
+    "intro": "Könnyű kérdések és egy kis játék a ráhangolódáshoz. Itt még senki sem pirul el."
+   },
+   "complicidad": {
+    "nombre": "Összhang",
+    "sub": "A beszélgetés is érintés.",
+    "intro": "Emlékek, vágyak és ki nem mondott dolgok. Ne siessetek: figyeljetek egymásra."
+   },
+   "confesiones": {
+    "nombre": "Vallomások",
+    "sub": "Amit eddig nem mertetek kimondani.",
+    "intro": "A kérdések egyre intimebbek. Feleljetek őszintén, még ha kicsit zavarba is jöttök."
+   },
+   "caricias": {
+    "nombre": "Simogatás",
+    "sub": "Lassan, bőr a bőrön.",
+    "intro": "Most már a test is játszik, de sietség nélkül. A lassú a jobb."
+   },
+   "tension": {
+    "nombre": "Feszültség",
+    "sub": "Nézni, hozzáérni, és kibírni.",
+    "intro": "Kihívások, hogy ingereljétek egymást, de semmi több. Az egész lényege a várakozás."
+   },
+   "fuego": {
+    "nombre": "Lassú tűz",
+    "sub": "Kéz, száj, sietség nélkül.",
+    "intro": "A vágy már itt van. Ezekkel a kártyákkal egyszerre egyikőtök kap élvezetet, ráérősen, és közben beszélgettek."
+   },
+   "sinfrenos": {
+    "nombre": "Fék nélkül",
+    "sub": "Amikor már nem kell várni.",
+    "intro": "Ritmus, szerepek és odaadás. Ne feledjétek a biztonsági szavatokat."
+   },
+   "posiciones": {
+    "nombre": "Pózok",
+    "sub": "Mindegyiknek megvan a maga élvezete és nehézsége.",
+    "intro": "A legegyszerűbbektől a legmerészebbekig. Próbáljátok ki azokat, amelyekhez kedvetek van."
+   },
+   "cierre": {
+    "nombre": "Levezetés",
+    "sub": "Lassan visszatérni, együtt.",
+    "intro": "Az éjszaka úgy ér véget, ahogy kezdődött: beszélgetéssel. Ezek a kártyák arról szólnak, hogy vigyázzatok egymásra."
+   }
+  },
+  "cartas": {
+   "h01": {
+    "t": "AZ ELSŐ BENYOMÁS",
+    "b": "Meséld el a párodnak, mi volt az első gondolatod, amikor megismerted. Szépítés nélkül.",
+    "n": "Nevetni szabad."
+   },
+   "h02": {
+    "t": "HÁROM SZÓ",
+    "b": "Jellemezd a párodat három szóval. Utána ő jön, és téged jellemez.",
+    "n": null
+   },
+   "h03": {
+    "t": "IGAZ VAGY HAMIS",
+    "b": "Mondj két dolgot magadról, amit a párod nem tud: egy igazat és egy kitaláltat. Neki kell rájönnie, melyik melyik.",
+    "n": null
+   },
+   "h04": {
+    "t": "AZ ÉJSZAKA ZENÉJE",
+    "b": "Válaszd ki a dalt, amely ma éjjel szólna a háttérben. Tegyétek is be most.",
+    "n": null
+   },
+   "h05": {
+    "t": "A KATASZTRÓFARANDI",
+    "b": "Melyik volt a legkínosabb vagy a legviccesebb randitok? Meséljétek el ketten, mindenki a saját változatát.",
+    "n": null
+   },
+   "h06": {
+    "t": "A TITKOS FEGYVER",
+    "b": "Mivel tud a párod teljesen levenni a lábadról, akár úgy is, hogy észre sem veszi?",
+    "n": "Egy mozdulat, egy pillantás, egy szó."
+   },
+   "h07": {
+    "t": "AZ ÚJ BÓK",
+    "b": "Mondj a párodnak egy bókot, amit még sosem mondtál neki.",
+    "n": "A szemébe nézve."
+   },
+   "h08": {
+    "t": "A TÓSZT",
+    "b": "Emeljétek fel a poharatokat. Mindketten mondjatok egy tósztot valamire, amit imádtok a másikban.",
+    "n": null
+   },
+   "h09": {
+    "t": "NEVETNI TILOS",
+    "b": "Nézzetek egymás szemébe 30 másodpercig, szó nélkül. Aki előbb elneveti magát, ad egy csókot a másiknak.",
+    "n": null
+   },
+   "h10": {
+    "t": "AZ ELSŐ CSÓK",
+    "b": "Adj egy csókot a párodnak bárhová, csak a szájára ne. Aztán te döntöd el, hová kerüljön a következő.",
+    "n": null
+   },
+   "m1-01": {
+    "t": "AZ ELSŐ SZIKRA",
+    "b": "Meséld el a párodnak, pontosan melyik pillanatban vetted észre, hogy tetszik neked: mit láttál, mire gondoltál, és mit éreztél a testedben.",
+    "n": null
+   },
+   "m1-02": {
+    "t": "AZ ÉLVEZET TÉRKÉPE",
+    "b": "Mondj három helyet a testeden, ahol imádod, ha megérintenek, és amit talán még sosem kértél hangosan.",
+    "n": null
+   },
+   "m1-03": {
+    "t": "A TITKOS FANTÁZIA",
+    "b": "Oszd meg egy fantáziádat, amelyet még soha senkinek nem mondtál el. Nem kell ma éjjel megélnetek: már az is intimitás, ha hangosan kimondod.",
+    "n": null
+   },
+   "m1-04": {
+    "t": "AMI FELIZGAT",
+    "b": "Mondj három dolgot a párodról, akár testit, akár mást, ami beindít.",
+    "n": "Közben nézz a szemébe."
+   },
+   "m1-05": {
+    "t": "A FORRÓ EMLÉK",
+    "b": "Válasszátok ki együtt a legszebb közös intim pillanatotokat, és meséljétek el részletesen: hol történt, hogyan, és mitől volt különleges.",
+    "n": null
+   },
+   "m1-06": {
+    "t": "IGEN, NEM, TALÁN",
+    "b": "Mindketten mondjatok egy dolgot, amit mindig is ki akartatok próbálni, egyet, ami nem vonz, és egyet, amire kíváncsiak vagytok.",
+    "n": "Ítélkezés nélkül."
+   },
+   "m1-07": {
+    "t": "A VALLOMÁS",
+    "b": "Valld be, mit gondoltál a párodról ezen a héten, amit nem mondtál el neki.",
+    "n": null
+   },
+   "m1-08": {
+    "t": "A TÖKÉLETES ÉJSZAKA",
+    "b": "Meséld el lépésről lépésre, hogyan kezdődne egy tökéletes éjszakátok, attól a pillanattól, hogy beléptek az ajtón.",
+    "n": null
+   },
+   "m1-09": {
+    "t": "A TILTOTT BÓK",
+    "b": "Mondj egy egészen konkrét dolgot, amit imádsz abban, ahogy a párod megérint vagy megcsókol.",
+    "n": "Ne spórold ki a részleteket."
+   },
+   "m1-10": {
+    "t": "AMIT MÉG NEM TUDSZ RÓLAM",
+    "b": "Mesélj valamiről, ami bejön neked, vagy egy vágyadról, amiről a párod valószínűleg még nem tud.",
+    "n": null
+   },
+   "m1-11": {
+    "t": "A BIZTONSÁGI SZÓ",
+    "b": "Állapodjatok meg együtt egy biztonsági szóban erre az éjszakára, és beszéljétek meg, mit jelent játék közben vigyázni egymásra.",
+    "n": null
+   },
+   "m1-12": {
+    "t": "A TESTED SZAVAKBAN",
+    "b": "Írd le hangosan a párod testét, mintha valakinek mesélnél róla, aki még sosem látta.",
+    "n": "Teljes rajongással."
+   },
+   "m1-13": {
+    "t": "AZ ÚJ RITUÁLÉ",
+    "b": "A párod melyik simogatását vagy mozdulatát tennétek mostantól közös szokássá?",
+    "n": null
+   },
+   "m1-14": {
+    "t": "SZÉGYENKEZÉS NÉLKÜL",
+    "b": "Nézz a párod szemébe, és fejezd be a mondatot: „Annyira kívánlak, hogy…”",
+    "n": null
+   },
+   "m1-15": {
+    "t": "AZ ENGEDÉLY",
+    "b": "Mondd el a párodnak, mit tehet veled ma éjjel. Aztán kérdezd meg tőle, ő mit enged meg neked.",
+    "n": null
+   },
+   "m2-01": {
+    "t": "A LEHELET",
+    "b": "Csók nélkül: vidd közel az ajkad a párod nyakához, füléhez vagy vállához, és nagyon lassan fújd ki a levegőt, 30 másodpercig. Érintés nincs, csak a leheleted melege.",
+    "n": "Aztán válts helyet."
+   },
+   "m2-02": {
+    "t": "ÖT CENTI",
+    "b": "Közelítsétek az arcotokat öt centire egymáshoz. Tartsátok ezt a távolságot két percig, csók és érintés nélkül. Csak lélegzet és pillantások.",
+    "n": "Aki előbb enged, veszít."
+   },
+   "m2-03": {
+    "t": "A SKÁLA",
+    "b": "Egyikőtök mond valami intim dolgot. A másik egy számmal felel 1-től 10-ig, aszerint, mennyire van hozzá kedve. Ha 7 vagy több, meg kell beszélnetek, mikor.",
+    "n": null
+   },
+   "m2-04": {
+    "t": "A LÁTHATATLAN NYOM",
+    "b": "Érintés nélkül rajzold meg az ujjaddal a levegőben az utat, amelyen végigjárnád a párod testét. Ő a szemével követi, és minden pontnál elmondja, mit érez.",
+    "n": null
+   },
+   "m2-05": {
+    "t": "AZ EGÉSZ HÁT",
+    "b": "A párod hasra fekszik. Nyomás nélkül, mintha rajzolnál, járd végig az ujjbegyeiddel az egész hátát, a vállától a derekáig.",
+    "n": "Lassan, egyetlen zugot sem kihagyva."
+   },
+   "m2-06": {
+    "t": "A SZÉKJÁTÉK",
+    "b": "A párod leül, te vele szemben állsz. Az ölébe ülni és szájon csókolni tilos: három percig csábítsd el csak a közelségeddel, a nyaka és a füle simogatásával, és a szavaiddal.",
+    "n": null
+   },
+   "m2-07": {
+    "t": "ÉLŐ KÖZVETÍTÉS",
+    "b": "A párod becsukja a szemét, és hangosan elmondja, mit érez, miközben megérinted. Élőben, részletesen. Te ahhoz igazodsz, amit hallasz.",
+    "n": null
+   },
+   "m2-08": {
+    "t": "A FORDÍTOTT ÚT",
+    "b": "Kezdd a párod lábfejénél, és a kezeddel lassan haladj felfelé, egészen a térdéig. Egy centivel sem tovább. Ismételd meg háromszor.",
+    "n": "A szabály, hogy feljebb nem mehetsz, a játék része."
+   },
+   "m2-09": {
+    "t": "A TILTOTT ZÓNA",
+    "b": "Mindketten kiválasztotok a másik testén egy helyet, amely 15 percig tiltott terület. Ha tudod, hogy oda nem nyúlhatsz, minden megváltozik.",
+    "n": null
+   },
+   "m2-10": {
+    "t": "A HŐMÉRSÉKLET",
+    "b": "Nyitott és zárt tenyérrel fedezd fel a párod testének különböző pontjait: a nyakát, a hátát, a hasát, a kezét. Hol a legmelegebb?",
+    "n": "Beszéljétek meg együtt a különbségeket."
+   },
+   "m2-11": {
+    "t": "TALÁLD KI VAKON",
+    "b": "A párod becsukja a szemét. Te egyetlen dolgot teszel: amit akarsz, ahol akarsz. Neki pontosan ki kell találnia, mi volt az.",
+    "n": null
+   },
+   "m2-12": {
+    "t": "LASSÍTVA",
+    "b": "Állva, szorosan átölelve mozogjatok, mintha táncolnátok, csak lassítva. Zene nélkül: egyetlen vezetőtök a másik teste.",
+    "n": "Három percig."
+   },
+   "m2-13": {
+    "t": "NULLA TÁVOLSÁG",
+    "b": "Szorosan egymáshoz simulva, testtel a testen, mozdulatlanul, két percig. Ez nem vigasztaló ölelés: arról szól, hogy teljesen jelen legyetek egymásnak.",
+    "n": "Próbáljatok egy ütemre lélegezni."
+   },
+   "m2-14": {
+    "t": "AZ ÉRZÉKEK JOKERE",
+    "b": "A párod kiválaszt egy érzéket: látás, hallás, tapintás vagy szaglás. Három perced van, hogy a lehető legkreatívabban ingereld.",
+    "n": null
+   },
+   "m2-15": {
+    "t": "A NAGY ENGEDÉLY",
+    "b": "Mindketten mondjatok a másiknak egyetlen dolgot, amit ma éjjel engedélykérés nélkül megtehet.",
+    "n": "Napfelkeltéig érvényes."
+   },
+   "m3-01": {
+    "t": "A 3 PERC",
+    "b": "Pontosan három perc orális szex, megállás nélkül. Te nem váltasz sem technikát, sem helyet. A párod nem irányít a kezével.",
+    "n": "Utána csere."
+   },
+   "m3-02": {
+    "t": "CSAK A SZÁJ",
+    "b": "Orális szex kéz nélkül: csak száj, nyelv és lehelet. A kezed a párod csípőjén pihen, nyomás nélkül. Öt perc, a szabály megszegése nélkül.",
+    "n": null
+   },
+   "m3-03": {
+    "t": "A G-PONT",
+    "b": "Négy percig csak a párod G-pontját vagy prosztatáját ingereld a kezeddel. Sehol máshol. Közben ő mondja, mit szeretne: erősebben, gyengédebben, lassabban.",
+    "n": null
+   },
+   "m3-04": {
+    "t": "A CSIKLÓ",
+    "b": "Öt percig ingereld kézzel a párod csiklóját, betű szerint követve az utasításait. Semmi rögtönzés.",
+    "n": null
+   },
+   "m3-05": {
+    "t": "A MELLBIMBÓK",
+    "b": "Tíz perc csak a párod mellbimbóinak: nyelv, ajkak és az ujjak gyengéd nyomása. Lejjebb menni tilos, és el sem kalandozhatsz.",
+    "n": "A titok: váltogasd a nyomást és a hőmérsékletet."
+   },
+   "m3-06": {
+    "t": "A GÁT",
+    "b": "Kívülről ingereld a párod gátját, vagyis a nemi szervek és a végbélnyílás közötti területet, gyengéd, körkörös nyomással. Férfinál mindent felerősít, nőnél kívülről ébreszti fel a G-pontot.",
+    "n": null
+   },
+   "m3-07": {
+    "t": "A CSÍPŐ",
+    "b": "Szex, amelyben minden a csípő mozgása körül forog. Öt perc pózváltás nélkül: játsszatok a ritmussal, a mélységgel és a szöggel.",
+    "n": null
+   },
+   "m3-08": {
+    "t": "A RITMUS URA",
+    "b": "Szex közben az diktálja a ritmust a csípőjével, aki alul vagy elöl van. Aki felül vagy hátul van, csak követi.",
+    "n": "Az irányítást egy pillanatra sem lehet visszavenni."
+   },
+   "m3-09": {
+    "t": "A DUPLA RITMUS",
+    "b": "Szex közben a kezetekkel a csiklót is ingereljétek. Hangoljátok össze a két ritmust. A cél: együtt elélvezni.",
+    "n": "Végig beszéljetek egymáshoz."
+   },
+   "m3-10": {
+    "t": "AZ ARANYPERC",
+    "b": "Hatvan másodperc maximális intenzitás, határok nélkül, mindent beleadva. Utána hatvan másodperc teljes szünet, érintés nélkül.",
+    "n": "Ismételjétek meg háromszor."
+   },
+   "m3-11": {
+    "t": "A VISSZASZÁMLÁLÁS",
+    "b": "15 percetek van, hogy mindkettőtöknek orgazmusa legyen. Ha nem sikerül, kezdhetitek elölről. Ha sikerül, aki előbb elélvez, választja a következő kártyát.",
+    "n": null
+   },
+   "m3-12": {
+    "t": "A 20 PERC",
+    "b": "Húsz perc orális szex felváltva: öt perc az egyiknek, öt a másiknak, aztán újra elölről. Az óra az egyetlen szabály.",
+    "n": "Korábban abbahagyni tilos."
+   },
+   "m3-13": {
+    "t": "VÁNDORLÓ JÉG",
+    "b": "Az együttlét hevében csúsztass végig egy jégkockát a párod hátán, nyakán és mellkasán. A forróság és a hideg kontrasztja mindent megváltoztat.",
+    "n": null
+   },
+   "m3-14": {
+    "t": "A SZÁJ HŐMÉRSÉKLETE",
+    "b": "Orális szex előtt igyál egy korty nagyon hideg vagy kellemesen meleg vizet, de ne égesd meg magad. A szád hőmérséklete teljesen más érzést ad.",
+    "n": "Váltogassátok."
+   },
+   "m3-15": {
+    "t": "A HOTEL",
+    "b": "Egy hotelben vagytok, egy városban, ahol senki sem ismer titeket, és csak ez az egy éjszakátok van. Játsszátok el a jelenetet 15 percig. Ha más a díszlet, a test is többet enged meg magának.",
+    "n": null
+   },
+   "m3-16": {
+    "t": "FŐNÖK ÉS TITKÁRNŐ",
+    "b": "Egyikőtöknek hatalma van a másik felett. Mindent rögtönözzetek: a parancsokat, az ellenállást, az alkudozást.",
+    "n": "Nincs időkorlát. Jelmez is jöhet."
+   },
+   "m3-17": {
+    "t": "A BEVÁLTATLAN VÁGY",
+    "b": "Mindketten meséljetek el valamit, amire egyszer vágytatok, de sosem történt meg. Ez a kártya az engedély, hogy most megtörténjen.",
+    "n": null
+   },
+   "m3-18": {
+    "t": "AZ ODAADÁS",
+    "b": "15 perced van, hogy a lehető legteljesebb élményt add a párodnak. Kártyák, látható óra és megszakítás nélkül.",
+    "n": "Csak adj."
+   },
+   "m3-19": {
+    "t": "A TÜKÖR",
+    "b": "Keressetek egy tükröt, és folytassátok előtte, bármilyen pózban, de közben végig a tükörképeteket nézzétek.",
+    "n": null
+   },
+   "m4-01": {
+    "t": "MISSZIONÁRIUS",
+    "b": "A befogadó fél a hátán fekszik, lábait kissé szétnyitja. A behatoló fél felül van, és a karjára támaszkodik.",
+    "n": "Egy párna a csípő alatt javít a szögön."
+   },
+   "m4-02": {
+    "t": "SZÉLMALOM",
+    "b": "Egymással szemben fekve fonjátok a lábatokat a másik dereka köré, amíg a csípőtök össze nem ér.",
+    "n": "Lassú, mély mozdulatok."
+   },
+   "m4-03": {
+    "t": "AMAZON",
+    "b": "A befogadó fél szemtől szemben a párja ölébe ül. Egy stabil szék segít, hogy mindketten ülve maradjatok.",
+    "n": "Legyen a szék karfa nélküli."
+   },
+   "m4-04": {
+    "t": "LOVAGLÓ",
+    "b": "A behatoló fél a hátán fekszik. A befogadó fél behajlított térddel ráül, mintha lovagolna. Ideális a G-ponthoz.",
+    "n": "Aki felül van, az diktálja a ritmust."
+   },
+   "m4-05": {
+    "t": "KUTYAPÓZ",
+    "b": "A befogadó fél négykézláb támaszkodik. A behatoló fél mögötte térdel, és ő szabályozza a mélységet.",
+    "n": "A szabad kéz a csiklót is kényeztetheti."
+   },
+   "m4-06": {
+    "t": "KATAPULT",
+    "b": "A befogadó fél a hátán fekszik, lábait a magasba emeli. A behatoló fél letérdel, és megtartja a lábait.",
+    "n": "Kezdjétek lassan: nagyon mély."
+   },
+   "m4-07": {
+    "t": "LEGYEZŐ",
+    "b": "A befogadó fél a karjával egy magas felületre, például asztalra támaszkodik, és kissé homorít. A behatoló fél mögötte áll.",
+    "n": "Keressetek olyan magasságot, ami mindkettőtöknek kényelmes."
+   },
+   "m4-08": {
+    "t": "VARÁZSHEGY",
+    "b": "A befogadó fél letérdel, és átölel néhány párnát. A párja mögötte térdel, és a mellkasát a hátához simítja.",
+    "n": "A párnák kulcsfontosságúak: elosztják a súlyt."
+   },
+   "m4-09": {
+    "t": "MAGAS REPÜLÉS",
+    "b": "A behatoló fél áll, és tartja a párját, aki a lábával és a karjával átkulcsolja a derekát.",
+    "n": "Támaszkodjatok a falnak. Rövid, de intenzív."
+   },
+   "m4-10": {
+    "t": "P-PONT",
+    "b": "Ideális a P-ponthoz, prosztatamasszázzsal. A befogadó fél a hátán fekszik, a párja vele szemben helyezkedik el.",
+    "n": "Síkosító és sok kommunikáció."
+   },
+   "m4-11": {
+    "t": "69",
+    "b": "Egyikőtök a hátán fekszik, a másik fordítva fölötte, így mindkettőtök szája a másik ölénél van. Egyszerre adni és kapni.",
+    "n": "Kezdésnek próbáljátok oldalt fekve."
+   },
+   "m4-12": {
+    "t": "DUGÓHÚZÓ",
+    "b": "Aki az orális kényeztetést kapja, áll. A párja vele szemben a földön, a sarkán ül. Az egymásra nézés a játék része.",
+    "n": "A kezetek közben máshol is dolgozhat."
+   },
+   "m4-13": {
+    "t": "A KIRÁLYNŐ TRÓNJA",
+    "b": "Aki az orális kényeztetést kapja, ráül a hanyatt fekvő párja arcára, de nem engedi rá a teljes súlyát.",
+    "n": "Az egyensúlyhoz támaszkodj a térdedre."
+   },
+   "m4-14": {
+    "t": "SELLŐ",
+    "b": "Aki az orális kényeztetést kapja, a hátán fekszik, csípője az ágy szélén. A párja vele szemben ül vagy térdel.",
+    "n": "Az ágy széle a legjobb szövetségesetek."
+   },
+   "m4-15": {
+    "t": "FUVOLÁS",
+    "b": "Aki az orális kényeztetést kapja, a hátán fekszik. A párja hason fekszik a lábai között, behajlított térddel.",
+    "n": "Egy párna a csípő alatt sokat segít."
+   },
+   "m4-16": {
+    "t": "OLLÓ",
+    "b": "Feküdjetek egymással szemben, összefont lábakkal, a behatoló fél kicsit feljebb. Hangoljátok össze a csípőtök ritmusát.",
+    "n": "A súrlódás ideális a csikló ingerléséhez."
+   },
+   "z01": {
+    "t": "GONDOSKODÁS",
+    "b": "Egy pohár víz, egy takaró, valami finom. Kérdezd meg a párodat, mire van most szüksége, és add meg neki.",
+    "n": null
+   },
+   "z02": {
+    "t": "A MAI LEGJOBB",
+    "b": "Mindketten mondjátok el, mi tetszett a legjobban ma éjjel.",
+    "n": "Részletesen, mert így kétszer élvezitek."
+   },
+   "z03": {
+    "t": "LEGKÖZELEBB",
+    "b": "Mondjatok egymásnak egy dolgot, amit szívesen megismételnétek, és egyet, amit legközelebb kipróbálnátok.",
+    "n": null
+   },
+   "z04": {
+    "t": "A HOSSZÚ ÖLELÉS",
+    "b": "Öleljétek át egymást egy teljes percig, szó nélkül. Lélegezzetek együtt, és hagyjátok, hogy az éjszaka leülepedjen.",
+    "n": null
+   },
+   "w01": {
+    "t": "AZ ELŐSZOBÁBAN. MOST.",
+    "b": "Szoríts a falhoz. Egyik kezeddel fogd a tarkómat, a másikkal húzd le a bugyimat. A ruhámat ne vedd le.",
+    "n": null
+   },
+   "w02": {
+    "t": "10 PERC",
+    "b": "Állítsd meg a sorozatot. Te hanyatt, én rajtad. Lassan lovagollak, és neked tilos megmozdulnod. Aki először felnyög, veszít.",
+    "n": null
+   },
+   "w03": {
+    "t": "5 PERC",
+    "b": "Kösd össze a kezem a fejem fölött. Nem tudok mozdulni. Te döntöd el, hol, milyen erősen és meddig dugsz. Én csak annyit mondhatok: még.",
+    "n": null
+   },
+   "w04": {
+    "t": "3 PERC BEKÖTÖTT SZEMMEL",
+    "b": "Azt a feladatot kapod, hogy 3 percig bekötött szemmel és mozdulatlanul kell maradnod, miközben leszopom a faszodat.",
+    "n": null
+   },
+   "w05": {
+    "t": "AMÍG BE NEM PÁRÁSODNAK AZ ABLAKOK",
+    "b": "Parkolj le valahol, ahol sötét van. Mássz hátra. Rád ülök, és addig nem hagyom abba, amíg el nem élvezel.",
+    "n": null
+   },
+   "w06": {
+    "t": "45 MÁSODPERC",
+    "b": "Ülj rám úgy, hogy bent vagyok benned, és mozogj 45 másodpercig. Elélvezni tilos.",
+    "n": null
+   },
+   "w07": {
+    "t": "ÁLLVA",
+    "b": "Dugj meg állva, és emeld fel az egyik lábamat.",
+    "n": null
+   },
+   "w08": {
+    "t": "2 PERC",
+    "b": "Maszturbálj az arcomra 2 percig.",
+    "n": null
+   },
+   "h11": {
+    "t": "A SZUPERERŐ",
+    "b": "Ha a párodnak titkos szuperereje lenne a hétköznapokban, mi lenne az? Mondd el, miért, egy valós példával.",
+    "n": null
+   },
+   "h12": {
+    "t": "VAKRAJZ",
+    "b": "Mindketten lerajzoljátok a másik arcát egy papírra, csukott szemmel, egy perc alatt. Utána mutassátok meg egymásnak.",
+    "n": "A legcsúnyább rajz nyer."
+   },
+   "h13": {
+    "t": "A FILM",
+    "b": "Ha a szerelmetek története film lenne, mi lenne a címe, és ki játszana téged?",
+    "n": null
+   },
+   "h14": {
+    "t": "AZ IMÁDNIVALÓ SZOKÁS",
+    "b": "Utánozd a párod egyik szokását vagy jellegzetes mozdulatát. Neki kell kitalálnia, melyik az.",
+    "n": "Szeretettel, de kíméletlenül."
+   },
+   "h15": {
+    "t": "AZ UTAZÁS",
+    "b": "Válassz egy helyet a világon, ahová kettesben elszöktök egy hétvégére, és írd le az első napot, reggeltől estig.",
+    "n": null
+   },
+   "h16": {
+    "t": "KOCCINTSATOK",
+    "b": "Háromra egyszerre mondjátok ki, melyik testrészét szeretitek a legjobban a másiknak. Ha egyezik, dupla csók jár.",
+    "n": null
+   },
+   "h17": {
+    "t": "A TITKOS MÁNIA",
+    "b": "Vallj be egy mániádat, amit a párod még nem fedezett fel, vagy úgy tesz, mintha nem látná.",
+    "n": null
+   },
+   "h18": {
+    "t": "DAL A FÜLBE",
+    "b": "Dúdold vagy suttogd a párod fülébe egy dal részletét, amely rá emlékeztet. Neki kell kitalálnia, melyik az.",
+    "n": null
+   },
+   "m1-16": {
+    "t": "A NAP, AMIKOR BELÉD SZERETTEM",
+    "b": "Mesélj egy egészen hétköznapi napról, amikor úgy érezted, jobban szereted a párodat, mint valaha. Mit csinált éppen, és miért érintett meg.",
+    "n": null
+   },
+   "m1-17": {
+    "t": "A KEZEK",
+    "b": "Fogjátok meg egymás kezét, és maradjatok csendben egy percig, csak a másik kezét nézve. Utána mindketten elmondjátok, mit fedeztetek fel.",
+    "n": null
+   },
+   "m1-18": {
+    "t": "AMI MEGNYUGTAT",
+    "b": "Mondj a párodnak egy dolgot, amit csinál, és ami megnyugtat, még ha apróság is.",
+    "n": "A kis dolgok is számítanak."
+   },
+   "m1-19": {
+    "t": "AZ ELSŐ ÜZENET",
+    "b": "Próbáljátok együtt felidézni az első üzenetet, amit egymásnak küldtetek, vagy az első hosszú beszélgetést. Ki emlékszik többre?",
+    "n": null
+   },
+   "m1-20": {
+    "t": "A KIS ÍGÉRET",
+    "b": "Ígérj a párodnak valami kicsit és konkrétat erre a hétre. Olyat, amit biztosan be tudsz tartani.",
+    "n": null
+   },
+   "m1-21": {
+    "t": "A FEJBEN ŐRZÖTT KÉP",
+    "b": "Írj le egy képet a párodról, amit a fejedben őrzöl, és amiről még sosem beszéltél neki. Hol volt, mi volt rajta, hogyan nézett rád.",
+    "n": null
+   },
+   "m1-22": {
+    "t": "A TESTEM ÜZENI",
+    "b": "Melyik testrészed kér a legtöbb figyelmet ezen a héten: a hátad, a lábad, a fejed, a bőröd? A párod megjegyzi.",
+    "n": "Később beváltható."
+   },
+   "m1-23": {
+    "t": "A HÁRMAS LISTA",
+    "b": "Írjatok együtt egy listát három dologról, amit párként szeretnétek megcsinálni az év végéig. Az egyik legyen merész.",
+    "n": null
+   },
+   "m1-24": {
+    "t": "AMIT CSODÁLOK",
+    "b": "Mondd el a párodnak, mit csodálsz abban, ahogyan az élethez áll, egy konkrét példával.",
+    "n": null
+   },
+   "m1-25": {
+    "t": "A HŐMÉRŐ",
+    "b": "Egytől tízig: mennyire kívántad a párodat ezen a héten? Mondd el, melyik pillanat kapta a legmagasabb pontot.",
+    "n": null
+   },
+   "m1-26": {
+    "t": "HOMLOK A HOMLOKON",
+    "b": "Támasszátok egymásnak a homlokotokat, csukott szemmel, két percig. Csak lélegezzetek, és érezzétek a másik fejének súlyát.",
+    "n": null
+   },
+   "m1-27": {
+    "t": "AZ ELSŐ KÖZÖS ALKALOM",
+    "b": "Meséld el, mit gondoltál és mit éreztél, amikor először voltatok együtt intim módon. Azt, amit sosem mondtál ki hangosan.",
+    "n": null
+   },
+   "m1-28": {
+    "t": "A FÉLELEM",
+    "b": "Van valami az intimitásban, amit félsz vagy szégyellsz kérni? Mondd ki most. A párod csak annyit felelhet: „Köszönöm, hogy elmondtad.”",
+    "n": "Vita nélkül, csak meghallgatni."
+   },
+   "m1-29": {
+    "t": "AZ ÁLOM",
+    "b": "Mesélj el egy erotikus álmot, ami veled történt, akár a pároddal, akár nélküle. Annyi részlettel, amennyit csak mersz.",
+    "n": null
+   },
+   "m1-30": {
+    "t": "AMI A LEGJOBBAN HIÁNYZIK",
+    "b": "Mit csináltatok a kapcsolat elején, ami most hiányzik? Mi kellene ahhoz, hogy újra csináljátok?",
+    "n": null
+   },
+   "m1-31": {
+    "t": "A PONTOS PILLANAT",
+    "b": "Meséld el azt a pontos pillanatot egy közös éjszakán, amikor a legjobban kívántad. Mit tett a párod, amivel ezt kiváltotta.",
+    "n": null
+   },
+   "m1-32": {
+    "t": "KÍVÁNTNAK LENNI",
+    "b": "Mikor érezted magad a legkívánatosabbnak a párod szemében? És mire van szükséged, hogy gyakrabban érezd?",
+    "n": null
+   },
+   "m1-33": {
+    "t": "A SZÓ",
+    "b": "Melyik szót hallanád a legszívesebben a párodtól a füledbe, épp a legjobb pillanatban? Mondd ki te először, halljuk, hogy szól.",
+    "n": null
+   },
+   "m1-34": {
+    "t": "AZ ELSŐ FANTÁZIA",
+    "b": "Melyik az első fantáziád, amire az életedből emlékszel? Még mindig megvan, vagy megváltozott?",
+    "n": null
+   },
+   "m1-35": {
+    "t": "AMIT NEM MONDTAM EL",
+    "b": "Mesélj el valamit, amit imádtál az ágyban, de akkor szégyenből nem mondtál ki.",
+    "n": "Jobb későn, mint soha."
+   },
+   "m1-36": {
+    "t": "A HELY",
+    "b": "Melyik helyen fantáziáltál már a pároddal, otthonon kívül? Írd le a jelenetet.",
+    "n": null
+   },
+   "m1-37": {
+    "t": "A SAJÁT TEST",
+    "b": "Melyik testrészedet nehéz szeretned? A párod a szemedbe nézve elmondja, mit gondol róla.",
+    "n": "Gyengéden."
+   },
+   "m1-38": {
+    "t": "A KAPCSOLÓDÁS",
+    "b": "Mi kapcsol össze a legjobban a pároddal: a beszélgetés, az érintés, a nevetés vagy a szex? Miért?",
+    "n": null
+   },
+   "m1-39": {
+    "t": "A HATÁR",
+    "b": "Mondj egy dolgot, amit ma semmiképp nem akarsz. A párod tiszteletben tartja, és nem kér magyarázatot.",
+    "n": "A nem is az intimitás része."
+   },
+   "m1-40": {
+    "t": "A NAP GONDOLATA",
+    "b": "Vallj be, mikor gondoltál utoljára napközben szexuálisan a párodra. Hol voltál, és mit képzeltél el.",
+    "n": null
+   },
+   "m1-41": {
+    "t": "AMIRE MEGTANÍTOTTÁL",
+    "b": "Mit fedeztél fel a saját élvezetedről a párodnak köszönhetően?",
+    "n": null
+   },
+   "m1-42": {
+    "t": "A NYÍLT LEVÉL",
+    "b": "Ha egyetlen dolgot megváltoztathatnál az intim életetekben, senkit sem megbántva, mi lenne az?",
+    "n": "Szeretettel mondjuk, nyugodtan hallgatjuk."
+   },
+   "m1-43": {
+    "t": "A RITMUS",
+    "b": "Lassan és hosszan, vagy gyorsan és intenzíven szereted? És ez napfüggő? Meséld el, mikor melyikre vágysz.",
+    "n": null
+   },
+   "m1-44": {
+    "t": "A BIZONYTALANSÁG",
+    "b": "Mitől kételkedsz magadban az intimitásban? A párod három dologgal felel, amit lát benned, és imád.",
+    "n": null
+   },
+   "m1-45": {
+    "t": "A TÜKÖR TITKA",
+    "b": "Néztél már tükörbe úgy, hogy azt gondoltad: „ma kívánom magam”? Mondd el a párodnak, mikor volt, és mi volt rajtad.",
+    "n": null
+   },
+   "m1-46": {
+    "t": "A TILTOTT KÉRDÉS",
+    "b": "Tedd fel a párodnak azt az intim kérdést, amit sosem mertél. Passzolhat, de hazudnia tilos.",
+    "n": null
+   },
+   "m2-16": {
+    "t": "A HAJ",
+    "b": "A párod az öledbe hajtja a fejét. Két percig simogasd a haját és a fejbőrét az ujjbegyeiddel.",
+    "n": "Lassan, a homloktól a tarkóig."
+   },
+   "m2-17": {
+    "t": "A MÁSIK KEZE",
+    "b": "Masszírozd a párod kezét három percig: minden ujját, a tenyerét, a csuklóját. Sietség nélkül.",
+    "n": null
+   },
+   "m2-18": {
+    "t": "A NYAK",
+    "b": "Járd végig a párod nyakát csak az ajkaddal, csók nélkül, épp csak súrolva. A fülétől a kulcscsontjáig, egyik és másik oldalon is.",
+    "n": null
+   },
+   "m2-19": {
+    "t": "A TALP",
+    "b": "A párod lefekszik, te pedig három percig masszírozod a talpát. Határozott nyomás a talpon, gyengéd az ujjak között.",
+    "n": "Krém vagy olaj, ha van."
+   },
+   "m2-20": {
+    "t": "A TOLL",
+    "b": "Valami puhával, egy tollal, egy kendővel vagy a hajad végével, járd végig a párod karját és hátát. Ő csukott szemmel van.",
+    "n": null
+   },
+   "m2-21": {
+    "t": "BETŰK A HÁTON",
+    "b": "Írj egy szót az ujjaddal a párod hátára. Ki kell találnia. Ha eltalálja, ő választja ki, hová csókolod.",
+    "n": null
+   },
+   "m2-22": {
+    "t": "KANALAZÁS",
+    "b": "Feküdjetek oldalra, egymás mögé. A hátul fekvő három percig simogatja az elöl fekvő hasát, karját és mellkasát, lejjebb nem megy.",
+    "n": null
+   },
+   "m2-23": {
+    "t": "AZ ARC",
+    "b": "A párod lehunyja a szemét. Járd végig az arcát az ujjbegyeiddel, mintha meg akarnád jegyezni: szemöldök, szemhéj, ajak, áll.",
+    "n": null
+   },
+   "m2-24": {
+    "t": "VÁLLMASSZÁZS",
+    "b": "Négy perc masszázs a párod vállán és tarkóján. Kétszer kérdezd meg, erősebben vagy gyengédebben kéri-e.",
+    "n": null
+   },
+   "m2-25": {
+    "t": "A MEGSZÁMOLT CSÓKOK",
+    "b": "Adj a párodnak tíz lassú csókot tíz különböző helyre. Számold hangosan. A tizedik helyét ő választja.",
+    "n": null
+   },
+   "m2-26": {
+    "t": "CSAK AZ UJJBEGYEK",
+    "b": "Mindketten csukott szemmel. Két percig, szótlanul fedezzétek fel a másik arcát és karját csak az ujjatok hegyével.",
+    "n": null
+   },
+   "m2-27": {
+    "t": "A LANGYOS LEHELET",
+    "b": "Vezesd félig nyitott ajkadat egy centire a párod bőre felett, a csuklójától a válláig, langyos levegőt fújva. Érintés nélkül.",
+    "n": null
+   },
+   "m2-28": {
+    "t": "A DERÉK",
+    "b": "Masszírozd a párod derekát nyitott tenyérrel, lassú körökben, három percig.",
+    "n": "Ott gyűlik össze a nap feszültsége."
+   },
+   "m2-29": {
+    "t": "TÉRKÉP AJKAKKAL",
+    "b": "Csókold meg lassan azt a három helyet, amit a párod a kedvencének nevezett. Ha még nem mondta meg, most mondja.",
+    "n": null
+   },
+   "m2-30": {
+    "t": "BŐR A BŐRÖN",
+    "b": "Vegyétek le a felsőtöket, és öleljétek át egymást két percig, mozdulatlanul. Csak érezzétek a másik melegét.",
+    "n": null
+   },
+   "m2-31": {
+    "t": "A SUTTOGÁS",
+    "b": "Két percig suttogd a párod fülébe, mit tennél vele, ha nem lennének szabályok. Érintés nélkül.",
+    "n": "A párod nem válaszolhat."
+   },
+   "m2-32": {
+    "t": "A RUHADARAB",
+    "b": "Vegyél le a párodról egy ruhadarabot, amelyiket akarod, olyan lassan, ahogy csak tudod. Csók nélkül.",
+    "n": null
+   },
+   "m2-33": {
+    "t": "A MOZDULATLAN CSÓK",
+    "b": "Csókolózzatok egy teljes percig úgy, hogy se az ajkatok, se a kezetek nem mozdul. Csak az érintés.",
+    "n": "Nehezebb, mint amilyennek látszik."
+   },
+   "m2-34": {
+    "t": "KEZEK HÁTRA",
+    "b": "A párod a háta mögé teszi a kezét, és nem használhatja. Neked három perced van, hogy oda csókold, ahová akarod, csak a szájára nem.",
+    "n": null
+   },
+   "m2-35": {
+    "t": "A PARANCS",
+    "b": "Adj a párodnak egy egyszerű, érzéki parancsot: jöjjön közelebb, forduljon meg, nézzen rád. Lassan kell teljesítenie.",
+    "n": null
+   },
+   "m2-36": {
+    "t": "A HOSSZÚ PILLANTÁS",
+    "b": "Nézzetek egymás szemébe két percig, egy arasznyira egymástól. A kezeteket megérinthetitek, mást nem.",
+    "n": null
+   },
+   "m2-37": {
+    "t": "A RÖVID SZTRIPTÍZ",
+    "b": "Egy perc sztriptíz a párodnak, zenével vagy anélkül. Nem kell befejezni: elég, ha provokálsz.",
+    "n": "Nevetni szabad."
+   },
+   "m2-38": {
+    "t": "AZ ÚT CÉL NÉLKÜL",
+    "b": "Csókold a párodat a szájától lefelé, lassan. Amikor már majdnem odaérsz, indulj vissza felfelé. Kétszer.",
+    "n": null
+   },
+   "m2-39": {
+    "t": "FORRÓ IGAZSÁG",
+    "b": "Tegyél fel egy igen-nem kérdést arról, mit szeretne a párod ma éjjel. Minden „igen” után leveszel magadról egy ruhadarabot.",
+    "n": null
+   },
+   "m2-40": {
+    "t": "BEKÖTÖTT SZEM",
+    "b": "Kösd be a párod szemét egy kendővel. Három perc csók és simogatás olyan helyeken, ahol nem számít rá.",
+    "n": "Előtte kérdezd meg, kényelmes-e neki."
+   },
+   "m2-41": {
+    "t": "AZ AJÁNDÉK",
+    "b": "Válaszd ki a párod egyik testrészét, és szentelj neki egy teljes percet, mintha ajándék lenne. A párod nem mozdulhat.",
+    "n": null
+   },
+   "m2-42": {
+    "t": "KÉZTÜKÖR",
+    "b": "Egyikőtök lassan simogatja a saját testét. A másiknak pontosan le kell másolnia minden mozdulatot a párja testén.",
+    "n": null
+   },
+   "m2-43": {
+    "t": "A RUHÁN KERESZTÜL",
+    "b": "Két perc simogatás a ruhán keresztül, ahol csak akarod. A ruha alá nyúlni tilos.",
+    "n": "Az anyag is tud forrósítani."
+   },
+   "m2-44": {
+    "t": "AZ ÜZENET",
+    "b": "Írj a párodnak egy üzenetet a telefonjára arról, mi történjen ezután. Hangosan fel kell olvasnia.",
+    "n": null
+   },
+   "m2-45": {
+    "t": "SZOROS TÁNC",
+    "b": "Tegyél be egy lassú számot, és táncolj szorosan a pároddal, a csípőtök összeér. Senki sem használhatja a kezét.",
+    "n": null
+   },
+   "m2-46": {
+    "t": "JÉG A SZÁJBAN",
+    "b": "Vegyél egy jégkockát a szádba, és csókold meg a párod nyakát, mellkasát és köldökét. Hideg és meleg.",
+    "n": null
+   },
+   "m2-47": {
+    "t": "A SUTTOGOTT ÍGÉRET",
+    "b": "Súgd meg a párodnak, mit csinálsz elsőként, amikor ez a szakasz véget ér. Aztán tartsd is be.",
+    "n": null
+   },
+   "m3-20": {
+    "t": "AZ OLAJ",
+    "b": "Öt perc olajos masszázs a párod egész testén. Előbb a hát, aztán elöl. Semmi rövidítés a nyilvánvaló felé.",
+    "n": "A befejezésről a párod dönt."
+   },
+   "m3-21": {
+    "t": "A COMBOK",
+    "b": "Három percig csókold és simogasd a párod combjának belső oldalát. A közepéig ne juss el.",
+    "n": "A várakozás az élvezet része."
+   },
+   "m3-22": {
+    "t": "A VEZETŐ KÉZ",
+    "b": "A párod megfogja a kezed, és végigvezeti a testén, pontosan megmutatva, hogyan szereti, ha hozzáérnek. Négy perc. Te csak tanulsz.",
+    "n": null
+   },
+   "m3-23": {
+    "t": "NÉZZ RÁM",
+    "b": "Érintsd magad a párod előtt öt percig. Ő csak néz, nem érhet hozzád.",
+    "n": "Ez ajándék, nem vizsga."
+   },
+   "m3-24": {
+    "t": "A LASSÚ NYELV",
+    "b": "Nagyon lassú orális szex három percig: lapos nyelv, hosszú mozdulatok, gyorsítás nélkül, akkor sem, ha kéri.",
+    "n": null
+   },
+   "m3-25": {
+    "t": "AZ ÁBÉCÉ",
+    "b": "A nyelveddel vagy az ujjaddal rajzolj betűket a párod legérzékenyebb pontjára. Szóljon, amikor megtalálod a kedvenc betűjét.",
+    "n": "A győztes betűt használd a végéig."
+   },
+   "m3-26": {
+    "t": "A KÉT PONT",
+    "b": "Kényeztesd a párodat két helyen egyszerre, mindkét kezeddel, négy percig. Mondja meg, melyik kombináció tetszik neki a legjobban.",
+    "n": null
+   },
+   "m3-27": {
+    "t": "A HATÁRON",
+    "b": "Juttasd el a párodat a kezeddel vagy a száddal majdnem az orgazmusig, aztán állj meg. Ismételd háromszor. Negyedszerre már ne állj meg.",
+    "n": "Minden körben kérdezz."
+   },
+   "m3-28": {
+    "t": "A NYÖGÉS",
+    "b": "Három perc intim simogatás. A szabály: aki kapja, hangosan kimondja, mit érez. Semmit sem hallgathat el.",
+    "n": null
+   },
+   "m3-29": {
+    "t": "CSAK AZ AJKAK",
+    "b": "Két perc orális szex csak az ajkakkal, nyelv nélkül. Utána két perc csak a nyelvvel. A párod választja ki a győztest.",
+    "n": null
+   },
+   "m3-30": {
+    "t": "AZ EGÉSZ TEST",
+    "b": "Csókold végig a párodat a talpától a fejéig, egyetlen szakaszt sem kihagyva. Öt perc. Az intim részek nem számítanak rövidítésnek.",
+    "n": null
+   },
+   "m3-31": {
+    "t": "KERESZTBE TETT KEZEK",
+    "b": "Simogassátok egymást egyszerre, szemtől szemben, három percig. Végig nézzetek egymás szemébe.",
+    "n": null
+   },
+   "m3-32": {
+    "t": "A JÁTÉKSZER",
+    "b": "Ha van szexjátékotok, használd a pároddal négy percig, az ő utasításai szerint. Ha nincs, használd a kezed, és írjátok fel a vásárlást a legközelebbire.",
+    "n": null
+   },
+   "m3-33": {
+    "t": "A NYOMÁS",
+    "b": "Próbálj ki a kezeddel három különböző nyomást a párod intim részén: nagyon gyengédet, közepeset és határozottat. Ő választja ki, melyikkel folytatod.",
+    "n": null
+   },
+   "m3-34": {
+    "t": "A DÚDOLÁS",
+    "b": "Orális szex közben dúdolj egy dalt csukott szájjal. A rezgés elvégzi a többit. Három perc.",
+    "n": null
+   },
+   "m3-35": {
+    "t": "CSÓKFÜRDŐ",
+    "b": "A párod hasra fekszik. Csókold végig az egész hátát, a fenekét és a lába hátsó részét, sietség nélkül.",
+    "n": null
+   },
+   "m3-36": {
+    "t": "A HOMOKÓRA",
+    "b": "Három perc nagyon lassú intim simogatás. Minden percben gyorsíts egy kicsit. Az utolsót teljes erőből.",
+    "n": null
+   },
+   "m3-37": {
+    "t": "A SZÁJAK KÖRE",
+    "b": "Egyikőtök egy percig a szájával kényezteti a másikat, aztán csere. Váltsátok egymást, amíg valaki azt nem kéri, hogy ne hagyjátok abba.",
+    "n": null
+   },
+   "m3-38": {
+    "t": "CSUKOTT SZEM",
+    "b": "A párod négy percig csukott szemmel hagyja, hogy hozzáérj. Te előre szólás nélkül váltogatod a kezed, a szád és a leheleted.",
+    "n": null
+   },
+   "m3-39": {
+    "t": "A KÉRÉS",
+    "b": "A párod hangosan, világos szavakkal megmondja, mit tegyél vele most. Te pontosan úgy teszed.",
+    "n": "Ha szégyelli, súgja a füledbe."
+   },
+   "m3-40": {
+    "t": "SIETSÉG NÉLKÜL",
+    "b": "Tíz perc szex csigalassú tempóban, mintha a világ összes ideje a tiétek lenne. Gyorsítani tilos.",
+    "n": "Lélegezzetek együtt."
+   },
+   "m3-41": {
+    "t": "HÁROM PÓZ",
+    "b": "Szeretkezzetek három különböző pózban. Mindketten választotok egyet, a harmadikat közösen.",
+    "n": null
+   },
+   "m3-42": {
+    "t": "AZ IDEGENEK",
+    "b": "Most ismerkedtetek meg egy bárban. Egyikőtök áthívja a másikat magához. Játsszátok el a jelenetet 15 percig, más néven.",
+    "n": "Senki sem eshet ki a szerepéből."
+   },
+   "m3-43": {
+    "t": "TÖBBET VAGY LASSABBAN",
+    "b": "Szex közben valahányszor az egyikőtök azt mondja, „még”, a másik fokozza az intenzitást. Ha azt mondja, „lassan”, visszavesz. Csak ez a két szó.",
+    "n": null
+   },
+   "m3-44": {
+    "t": "AKI IRÁNYÍT",
+    "b": "Ez a kártya neked adja az irányítást: te döntöd el a pózt, a ritmust, és hogy mikor van vége. A párod csak igent mondhat, vagy a biztonsági szót.",
+    "n": null
+   },
+   "m3-45": {
+    "t": "A HÁLÓSZOBÁN KÍVÜL",
+    "b": "Folytassátok a lakás egy másik pontján: konyha, kanapé, zuhany. Válasszatok együtt, és induljatok azonnal.",
+    "n": "Jól húzzátok be a függönyt."
+   },
+   "m3-46": {
+    "t": "EGY HANG SE",
+    "b": "Két perc szex teljes csendben, mintha valaki meghallhatna. Aki először ad ki hangot, édes büntetést választ magának.",
+    "n": null
+   },
+   "m3-47": {
+    "t": "A MASSZŐR",
+    "b": "Egyikőtök a masszőr, a másik a vendég, aki különleges szolgáltatást kér. Improvizáljatok a masszázságytól, ameddig csak eljuttok.",
+    "n": null
+   },
+   "m3-48": {
+    "t": "A MOCSKOS SZAVAK",
+    "b": "Szex közben mindketten hangosan kimondtok három dolgot, amit imádtok, ha a másik csinál veletek. Finomítás nélkül.",
+    "n": null
+   },
+   "m3-49": {
+    "t": "BEKÖTÖTT SZEMMEL",
+    "b": "Aki kapja, öt perc szex alatt bekötött szemmel van. Nem tudja, mi jön.",
+    "n": "Előtte beszéljétek át a biztonsági szót."
+   },
+   "m3-50": {
+    "t": "A GYORSAN",
+    "b": "Öt percetek van, egy perccel se több, mintha valaki mindjárt hazaérne. Minden szabad, csak teljesen levetkőzni nem.",
+    "n": null
+   },
+   "m3-51": {
+    "t": "KÉT ORGAZMUS",
+    "b": "A cél: aki kapja, ma éjjel kétszer élvezzen el. Másodszorra más technikával, mint elsőre.",
+    "n": "Nyomás nélkül: az út is számít."
+   },
+   "m3-52": {
+    "t": "SZÜNET KÖZBEN",
+    "b": "Szex közben álljatok meg teljesen egy percre, egymástól el nem válva, csak csókolózva. Amikor letelik, folytassátok még nagyobb kedvvel.",
+    "n": "A szünet emeli a hőfokot."
+   },
+   "m3-53": {
+    "t": "A TANÁR",
+    "b": "Egyikőtök lépésről lépésre megtanítja a másikat, hogyan okozzon neki élvezetet, mintha az első óra lenne. A tanítvány a kezével jegyzetel.",
+    "n": null
+   },
+   "m3-54": {
+    "t": "ŐRSÉGVÁLTÁS",
+    "b": "Kétpercenként cserél, aki irányít. Aki irányít, választja a pózt és a ritmust. Folytassátok, amíg valaki fel nem adja.",
+    "n": null
+   },
+   "m3-55": {
+    "t": "ÉGŐ LÁMPA",
+    "b": "Most égő lámpánál, és végig egymást nézve. Semmi bujkálás.",
+    "n": "Ha nehéz, kezdjétek tompított fénnyel."
+   },
+   "m3-56": {
+    "t": "AZ AJTÓNAK DŐLVE",
+    "b": "Állva, egy ajtónak vagy falnak dőlve, ameddig a lábatok bírja. Utána az ágyban fejezitek be.",
+    "n": null
+   },
+   "m3-57": {
+    "t": "A JUTALOM",
+    "b": "Aki az előző kártyánál elsőként élvezett el, vagy akit kisorsoltok, tíz percet kap, ami csak az ő élvezetéről szól.",
+    "n": "A másik nem kér semmit cserébe."
+   },
+   "m3-58": {
+    "t": "A SZEKRÉNYTÜKÖR",
+    "b": "Álljatok egy nagy tükör elé, és szeretkezzetek a tükörképeteket nézve, ott is egymás szemébe nézve.",
+    "n": null
+   },
+   "m3-59": {
+    "t": "A FOLYAMATOS IGEN",
+    "b": "Tíz perc, amikor az egyetlen megengedett szó az „igen”. Minden igen többet kér. A biztonsági szó továbbra is érvényes.",
+    "n": null
+   },
+   "m3-60": {
+    "t": "A MAI FANTÁZIA",
+    "b": "Válasszatok egyet a fantáziák közül, amiket a Vallomásoknál elmondtatok, és vigyétek most az ágyba, olyan változatban, ami mindkettőtöknek jó.",
+    "n": null
+   },
+   "m3-61": {
+    "t": "A VÉGÉIG",
+    "b": "Kártyák, szabályok és óra nélkül. Most addig, amíg mindketten el nem élveztek. Utána hosszú ölelés.",
+    "n": null
+   },
+   "m4-17": {
+    "t": "A KANÁL",
+    "b": "Oldalt fekszetek, egymás mögött. A behatoló fél hátulról hatol be, és átöleli a másik derekát.",
+    "n": "Ideális a lassú tempóhoz és a nyakcsókokhoz."
+   },
+   "m4-18": {
+    "t": "A LÓTUSZ",
+    "b": "A behatoló fél törökülésben ül. A befogadó fél az ölébe ül, szemtől szemben, és a lábával átkulcsolja.",
+    "n": "Nagyon intim: nézzetek egymás szemébe."
+   },
+   "m4-19": {
+    "t": "A FORDÍTOTT LOVAGLÁS",
+    "b": "A behatoló fél a hátán fekszik. A befogadó fél háttal ráül, és a combjára támaszkodva diktálja a ritmust.",
+    "n": "Az alul lévőnek szabad a keze a hátra és a fenékre."
+   },
+   "m4-20": {
+    "t": "AZ ÜLLŐ",
+    "b": "A befogadó fél a hátán fekszik, és a mellkasához húzza a térdét. A behatoló fél fölé helyezkedik, szemből.",
+    "n": "Nagyon mély: kezdjétek lassan."
+   },
+   "m4-21": {
+    "t": "A CSILLAG",
+    "b": "A befogadó fél a hátán fekszik, egyik lába kinyújtva, a másik behajlítva. A behatoló fél oldalról, átlósan hatol be.",
+    "n": "Kényelmes, és sokáig kitartható."
+   },
+   "m4-22": {
+    "t": "AZ ÁGY SZÉLÉN",
+    "b": "A befogadó fél a hátán fekszik, csípője az ágy szélén, lába a másik vállán, aki áll.",
+    "n": "Az ágy magassága a kulcs."
+   },
+   "m4-23": {
+    "t": "A BÉKA",
+    "b": "A befogadó fél hason fekszik, lába épp csak szétnyitva. A behatoló fél ráfekszik, az alkarjára támaszkodva.",
+    "n": "Egy párna a csípő alatt mindent megváltoztat."
+   },
+   "m4-24": {
+    "t": "A TALICSKA",
+    "b": "A befogadó fél a padlóra támaszkodik a kezével. A behatoló fél állva a dereka magasságában tartja a lábát.",
+    "n": "Rövid és vicces. Szőnyegen jobb."
+   },
+   "m4-25": {
+    "t": "A SZÉK",
+    "b": "A behatoló fél egy stabil székre ül. A befogadó fél háttal az ölébe ül, a talpa a padlón.",
+    "n": "A hátul lévő az egész elülső oldalt simogathatja."
+   },
+   "m4-26": {
+    "t": "A PILLANGÓ",
+    "b": "A befogadó fél egy asztal vagy az ágy szélén fekszik, megemelt csípővel. A behatoló fél állva tartja a csípőjét.",
+    "n": "Tegyetek alá egy törölközőt vagy párnát."
+   },
+   "m4-27": {
+    "t": "A HÍD",
+    "b": "A behatoló fél a hátán fekszik, behajlított térddel. A befogadó fél ráül, arccal a lába felé, és hátul a kezére támaszkodik.",
+    "n": "A szöget a testsúly áthelyezésével változtassátok."
+   },
+   "m4-28": {
+    "t": "AZ ÖLELÉS",
+    "b": "Az ágyon ültök, szemtől szemben. A befogadó fél a másik combjára ül, és szorosan átölelitek egymást.",
+    "n": "Több dörzsölés, mint mozgás: ideális a csiklónak."
+   },
+   "m4-29": {
+    "t": "AZ ÍV",
+    "b": "A behatoló fél térdel, a sarkán ülve. A befogadó fél háttal ráül, és hátradől, a mellkasának támaszkodva.",
+    "n": "A hátsó kéz mindenhez szabadon hozzáfér."
+   },
+   "m4-30": {
+    "t": "A LIFT",
+    "b": "Állva a befogadó fél egyik lábát egy székre vagy az ágy szélére teszi. A behatoló fél szemből hatol be.",
+    "n": "Segít kiegyenlíteni a magasságkülönbséget."
+   },
+   "m4-31": {
+    "t": "CSÓK A KANAPÉN",
+    "b": "Aki az orális kényeztetést kapja, a kanapé szélén ül, széttárt lábbal. A másik egy párnán térdel a padlón.",
+    "n": "Első a kényelem: vigyázzatok a térdetekre."
+   },
+   "m4-32": {
+    "t": "ÁLLÓ KUTYAPÓZ",
+    "b": "A befogadó fél áll, és előrehajol, a kezével az ágyra támaszkodva. A behatoló fél mögötte áll.",
+    "n": "Egyik kéz a csípőn, a másik szabad a simogatásra."
+   },
+   "m4-33": {
+    "t": "A GYERTYA",
+    "b": "A befogadó fél a hátán fekszik, és mindkét kinyújtott lábát a másik egyik vállára teszi, aki térdel.",
+    "n": "Az összezárt lábak fokozzák a súrlódást."
+   },
+   "m4-34": {
+    "t": "OLDALSÓ 69",
+    "b": "Oldalt fekszetek, ellentétes irányban, mindkettőtök feje a másik ölénél. A másik combja szolgál párnaként.",
+    "n": "Kényelmesebb és hosszabb, mint a klasszikus 69."
+   },
+   "m4-35": {
+    "t": "A RÓMAI",
+    "b": "A behatoló fél a hátán fekszik. A befogadó fél szemből ráül, és előrehajol, amíg a mellkasa az övéhez nem simul.",
+    "n": "Csókok, dörzsölés és rövid mozdulatok."
+   },
+   "m4-36": {
+    "t": "AZ AKROBATA",
+    "b": "A befogadó fél a hátán fekszik, és felemeli a csípőjét, a kezével a derekát megtámasztva. A behatoló fél térdel, és tartja.",
+    "n": "Csak ha mindkettőtökben van energia. Rövid, de intenzív."
+   },
+   "z05": {
+    "t": "A MAI SZÓ",
+    "b": "Mindketten egyetlen szóban foglaljátok össze az éjszakát. Utána mondjátok el, miért azt választottátok.",
+    "n": null
+   },
+   "z06": {
+    "t": "AZ UTOLSÓ BECÉZÉS",
+    "b": "Kérdezd meg a párodat, hová kér egy utolsó csókot elalvás előtt, és add meg neki.",
+    "n": null
+   },
+   "z07": {
+    "t": "KÖSZÖNÖM, HOGY",
+    "b": "Mondd a párodnak: „Köszönöm, hogy…”, és fejezd be valami konkréttal erről az éjszakáról.",
+    "n": "A szemébe nézve."
+   },
+   "z08": {
+    "t": "A KÖVETKEZŐ ÉJSZAKA",
+    "b": "Válasszátok ki most a következő éjszakátok napját, és írjátok be a telefonba. Adjatok az eseménynek titkos nevet.",
+    "n": null
+   },
+   "z09": {
+    "t": "EGYÜTT LÉLEGEZNI",
+    "b": "Feküdjetek le összebújva, és két percig lélegezzetek ugyanabban a ritmusban, szó nélkül. Hagyjátok, hogy a testetek együtt nyugodjon meg.",
+    "n": null
+   }
+  },
+  "extras": {
+   "secretos": {
+    "nombre": "10 000 titok",
+    "sub": "Kérdések, hogy a legutolsó zugig megismerjétek egymást."
+   },
+   "sincensura": {
+    "nombre": "Cenzúrázatlan mód",
+    "sub": "Ugyanazok az éjszakák, szűrő nélkül."
+   },
+   "afterdark": {
+    "nombre": "Lámpaoltás pakli",
+    "sub": "Kártyák arra, amikor kialszanak a fények."
+   },
+   "sinlimites": {
+    "nombre": "Határtalan pakli",
+    "sub": "Azoknak a pároknak, akik már mindent kipróbáltak."
+   },
+   "kamasutra": {
+    "nombre": "Kámaszútra mesterfokon",
+    "sub": "30 póz, lépésről lépésre elmagyarázva."
+   },
+   "reto30": {
+    "nombre": "30 éjszakás kihívás",
+    "sub": "Minden éjjel egy kártya, egy teljes hónapon át."
+   }
+  },
+  "venta": {
+   "volver": "Vissza",
+   "nuevo": "ÚJ",
+   "gratis": "Ajándék",
+   "gratis_sub": "A játékotok része",
+   "les_pasa": "Ismerős?",
+   "trae_tit": "Mit kaptok",
+   "trae_comun": [
+    "Azonnal megnyílik ezen a telefonon, semmit nem kell letölteni.",
+    "Bekerül a nyomtatható kártyáitok közé.",
+    "Egyszeri fizetés, nincs előfizetés."
+   ],
+   "muestra_tit": "Ízelítő",
+   "tapada": "A feloldás után olvasható",
+   "todo_tit": "A pakli {n} kártyája",
+   "garantia_tit": "Ha nem nyílik meg, megnyitjuk mi",
+   "garantia_txt": "Ha fizetés után nem jelenik meg a pakli, válaszolj a vásárlási e-mailre, és mi nyitjuk meg neked.",
+   "mismo_email": "Ugyanazzal az e-mail-címmel fizess, amellyel a játékot vetted: így megtalálunk, és új telefonon is újra megnyitjuk.",
+   "faq_tit": "Kérdések",
+   "faq": [
+    [
+     "Hogyan kapom meg?",
+     "Fizetés után visszakerülsz ebbe az appba, és a pakli már nyitva van. Semmit nem kell letölteni."
+    ],
+    [
+     "Havi díjas?",
+     "Nem. Egyszer fizetsz, és a pakli a tiéd marad."
+    ],
+    [
+     "És ha telefont cserélek?",
+     "Írj nekünk arról az e-mail-címről, amellyel fizettél, és küldünk egy linket, amivel újra megnyitod."
+    ]
+   ],
+   "momento_tit": "A következő éjszakátokra",
+   "ver_todos": "Az összes extra pakli",
+   "guias_tit": "Útmutatók, hogy még messzebbre jussatok",
+   "guias_sub": "Lépésről lépésre – olvassátok együtt, és próbáljátok ki.",
+   "guia": "Útmutató",
+   "para_quien_tit": "Kinek szól",
+   "precio_propuesto": "Javasolt ár",
+   "sin_link": "Még nincs fizetési link (próbaverzió)",
+   "mazos": {
+    "afterdark": {
+     "gancho": "Jelenetek, hogy egy éjszakára mások legyetek – ki sem kell mozdulni otthonról.",
+     "dato": [
+      "{n}",
+      "jelenet és szerepjáték, már ma este játszható – azzal, ami otthon van."
+     ],
+     "dolores": [
+      "Kezdenek egyformák lenni az éjszakák.",
+      "Vannak fantáziáitok, amelyeket még sosem mertetek hangosan kimondani.",
+      "Szívesen eljátszanátok egy szerepet, de nem tudjátok, hogyan kezdjétek zavar nélkül."
+     ],
+     "trae": [
+      "{n} jelenet, mindegyik a saját helyzetével és kellékeivel.",
+      "Szerepjátékok kettesben, a szelídtől a merészig.",
+      "Jelzőlámpa, hogy bármikor megállhassatok: zöld, sárga, piros."
+     ]
+    },
+    "sincensura": {
+     "gancho": "Ugyanazok az éjszakák, szűrő nélkül.",
+     "dato": [
+      "3",
+      "rész a játékból (bemelegítés, akció és pózok) cenzúrázatlan változatban."
+     ],
+     "dolores": [
+      "A játék kártyái már kevésnek tűnnek.",
+      "Ugyanezt szeretnétek, csak kertelés nélkül.",
+      "Kíváncsiak vagytok, meddig mertek elmenni."
+     ],
+     "trae": [
+      "{n} nyílt kártya, finomkodás nélkül.",
+      "Bemelegítés, akció és pózok egészen a határig.",
+      "Önmagában vagy a többi paklival keverve is játszható."
+     ]
+    },
+    "sinlimites": {
+     "gancho": "Azoknak a pároknak, akik már mindent kipróbáltak.",
+     "dato": [
+      "4",
+      "a pakli intenzitása: a legmagasabb szint az egész játékban."
+     ],
+     "dolores": [
+      "Úgy érzitek, már minden kártyát kijátszottatok.",
+      "Olyasmit kerestek, ami kimozdít a megszokottból.",
+      "Szabályos, időre menő kihívásokat akartok, kibúvó nélkül."
+     ],
+     "trae": [
+      "{n} kihívás a 4. szinten: vallomások, vágyak és irányítás.",
+      "Szemkötő, jég, ritmus és vakon felvett pózok.",
+      "Éjszakánként mindkettőtök csak egy kártyát hagyhat ki."
+     ]
+    },
+    "secretos": {
+     "gancho": "Párok vallomásai, mindegyik után egy feladattal.",
+     "dato": [
+      "{n}",
+      "titok hangos felolvasásra, és egy feladat, amit még ma éjjel teljesítetek, vagy kitűzitek rá a napot."
+     ],
+     "dolores": [
+      "Mindenről beszéltek, csak arról nem, amire igazán vágytok.",
+      "Nehéz újat javasolni úgy, hogy ne érezzétek magatokat furcsán.",
+      "Ötletek kellenének a rutin ellen, nem csak az ágyban."
+     ],
+     "trae": [
+      "{n} vallomás egyes szám első személyben: a hotel, a levél, a tükör…",
+      "Minden kártyán egy konkrét feladat.",
+      "Ötletek otthonra és házon kívülre is."
+     ]
+    },
+    "combo": {
+     "gancho": "Minden, ami nincs benne a játékban – egyetlen vásárlással.",
+     "dato": [
+      "{total}",
+      "új kártya, {n} pakliban."
+     ],
+     "dolores": [
+      "Nem tudjátok, melyik paklival kezdjétek.",
+      "Mindent szeretnétek, de nem paklinként fizetve.",
+      "Sokáig játszanátok úgy, hogy ne ismétlődjenek a kártyák."
+     ],
+     "trae": [
+      "Mind a {n} extra pakli, egyszerre feloldva.",
+      "{total} új kártya az éjszakáitokhoz.",
+      "Kevesebbet fizettek, mint külön-külön."
+     ]
+    }
+   }
+  },
+  "casa": {
+   "bienvenida_eyebrow": "Isten hozott titeket",
+   "bienvenida_tit": "Köszönjük, hogy minket választottatok",
+   "bienvenida_txt": "A {marca} játékot nagy gonddal raktuk össze, hogy ti ketten más éjszakákat ajándékozhassatok egymásnak – a saját tempótokban, nyomás nélkül. Ez az, ami a tiétek, és így kezdhettek bele.",
+   "pasos": [
+    [
+     "Mi ez",
+     "{cartas} kártya {etapas} szakaszban, a legszelídebbtől a legmerészebbig. Minden szakasznak saját paklija és saját hangulata van."
+    ],
+    [
+     "Hogyan játsszátok",
+     "Húzzatok egy kártyát, olvassátok fel hangosan, és csináljátok meg. Minden kártyán ott áll, ki következik. Ha egy nem tetszik, magyarázkodás nélkül továbbléphettek, a biztonsági szó pedig mindent leállít."
+    ],
+    [
+     "Hol kezdjétek ma este",
+     "Koppintsatok az „Indulhat az éjszaka” gombra. Az app megkérdezi a neveteket, mennyi időtök van, és mit hagynátok ki – aztán szakaszról szakaszra összeállítja az éjszakát."
+    ]
+   ],
+   "regalo_txt": "És egy ajándék tőlünk: {mazo}, már nyitva vár titeket.",
+   "ver_todo": "Nézzük, mi minden a tiétek",
+   "ver_bienvenida": "Hogyan kezdjük",
+   "panel_tit": "A gyűjteményetek",
+   "panel_sub": "Ami már a tiétek, és amit bármikor hozzátehettek.",
+   "incluido": "Benne van",
+   "abierto": "Nyitva",
+   "juego_tit": "A játék {n} paklija",
+   "juego_sub": "{cartas} kártya a vezetett éjszakához vagy külön játékhoz.",
+   "abrir": "Megnyitás",
+   "cta_mazo": "Nyissuk ki ezt a paklit",
+   "cta_combo": "Mind a {n} legyen a miénk",
+   "cta_guia": "Az útmutató feloldása",
+   "resenas_tit": "Vélemények és ötletek",
+   "resenas_sub": "Milyen volt? Mindent elolvasunk, amit írtok, és ebből lesz jobb a játék.",
+   "estrellas": "Az értékelésetek",
+   "resena_ph": "Mi tetszett, min változtatnátok, milyen kártya hiányzott…",
+   "enviar": "Küldés",
+   "gracias": "Köszönjük. Mindent elolvasunk.",
+   "por_mail": "Elküldöm e-mailben is",
+   "mail_asunto": "Vélemény: {marca}",
+   "falta_estrellas": "Válasszatok 1–5 csillagot."
+  }
+ },
+ "estructura": {
+  "_doc": "Logica del juego, igual para todos los idiomas. q: A = le toca a uno (rota el turno), T = por turnos (rota), D = los dos juntos. s = segundos del temporizador. fl = llamas (intensidad). pl/df = placer/dificultad. il = ilustracion. tags = lo que la pareja puede dejar afuera. fijo: inicio/fin = siempre sale primera/ultima en la noche guiada. libre = solo en modo mazos (la noche guiada ya pide la palabra de seguridad al empezar). extras_visibles: false hasta que exista el cobro de mazos sueltos (en Impultienda el checkout siempre cobra el principal).",
+  "por_etapa": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "por_etapa_posiciones": {
+   "corto": 3,
+   "hora": 5,
+   "noche": 8
+  },
+  "etapas": [
+   {
+    "id": "hielo",
+    "papel": "marfil",
+    "cartas": [
+     "h04",
+     "h01",
+     "h02",
+     "h03",
+     "h05",
+     "h06",
+     "h08",
+     "h07",
+     "h09",
+     "h10",
+     "h11",
+     "h12",
+     "h13",
+     "h14",
+     "h15",
+     "h16",
+     "h17",
+     "h18"
+    ]
+   },
+   {
+    "id": "complicidad",
+    "papel": "marfil",
+    "cartas": [
+     "m1-01",
+     "m1-08",
+     "m1-05",
+     "m1-10",
+     "m1-06",
+     "m1-13",
+     "m1-11",
+     "m1-16",
+     "m1-17",
+     "m1-18",
+     "m1-19",
+     "m1-20",
+     "m1-21",
+     "m1-22",
+     "m1-23",
+     "m1-24",
+     "m1-25",
+     "m1-26"
+    ]
+   },
+   {
+    "id": "confesiones",
+    "papel": "champan",
+    "cartas": [
+     "m1-07",
+     "m1-02",
+     "m1-09",
+     "m1-04",
+     "m1-12",
+     "m1-03",
+     "m1-14",
+     "m1-15",
+     "m1-27",
+     "m1-28",
+     "m1-29",
+     "m1-30",
+     "m1-31",
+     "m1-32",
+     "m1-33",
+     "m1-34",
+     "m1-35",
+     "m1-36",
+     "m1-37",
+     "m1-38",
+     "m1-39",
+     "m1-40",
+     "m1-41",
+     "m1-42",
+     "m1-43",
+     "m1-44",
+     "m1-45",
+     "m1-46"
+    ]
+   },
+   {
+    "id": "caricias",
+    "papel": "rosa",
+    "cartas": [
+     "m2-13",
+     "m2-12",
+     "m2-01",
+     "m2-05",
+     "m2-10",
+     "m2-04",
+     "m2-07",
+     "m2-16",
+     "m2-17",
+     "m2-18",
+     "m2-19",
+     "m2-20",
+     "m2-21",
+     "m2-22",
+     "m2-23",
+     "m2-24",
+     "m2-25",
+     "m2-26",
+     "m2-27",
+     "m2-28",
+     "m2-29",
+     "m2-30"
+    ]
+   },
+   {
+    "id": "tension",
+    "papel": "vino",
+    "cartas": [
+     "m2-02",
+     "m2-03",
+     "m2-08",
+     "m2-11",
+     "m2-06",
+     "m2-14",
+     "m2-09",
+     "m2-15",
+     "w01",
+     "m2-31",
+     "m2-32",
+     "m2-33",
+     "m2-34",
+     "m2-35",
+     "m2-36",
+     "m2-37",
+     "m2-38",
+     "m2-39",
+     "m2-40",
+     "m2-41",
+     "m2-42",
+     "m2-43",
+     "m2-44",
+     "m2-45",
+     "m2-46",
+     "m2-47"
+    ]
+   },
+   {
+    "id": "fuego",
+    "papel": "granate",
+    "cartas": [
+     "m3-05",
+     "m3-13",
+     "m3-14",
+     "m3-06",
+     "m3-03",
+     "m3-04",
+     "m3-01",
+     "m3-02",
+     "m3-12",
+     "w04",
+     "m3-20",
+     "m3-21",
+     "m3-22",
+     "m3-23",
+     "m3-24",
+     "m3-25",
+     "m3-26",
+     "m3-27",
+     "m3-28",
+     "m3-29",
+     "m3-30",
+     "m3-31",
+     "m3-32",
+     "m3-33",
+     "m3-34",
+     "m3-35",
+     "m3-36",
+     "m3-37",
+     "m3-38",
+     "m3-39"
+    ]
+   },
+   {
+    "id": "sinfrenos",
+    "papel": "noche",
+    "cartas": [
+     "m3-15",
+     "m3-17",
+     "m3-07",
+     "m3-08",
+     "m3-19",
+     "m3-11",
+     "m3-18",
+     "m3-09",
+     "m3-10",
+     "m3-16",
+     "w02",
+     "w03",
+     "w05",
+     "w06",
+     "w07",
+     "w08",
+     "m3-40",
+     "m3-41",
+     "m3-42",
+     "m3-43",
+     "m3-44",
+     "m3-45",
+     "m3-46",
+     "m3-47",
+     "m3-48",
+     "m3-49",
+     "m3-50",
+     "m3-51",
+     "m3-52",
+     "m3-53",
+     "m3-54",
+     "m3-55",
+     "m3-56",
+     "m3-57",
+     "m3-58",
+     "m3-59",
+     "m3-60",
+     "m3-61"
+    ]
+   },
+   {
+    "id": "posiciones",
+    "papel": "noche",
+    "cartas": [
+     "m4-01",
+     "m4-07",
+     "m4-10",
+     "m4-12",
+     "m4-15",
+     "m4-08",
+     "m4-02",
+     "m4-04",
+     "m4-05",
+     "m4-06",
+     "m4-14",
+     "m4-16",
+     "m4-03",
+     "m4-11",
+     "m4-13",
+     "m4-09",
+     "m4-17",
+     "m4-18",
+     "m4-19",
+     "m4-20",
+     "m4-21",
+     "m4-22",
+     "m4-23",
+     "m4-24",
+     "m4-25",
+     "m4-26",
+     "m4-27",
+     "m4-28",
+     "m4-29",
+     "m4-30",
+     "m4-31",
+     "m4-32",
+     "m4-33",
+     "m4-34",
+     "m4-35",
+     "m4-36"
+    ]
+   },
+   {
+    "id": "cierre",
+    "papel": "marfil",
+    "cartas": [
+     "z01",
+     "z02",
+     "z03",
+     "z05",
+     "z06",
+     "z07",
+     "z08",
+     "z09",
+     "z04"
+    ]
+   }
+  ],
+  "meta": {
+   "h01": {
+    "q": "T"
+   },
+   "h02": {
+    "q": "T"
+   },
+   "h03": {
+    "q": "A"
+   },
+   "h04": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "h05": {
+    "q": "D"
+   },
+   "h06": {
+    "q": "T"
+   },
+   "h07": {
+    "q": "A"
+   },
+   "h08": {
+    "q": "D"
+   },
+   "h09": {
+    "q": "D",
+    "s": 30
+   },
+   "h10": {
+    "q": "A",
+    "fijo": "fin"
+   },
+   "m1-01": {
+    "q": "T"
+   },
+   "m1-02": {
+    "q": "T"
+   },
+   "m1-03": {
+    "q": "A"
+   },
+   "m1-04": {
+    "q": "T"
+   },
+   "m1-05": {
+    "q": "D"
+   },
+   "m1-06": {
+    "q": "T"
+   },
+   "m1-07": {
+    "q": "A"
+   },
+   "m1-08": {
+    "q": "T"
+   },
+   "m1-09": {
+    "q": "T"
+   },
+   "m1-10": {
+    "q": "A"
+   },
+   "m1-11": {
+    "q": "D",
+    "libre": true
+   },
+   "m1-12": {
+    "q": "A"
+   },
+   "m1-13": {
+    "q": "D"
+   },
+   "m1-14": {
+    "q": "T"
+   },
+   "m1-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m2-01": {
+    "q": "A",
+    "s": 30
+   },
+   "m2-02": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-03": {
+    "q": "T"
+   },
+   "m2-04": {
+    "q": "A"
+   },
+   "m2-05": {
+    "q": "A"
+   },
+   "m2-06": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-07": {
+    "q": "A"
+   },
+   "m2-08": {
+    "q": "A"
+   },
+   "m2-09": {
+    "q": "D",
+    "s": 900
+   },
+   "m2-10": {
+    "q": "A"
+   },
+   "m2-11": {
+    "q": "A"
+   },
+   "m2-12": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-13": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-14": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-15": {
+    "q": "T",
+    "fijo": "fin"
+   },
+   "m3-01": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-02": {
+    "q": "A",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-03": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-04": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-05": {
+    "q": "A",
+    "s": 600,
+    "fl": 2
+   },
+   "m3-06": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-07": {
+    "q": "D",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-08": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-09": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-10": {
+    "q": "D",
+    "s": 60,
+    "fl": 4
+   },
+   "m3-11": {
+    "q": "D",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-12": {
+    "q": "T",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-13": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-14": {
+    "q": "A",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-15": {
+    "q": "D",
+    "s": 900,
+    "fl": 2,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-16": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-17": {
+    "q": "T",
+    "fl": 2
+   },
+   "m3-18": {
+    "q": "A",
+    "s": 900,
+    "fl": 3
+   },
+   "m3-19": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m4-01": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 0
+   },
+   "m4-02": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 1
+   },
+   "m4-03": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 2,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-04": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 3
+   },
+   "m4-05": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 4
+   },
+   "m4-06": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 5
+   },
+   "m4-07": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 6
+   },
+   "m4-08": {
+    "q": "D",
+    "pl": 2,
+    "df": 2,
+    "il": 7
+   },
+   "m4-09": {
+    "q": "D",
+    "pl": 3,
+    "df": 4,
+    "il": 8,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-10": {
+    "q": "D",
+    "pl": 2,
+    "df": 1,
+    "il": 9
+   },
+   "m4-11": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 10,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-12": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 11,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-13": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "il": 12,
+    "tags": [
+     "exigentes",
+     "oral"
+    ]
+   },
+   "m4-14": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 13,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-15": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "il": 14,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-16": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "il": 15
+   },
+   "z01": {
+    "q": "A",
+    "fijo": "inicio"
+   },
+   "z02": {
+    "q": "T"
+   },
+   "z03": {
+    "q": "T"
+   },
+   "z04": {
+    "q": "D",
+    "s": 60,
+    "fijo": "fin"
+   },
+   "w01": {
+    "q": "A"
+   },
+   "w02": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "w03": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "w04": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral",
+     "accesorios"
+    ]
+   },
+   "w05": {
+    "q": "D",
+    "fl": 3
+   },
+   "w06": {
+    "q": "D",
+    "s": 45,
+    "fl": 3
+   },
+   "w07": {
+    "q": "A",
+    "fl": 3
+   },
+   "w08": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "h11": {
+    "q": "T"
+   },
+   "h12": {
+    "q": "D",
+    "s": 60
+   },
+   "h13": {
+    "q": "T"
+   },
+   "h14": {
+    "q": "A"
+   },
+   "h15": {
+    "q": "T"
+   },
+   "h16": {
+    "q": "D"
+   },
+   "h17": {
+    "q": "T"
+   },
+   "h18": {
+    "q": "A"
+   },
+   "m1-16": {
+    "q": "T"
+   },
+   "m1-17": {
+    "q": "D"
+   },
+   "m1-18": {
+    "q": "T"
+   },
+   "m1-19": {
+    "q": "T"
+   },
+   "m1-20": {
+    "q": "A"
+   },
+   "m1-21": {
+    "q": "T"
+   },
+   "m1-22": {
+    "q": "T"
+   },
+   "m1-23": {
+    "q": "D"
+   },
+   "m1-24": {
+    "q": "T"
+   },
+   "m1-25": {
+    "q": "A"
+   },
+   "m1-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m1-27": {
+    "q": "T"
+   },
+   "m1-28": {
+    "q": "T"
+   },
+   "m1-29": {
+    "q": "T"
+   },
+   "m1-30": {
+    "q": "T"
+   },
+   "m1-31": {
+    "q": "A"
+   },
+   "m1-32": {
+    "q": "T"
+   },
+   "m1-33": {
+    "q": "T"
+   },
+   "m1-34": {
+    "q": "T"
+   },
+   "m1-35": {
+    "q": "A"
+   },
+   "m1-36": {
+    "q": "T"
+   },
+   "m1-37": {
+    "q": "T"
+   },
+   "m1-38": {
+    "q": "T"
+   },
+   "m1-39": {
+    "q": "T"
+   },
+   "m1-40": {
+    "q": "T"
+   },
+   "m1-41": {
+    "q": "T"
+   },
+   "m1-42": {
+    "q": "T"
+   },
+   "m1-43": {
+    "q": "T"
+   },
+   "m1-44": {
+    "q": "T"
+   },
+   "m1-45": {
+    "q": "A"
+   },
+   "m1-46": {
+    "q": "T"
+   },
+   "m2-16": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-17": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-18": {
+    "q": "A"
+   },
+   "m2-19": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-20": {
+    "q": "A"
+   },
+   "m2-21": {
+    "q": "A"
+   },
+   "m2-22": {
+    "q": "D",
+    "s": 180
+   },
+   "m2-23": {
+    "q": "A"
+   },
+   "m2-24": {
+    "q": "A",
+    "s": 240
+   },
+   "m2-25": {
+    "q": "A"
+   },
+   "m2-26": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-27": {
+    "q": "A"
+   },
+   "m2-28": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-29": {
+    "q": "A"
+   },
+   "m2-30": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-31": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-32": {
+    "q": "A"
+   },
+   "m2-33": {
+    "q": "D",
+    "s": 60
+   },
+   "m2-34": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-35": {
+    "q": "A"
+   },
+   "m2-36": {
+    "q": "D",
+    "s": 120
+   },
+   "m2-37": {
+    "q": "A",
+    "s": 60
+   },
+   "m2-38": {
+    "q": "A"
+   },
+   "m2-39": {
+    "q": "T"
+   },
+   "m2-40": {
+    "q": "A",
+    "s": 180
+   },
+   "m2-41": {
+    "q": "A"
+   },
+   "m2-42": {
+    "q": "D"
+   },
+   "m2-43": {
+    "q": "A",
+    "s": 120
+   },
+   "m2-44": {
+    "q": "A"
+   },
+   "m2-45": {
+    "q": "A",
+    "s": 90
+   },
+   "m2-46": {
+    "q": "A",
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m2-47": {
+    "q": "A"
+   },
+   "m3-20": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-21": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-22": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-23": {
+    "q": "A",
+    "s": 300,
+    "fl": 3
+   },
+   "m3-24": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-25": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-26": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-27": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-28": {
+    "q": "T",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-29": {
+    "q": "A",
+    "s": 120,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-30": {
+    "q": "A",
+    "s": 300,
+    "fl": 2
+   },
+   "m3-31": {
+    "q": "D",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-32": {
+    "q": "A",
+    "s": 240,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-33": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-34": {
+    "q": "A",
+    "s": 180,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-35": {
+    "q": "A",
+    "fl": 2
+   },
+   "m3-36": {
+    "q": "A",
+    "s": 180,
+    "fl": 3
+   },
+   "m3-37": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m3-38": {
+    "q": "A",
+    "s": 240,
+    "fl": 3
+   },
+   "m3-39": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-40": {
+    "q": "D",
+    "s": 600,
+    "fl": 3
+   },
+   "m3-41": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-42": {
+    "q": "D",
+    "s": 900,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-43": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-44": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-45": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-46": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
+   },
+   "m3-47": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-48": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-49": {
+    "q": "D",
+    "s": 300,
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-50": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-51": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-52": {
+    "q": "D",
+    "s": 60,
+    "fl": 3
+   },
+   "m3-53": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "m3-54": {
+    "q": "D",
+    "fl": 4
+   },
+   "m3-55": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-56": {
+    "q": "D",
+    "fl": 4,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m3-57": {
+    "q": "A",
+    "fl": 3
+   },
+   "m3-58": {
+    "q": "D",
+    "fl": 3,
+    "tags": [
+     "accesorios"
+    ]
+   },
+   "m3-59": {
+    "q": "D",
+    "s": 600,
+    "fl": 4
+   },
+   "m3-60": {
+    "q": "D",
+    "fl": 3
+   },
+   "m3-61": {
+    "q": "D",
+    "fl": 4
+   },
+   "m4-17": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-18": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-19": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-20": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-21": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-22": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-23": {
+    "q": "D",
+    "pl": 3,
+    "df": 1
+   },
+   "m4-24": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-25": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-26": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-27": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-28": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-29": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-30": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "m4-31": {
+    "q": "D",
+    "pl": 3,
+    "df": 1,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-32": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-33": {
+    "q": "D",
+    "pl": 2,
+    "df": 1
+   },
+   "m4-34": {
+    "q": "D",
+    "pl": 3,
+    "df": 2,
+    "tags": [
+     "oral"
+    ]
+   },
+   "m4-35": {
+    "q": "D",
+    "pl": 3,
+    "df": 2
+   },
+   "m4-36": {
+    "q": "D",
+    "pl": 3,
+    "df": 3,
+    "tags": [
+     "exigentes"
+    ]
+   },
+   "z05": {
+    "q": "T"
+   },
+   "z06": {
+    "q": "A"
+   },
+   "z07": {
+    "q": "T"
+   },
+   "z08": {
+    "q": "D"
+   },
+   "z09": {
+    "q": "D",
+    "s": 120
+   }
+  },
+  "extras": [
+   {
+    "id": "secretos",
+    "papel": "champan",
+    "n": 30
+   },
+   {
+    "id": "sincensura",
+    "papel": "vino",
+    "n": 30
+   },
+   {
+    "id": "afterdark",
+    "papel": "noche",
+    "n": 30
+   },
+   {
+    "id": "sinlimites",
+    "papel": "granate",
+    "n": 30
+   },
+   {
+    "id": "kamasutra",
+    "papel": "esmeralda",
+    "n": 30
+   },
+   {
+    "id": "reto30",
+    "papel": "rosa",
+    "n": 30
+   }
+  ],
+  "codigos": {
+   "secretos": [
+    "2ca05fe0b86a3b0fa9531748f647a9f448ee4218b623096c40342c55aca8d303"
+   ],
+   "sincensura": [
+    "1e06f7a1b4649f83c8a644a88e3c45b8fef8af794df59cc18aec7dd0dd33c5b9"
+   ],
+   "afterdark": [
+    "5e8739bae96fad27fade2ddeb93ce393f1bab1237df23a5952f0b584ab739653"
+   ],
+   "sinlimites": [
+    "d9f62c27680860bce0e9dd61f22e3e0f41d19e0838046650ef7267017aec5105"
+   ],
+   "todo": [
+    "e2a66874b1886ce1769b41168c22fc74ec99fff451eaa6a12af74c81d4d9dd77"
+   ],
+   "g_dominacion": [
+    "a4dd35e3cd7571900f6f2342950636e97a5e4a8ce8de0003d2d90b8dafadee02"
+   ],
+   "g_oral": [
+    "2efa034b0c825e814947abc4aaf0b31824300e75690eeb77ab3c9c1a50bb1b09"
+   ],
+   "g_placer_ella": [
+    "8ccfdfd8bda8bdcf72a0b8cb1998c8975b3071979e48839570b5b5d81e58cd6f"
+   ],
+   "g_roles": [
+    "d65263c535e68961d0421b5d84bd801f5a84bf08578b5c474cc6c17253bf5edb"
+   ],
+   "g_sexting": [
+    "a9afc4f6b20619d10f57ff5ea5524993abbad9c1170dcdcfa300147d32c19e6e"
+   ],
+   "g_tantrico": [
+    "114e0f3d17d79346baaf0edcefc8eff0f10be838f3f1a0c792b306ad9a80608d"
+   ],
+   "g_pack": [
+    "435459c872e5a1e517383ddf795ec89a526fa401b4c74ef40bd7ea1b45e04b5a"
+   ]
+  },
+  "extras_visibles": false,
+  "por_etapa_cierre": {
+   "corto": 2,
+   "hora": 3,
+   "noche": 4
+  }
+ },
+ "extras": {
+  "secretos": {
+   "tit": "10 000 titok",
+   "lema": "30 titok. 30 feladat.",
+   "jak": {
+    "p": [
+     "Minden kártya egy titkot rejt – olyat, amilyet a párok csak maguknak tartanak meg.",
+     "Olvassátok fel felváltva, hangosan és lassan.",
+     "Aztán jön a feladat: csináljátok meg még ma éjjel, vagy tűzzetek ki rá egy konkrét napot.",
+     "Előbb állapodjatok meg egy biztonsági szóban. Ha elhangzik, minden azonnal leáll."
+    ],
+    "i": "Olvassátok. Érezzétek. És csináljátok a magatok módján."
+   },
+   "cartas": [
+    {
+     "t": "HOTEL|A SAJÁT|VÁROSUNKBAN",
+     "q": "Kivettünk egy szobát egy hotelben, tíz percre otthonról. Külön jelentkeztünk be. A bárban találkoztunk, mint két idegen.",
+     "d": "Ebben a hónapban tervezzétek meg a saját idegenek-estéteket."
+    },
+    {
+     "t": "A LEVÉL",
+     "q": "Írtam neki egy levelet mindarról, amit szeretném, hogy velem csináljon. Hangosan felolvasta… aztán mindet megcsinálta.",
+     "d": "A tiédet írd meg még ma éjjel."
+    },
+    {
+     "t": "A TÜKÖR",
+     "q": "Soha nem láttuk magunkat kívülről. Az első alkalommal nem tudtam levenni róla a szemem. Most egy tükör lóg az ágyunkkal szemben.",
+     "d": "Keressetek egy tükröt."
+    },
+    {
+     "t": "HAZAFELÉ",
+     "q": "Egy esküvő után a fülembe súgta, mit fog csinálni, ha hazaértünk. Életem leghosszabb húsz perce volt.",
+     "d": "Súgj a fülébe egy ígéretet. Aztán várasd meg egy órát."
+    },
+    {
+     "t": "A LISTA",
+     "q": "Mindketten leírtunk öt dolgot, amire vágytunk, de sosem vallottuk be. Három egyezett.",
+     "d": "Írjátok meg a listátokat. Cseréljétek ki. Karikázzátok be a közöseket."
+    },
+    {
+     "t": "ÉBRESZTŐ",
+     "q": "Mielőtt megszólalt volna az ébresztő, lassan, az ajkaival ébresztett. Azóta sem megy ki a fejemből.",
+     "d": "Állítsd az ébresztőt húsz perccel korábbra."
+    },
+    {
+     "t": "GŐZ",
+     "q": "A fürdőszobában minden tükör bepárásodott. A víz kihűlt. Észre sem vettük.",
+     "d": "Ma éjjel zuhanyozzatok együtt. Minden sietség nélkül."
+    },
+    {
+     "t": "A FOTÓ",
+     "q": "Délután háromkor küldött egyetlen fotót. Csak a kulcscsontját. A nap hátralévő részében semmire sem tudtam figyelni.",
+     "d": "Holnap küldj egy sejtető fotót. Épp csak annyit."
+    },
+    {
+     "t": "AZ ASZTAL|ALATT",
+     "q": "Az egész vacsora alatt a térdemen volt a keze. A desszerthez egyikünk sem nyúlt.",
+     "d": "A következő közös vacsorán, étteremben: egy kéz, egész este."
+    },
+    {
+     "t": "AZ ELSŐ|SZEMKÖTŐ",
+     "q": "Amikor először kötötte be a szemem, minden érintés olyan volt, mint az első.",
+     "d": "Viseljétek felváltva a szemkötőt."
+    },
+    {
+     "t": "A MI|DALUNK",
+     "q": "Van egy dal, amit már nem tudunk mások előtt hallgatni. Kitalálhatjátok, miért.",
+     "d": "Ma éjjel válasszátok ki a saját dalotokat."
+    },
+    {
+     "t": "HANGÜZENET",
+     "q": "Ő úton volt. Küldtem neki egy hangüzenetet, amit a reptéren semmiképp sem hallgathatott meg.",
+     "d": "Vegyél fel egyet. Akkor küldd el, amikor a párod egyedül van."
+    },
+    {
+     "t": "VALAKI|MÁS",
+     "q": "Egy éjszakára valaki más lettem. Új név, új hang, új szabályok. Imádta megismerni.",
+     "d": "Mutatkozz be új emberként."
+    },
+    {
+     "t": "A KONYHA",
+     "q": "A vacsora odaégett. Teljesen megérte.",
+     "d": "Kezdj bele valamibe főzés közben."
+    },
+    {
+     "t": "MÉG NEM",
+     "q": "Elsőre nemet mondtam. Soha nem erőltette. Fél évvel később én kértem.",
+     "d": "Valljátok be egymásnak egy-egy „még nem”-eteket – minden nyomás nélkül."
+    },
+    {
+     "t": "A GYERTYA",
+     "q": "A masszázsgyertya meleg olaja cseppenként végig a hátamon. Nem tudtam, hogy ennyire fogom élvezni.",
+     "d": "Próbáljatok ki egy masszázsgyertyát – előbb a csuklótokon teszteljétek."
+    },
+    {
+     "t": "AZ ERKÉLY",
+     "q": "Eleinte csak csókolóztunk. Alattunk a város fényei. Az érzés miatt, hogy valaki majdnem megláthat, nem tudtunk leállni.",
+     "d": "Ma éjjel egy új helyen – meghitt helyen, de nem az ágyatokban."
+    },
+    {
+     "t": "EGY HÉT|VÁRAKOZÁS",
+     "q": "Megegyeztünk: egy hétig nincs szex. Csak érintés és ingerlés. A hetedik nap életünk legszebb éjszakája volt.",
+     "d": "Próbáljátok ki három napig. Csak ingerlés."
+    },
+    {
+     "t": "LEOLTOTT|VILLANY",
+     "q": "A sötétben végre elmondtam neki a fantáziámat. Felkapcsolta a lámpát, és azt mondta: »Mutasd meg.«",
+     "d": "Kapcsoljátok le a villanyt. Valljatok be egy-egy fantáziát."
+    },
+    {
+     "t": "A NYAKKENDŐJE",
+     "q": "A nyakkendője a csuklómon. Elég lazán ahhoz, hogy kiszabadulhassak. Nem akartam.",
+     "d": "Válasszatok valami puhát. Kössétek meg lazán."
+    },
+    {
+     "t": "HAJNALI|KETTŐKOR",
+     "q": "Egy hétvégére bérelt ház. Hajnali kettőkor privát medence. Fürdőruha nélkül. Még mindig erről beszélünk.",
+     "d": "Tervezzetek egy hétvégi kiruccanást egyetlen titkos szabállyal."
+    },
+    {
+     "t": "UTASÍTÁSOK",
+     "q": "Pontosan elmondta, hol, milyen gyorsan és milyen erősen akarja. Házasságunk legjobb szexe – mert végre tudtam.",
+     "d": "Ma éjjel te adod az utasításokat. Hangosan."
+    },
+    {
+     "t": "JÉG",
+     "q": "Egy jégkocka. Az ajkai. Aztán megint jég. Feladtam a számolást.",
+     "d": "Vegyétek elő a jégkockatartót."
+    },
+    {
+     "t": "ÁLLÍTÓLAG|MASSZÁZS",
+     "q": "Egy igazi masszázzsal kezdődött. Tíz perc múlva már mindketten rég elfelejtettük a masszázst.",
+     "d": "Ajánlj fel egy igazi masszázst. Lássuk, meddig bírja."
+    },
+    {
+     "t": "AZ ELSŐ|ÜZENETEK",
+     "q": "Újraolvastuk az első üzeneteinket az ismerkedésünk idejéből. Aztán újraéltük az első éjszakánkat.",
+     "d": "Tekerjétek vissza együtt az elejére."
+    },
+    {
+     "t": "ALATTA|SEMMI",
+     "q": "Felvettem egy ruhát, alatta semmi nem volt. A buli közepén elmondtam neki.",
+     "d": "Rejts egy titkot a ruhád alá. A megfelelő pillanatban áruld el."
+    },
+    {
+     "t": "ÁTADNI AZ|IRÁNYÍTÁST",
+     "q": "Mindig én irányítok. Egy éjjel átadtam neki a gyeplőt – teljesen. Soha nem éreztem magam ilyen szabadnak.",
+     "d": "Aki általában irányít, ma éjjel engedje, hogy őt irányítsák."
+    },
+    {
+     "t": "21:00",
+     "q": "Délben írt nekem: »Ma este. 21:00. Légy kész.« Semmi több. Életem leghosszabb délutánja volt.",
+     "d": "Küldj egy meghívót. Részletek nélkül."
+    },
+    {
+     "t": "VÉGRE|KETTESBEN",
+     "q": "Mindig csendben voltunk – gyerekek, szomszédok, megszokás. Az első éjjel, amikor egyedül maradtunk, semmit sem fojtottunk vissza.",
+     "d": "Ma éjjel egyetlen hangot se fojtsatok vissza."
+    },
+    {
+     "t": "A NAPLÓ",
+     "q": "Naplót vezetünk. Valahányszor kipróbálunk valami újat, beleírjuk. Már majdnem tele van.",
+     "d": "Kezdjétek el ma éjjel a saját naplótokat. Első oldal: ez a játék."
+    }
+   ]
+  },
+  "sincensura": {
+   "tit": "Cenzúrázatlan mód",
+   "lema": "A 3 paklitok, egészen a határig.",
+   "jak": {
+    "p": [
+     "Ez a pakli feloldja a Bemelegítés, az Akció és a Pózok pakli cenzúrázatlan oldalát.",
+     "Játsszátok önmagában, vagy keverjétek minden részét a saját paklijába.",
+     "Húzzatok egy kártyát, olvassátok fel hangosan, és kövessétek betű szerint.",
+     "Előbb állapodjatok meg egy biztonsági szóban. Ha elhangzik, minden azonnal leáll."
+    ],
+    "i": "Az ismert játék. Csak fék nélkül."
+   },
+   "cartas": [
+    {
+     "t": "KÉZ NÉLKÜL|10 PERC",
+     "c": "Bemelegítés",
+     "p": [
+      "Pontosan tíz percig csókolózzatok és érintsétek egymást – a kezetek nélkül. Csak ajkak, bőr és lehelet."
+     ],
+     "i": "Ha mégis használod a kezed, egy ruhadarabodba kerül."
+    },
+    {
+     "t": "NULLA|CENTI",
+     "c": "Bemelegítés",
+     "p": [
+      "Közelebb. Még közelebb. Bőr a bőrön, az ajkak között egy leheletnyi távolság.",
+      "Csókolózni tilos. Abbahagyni az érintést is tilos."
+     ],
+     "i": "Aki előbb csókol, levetkőzteti a párját."
+    },
+    {
+     "t": "VETKŐZÉS|LASSÍTVA",
+     "c": "Bemelegítés",
+     "p": [
+      "Vetkőztessétek le egymást, egyszerre egy darabot – mindegyikre egy teljes percet szánva.",
+      "Csókoljatok meg minden szabaddá váló centit."
+     ],
+     "i": "Sietni tilos."
+    },
+    {
+     "t": "FANTÁZIA|HANGOSAN",
+     "c": "Bemelegítés",
+     "p": [
+      "Mondd el a párodnak részletesen, pontosan mit fogsz vele csinálni ma éjjel.",
+      "Amíg be nem fejezed, nem érhet hozzád."
+     ],
+     "i": "Ne siess."
+    },
+    {
+     "t": "AZ EGÉSZ|TEST TÉRKÉPE",
+     "c": "Bemelegítés",
+     "p": [
+      "A párod mozdulatlanul fekszik. Csókold végig a bokájától a nyakáig, egyetlen pontot sem kihagyva…"
+     ],
+     "i": "…főleg a köztes helyeket."
+    },
+    {
+     "t": "KÍMÉLETLEN|INGERLÉS",
+     "c": "Bemelegítés",
+     "p": [
+      "Érintsd meg mindenhol, kivéve ott, ahol a legjobban vágyik rá.",
+      "Öt percig."
+     ],
+     "i": "Ha könyörögni kezd, adj hozzá még egy percet."
+    },
+    {
+     "t": "LASSÚ|SZTRIPTÍZ",
+     "c": "Bemelegítés",
+     "p": [
+      "Tegyetek fel egy dalt. Vetkőzz le a párodnak lassan, a szemébe nézve."
+     ],
+     "i": "Nézni szabad. Érinteni tilos."
+    },
+    {
+     "t": "FORRÓ|LEHELET",
+     "c": "Bemelegítés",
+     "p": [
+      "Kérd meg a párod, hogy csukja be a szemét. Vezesd lassan a leheleted a nyakán, a mellkasán, a hasán és a combján – a bőréhez érés nélkül."
+     ],
+     "i": "Hagyd, hogy a várakozás tegye a dolgát."
+    },
+    {
+     "t": "ŐSZINTE|VÁLASZ",
+     "c": "Bemelegítés",
+     "p": [
+      "Kérdezzétek meg egymástól: „Mit szeretnél már régóta kipróbálni, amit szégyellsz kimondani?”",
+      "Válaszoljatok őszintén."
+     ],
+     "i": "Aztán döntsétek el, hogy ma éjjel megtörténik-e."
+    },
+    {
+     "t": "NYOMOK",
+     "c": "Bemelegítés",
+     "p": [
+      "Válassz három helyet a párod testén. Mindegyiket csókold olyan hosszan és lassan, hogy nyomot hagyjon."
+     ],
+     "i": "Csak eltakarható helyeken."
+    },
+    {
+     "t": "ORÁLIS|MARATON",
+     "c": "Akció",
+     "p": [
+      "Felváltva kényeztessétek egymást a szátokkal. Mindkettőtöknek öt perc, három kör."
+     ],
+     "i": "Az utolsó kör vége előtt senki sem élvezhet el."
+    },
+    {
+     "t": "MEGÁLLÁS NÉLKÜL:|DUPLA INGERLÉS",
+     "c": "Akció",
+     "p": [
+      "Szeretkezés közben a kezeddel is folyamatosan ingerelj – egyszerre két ritmus."
+     ],
+     "i": "Egy pillanatra se álljatok meg, amíg egyikőtök már nem bírja."
+    },
+    {
+     "t": "VISSZA-|SZÁMLÁLÁS",
+     "c": "Akció",
+     "p": [
+      "Kezdjétek százról. Minden lökésre egy szám essen, hangosan számoljatok visszafelé.",
+      "Minden tízesnél váltsatok tempót."
+     ],
+     "i": "A nulláig el kell jutni."
+    },
+    {
+     "t": "PONT A|HATÁRON",
+     "c": "Akció",
+     "p": [
+      "Vidd el a párodat ötször egészen a csúcs közelébe. Minden alkalommal közvetlenül előtte állj meg."
+     ],
+     "i": "A hatodiknál… ne állj meg."
+    },
+    {
+     "t": "PERCENKÉNT|EGY PARANCS",
+     "c": "Akció",
+     "p": [
+      "Állítsatok be egy időzítőt. Minden percben, aki alul van, új parancsot ad: gyorsabban, lassabban, mélyebben, erősebben, állj."
+     ],
+     "i": "Azonnal teljesítsétek."
+    },
+    {
+     "t": "MÁSODIK|KÖR",
+     "c": "Akció",
+     "p": [
+      "Az első orgazmus után ne tartsatok két percnél hosszabb szünetet. Kéz, ajkak, bármi –"
+     ],
+     "i": "egészen a második körig."
+    },
+    {
+     "t": "MINDEN|SZOBA",
+     "c": "Akció",
+     "p": [
+      "Három szoba. Mindegyikben három perc."
+     ],
+     "i": "Amíg mind a hármat be nem jártátok, senki sem élvezhet el."
+    },
+    {
+     "t": "TELJES|RÁLÁTÁS",
+     "c": "Akció",
+     "p": [
+      "Minden lámpa ég. Nincs takaró, nincs rejtőzködés, nincs szemlehunyás.",
+      "Szeretkezzetek úgy, hogy teljesen látjátok egymást."
+     ],
+     "i": "Nézzetek meg mindent."
+    },
+    {
+     "t": "NE FOGJÁTOK|VISSZA",
+     "c": "Akció",
+     "p": [
+      "Ma éjjel semmit sem fojtotok vissza. Minden hang hangosan. Minden szó, ami eszetekbe jut – elhangzik."
+     ],
+     "i": "Hadd kíváncsiskodjanak a falak."
+    },
+    {
+     "t": "KÖTÖTT KÉZ,|TELJES AKCIÓ",
+     "c": "Akció",
+     "p": [
+      "Egyikőtök kezét kössétek lazán a feje fölé. A másik mindent maga csinál –"
+     ],
+     "i": "és minden döntést ő hoz."
+    },
+    {
+     "t": "CENZÚRÁZATLAN|LEGYEZŐ",
+     "c": "Pózok",
+     "p": [
+      "A befogadó fél homorított háttal egy szék támlájára hajol.",
+      "Egy kéz a csípőn, a másik a hajban –"
+     ],
+     "i": "előbb gyengéden, aztán már nem annyira."
+    },
+    {
+     "t": "LÓTUSZ,|SZOROSABBAN",
+     "c": "Pózok",
+     "p": [
+      "Üljetek egymással szemben, és fonjátok át egymást a lábatokkal. Kapaszkodjatok olyan szorosan, hogy semmi hely ne maradjon köztetek.",
+      "Csak a csípőtök mozogjon."
+     ],
+     "i": "Nyitott szemmel."
+    },
+    {
+     "t": "A FALNAK|DŐLVE",
+     "c": "Pózok",
+     "p": [
+      "Állva, a falnak dőlve; az egyik láb a levegőben, megtartva.",
+      "Nincs ágy. Nincs támasz. Nincs szünet."
+     ],
+     "i": "Kapaszkodjatok erősen."
+    },
+    {
+     "t": "AZ ÁGY|SZÉLÉN",
+     "c": "Pózok",
+     "p": [
+      "A befogadó fél az ágy legszélén fekszik, lábai a párja vállán."
+     ],
+     "i": "Mélyen és lassan… aztán egyáltalán nem lassan."
+    },
+    {
+     "t": "FORDÍTOTT|LOVAGLÁS",
+     "c": "Pózok",
+     "p": [
+      "Felül, háttal a párodnak. Aki alul van, csak néz, és a csípődet fogja."
+     ],
+     "i": "Minden szabályt az hoz, aki felül van."
+    },
+    {
+     "t": "CENZÚRÁZATLAN|KANÁLPÓZ",
+     "c": "Pózok",
+     "p": [
+      "Feküdjetek oldalt, egyikőtök a másik mögött. Adj hozzá egy kezet a lábai közé és egy suttogást a fülébe."
+     ],
+     "i": "Egyiket se hagyd abba."
+    },
+    {
+     "t": "NÉGYKÉZLÁB,|SZŰRŐ NÉLKÜL",
+     "c": "Pózok",
+     "p": [
+      "Négykézláb. Kezek a csípőn, erős fogás.",
+      "A tempót a befogadó fél diktálja –"
+     ],
+     "i": "és amikor csak akarja, gyorsabban."
+    },
+    {
+     "t": "A TRÓN",
+     "c": "Pózok",
+     "p": [
+      "Egyikőtök leül egy székre. A másik szemben, lovaglóülésben az ölébe ül."
+     ],
+     "i": "A szék nem mozdul. Minden más igen."
+    },
+    {
+     "t": "KONYHAPULT",
+     "c": "Pózok",
+     "p": [
+      "A befogadó fél a konyhapult vagy egy stabil asztal szélére ül. A másik a lábai között áll."
+     ],
+     "i": "A vacsora várhat."
+    },
+    {
+     "t": "LAPOSAN|ÉS MÉLYEN",
+     "c": "Pózok",
+     "p": [
+      "A befogadó fél összezárt lábbal, hason fekszik. A másik teljes testével ráfekszik."
+     ],
+     "i": "Lassan. Mélyen. Szorosan."
+    }
+   ]
+  },
+  "afterdark": {
+   "tit": "Lámpaoltás pakli",
+   "lema": "30 fantázia és jelenet kettesben.",
+   "jak": {
+    "p": [
+     "Húzzatok egy kártyát, és olvassátok fel hangosan a jelenetet.",
+     "A kellékeket abból oldjátok meg, ami otthon van.",
+     "Ne lépjetek ki a szerepből, amíg egyikőtök meg nem töri.",
+     "Játsszatok a jelzőlámpával: zöld – mehet, sárga – lassabban, piros – minden leáll."
+    ],
+    "i": "Minden jelenet azokon a határokon belül zajlik, amelyekbe mindketten beleegyeztetek."
+   },
+   "cartas": [
+    {
+     "t": "IDEGEN|A BÁRBAN",
+     "c": "Jelenet",
+     "p": [
+      "Találkozzatok a konyhában, mintha sosem láttátok volna egymást. Egyikőtök már ott van, kezében egy itallal."
+     ],
+     "lab": "AZ ELSŐ MONDAT",
+     "lt": "„Szabad ez a hely?”"
+    },
+    {
+     "t": "SZOBA-|SZERVIZ",
+     "c": "Jelenet",
+     "p": [
+      "Egyikőtök szállodai vendég. A másik tálcával a kezében kopog az ajtón."
+     ],
+     "lab": "KELLÉKEK",
+     "lt": "Törölköző, köntös, ami a tányéron van.",
+     "i": "„Van még valami kívánsága?”"
+    },
+    {
+     "t": "TÁNCÓRA",
+     "c": "Jelenet",
+     "p": [
+      "Tegyetek fel egy lassú dalt. Egyikőtök tanít, a másik lába összeakad.",
+      "Minden hibát ki kell javítani – nagyon közelről."
+     ],
+     "i": "„Nem… így.”"
+    },
+    {
+     "t": "A FESTŐ ÉS|A MÚZSA",
+     "c": "Fantázia",
+     "p": [
+      "Egyikőtök pózol. A másik rajzol – vagy úgy tesz, mintha rajzolna –, és minden részletet ő irányít.",
+      "Állat fel. Pántot le. Még egy kicsit…"
+     ],
+     "i": "A művészethez idő kell."
+    },
+    {
+     "t": "KIHALLGATÁS",
+     "c": "Dominancia",
+     "p": [
+      "Egyikőtök a gyanúsított, kezei hátul. A másik teszi fel a kérdéseket.",
+      "Minden hazugság egy ruhadarabba kerül."
+     ],
+     "i": "„Tegnap éjjel. Óráról órára. Hallgatom.”"
+    },
+    {
+     "t": "WELLNESS-|HÉTVÉGE",
+     "c": "Jelenet",
+     "p": [
+      "Törölköző, olaj, tompa fény. Egyikőtök a vendég, a másik egy nagyon szigorú szabályokkal dolgozó masszőr."
+     ],
+     "i": "„Lazítson, kérem. Hogy mikor fordulhat meg, azt én mondom meg.”"
+    },
+    {
+     "t": "MUNKAIDŐ|UTÁN",
+     "c": "Jelenet",
+     "p": [
+      "Az iroda üres. Egyikőtök késő estig bent maradt, „hogy befejezze a jelentést”."
+     ],
+     "lab": "KELLÉKEK",
+     "lt": "Ing, nyakkendő, szemüveg; íróasztal helyett az étkezőasztal.",
+     "i": "„Csukd be az ajtót.”"
+    },
+    {
+     "t": "TÉVES|SZÁM",
+     "c": "Fantázia",
+     "p": [
+      "Különböző szobákból üzenjetek egymásnak, mint két idegen, akik rossz számra írtak.",
+      "Flörtöljetek, amíg egyikőtök be nem lép."
+     ],
+     "i": "Az üzenetekben soha ne lépjetek ki a szerepből."
+    },
+    {
+     "t": "EGYENRUHA",
+     "c": "Jelmez",
+     "p": [
+      "Abból, ami kéznél van, rakjatok össze egy egyenruhát: fehér ing, sapka, öv, kitűző.",
+      "Aki viseli, ma éjjel az irányít."
+     ],
+     "i": "A szabály az szabály."
+    },
+    {
+     "t": "ÁLARCOS|BÁL",
+     "c": "Jelmez",
+     "p": [
+      "Rögtönözzetek álarcot – csipkéből, sálból, abból, ami van. Halkítsátok le a fényeket, tegyetek fel lassú zenét.",
+      "Nem ismeritek egymást."
+     ],
+     "i": "Csak annyit tudtok, hogy meg akarjátok ismerni egymást."
+    },
+    {
+     "t": "IGENIS, URAM.|IGENIS, ASSZONYOM.",
+     "c": "Dominancia",
+     "p": [
+      "Tíz percig egyikőtök csak annyit válaszolhat: „Igenis, uram” vagy „Igenis, asszonyom”.",
+      "Minden kérésre „igen” – a határaitokon belül."
+     ],
+     "i": "A biztonsági szó ilyenkor is érvényes."
+    },
+    {
+     "t": "A SZÉK",
+     "c": "Dominancia",
+     "p": [
+      "Egyikőtök leül, és nem mozdulhat. A másik ingerli, közel hajol, műsort ad…",
+      "…és minden érintésről ő dönt."
+     ],
+     "i": "A kezek a széken maradnak."
+    },
+    {
+     "t": "A HÁROM|SZABÁLY",
+     "c": "Dominancia",
+     "p": [
+      "Aki irányít, három parancsot ad. A másik sorban, kérdés nélkül teljesíti őket."
+     ],
+     "i": "Aztán cseréljetek szerepet."
+    },
+    {
+     "t": "ENGEDÉLY",
+     "c": "Dominancia",
+     "p": [
+      "Ma éjjel egyikőtöknek mindenhez engedélyt kell kérnie: érintéshez, csókhoz, vetkőztetéshez."
+     ],
+     "i": "Kérd szépen."
+    },
+    {
+     "t": "A FOTÓS",
+     "c": "Fantázia",
+     "p": [
+      "Egyikőtök a modell. A másik egy képzeletbeli fényképezőgéppel irányítja a fotózást.",
+      "Minden új póz egy kicsit kevesebb ruhát kíván."
+     ],
+     "i": "„Tökéletes. Maradj így.”"
+    },
+    {
+     "t": "A SZOMSZÉD|BEKOPOG",
+     "c": "Jelenet",
+     "p": [
+      "Kopogjatok be a saját ajtótokon, hogy kölcsönkérjetek valamit. A másik abban nyit ajtót, ami épp rajta van."
+     ],
+     "i": "A beszélgetés pontosan addig tart, ameddig bírjátok."
+    },
+    {
+     "t": "A TESTŐR",
+     "c": "Jelenet",
+     "p": [
+      "Egyikőtök VIP. A másik egy testőr, akinek nem szabad átlépnie a határt…",
+      "…amíg parancsot nem kap."
+     ],
+     "i": "Védd bármi áron."
+    },
+    {
+     "t": "ÖLTÖZÉK-|SZABÁLY",
+     "c": "Jelmez",
+     "p": [
+      "Mindketten választotok egy darabot, amelyet a másiknak az éjszaka végéig viselnie kell. Semmi mást."
+     ],
+     "i": "Panasznak helye nincs."
+    },
+    {
+     "t": "VETKŐZŐS|PÓKER",
+     "c": "Játék",
+     "p": [
+      "Osszatok egy-egy kártyát. Aki magasabbat kap, választ: egy ruhadarab vagy egy parancs."
+     ],
+     "i": "Addig játsszatok, amíg egyikőtöknek el nem fogy mindkettő."
+    },
+    {
+     "t": "SELYEM-|KÖTÉS",
+     "c": "Dominancia",
+     "p": [
+      "Egy sál vagy nyakkendő; a csuklók lazán megkötve – soha nem szorosan, mindig könnyen kioldhatóan.",
+      "Aki szabad, tíz percig azt tesz, amit akar."
+     ],
+     "i": "Gyakran kérdezzétek meg, minden rendben van-e."
+    },
+    {
+     "t": "MEGHALLGATÁS",
+     "c": "Jelenet",
+     "p": [
+      "Egyikőtök szereplőt keres egy nagyon különleges szerepre. A másiknak ki kell érdemelnie.",
+      "A határaitokon belül minden szabad."
+     ],
+     "i": "„Mutasd, mit tudsz.”"
+    },
+    {
+     "t": "ELSŐ RANDI,|ÚJRA",
+     "c": "Fantázia",
+     "p": [
+      "Játsszátok újra az első randitokat, mintha most ismerkednétek. Ugyanazok a kérdések, ugyanaz az izgalom."
+     ],
+     "i": "Csak ezúttal másképp ér véget."
+    },
+    {
+     "t": "SZOBAKULCS",
+     "c": "Fantázia",
+     "p": [
+      "A hálószobátok mostantól egy szállodai szoba egy városban, ahol senki sem ismer titeket. Új nevek. Új szabályok."
+     ],
+     "i": "Ami itt történik, itt marad."
+    },
+    {
+     "t": "VIZSGÁLAT",
+     "c": "Jelenet",
+     "p": [
+      "Egy fehér ing lesz a köpeny. Egyikőtök egy nagyon alapos orvost játszik. A másik elmondja, hol „fáj”."
+     ],
+     "i": "„Nézzük meg ezt közelebbről.”"
+    },
+    {
+     "t": "PARANCSÁRA",
+     "c": "Dominancia",
+     "p": [
+      "Tizenöt percig egyikőtök kiszolgál: ital, masszázs, bármi, amit kérnek."
+     ],
+     "i": "Akit kiszolgálnak, csak parancsokat ad."
+    },
+    {
+     "t": "A KÉM",
+     "c": "Játék",
+     "p": [
+      "Egyikőtök egy titkot rejt a testén – egy szót, egy cetlit, egy rúzsnyomot. A másiknak meg kell találnia,"
+     ],
+     "i": "csak a kezét és az ajkait használva."
+    },
+    {
+     "t": "NÉMAFILM",
+     "c": "Fantázia",
+     "p": [
+      "Beszélni tilos. Egy fantáziát csak mozdulatokkal játsszatok el."
+     ],
+     "i": "Ha a párod kitalálja, együtt megélitek."
+    },
+    {
+     "t": "PRIVÁT|DIVATBEMUTATÓ",
+     "c": "Jelmez",
+     "p": [
+      "Mutassátok be, ami a szekrényetekben van. A másik a vevő, és ő választja ki, mi marad rajtatok…"
+     ],
+     "i": "…és mi kerül le."
+    },
+    {
+     "t": "VAKSÖTÉT",
+     "c": "Fantázia",
+     "p": [
+      "Lámpák le. Telefonok félre. Légy valaki más – új név, új hang."
+     ],
+     "i": "A párodnak el kell csábítania az idegent, akivé váltál."
+    },
+    {
+     "t": "SZEREPCSERE",
+     "c": "Dominancia",
+     "p": [
+      "Aki ma éjjel irányított, most engedelmeskedik. Aki engedelmeskedett, most parancsol."
+     ],
+     "i": "Ugyanaz a játék. A hatalom gazdát cserélt."
+    }
+   ]
+  },
+  "sinlimites": {
+   "tit": "Határtalan pakli",
+   "lema": "30 kártya. Nulla szűrő.",
+   "jak": {
+    "p": [
+     "Keverjétek meg a paklit, és tegyétek le képpel lefelé.",
+     "Felváltva húzzatok egy kártyát, és olvassátok fel hangosan.",
+     "Pontosan azt tegyétek, amit mond. Éjszakánként mindkettőtök kihagyhat egy kártyát.",
+     "Előbb állapodjatok meg egy biztonsági szóban. Ha elhangzik, minden azonnal leáll."
+    ],
+    "i": "Felnőtteknek, akik mindketten játszani akarnak. Először a beleegyezés. Mindig."
+   },
+   "cartas": [
+    {
+     "t": "TILTOTT|SUTTOGÁS",
+     "c": "Vallomás",
+     "p": [
+      "Hajolj közel. Súgd a fülébe, pontosan mit szeretnél, hogy most veled csináljon."
+     ],
+     "i": "Szégyen nélkül. Szűrő nélkül."
+    },
+    {
+     "t": "KÍVÁNSÁG|KÍVÁNSÁGÉRT",
+     "c": "Vágy",
+     "p": [
+      "Mindketten megneveztek egy konkrét dolgot, amit ma éjjel szeretnétek.",
+      "Mindkét kívánság teljesül, a sorrend mindegy."
+     ],
+     "i": "Mondd ki úgy, hogy ne maradjon kétség."
+    },
+    {
+     "t": "TILTOTT|SZAVAK",
+     "c": "Vallomás",
+     "p": [
+      "Mesélj el hangosan egy fantáziát, amit még soha senki nem hallott.",
+      "Aztán döntsétek el együtt: azonnal eljátsszátok…"
+     ],
+     "i": "…vagy későbbre tartogatjátok."
+    },
+    {
+     "t": "JÉG|ÉS TŰZ",
+     "c": "Érzés",
+     "p": [
+      "Vezess végig lassan egy jégkockát a nyakától a mellkasáig. Aztán járd be ugyanazt az utat a forró ajkaddal."
+     ],
+     "i": "Előbb hideg. Aztán tűz."
+    },
+    {
+     "t": "ÍZEK",
+     "c": "Érzés",
+     "p": [
+      "Valami édes a bőrre – méz, csokoládé, tejszínhab. Szedd fel lassan. Csak az ajkaddal."
+     ],
+     "i": "A desszertnél nincs sietség."
+    },
+    {
+     "t": "VÁNDORLÓ|CSÓK",
+     "c": "Odaadás",
+     "p": [
+      "Csókold végig a teste minden centijét fentről lefelé. A kezed végig a hátad mögött."
+     ],
+     "i": "Válaszd a leghosszabb utat lefelé."
+    },
+    {
+     "t": "SZEMKÖTŐ",
+     "c": "Érzés",
+     "p": [
+      "Egyikőtök szeme bekötve. A másik kiválaszt három helyet, ahol megérinti vagy megízleli, tetszőleges sorrendben."
+     ],
+     "i": "Figyelmeztetés nélkül."
+    },
+    {
+     "t": "BEKÖTÖTT SZEM,|KÖTÖTT KÉZ",
+     "c": "Átadás",
+     "p": [
+      "Egyikőtök szeme bekötve, a csuklója egy ruhadarabbal lazán megkötve.",
+      "Pontosan öt perc szájjal kényeztetés."
+     ],
+     "i": "Leskelődni tilos. Viszonozni tilos."
+    },
+    {
+     "t": "KÖTÖTT KÉZ,|SZABAD VÁGYAK",
+     "c": "Átadás",
+     "p": [
+      "A kezed egy ruhadarabbal megkötve. Öt percig a párod dönti el, hogyan és hol érint meg."
+     ],
+     "i": "Neked csak az érzés marad."
+    },
+    {
+     "t": "DUPLA|INGERLÉS",
+     "c": "Intenzitás",
+     "p": [
+      "Ajkak és kezek egyszerre. Harminc másodpercenként válts, hová összpontosítasz."
+     ],
+     "i": "A párod ne tudja, mi jön."
+    },
+    {
+     "t": "JÁTÉK|A HATÁRON",
+     "c": "Telhetetlenség",
+     "p": [
+      "Vidd el a párodat az ajkaiddal egészen a csúcs közelébe… és közvetlenül előtte állj meg.",
+      "Várj. Lélegezz. Kezdd elölről. Háromszor."
+     ],
+     "i": "Csak akkor engedd, hogy elérje a csúcsot."
+    },
+    {
+     "t": "PONTOSAN|60 MÁSODPERC",
+     "c": "Intenzitás",
+     "p": [
+      "Kölcsönös orális – 69 – pontosan hatvan másodpercig.",
+      "Korán abbahagyni tilos. Lassítani tilos."
+     ],
+     "i": "Ha bírjátok, számoljatok hangosan."
+    },
+    {
+     "t": "FORRÓ|VÍZ",
+     "c": "Érzés",
+     "p": [
+      "Álljatok be együtt a zuhany alá. A forró víz alatt kényeztesd a párodat a száddal, minden sietség nélkül."
+     ],
+     "i": "Hadd mérje az időt a víz."
+    },
+    {
+     "t": "TELJES|IRÁNYÍTÁS",
+     "c": "Irányítás",
+     "p": [
+      "Öt percig egyikőtök parancsol: póz, tempó, nyomás. A másik engedelmeskedik."
+     ],
+     "i": "Kérdés nélkül."
+    },
+    {
+     "t": "NEM A TE|RITMUSOD",
+     "c": "Irányítás",
+     "p": [
+      "Szeretkezés közben a tempót az diktálja, aki alul van – az ujjaival kopogva a párja hátán."
+     ],
+     "i": "Bármikor válthattok."
+    },
+    {
+     "t": "SZEREPCSERE",
+     "c": "Felfedezés",
+     "p": [
+      "Aki mindig felül van… ma éjjel nem. A kedvenc pózotokban fordítsátok meg a megszokott szerepeket."
+     ],
+     "i": "Figyeljétek, mi változik."
+    },
+    {
+     "t": "VAKON|A PÓZBA",
+     "c": "Felfedezés",
+     "p": [
+      "Válasszatok egy pózt, amit még sosem próbáltatok. Ne magyarázd el. Csak a kezeddel igazítsd bele a párodat."
+     ],
+     "i": "Egy szót sem."
+    },
+    {
+     "t": "A CSEND|JÁTÉKA",
+     "c": "Bátorság",
+     "p": [
+      "Szeretkezzetek teljes csendben. Aki először megtöri a csendet, az éjszaka hátralévő részében négykézláb van."
+     ],
+     "i": "Harapj az ajkadba."
+    },
+    {
+     "t": "MEGSZAKÍTATLAN|PILLANTÁS",
+     "c": "Közelség",
+     "p": [
+      "Nyitott szemmel. Az elejétől a végéig. Lehunyni tilos, elkapni a tekintetet tilos.",
+      "Aki először elnéz, húzza a következő kártyát."
+     ],
+     "i": "Bírjátok ki."
+    },
+    {
+     "t": "VÉGTELEN|CSÓK",
+     "c": "Közelség",
+     "p": [
+      "Szeretkezés közben az ajkatok összeforrva marad. Amíg vége nincs, ne szakítsátok meg a csókot."
+     ],
+     "i": "Lélegezzétek be egymást."
+    },
+    {
+     "t": "TÜKÖR",
+     "c": "Tükörkép",
+     "p": [
+      "Keressetek egy tükröt. Előtte szeretkezzetek, a tükörképeteket figyelve."
+     ],
+     "i": "Ne nézzetek félre."
+    },
+    {
+     "t": "MONDD|HANGOSAN",
+     "c": "Hang",
+     "p": [
+      "Mondj el mindent. Hangosan, részletesen: mit érzel, hol és mennyire."
+     ],
+     "i": "Minden pillanatát."
+    },
+    {
+     "t": "DIKTÁLD|A RITMUST",
+     "c": "Ritmus",
+     "p": [
+      "Válasszatok egy dalt. Szeretkezés közben a ritmusára mozogjatok.",
+      "Ahogy gyorsul a tempó, úgy ti is."
+     ],
+     "i": "Hadd döntsön a zene."
+    },
+    {
+     "t": "LASSAN|ÉS MÉLYEN",
+     "c": "Ritmus",
+     "p": [
+      "Pontosan öt percig szeretkezzetek olyan lassan, ahogy csak lehet. Gyorsítani tilos."
+     ],
+     "i": "Érezzetek minden centit."
+    },
+    {
+     "t": "DUPLA|TEMPÓ",
+     "c": "Intenzitás",
+     "p": [
+      "Kezdjétek lassan. Pontosan két percig. Aztán figyelmeztetés nélkül váltsatok intenzív tempóra.",
+      "Hogy mikor, azt a befogadó fél dönti el."
+     ],
+     "i": "Legyetek készen."
+    },
+    {
+     "t": "GYORSULÓ|RITMUS",
+     "c": "Ritmus",
+     "p": [
+      "Kezdjétek nagyon lassan. Minden percben egy kicsit gyorsabban. Addig fokozzátok, amíg mindketten el nem éritek a csúcsot."
+     ],
+     "i": "Egészen a végéig."
+    },
+    {
+     "t": "HÁROM PÓZ,|EGY CÉL",
+     "c": "Intenzitás",
+     "p": [
+      "Kilencven másodpercenként váltsatok pózt. Közben nincs szünet.",
+      "Ne álljatok meg, amíg egyikőtök el nem élvez."
+     ],
+     "i": "Vigyázz. Kész. Válts."
+    },
+    {
+     "t": "HELYSZÍN-|VÁLTÁS",
+     "c": "Felfedezés",
+     "p": [
+      "Menjetek ki a hálószobából. Nappali, konyha, zuhany, folyosó – bármilyen hely, ahol még nem csináltátok."
+     ],
+     "i": "Ma éjjel pont ott."
+    },
+    {
+     "t": "HOSSZABBÍTÁS",
+     "c": "Nyugalom",
+     "p": [
+      "Az első orgazmus után ne álljatok meg. Még öt perc gyengéd, lassú érintés – a második hajszolása nélkül."
+     ],
+     "i": "…hacsak nem jön magától."
+    },
+    {
+     "t": "AZ UTOLSÓ|VALLOMÁS",
+     "c": "Nyugalom",
+     "p": [
+      "Ha mindennek vége, bújjatok össze. Mindketten bevalljátok a fantáziát, amit legközelebb ki akartok próbálni."
+     ],
+     "i": "Itt kezdődik a következő játék."
+    }
+   ]
+  }
+ },
+ "ilustraciones": [
+  "assets/p58.png",
+  "assets/p59.png",
+  "assets/p60.png",
+  "assets/p61.png",
+  "assets/p62.png",
+  "assets/p63.png",
+  "assets/p64.png",
+  "assets/p65.png",
+  "assets/p66.png",
+  "assets/p67.png",
+  "assets/p68.png",
+  "assets/p69.png",
+  "assets/p70.png",
+  "assets/p71.png",
+  "assets/p72.png",
+  "assets/p73.png"
+ ]
+}

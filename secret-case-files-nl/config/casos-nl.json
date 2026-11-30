@@ -1,0 +1,41 @@
+{
+ "id": "casos-nl",
+ "tienda": "secret-case-files-nl",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "nl",
+ "sal": "casos-nl-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "6vsk2n8bvXw1",
+  "pistas": "2r51uACoIY9i",
+  "kit": "ez-pM36gWAS4",
+  "acertijos": "ard17qN5VQ8P",
+  "t2": "envufGmJ2ka4",
+  "combo": "1Z6YCFK7nBVO"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Vul je e-mailadres in",
+  "emailSub": "Gebruik het e-mailadres van je aankoop. Je gekochte sets gaan vanzelf open.",
+  "emailLabel": "E-mailadres",
+  "continue": "Open mijn sets",
+  "privacy": "We bewaren alleen een controlecode op dit apparaat. Je e-mailadres wordt niet verstuurd.",
+  "refresh": "Aankopen vernieuwen",
+  "change": "Ander e-mailadres",
+  "offline": "Je bent offline. Eerder geopende sets blijven beschikbaar.",
+  "error": "Je aankopen konden niet worden opgehaald. Probeer het opnieuw.",
+  "empty": "Nog geen aankopen gevonden. Heb je net betaald? Vernieuw je aankopen over een paar minuten.",
+  "install": "Zet op je beginscherm",
+  "ios": "Tik op het deelicoon en kies ‘Zet op beginscherm’.",
+  "installOther": "Open het browsermenu en kies ‘App installeren’ of ‘Toevoegen aan startscherm’.",
+  "close": "Sluiten",
+  "skip": "Doorgaan zonder e-mail"
+ }
+}

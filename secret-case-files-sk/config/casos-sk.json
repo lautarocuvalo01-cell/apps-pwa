@@ -1,0 +1,41 @@
+{
+ "id": "casos-sk",
+ "tienda": "secret-case-files-sk",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "sk",
+ "sal": "casos-sk-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "rhSwWq1mk8Cz",
+  "pistas": "NiTOxz6GTd97",
+  "kit": "i7dKSZG__ZPf",
+  "acertijos": "42UfI0Yb4yPv",
+  "t2": "ni6-3ad_S0iR",
+  "combo": "-qXjZBvtryG9"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Zadajte svoj e-mail",
+  "emailSub": "Použite e-mail z nákupu. Kúpené balíčky sa otvoria samy.",
+  "emailLabel": "E-mail",
+  "continue": "Otvoriť moje balíčky",
+  "privacy": "V tomto zariadení ukladáme iba kontrolný kód. Váš e-mail sa nikam neposiela.",
+  "refresh": "Obnoviť nákupy",
+  "change": "Iný e-mail",
+  "offline": "Ste offline. Predtým otvorené balíčky zostávajú dostupné.",
+  "error": "Nákupy sa nepodarilo načítať. Skúste to znova.",
+  "empty": "Zatiaľ sme nenašli žiadny nákup. Práve ste platili? Obnovte nákupy o pár minút.",
+  "install": "Pridať na plochu",
+  "ios": "Ťuknite na ikonu zdieľania a zvoľte „Pridať na plochu“.",
+  "installOther": "Otvorte ponuku prehliadača a zvoľte „Inštalovať aplikáciu“ alebo „Pridať na plochu“.",
+  "close": "Zavrieť",
+  "skip": "Pokračovať bez e-mailu"
+ }
+}

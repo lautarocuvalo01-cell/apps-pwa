@@ -1,0 +1,41 @@
+{
+ "id": "casos-ro",
+ "tienda": "dosare-secrete",
+ "familia": "casos",
+ "marca": "Dosare Secrete",
+ "idioma": "ro",
+ "sal": "casos-ro-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "tz-85pXKrhEC",
+  "pistas": "hty4GipG_2dv",
+  "kit": "RiNoqJR65rcD",
+  "acertijos": "MxJQ229jpJOq",
+  "t2": "0pTjFQPHdamV",
+  "combo": "HGv_S647DDby"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Scrie adresa ta de e-mail",
+  "emailSub": "Folosește e-mailul de la cumpărare. Pachetele cumpărate se deschid singure.",
+  "emailLabel": "E-mail",
+  "continue": "Deschide pachetele mele",
+  "privacy": "Pe acest dispozitiv păstrăm doar un cod de verificare. E-mailul tău nu este trimis nicăieri.",
+  "refresh": "Actualizează cumpărăturile",
+  "change": "Alt e-mail",
+  "offline": "Ești offline. Pachetele deschise înainte rămân disponibile.",
+  "error": "Nu am putut încărca cumpărăturile. Încearcă din nou.",
+  "empty": "Încă nu am găsit cumpărături. Abia ai plătit? Actualizează peste câteva minute.",
+  "install": "Adaugă pe ecranul principal",
+  "ios": "Atinge pictograma de partajare și alege „Adaugă pe ecranul principal”.",
+  "installOther": "Deschide meniul browserului și alege „Instalează aplicația” sau „Adaugă pe ecranul principal”.",
+  "close": "Închide",
+  "skip": "Continuă fără e-mail"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "casos-pl",
+ "tienda": "klub-polnocy",
+ "familia": "casos",
+ "marca": "Tajne Akta",
+ "idioma": "pl",
+ "sal": "casos-pl-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "FY26ZSutB2D-",
+  "pistas": "MQbRQObB2RMW",
+  "kit": "-tKu-ORyoMmy",
+  "acertijos": "I-VIUUWyxbGL",
+  "t2": "7h-nQlYHYDLJ",
+  "combo": "1KXcar3UPfcL"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Wpisz swój e-mail",
+  "emailSub": "Użyj e-maila z zakupu. Kupione talie otworzą się same.",
+  "emailLabel": "E-mail",
+  "continue": "Otwórz moje talie",
+  "privacy": "Na tym urządzeniu zapisujemy tylko kod kontrolny. Twój e-mail nigdzie nie jest wysyłany.",
+  "refresh": "Odśwież zakupy",
+  "change": "Inny e-mail",
+  "offline": "Jesteś offline. Otwarte wcześniej talie nadal działają.",
+  "error": "Nie udało się wczytać zakupów. Spróbuj ponownie.",
+  "empty": "Nie znaleźliśmy jeszcze zakupów. Dopiero zapłaciłeś? Odśwież zakupy za kilka minut.",
+  "install": "Dodaj do ekranu głównego",
+  "ios": "Stuknij ikonę udostępniania i wybierz „Do ekranu początk.”.",
+  "installOther": "Otwórz menu przeglądarki i wybierz „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”.",
+  "close": "Zamknij",
+  "skip": "Dalej bez e-maila"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "casos-fr",
+ "tienda": "casefiles-fr",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "fr",
+ "sal": "casos-fr-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "6x52mLREMUfk",
+  "pistas": "kGtF5veYQc1k",
+  "kit": "bx-_m6-mvvbq",
+  "acertijos": "qeF_wY7xm05C",
+  "t2": "wXFfrxQarGxw",
+  "combo": "sw1h2B0VhKaq"
+ },
+ "extras": [
+  "pistas",
+  "kit",
+  "acertijos"
+ ],
+ "ui": {
+  "emailTitle": "Saisis ton e-mail",
+  "emailSub": "Utilise l’e-mail de ton achat. Tes jeux achetés s’ouvrent tout seuls.",
+  "emailLabel": "E-mail",
+  "continue": "Ouvrir mes jeux",
+  "privacy": "Nous ne gardons qu’un code de contrôle sur cet appareil. Ton e-mail n’est jamais envoyé.",
+  "refresh": "Actualiser mes achats",
+  "change": "Autre e-mail",
+  "offline": "Tu es hors ligne. Les jeux déjà ouverts restent disponibles.",
+  "error": "Impossible de charger tes achats. Réessaie.",
+  "empty": "Aucun achat trouvé pour l’instant. Tu viens de payer ? Actualise tes achats dans quelques minutes.",
+  "install": "Ajouter à l’écran d’accueil",
+  "ios": "Touche l’icône de partage puis « Sur l’écran d’accueil ».",
+  "installOther": "Ouvre le menu du navigateur et choisis « Installer l’application » ou « Ajouter à l’écran d’accueil ».",
+  "close": "Fermer",
+  "skip": "Continuer sans e-mail"
+ }
+}

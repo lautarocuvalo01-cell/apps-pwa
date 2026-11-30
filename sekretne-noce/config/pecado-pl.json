@@ -1,0 +1,102 @@
+{
+ "id": "pecado-pl",
+ "tienda": "sekretne-noce",
+ "marca": "Sekretne Noce",
+ "idioma": "pl",
+ "locale": "pl-PL",
+ "sal": "pecado-pl-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/pl.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Pełna Kontrola",
+   "lema": "Kegel dla mężczyzn: 21 dni, by wytrzymać dłużej",
+   "precio": "42,90 zł",
+   "tachado": "149,90 zł",
+   "link_pago": "https://buy.stripe.com/3cIaEW1LE7G6fOp4byc7v1A",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 Sekretów",
+   "precio": "24,90 zł",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/eVq14m4XQ2lM45HeQcc7u0R",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Tryb Bez Cenzury",
+   "precio": "43,90 zł",
+   "tachado": "55 zł",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/00waEWaia4tU1Xz9vSc7u0S",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Talia Po Zmroku",
+   "precio": "24,90 zł",
+   "tachado": "31 zł",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/cNi7sK61U4tU0TveQcc7u0T",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Talia Bez Granic",
+   "precio": "30,90 zł",
+   "tachado": "39 zł",
+   "off": 21,
+   "link_pago": "https://buy.stripe.com/6oUeVc1LE4tUeKl6jGc7u0U",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Wszystkie 4 talie razem",
+   "precio": "105,90 zł",
+   "tachado": "124,60 zł",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/6oU8wObmed0q45HcI4c7u0V",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Wpisz swój e-mail",
+  "emailSub": "Użyj e-maila z zakupu. Kupione talie otworzą się same.",
+  "emailLabel": "E-mail",
+  "continue": "Otwórz moje talie",
+  "privacy": "Na tym urządzeniu zapisujemy tylko kod kontrolny. Twój e-mail nigdzie nie jest wysyłany.",
+  "refresh": "Odśwież zakupy",
+  "change": "Inny e-mail",
+  "offline": "Jesteś offline. Otwarte wcześniej talie nadal działają.",
+  "error": "Nie udało się wczytać zakupów. Spróbuj ponownie.",
+  "empty": "Nie znaleźliśmy jeszcze zakupów. Dopiero zapłaciłeś? Odśwież zakupy za kilka minut.",
+  "pending": "Już wkrótce",
+  "buy": "Odblokuj",
+  "open": "Graj",
+  "shelf": "Dodatkowe talie dla Was",
+  "library": "Wasza biblioteka",
+  "install": "Dodaj do ekranu głównego",
+  "ios": "Stuknij ikonę udostępniania i wybierz „Do ekranu początk.”.",
+  "installOther": "Otwórz menu przeglądarki i wybierz „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”.",
+  "close": "Zamknij",
+  "offer": "Specjalnie dla Was",
+  "programa": "Program z przewodnikiem",
+  "incluye": "Zawiera"
+ }
+}

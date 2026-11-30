@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "hu",
+ "titulo": "Teljes Kontroll",
+ "subtitulo": "Kegel férfiaknak: 21 nap a hosszabb kitartásért",
+ "promesa": "Napi 7 perc 21 napon át: több kontroll, hogy az éjszaka addig tartson, ameddig szeretnétek. Tabletták nélkül, diszkréten, a telefonodról.",
+ "bullets": [
+  "Találd meg a megfelelő izmot 2 perc alatt",
+  "Napról napra terv vezetett időzítővel",
+  "Légzés- és szünettechnika a döntő pillanatra"
+ ],
+ "intro": {
+  "encontrar": [
+   "Ülj vagy feküdj le kényelmesen, lazán hagyott hassal és lábakkal.",
+   "Képzeld el, hogy vizelés közben megállítod a sugarat: ez az az izom. Csak tájékozódásra használd, ne gyakorlatként.",
+   "Finoman feszítsd meg 2-3 másodpercig, majd engedd el. Belül és lent érzed, a farizom és a láb mozgatása nélkül."
+  ],
+  "errores": [
+   "Visszatartott levegő: végig normálisan lélegezz.",
+   "A has, a farizom vagy a comb megfeszítése a medencefenék helyett.",
+   "Nem engeded el teljesen az ismétlések között.",
+   "Többet csinálsz, mint ami a tervben van: a több nem jobb."
+  ],
+  "seguridad": "Ha fájdalmat vagy kellemetlenséget érzel, hagyd abba, és fordulj egészségügyi szakemberhez. Ez a program nem helyettesíti az orvosi tanácsot."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Alapok",
+   "titulo": "Találd meg az izmot",
+   "nota": "Először ismerd meg: finom feszítések, nyugodt légzés.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Alapok",
+   "titulo": "Lassú feszítés",
+   "nota": "Feszíts 3 másodpercig, engedj el 3-ig. Minőség a mennyiség előtt.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Alapok",
+   "titulo": "Az elengedés is számít",
+   "nota": "A teljes ellazulás a gyakorlat fele.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Alapok",
+   "titulo": "Egyenletes ritmus",
+   "nota": "Minden ismétlés ugyanabban a tempóban, sietség nélkül.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Alapok",
+   "titulo": "Négy másodperc",
+   "nota": "Egy másodperccel több. Váll és has laza.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Alapok",
+   "titulo": "Első gyorsak",
+   "nota": "Rövid impulzusok a gyors reakció felébresztésére.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Alapok",
+   "titulo": "Hét vége",
+   "nota": "Öt másodperc tartás. Már tudod, hol van a kontroll.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Erő",
+   "titulo": "Hosszabban",
+   "nota": "Hat másodperc feszítés. Feszítés közben is lélegezz.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Erő",
+   "titulo": "A lift",
+   "nota": "Emeletről emeletre fel, aztán lassan le.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Erő",
+   "titulo": "Gyors sorozatok",
+   "nota": "Fürge impulzusok: feszíts, majd engedd el teljesen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Erő",
+   "titulo": "Hét másodperc",
+   "nota": "Az erő a rendszerességből jön, nem a plusz erőlködésből.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Erő",
+   "titulo": "Vegyes edzés",
+   "nota": "Lassú, gyors és lift egy edzésen belül.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Erő",
+   "titulo": "Nyolc másodperc",
+   "nota": "A szakasz csúcsa. Határozottan, felesleges feszültség nélkül.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Erő",
+   "titulo": "Félúton",
+   "nota": "Két hét megvan: sokan már érzik a különbséget.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontroll",
+   "titulo": "Tartás",
+   "nota": "Tíz másodperc normál légzéssel.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontroll",
+   "titulo": "Szünet és kontroll",
+   "nota": "Feszíts, tarts és engedj el, amikor te döntesz.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontroll",
+   "titulo": "Hosszú lift",
+   "nota": "Hosszú emelkedés, lassú és kontrollált ereszkedés.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontroll",
+   "titulo": "Állóképesség",
+   "nota": "Hosszabb tartások, teljes pihenők.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontroll",
+   "titulo": "Pontosság",
+   "nota": "Csak a megfelelő izmot dolgoztasd, semmi mást.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontroll",
+   "titulo": "Minden együtt",
+   "nota": "Lassú, gyors, lift és tartás.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontroll",
+   "titulo": "Teljes kontroll",
+   "nota": "Teljesítetted a tervet. Tartsd meg heti 3 edzéssel.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6 légzés",
+   "texto": "Orron át szívd be 4 másodpercig, szájon át fújd ki 6-ig. Csökken az intenzitás, és újra te irányítod a tempót."
+  },
+  {
+   "titulo": "Szünet és újrakezdés",
+   "texto": "Ha érzed, hogy közeledsz a határhoz, állj meg pár másodpercre, lélegezz, és folytasd, amikor csökken az intenzitás. Gyakorlással ez a határ egyre kijjebb tolódik."
+  },
+  {
+   "titulo": "A kontrollszorítás",
+   "texto": "A legintenzívebb pillanatban feszítsd meg a begyakorolt izmot 5-8 másodpercig, majd lassan engedd el. Ez a terv gyakorlata, átvive az éjszakába."
+  },
+  {
+   "titulo": "Napi szokás",
+   "texto": "Kösd az edzést valamihez, amit már úgyis csinálsz, például a fogmosáshoz. Hét perc, minden nap, ugyanabban az időben."
+  }
+ ],
+ "ui": {
+  "empezar": "Kezdés",
+  "pausa": "Szünet",
+  "seguir": "Folytatás",
+  "apretar": "Feszíts",
+  "soltar": "Engedd el",
+  "serie": "Sorozat",
+  "de": "/",
+  "dia": "Nap",
+  "completado": "Kész!",
+  "racha": "Sorozatod",
+  "proximo": "Következő",
+  "hecho_hoy": "Mára kész",
+  "ver_tecnicas": "Technikák",
+  "como_encontrar": "Így találod meg az izmot"
+ }
+}

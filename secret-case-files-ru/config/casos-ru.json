@@ -1,0 +1,39 @@
+{
+ "id": "casos-ru",
+ "tienda": "secret-case-files-ru",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "ru",
+ "sal": "casos-ru-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "2JSvbOstKNM8",
+  "pistas": "tvQELcLtI1MX",
+  "acertijos": "CAM67utBof2n",
+  "t2": "8NYS3BPw56rX",
+  "combo": "fmQzqmK9G0TK"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "Введите свой e-mail",
+  "emailSub": "Укажите e-mail, с которым делали покупку. Купленные материалы откроются сами.",
+  "emailLabel": "E-mail",
+  "continue": "Открыть мои дела",
+  "privacy": "На этом устройстве хранится только проверочный код. Ваш e-mail никуда не отправляется.",
+  "refresh": "Обновить покупки",
+  "change": "Другой e-mail",
+  "offline": "Нет сети. Уже открытые материалы доступны.",
+  "error": "Не удалось загрузить покупки. Попробуйте ещё раз.",
+  "empty": "Покупки пока не найдены. Только что оплатили? Обновите через несколько минут.",
+  "install": "На экран «Домой»",
+  "ios": "Нажмите значок «Поделиться» и выберите «На экран „Домой“».",
+  "installOther": "Откройте меню браузера и выберите «Установить приложение» или «Добавить на главный экран».",
+  "close": "Закрыть",
+  "skip": "Продолжить без e-mail"
+ }
+}

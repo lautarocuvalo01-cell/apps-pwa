@@ -1,0 +1,41 @@
+{
+ "id": "casos-ja",
+ "tienda": "secret-case-files-jp",
+ "familia": "casos",
+ "marca": "Secret Case Files",
+ "idioma": "ja",
+ "sal": "casos-ja-pwa-v1-public-salt",
+ "llaves": {
+  "vip": "JUCu5eRn-xVC",
+  "pistas": "aUhEmns6_mEn",
+  "kit": "qoKPrWioPI20",
+  "acertijos": "ilonYYFBbS_n",
+  "t2": "SK-1GnZoYdep",
+  "combo": "HPOQAWl1W2Eu"
+ },
+ "extras": [
+  "combo",
+  "vip",
+  "pistas",
+  "kit",
+  "acertijos",
+  "t2"
+ ],
+ "ui": {
+  "emailTitle": "メールアドレスを入力",
+  "emailSub": "購入時のメールアドレスを使ってください。購入した特典が自動で開きます。",
+  "emailLabel": "メールアドレス",
+  "continue": "ファイルを開く",
+  "privacy": "この端末には確認用コードだけを保存します。メールアドレスはどこにも送信されません。",
+  "refresh": "購入を更新",
+  "change": "別のメールアドレス",
+  "offline": "オフラインです。開いたことのある内容はそのまま使えます。",
+  "error": "購入情報を読み込めませんでした。もう一度お試しください。",
+  "empty": "まだ購入が見つかりません。お支払い直後の場合は数分後に更新してください。",
+  "install": "ホーム画面に追加",
+  "ios": "共有アイコンをタップして「ホーム画面に追加」を選んでください。",
+  "installOther": "ブラウザのメニューを開き「アプリをインストール」または「ホーム画面に追加」を選んでください。",
+  "close": "閉じる",
+  "skip": "メールなしで続ける"
+ }
+}

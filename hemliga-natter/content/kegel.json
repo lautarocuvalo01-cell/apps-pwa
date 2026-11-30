@@ -1,0 +1,552 @@
+{
+ "id": "kegel",
+ "idioma": "sv",
+ "titulo": "Total Kontroll",
+ "subtitulo": "Kegel för män: 21 dagar till att hålla längre",
+ "promesa": "7 minuter om dagen i 21 dagar: mer kontroll, så att natten varar så länge ni vill. Utan tabletter, diskret, direkt i mobilen.",
+ "bullets": [
+  "Hitta rätt muskel på 2 minuter",
+  "Plan dag för dag med guidad timer",
+  "Andnings- och pausteknik för stunden"
+ ],
+ "intro": {
+  "encontrar": [
+   "Sitt eller ligg bekvämt, med magen och benen avslappnade.",
+   "Tänk dig att du stoppar strålen när du kissar: det är muskeln. Använd det bara som riktmärke, inte som övning.",
+   "Spänn försiktigt i 2-3 sekunder och släpp. Det känns inuti och långt ner, utan att du rör rumpan eller benen."
+  ],
+  "errores": [
+   "Att hålla andan: andas normalt hela tiden.",
+   "Att spänna magen, rumpan eller låren i stället för bäckenbotten.",
+   "Att inte släppa helt mellan repetitionerna.",
+   "Att göra mer än planen säger: mer är inte bättre."
+  ],
+  "seguridad": "Om du känner smärta eller obehag, sluta och prata med vårdpersonal. Programmet ersätter inte medicinsk rådgivning."
+ },
+ "dias": [
+  {
+   "dia": 1,
+   "fase": "Grund",
+   "titulo": "Hitta muskeln",
+   "nota": "Lär känna den först: mjuka knip och lugn andning.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 2,
+   "fase": "Grund",
+   "titulo": "Långsam knip",
+   "nota": "Knip i 3 sekunder, släpp i 3. Kvalitet före kvantitet.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 10,
+     "rondas": 6
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 3,
+   "fase": "Grund",
+   "titulo": "Att släppa räknas också",
+   "nota": "Att slappna av helt är halva övningen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 3,
+     "soltar_s": 3,
+     "reps": 8,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 4,
+   "fase": "Grund",
+   "titulo": "Jämn rytm",
+   "nota": "Samma tempo i varje repetition, utan att stressa.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 5,
+   "fase": "Grund",
+   "titulo": "Fyra sekunder",
+   "nota": "En sekund till. Axlar och mage avslappnade.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 4,
+     "soltar_s": 4,
+     "reps": 10,
+     "rondas": 5
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 6,
+   "fase": "Grund",
+   "titulo": "Första snabba",
+   "nota": "Korta pulser som väcker den snabba reaktionen.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 7,
+   "fase": "Grund",
+   "titulo": "Vecka ett klar",
+   "nota": "Fem sekunders håll. Nu vet du var kontrollen sitter.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 5,
+     "soltar_s": 5,
+     "reps": 10,
+     "rondas": 4
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 8,
+   "fase": "Styrka",
+   "titulo": "Längre håll",
+   "nota": "Sex sekunders knip. Andas medan du kniper.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 10,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 9,
+   "fase": "Styrka",
+   "titulo": "Hissen",
+   "nota": "Upp våning för våning, och ner i lugnt tempo.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 10,
+   "fase": "Styrka",
+   "titulo": "Snabba set",
+   "nota": "Snabba pulser: knip, och släpp helt.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 11,
+   "fase": "Styrka",
+   "titulo": "Sju sekunder",
+   "nota": "Styrka kommer av regelbundenhet, inte av extra kraft.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 12,
+   "fase": "Styrka",
+   "titulo": "Blandat pass",
+   "nota": "Långsamma, snabba och hiss i samma pass.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 7,
+     "soltar_s": 7,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 13,
+   "fase": "Styrka",
+   "titulo": "Åtta sekunder",
+   "nota": "Fasens topp. Fast, utan onödig spänning.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 14,
+   "fase": "Styrka",
+   "titulo": "Halvvägs",
+   "nota": "Två veckor avklarade: många märker redan skillnaden.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 8,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 15,
+   "fase": "Kontroll",
+   "titulo": "Håll kvar",
+   "nota": "Tio sekunder med normal andning.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 16,
+   "fase": "Kontroll",
+   "titulo": "Paus och kontroll",
+   "nota": "Knip, håll och släpp när du bestämmer.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 17,
+   "fase": "Kontroll",
+   "titulo": "Lång hiss",
+   "nota": "Lång väg upp, långsam och kontrollerad väg ner.",
+   "series": [
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 3
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 7
+  },
+  {
+   "dia": 18,
+   "fase": "Kontroll",
+   "titulo": "Uthållighet",
+   "nota": "Längre håll, fulla vilor.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 19,
+   "fase": "Kontroll",
+   "titulo": "Precision",
+   "nota": "Använd bara rätt muskel, inget annat.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "lento",
+     "apretar_s": 6,
+     "soltar_s": 6,
+     "reps": 6,
+     "rondas": 1
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    }
+   ],
+   "min": 6
+  },
+  {
+   "dia": 20,
+   "fase": "Kontroll",
+   "titulo": "Allt tillsammans",
+   "nota": "Långsamma, snabba, hiss och håll.",
+   "series": [
+    {
+     "tipo": "lento",
+     "apretar_s": 8,
+     "soltar_s": 8,
+     "reps": 5,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 10,
+     "rondas": 2
+    },
+    {
+     "tipo": "ascensor",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    },
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 4,
+     "rondas": 1
+    }
+   ],
+   "min": 8
+  },
+  {
+   "dia": 21,
+   "fase": "Kontroll",
+   "titulo": "Total kontroll",
+   "nota": "Planen är klar. Håll i 3 pass i veckan.",
+   "series": [
+    {
+     "tipo": "sostenido",
+     "apretar_s": 10,
+     "soltar_s": 10,
+     "reps": 6,
+     "rondas": 2
+    },
+    {
+     "tipo": "rapido",
+     "apretar_s": 1,
+     "soltar_s": 1,
+     "reps": 15,
+     "rondas": 3
+    }
+   ],
+   "min": 7
+  }
+ ],
+ "tecnicas": [
+  {
+   "titulo": "4-6-andning",
+   "texto": "Andas in genom näsan i 4 sekunder och ut genom munnen i 6. Intensiteten sjunker och du styr tempot igen."
+  },
+  {
+   "titulo": "Paus och omstart",
+   "texto": "När du känner att du närmar dig gränsen, stanna några sekunder, andas och fortsätt när intensiteten sjunker. Med träning flyttas gränsen allt längre bort."
+  },
+  {
+   "titulo": "Kontrollknipet",
+   "texto": "I det mest intensiva ögonblicket kniper du den tränade muskeln i 5-8 sekunder och släpper långsamt. Det är planens övning, med in i natten."
+  },
+  {
+   "titulo": "Daglig vana",
+   "texto": "Koppla passet till något du redan gör, som att borsta tänderna. Sju minuter, varje dag, vid samma tid."
+  }
+ ],
+ "ui": {
+  "empezar": "Starta",
+  "pausa": "Paus",
+  "seguir": "Fortsätt",
+  "apretar": "Knip",
+  "soltar": "Släpp",
+  "serie": "Set",
+  "de": "av",
+  "dia": "Dag",
+  "completado": "Klart!",
+  "racha": "Svit",
+  "proximo": "Nästa",
+  "hecho_hoy": "Klart idag",
+  "ver_tecnicas": "Se tekniker",
+  "como_encontrar": "Så hittar du muskeln"
+ }
+}

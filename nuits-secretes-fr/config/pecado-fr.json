@@ -1,0 +1,102 @@
+{
+ "id": "pecado-fr",
+ "tienda": "nuits-secretes-fr",
+ "marca": "Nuits Secrètes",
+ "idioma": "fr",
+ "locale": "fr-FR",
+ "sal": "pecado-fr-pwa-v1-public-salt",
+ "colores": {
+  "mesa": "#0f0a0c",
+  "mesa-2": "#1c1014",
+  "oro": "#d8b670"
+ },
+ "contenido": "content/fr.json",
+ "mazos": [
+  {
+   "id": "kegel",
+   "tipo": "programa",
+   "nombre": "Contrôle Total",
+   "lema": "Kegel pour hommes : 21 jours pour durer plus longtemps",
+   "precio": "14,90 €",
+   "tachado": "52,90 €",
+   "link_pago": "https://buy.stripe.com/bJefZgbmef8yeKl6jGc7v1I",
+   "contenido": "content/kegel.json",
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 secrets",
+   "precio": "18,90 €",
+   "tachado": "23,95 €",
+   "off": 21,
+   "link_pago": "https://buy.stripe.com/cNi00iaia1hI0TvdM8c7u21",
+   "mock": "assets/mock-secretos.jpg"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Mode non censuré",
+   "precio": "15,90 €",
+   "tachado": "19,95 €",
+   "off": 20,
+   "link_pago": "https://buy.stripe.com/dRm7sK1LE1hI6dP6jGc7u22",
+   "mock": "assets/mock-sincensura.jpg"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "After Dark",
+   "precio": "14,90 €",
+   "tachado": "18,95 €",
+   "off": 21,
+   "link_pago": "https://buy.stripe.com/cNi3cugGybWm1XzfUgc7u23",
+   "mock": "assets/mock-afterdark.jpg"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Deck sans limites",
+   "precio": "12,90 €",
+   "tachado": "15,95 €",
+   "off": 19,
+   "link_pago": "https://buy.stripe.com/3cI14maiaf8y0TvbE0c7u24",
+   "mock": "assets/mock-sinlimites.jpg"
+  },
+  {
+   "id": "todo",
+   "nombre": "Les 4 paquets réunis",
+   "precio": "52,90 €",
+   "tachado": "62,60 €",
+   "off": 15,
+   "link_pago": "https://buy.stripe.com/5kQ9AScqif8yeKl0Zmc7u25",
+   "incluye": [
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  }
+ ],
+ "ui": {
+  "emailTitle": "Saisis ton e-mail",
+  "emailSub": "Utilise l’e-mail de ton achat. Tes jeux achetés s’ouvrent tout seuls.",
+  "emailLabel": "E-mail",
+  "continue": "Ouvrir mes jeux",
+  "privacy": "Nous ne gardons qu’un code de contrôle sur cet appareil. Ton e-mail n’est jamais envoyé.",
+  "refresh": "Actualiser mes achats",
+  "change": "Autre e-mail",
+  "offline": "Tu es hors ligne. Les jeux déjà ouverts restent disponibles.",
+  "error": "Impossible de charger tes achats. Réessaie.",
+  "empty": "Aucun achat trouvé pour l’instant. Tu viens de payer ? Actualise tes achats dans quelques minutes.",
+  "pending": "Bientôt disponible",
+  "buy": "Débloquer",
+  "open": "Jouer",
+  "shelf": "Des jeux en plus pour vous deux",
+  "library": "Votre bibliothèque",
+  "install": "Ajouter à l’écran d’accueil",
+  "ios": "Touche l’icône de partage puis « Sur l’écran d’accueil ».",
+  "installOther": "Ouvre le menu du navigateur et choisis « Installer l’application » ou « Ajouter à l’écran d’accueil ».",
+  "close": "Fermer",
+  "offer": "Rien que pour vous",
+  "programa": "Programme guidé",
+  "incluye": "Comprend"
+ }
+}

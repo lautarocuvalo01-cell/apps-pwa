@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 sekretne noce",
+   "lema": "Rok, który należy do was",
+   "n_txt": "52 randek",
+   "precio": "94,90 zł",
+   "tachado": "329,90 zł",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Pikantne wiadomości",
+   "lema": "Pożądanie zaczyna się już rano",
+   "n_txt": "26 wiadomości",
+   "precio": "42,90 zł",
+   "tachado": "149,90 zł",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Kupony miłości",
+   "lema": "24 kupony do wymiany we dwoje",
+   "n_txt": "24 kuponów",
+   "precio": "42,90 zł",
+   "tachado": "149,90 zł",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10 000 Sekretów",
    "precio": "24,90 zł",

@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 tajných nocí",
+   "lema": "Rok, který patří vám",
+   "n_txt": "52 rande",
+   "precio": "849 Kč",
+   "tachado": "2 990 Kč",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Pikantní zprávy",
+   "lema": "Touha začíná už ráno",
+   "n_txt": "26 zpráv",
+   "precio": "249 Kč",
+   "tachado": "849 Kč",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Kupony lásky",
+   "lema": "24 kuponů k uplatnění ve dvou",
+   "n_txt": "24 kuponů",
+   "precio": "249 Kč",
+   "tachado": "849 Kč",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10 000 tajemství",
    "precio": "159 Kč",

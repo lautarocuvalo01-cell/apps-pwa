@@ -1,0 +1,285 @@
+{
+ "titulo": "52 sekretne noce",
+ "sub": "Rok, który należy do was",
+ "intro": {
+  "h1": "Rok, który należy do was",
+  "lead": "Związek nie zależy od jednej wielkiej chwili, tylko od czasu, który co tydzień dajecie sobie nawzajem.",
+  "p": "Ten przewodnik daje wam jeden wieczór w tygodniu przez cały rok. Bez drogiej restauracji i skomplikowanej organizacji: większość randek zrobicie w domu albo niedaleko, a każda z nich służy temu, żebyście znowu naprawdę się sobie przyglądali.",
+  "box_t": "Jak z niego korzystać",
+  "box": [
+   "Wybierzcie stały wieczór w tygodniu i wpiszcie go do kalendarza jak ważne spotkanie.",
+   "Organizujecie na zmianę: nieparzyste tygodnie jedno z was, parzyste drugie.",
+   "Kolejność to tylko propozycja. Jeśli pogoda albo nastrój podpowiadają co innego, śmiało zamieniajcie.",
+   "Po każdej randce wpiszcie do kalendarza jedno słowo o tym, jak było.",
+   "Każda randka kończy się kartami z gry Sekretne Noce: przy każdym tygodniu jest napisane, z której talii i ile kart wyciągacie tego wieczoru."
+  ],
+  "small": "Wyłącznie dla dorosłych (18+), w związku opartym na wzajemnej zgodzie. Każda propozycja jest dobrowolna i każde z was może w każdej chwili powiedzieć nie."
+ },
+ "etiqueta_estacion": "PORA ROKU",
+ "semana": "Tydzień {n}",
+ "estaciones": [
+  {
+   "nombre": "Wiosna",
+   "sub": "Nowy początek. Pierwsze tygodnie: wspominać, odkrywać się na nowo i przyzwyczaić się, że jeden wieczór w tygodniu jest tylko wasz.",
+   "semanas": [
+    [
+     "Pierwsza randka od nowa",
+     "Ubierzcie się jak na pierwsze spotkanie, idźcie w to samo miejsce (albo podobne) i opowiedzcie, co wtedy o sobie pomyśleliście.<br><b>Na randkę: talia Bliskość, 3 karty.</b>"
+    ],
+    [
+     "Kolacja bez telefonów",
+     "Telefony do pudełka, świece na stół. Każde zadaje trzy pytania, których jeszcze nigdy sobie nie zadaliście.<br><b>Na randkę: talia Rozgrzewka, 4 karty.</b>"
+    ],
+    [
+     "Piknik w salonie",
+     "Koc na podłodze, przekąski jedzone palcami i wspólna playlista.<br><b>Na randkę: talia Akcja, 2 karty.</b>"
+    ],
+    [
+     "Spacer o wschodzie słońca",
+     "Wstańcie wcześnie, weźcie kawę w termosie i razem patrzcie, jak wschodzi słońce.<br><b>Na randkę: talia Bliskość, 2 karty.</b>"
+    ],
+    [
+     "Ugotujcie jeden kraj",
+     "Wybierzcie kuchnię, której jeszcze nigdy nie gotowaliście, i przygotujcie danie razem, przy muzyce z tego kraju.<br><b>Na randkę: talia Rozgrzewka, 5 kart.</b>"
+    ],
+    [
+     "List na za rok",
+     "Napiszcie do siebie listy, które otworzycie dopiero w 50. tygodniu. Zaklejcie je i schowajcie.<br><b>Na randkę: talia Pozycje, 1 karta.</b>"
+    ],
+    [
+     "Wieczór masażu",
+     "Olejek, przygaszone światło, dwadzieścia minut dla każdego. Kto dostaje masaż, tylko kieruje: wolniej, mocniej, tam.<br><b>Na randkę: talia Rozgrzewka, 3 karty.</b>"
+    ],
+    [
+     "Wyprawa odkrywców",
+     "Okolica, w której jeszcze nie byliście. Wygrywa ten, kto znajdzie sekretne miejsce, do którego warto wrócić.<br><b>Na randkę: talia Akcja, 3 karty.</b>"
+    ],
+    [
+     "Popołudnie na tak",
+     "Jedno popołudnie, w którym oboje mówicie tak na propozycje drugiej osoby, w rozsądnych granicach.<br><b>Na randkę: talia Bliskość, 4 karty.</b>"
+    ],
+    [
+     "Spacer z aparatem",
+     "Przez godzinę fotografujecie tylko siebie nawzajem. Wieczorem wybierzcie najpiękniejsze zdjęcie i je wydrukujcie.<br><b>Na randkę: talia Pozycje, 2 karty.</b>"
+    ],
+    [
+     "Lekcja tańca w domu",
+     "Lekcja online (salsa, tango albo walc), a potem jedna wolna piosenka, blisko siebie.<br><b>Na randkę: talia Rozgrzewka, 2 karty.</b>"
+    ],
+    [
+     "Patrzenie w gwiazdy",
+     "Koc, coś ciepłego do picia i mapa nieba w telefonie. Znajdźcie gwiazdę, która od dziś będzie wasza.<br><b>Na randkę: talia Akcja, 1 karta.</b>"
+    ],
+    [
+     "Wiosenna karta",
+     "Wyciągnijcie kartę z Sekretnych Nocy, której jeszcze nigdy nie graliście, i poświęćcie jej cały wieczór.<br><b>Na randkę: talia Pozycje, 3 karty.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Lato",
+   "sub": "Przygody. Długie wieczory, ciepłe noce i trochę odwagi: te tygodnie są o wspólnych przygodach.",
+   "semanas": [
+    [
+     "Nocna kąpiel",
+     "Jezioro, plaża albo zwykły ogrodowy wąż: chłodna woda w ciepłą noc, a potem jeden ręcznik na dwoje.<br><b>Na randkę: talia Bliskość, 2 karty.</b>"
+    ],
+    [
+     "Test lodów",
+     "Trzy lodziarnie, trzy gałki. Dajcie punkty; kto wybrał zwycięską lodziarnię, dostaje buziaka.<br><b>Na randkę: talia Rozgrzewka, 5 kart.</b>"
+    ],
+    [
+     "Kolacja o zachodzie słońca",
+     "Wzgórze, balkon albo park; proste jedzenie, coś zimnego do picia i słońce, które zachodzi.<br><b>Na randkę: talia Pozycje, 1 karta.</b>"
+    ],
+    [
+     "Kino pod chmurką",
+     "Wyświetlcie film na białej ścianie albo prześcieradle, z popcornem i kocem.<br><b>Na randkę: talia Rozgrzewka, 3 karty.</b>"
+    ],
+    [
+     "Turyści we własnym mieście",
+     "Dzień wśród atrakcji, których mieszkańcy nigdy nie oglądają. Wyślijcie sobie pocztówkę.<br><b>Na randkę: talia Akcja, 3 karty.</b>"
+    ],
+    [
+     "Śniadanie z obsługą",
+     "Dziś jedno z was jest kelnerem, który spełnia każde śniadaniowe życzenie. Za tydzień zamiana.<br><b>Na randkę: talia Bliskość, 4 karty.</b>"
+    ],
+    [
+     "Gry na plaży",
+     "Badminton, frisbee albo zamek z piasku. Kto przegra, wieczorem robi masaż.<br><b>Na randkę: talia Pozycje, 2 karty.</b>"
+    ],
+    [
+     "Sekretna randka",
+     "Jedno z was organizuje wszystko; drugie zna tylko godzinę i strój.<br><b>Na randkę: talia Rozgrzewka, 2 karty.</b>"
+    ],
+    [
+     "Bar koktajlowy w domu",
+     "Zróbcie dwa koktajle, których jeszcze nigdy nie mieszaliście, i nazwijcie je swoimi imionami.<br><b>Na randkę: talia Akcja, 1 karta.</b>"
+    ],
+    [
+     "Pocałunek w deszczu",
+     "Jeśli przyjdzie letnia ulewa, nie uciekajcie do środka. Zatrzymajcie się na chwilę i całujcie się w deszczu.<br><b>Na randkę: talia Pozycje, 3 karty.</b>"
+    ],
+    [
+     "Wieczór ze zdjęciami",
+     "Stare zdjęcia, historie, śmiech. Wybierzcie ulubione wspólne wspomnienie i opowiedzcie je jeszcze raz.<br><b>Na randkę: talia Bliskość, 3 karty.</b>"
+    ],
+    [
+     "Nieznajomi w barze",
+     "Dziś poznajecie się tak, jakbyście nigdy się nie widzieli: nowe imiona, nowe historie.<br><b>Na randkę: talia Rozgrzewka, 4 karty.</b>"
+    ],
+    [
+     "Noc lata",
+     "Długi wieczór na dworze albo przy otwartym oknie, tylko wy i świerszcze.<br><b>Na randkę: talia Akcja, 2 karty.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Jesień",
+   "sub": "Bliskość. Dni są krótsze i dobrze jest się wyciszyć: rozmowy, ciepłe napoje, powolne wieczory we dwoje.",
+   "semanas": [
+    [
+     "Spacer po lesie z gorącą czekoladą",
+     "Kolorowe liście, termos i ławka, na której się zatrzymacie i po prostu posłuchacie lasu.<br><b>Na randkę: talia Rozgrzewka, 3 karty.</b>"
+    ],
+    [
+     "Degustacja wina we dwoje",
+     "Trzy wina w domu albo w winnicy. Zapiszcie, które najbardziej do was pasuje.<br><b>Na randkę: talia Akcja, 3 karty.</b>"
+    ],
+    [
+     "Powolne gotowanie",
+     "Danie, które potrzebuje godzin. W tym czasie rozmawiacie, próbujecie i nikt się nigdzie nie spieszy.<br><b>Na randkę: talia Bliskość, 4 karty.</b>"
+    ],
+    [
+     "Turniej gier planszowych",
+     "Trzy gry, trzy rundy. Zwycięzca decyduje, jak potoczy się wieczór.<br><b>Na randkę: talia Pozycje, 2 karty.</b>"
+    ],
+    [
+     "Randka w księgarni",
+     "W piętnaście minut wybierzcie sobie nawzajem książkę i wpiszcie do niej dedykację.<br><b>Na randkę: talia Rozgrzewka, 2 karty.</b>"
+    ],
+    [
+     "Kąpiel przy świecach",
+     "Piana, świeca zapachowa, cicha muzyka. Jedna wanna, dwoje ludzi, zero pośpiechu.<br><b>Na randkę: talia Akcja, 1 karta.</b>"
+    ],
+    [
+     "Muzeum albo wystawa",
+     "Każde wybiera jedno dzieło i mówi drugiej osobie, dlaczego akurat to.<br><b>Na randkę: talia Pozycje, 3 karty.</b>"
+    ],
+    [
+     "Pytania w ciemności",
+     "Zgaszone światło, przytuleni pod jednym kocem na kanapie: dwadzieścia pytań, na które wolno odpowiadać tylko szczerze.<br><b>Na randkę: talia Bliskość, 3 karty.</b>"
+    ],
+    [
+     "Pizza od zera",
+     "Ciasto, dodatki i konkurs: czyja będzie ładniejsza. Autor brzydszej zmywa naczynia.<br><b>Na randkę: talia Rozgrzewka, 4 karty.</b>"
+    ],
+    [
+     "Wieczór waszych piosenek",
+     "Każde przynosi pięć piosenek, które opowiadają o waszym związku, i mówi, dlaczego.<br><b>Na randkę: talia Akcja, 2 karty.</b>"
+    ],
+    [
+     "Spa w domu",
+     "Maseczka, kąpiel stóp, miękki szlafrok. Dziś liczy się tylko rozpieszczanie.<br><b>Na randkę: talia Bliskość, 2 karty.</b>"
+    ],
+    [
+     "Trzy nowe rzeczy",
+     "Spiszcie trzy rzeczy, których nigdy razem nie robiliście, i wybierzcie jedną na dzisiaj.<br><b>Na randkę: talia Rozgrzewka, 5 kart.</b>"
+    ],
+    [
+     "Wieczór przebieranek",
+     "Oboje w strojach, które wybrała druga osoba. Zdjęcia są tylko dla was.<br><b>Na randkę: talia Pozycje, 1 karta.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Zima",
+   "sub": "Ciepło. Ostatnie tygodnie roku: koce, światełka, podsumowania i noc, którą będziecie długo pamiętać.",
+   "semanas": [
+    [
+     "Twierdza z koców",
+     "Poduszki, koce, lampki i film w twierdzy. Dziś nikt nie siedzi na kanapie.<br><b>Na randkę: talia Pozycje, 2 karty.</b>"
+    ],
+    [
+     "Grzane wino i światła",
+     "Spacer po jarmarku świątecznym albo oświetlonych ulicach, ręka w rękę.<br><b>Na randkę: talia Rozgrzewka, 2 karty.</b>"
+    ],
+    [
+     "Wspólne pieczenie",
+     "Ciasteczka albo pierniki, które ozdabiacie dla siebie, z sekretnymi wiadomościami.<br><b>Na randkę: talia Akcja, 1 karta.</b>"
+    ],
+    [
+     "Spacer w mrozie",
+     "Długi spacer w zimową noc, a potem razem pod gorący prysznic.<br><b>Na randkę: talia Pozycje, 3 karty.</b>"
+    ],
+    [
+     "Mały prezent",
+     "Każde kupuje drobiazg, który prawie nic nie kosztuje i nawiązuje do wspólnego wspomnienia.<br><b>Na randkę: talia Bliskość, 3 karty.</b>"
+    ],
+    [
+     "Podsumowanie roku",
+     "Jaki był najpiękniejszy moment roku? Co chcecie przeżyć razem w przyszłym? Zapiszcie oba.<br><b>Na randkę: talia Rozgrzewka, 4 karty.</b>"
+    ],
+    [
+     "Życzenia o północy",
+     "Napiszcie sobie po jednym życzeniu i przeczytajcie je na głos o północy.<br><b>Na randkę: talia Akcja, 2 karty.</b>"
+    ],
+    [
+     "Powolny poranek",
+     "Bez budzika, śniadanie w piżamach i żadnych planów do południa.<br><b>Na randkę: talia Bliskość, 2 karty.</b>"
+    ],
+    [
+     "Ogień i marzenia",
+     "Kominek albo dużo świec, kieliszek wina i rozmowa o waszych dziecięcych marzeniach.<br><b>Na randkę: talia Rozgrzewka, 5 kart.</b>"
+    ],
+    [
+     "Baseny termalne",
+     "Ciepła woda, zimne powietrze i wy. Jeśli nie macie term w pobliżu, wystarczy gorąca wanna.<br><b>Na randkę: talia Pozycje, 1 karta.</b>"
+    ],
+    [
+     "Dzień listów",
+     "Otwórzcie listy z 6. tygodnia. Przeczytajcie je sobie i napiszcie nowe na kolejny rok.<br><b>Na randkę: talia Rozgrzewka, 3 karty.</b>"
+    ],
+    [
+     "Wieczór listy życzeń",
+     "Każde zapisuje jedno życzenie na ten wieczór, a druga osoba je spełnia, za obopólną zgodą.<br><b>Na randkę: talia Akcja, 3 karty.</b>"
+    ],
+    [
+     "Noc roku",
+     "Powtórzcie ulubioną randkę z ostatnich 51 tygodni, ale jeszcze piękniej.<br><b>Na randkę: talia Bliskość, 4 karty.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Nasz rok",
+  "small": "Wypełnijcie przed pierwszą randką i zajrzyjcie tu znowu na koniec roku.",
+  "lineas": [
+   "Nasz stały wieczór randkowy",
+   "Kto organizuje tygodnie nieparzyste",
+   "Kto organizuje tygodnie parzyste",
+   "Trzy rzeczy, które chcemy razem przeżyć w tym roku",
+   "Najpiękniejsza randka roku (do wpisania w grudniu)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Pięknego roku razem",
+  "texto": "Pięćdziesiąt dwa wieczory, pięćdziesiąt dwa wspomnienia. Wybierzcie dzień pierwszej randki i pozwólcie, żeby tygodnie złożyły się w rok, którego nigdy nie zapomnicie."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} randek",
+  "hecha": "Zrobione",
+  "marcar": "Oznacz jako zrobione",
+  "proxima": "Następna randka",
+  "n_cupones": "{n} kuponów",
+  "canjear": "Wymień",
+  "canjeado": "Wymieniony",
+  "deshacer": "Cofnij",
+  "n_mensajes": "{n} wiadomości",
+  "copiar": "Kopiuj",
+  "copiado": "Skopiowano",
+  "enviado": "Wysłane",
+  "progreso": "zrobione"
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "titulo": "Hét forró nap",
+ "sub": "A vágy az érintés előtt kezdődik",
+ "intro": {
+  "h1": "A vágy az érintés előtt kezdődik",
+  "lead": "",
+  "p": [
+   "A hétköznapokban a telefon többnyire szervezésre jó: ki mit vesz, ki mikor ér haza. Ez a kihívás valami mássá változtatja: hét napig titkos csatorna lesz, ahol a vágy lassan nő, napról napra forróbb üzenetekkel, egy olyan estéig, amit mindketten várni fogtok.",
+   "Nem kell tudni írni, és az elején merésznek sem kell lenni. Minden napnak van egy célja, vannak másolható vagy átírható üzenetei, és egy apró feladat estére. Csak játékkedv kell hozzá, és egy csipetnyi pajkosság."
+  ],
+  "box_t": "Hogyan működik a kihívás",
+  "box": [
+   "Úgy válasszátok ki a kezdőnapot, hogy a <b>7. nap</b> mindkettőtöknek szabad este legyen.",
+   "Minden reggel olvassátok el az aznapi részt. Felváltva kezdtek: a páratlan napokon az egyik, a párosokon a másik."
+  ],
+  "small": "Kizárólag felnőtteknek (18+), kölcsönös beleegyezésen alapuló kapcsolatban. Mindketten önként vesztek részt, és bármelyikőtök bármikor szüneteltetheti a kihívást. Semmi, amit küldtök, nem kerül harmadik félhez. Ez a kihívás nem tartalmaz és nem kér meztelen képeket."
+ },
+ "reglas": {
+  "h1": "A kihívás szabályai",
+  "lead": "A szabályoktól tudtok mindketten nyugodtan játszani. Az 1. nap előtt beszéljétek meg őket.",
+  "pasos": [
+   [
+    "Mindketten beneveztek.",
+    "A kihívás kétszemélyes. Senki sem kezdi el, amíg a másik igent nem mondott."
+   ],
+   [
+    "Biztonságos időpontok.",
+    "Egyezzetek meg, mikor nem írtok semmi pikánsat: megbeszélésen, családi ebédnél, vezetés közben."
+   ],
+   [
+    "Egy „most nem” emoji.",
+    "Válasszatok egyet, ami azt jelenti: „imádom, de most nem tudok válaszolni”. Leveszi a terhet, hogy azonnal reagálni kell."
+   ],
+   [
+    "Egy szünetszó.",
+    "Ha valami kellemetlen, bármelyikőtök beírja, és kérdés nélkül alábbhagy a hangnem. Személyesen beszélitek meg."
+   ],
+   [
+    "Semmit sem továbbítotok.",
+    "Ami a kihívásban elhangzik, kettőtök között marad. Soha nem mutatjátok meg, nem továbbítjátok és nem beszélitek meg senkivel."
+   ],
+   [
+    "Meztelenség nélkül.",
+    "A kihívás szavakkal és sejtető, felöltözött fotókkal megy. A kifejezett dolgokat az estére tartogatjátok, személyesen."
+   ]
+  ],
+  "oro": "Senki sem veti a másik szemére, ha egy üzenet nem úgy sikerült, ahogy várta. Ha valami furán hangzik, együtt nevettek rajta, és mentek tovább."
+ },
+ "grupos": [
+  {
+   "nombre": "A szikra",
+   "nivel": "Gyengéd",
+   "sub": "Cél: egy ártatlan üzenet, szándékkal. Hogy a másik elmosolyodjon, és elgondolkodjon rajta.",
+   "items": [
+    {
+     "m": "Rád gondolva ébredtem, és nem mondom meg, melyik részedre."
+    },
+    {
+     "m": "Haha, most egész nap nem fogok tudni koncentrálni."
+    },
+    {
+     "m": "Pont ez a cél. Hogy egy kérdéssel töltsd a napot."
+    }
+   ],
+   "regla": "A másik kérdésére nem szabad ugyanabban az üzenetben válaszolni. Egy kicsit várakoztatni kell.",
+   "noche": "Lefekvés előtt egy hosszú csók és egyetlen mondat: „holnap folytatjuk”."
+  },
+  {
+   "nombre": "Az emlék",
+   "nivel": "Gyengéd",
+   "sub": "Cél: felidézni egy éjszakát, amire mindketten emlékeztek. Az átélt dolog azért izgató, mert valódi.",
+   "items": [
+    {
+     "m": "Ma eszembe jutott az az este (helyszín). Még most is emlékszem, mi volt rajtad."
+    },
+    {
+     "m": "Emlékszel, hogyan ért véget?"
+    },
+    {
+     "m": "Mindenre emlékszem. Főleg arra, amit a fülembe súgtál."
+    },
+    {
+     "m": "Ma este megismétlem, ha szeretnéd."
+    }
+   ],
+   "regla": "Mindkettőtöknek hozzá kell tennie egy részletet, amit a másik nem említett: egy illatot, egy dalt, egy szót.",
+   "noche": "Keressetek együtt egy fotót abból az időből (felöltözve), és meséljétek el egymásnak, mi történt, miután elkészült."
+  },
+  {
+   "nombre": "A bók",
+   "nivel": "Meleg",
+   "sub": "Cél: elmondani a másiknak, mit szeretsz a testében és abban, ahogy rád néz. Közönségesség nélkül, részletesen.",
+   "items": [
+    {
+     "m": "Mondd most."
+    },
+    {
+     "m": "A hátad. Ahogy a hajadat szárítod. A kezed. Folytassam?"
+    },
+    {
+     "m": "Folytasd. Megbeszélésen ülök, és nem érdekel."
+    }
+   ],
+   "regla": "Ma csak bókolni szabad. Még semmi kérés: csak elmondani a másiknak, miért ellenállhatatlan.",
+   "noche": ""
+  },
+  {
+   "nombre": "A fotó",
+   "nivel": "Merész",
+   "sub": "Cél: egy sejtető, felöltözött fotó, ami sokat mond, miközben keveset mutat.",
+   "items": [
+    {
+     "m": "Küldök egy kis ízelítőt abból, ami szombaton rajtam lesz. (Fotó egy részletről: egy pánt, egy harisnya, egy ingnyak)"
+    },
+    {
+     "m": "Mostantól egész nap csak ezt fogom látni."
+    },
+    {
+     "m": "Te jössz. Valamit, amitől estig rád gondolok."
+    },
+    {
+     "m": "(Fotó: a kezek, egy mosoly félhomályban, a nyak bőre)"
+    }
+   ],
+   "regla": "Csak felöltözött fotók, meztelenség nélkül, és ha szeretnétek, arc nélkül. Minél többet sejtetnek, annál jobban működnek.",
+   "noche": "Mutassátok meg személyesen, amit a fotó sejtetett. Nézni lehet, de túl sokat érinteni nem."
+  },
+  {
+   "nombre": "Az utasítás",
+   "nivel": "Intenzív",
+   "sub": "Cél: utasításokat hagyni a záró estére. Aki ma ír, az szervezi a holnapot.",
+   "items": [
+    {
+     "m": "Még valami?"
+    },
+    {
+     "m": "Vedd fel, ami a fotón volt. És hozz kedvet. A többit én döntöm el."
+    },
+    {
+     "m": "Igen. Számolom az órákat."
+    }
+   ],
+   "regla": "Aki az utasítást kapja, csak annyit válaszolhat, hogy „igen”, vagy a szünetszót. Csetben nincs alkudozás.",
+   "noche": "Ma este nem történik semmi. Még egy hosszú csók sem: hogy a 7. nap teljes kedvvel érkezzen."
+  },
+  {
+   "nombre": "Az éjszaka",
+   "nivel": "Intenzív",
+   "sub": "Cél: hogy minden, amit a héten leírtatok, valósággá váljon. Ma a telefont csak az ajtóig használjátok.",
+   "items": [
+    {
+     "m": "Még hat óra. Azon jár az eszem, amit csütörtökön írtál."
+    },
+    {
+     "m": "Az enyém azon, amit kedden ígértél. Ma beváltod."
+    },
+    {
+     "m": "21-kor érek haza. Kapcsold le a villanyt, csak egy lámpa égjen."
+    }
+   ],
+   "regla": "",
+   "noche": ""
+  }
+ ],
+ "n": 20,
+ "ui": {
+  "n_citas": "{n} randevú",
+  "hecha": "Kész",
+  "marcar": "Megjelölöm késznek",
+  "proxima": "Következő randevú",
+  "n_cupones": "{n} kupon",
+  "canjear": "Beváltom",
+  "canjeado": "Beváltva",
+  "deshacer": "Visszavonás",
+  "n_mensajes": "{n} üzenet",
+  "copiar": "Másolás",
+  "copiado": "Kimásolva",
+  "enviado": "Elküldve",
+  "progreso": "kész"
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "titulo": "52 skrivnih noči",
+ "sub": "Leto, ki je vajino",
+ "intro": {
+  "h1": "Leto, ki je vajino",
+  "lead": "Odnos ne stoji na enem velikem trenutku, ampak na času, ki si ga vsak teden podarita.",
+  "p": "Ta vodnik vama daje en večer na teden celo leto. Brez drage restavracije in brez zapletenega načrtovanja: večino zmenkov izpeljeta doma ali v bližini, vsi pa imajo isti cilj: da se spet zares vidita.",
+  "box_t": "Kako ga uporabljata",
+  "box": [
+   "Izberita stalen večer v tednu in ga vpišita v koledar kot pomemben sestanek.",
+   "Organizirata izmenično: lihe tedne eden, sode tedne drugi.",
+   "Vrstni red je le predlog. Če vreme ali razpoloženje bolj ustreza drugemu tednu, ju mirno zamenjajta.",
+   "Po vsakem zmenku v koledar zapišita eno besedo o tem, kako je bilo.",
+   "Vsak zmenek se konča s kartami igre Tajne noči: pri vsakem tednu piše, kateri komplet in koliko kart izvlečeta tisti večer."
+  ],
+  "small": "Samo za odrasle (18+), v odnosu z obojestranskim soglasjem. Vsak predlog je prostovoljen in vsak od vaju lahko vedno reče ne."
+ },
+ "etiqueta_estacion": "LETNI ČAS",
+ "semana": "Teden {n}",
+ "estaciones": [
+  {
+   "nombre": "Pomlad",
+   "sub": "Nov začetek. Prvi tedni: spominjati se, se znova odkriti in se navaditi na en večer na teden, ki je samo vajin.",
+   "semanas": [
+    [
+     "Prvi zmenek, znova",
+     "Oblecita se kot na prvem zmenku, pojdita na isto mesto (ali podobno) in si povejta, kaj sta si takrat mislila drug o drugem.<br><b>Nocoj: komplet Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Večerja brez telefonov",
+     "Telefona v škatlo, sveče na mizo. Vsak postavi tri vprašanja, ki si jih še nikoli nista postavila.<br><b>Nocoj: komplet Ogrevanje, 4 karte.</b>"
+    ],
+    [
+     "Piknik v dnevni sobi",
+     "Odeja na tleh, prigrizki, ki se jedo z rokami, in skupen seznam pesmi.<br><b>Nocoj: komplet Akcija, 2 karti.</b>"
+    ],
+    [
+     "Sprehod ob sončnem vzhodu",
+     "Vstanita zgodaj, vzemita kavo v termovki in skupaj glejta sončni vzhod.<br><b>Nocoj: komplet Intimnost, 2 karti.</b>"
+    ],
+    [
+     "Skuhajta državo",
+     "Izberita kuhinjo, iz katere še nikoli nista kuhala, in jed pripravita skupaj, ob glasbi iz te države.<br><b>Nocoj: komplet Ogrevanje, 5 kart.</b>"
+    ],
+    [
+     "Pismo čez eno leto",
+     "Napišita si pismi, ki ju odpreta šele v 50. tednu. Zaprita ju in skrijta.<br><b>Nocoj: komplet Položaji, 1 karta.</b>"
+    ],
+    [
+     "Večer masaže",
+     "Olje, pridušena svetloba, dvajset minut za vsakega. Kdor prejema, samo usmerja: počasneje, močneje, tam.<br><b>Nocoj: komplet Ogrevanje, 3 karte.</b>"
+    ],
+    [
+     "Odprava",
+     "Soseska, kjer še nikoli nista bila. Zmaga tisti, ki najde skrivno mesto, kamor se bosta vračala.<br><b>Nocoj: komplet Akcija, 3 karte.</b>"
+    ],
+    [
+     "Popoldne za da",
+     "Eno popoldne, ko oba rečeta da predlogom drugega, v razumnih mejah.<br><b>Nocoj: komplet Intimnost, 4 karte.</b>"
+    ],
+    [
+     "Foto sprehod",
+     "Eno uro fotografirata samo drug drugega. Zvečer izberita najlepšo fotografijo in jo natisnita.<br><b>Nocoj: komplet Položaji, 2 karti.</b>"
+    ],
+    [
+     "Ura plesa doma",
+     "Spletna lekcija (salsa, tango ali valček), potem pa ena počasna pesem, tesno skupaj.<br><b>Nocoj: komplet Ogrevanje, 2 karti.</b>"
+    ],
+    [
+     "Opazovanje zvezd",
+     "Odeja, nekaj toplega za piti in zemljevid neba v telefonu. Poiščita zvezdo, ki je odslej vajina.<br><b>Nocoj: komplet Akcija, 1 karta.</b>"
+    ],
+    [
+     "Pomladna karta",
+     "Izvlecita iz Tajnih noči karto, ki je še nikoli nista igrala, in ji posvetita ves večer.<br><b>Nocoj: komplet Položaji, 3 karte.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Poletje",
+   "sub": "Pustolovščine. Dolgi večeri, tople noči in malo poguma: ti tedni so za skupne pustolovščine.",
+   "semanas": [
+    [
+     "Nočno kopanje",
+     "Jezero, plaža ali samo vrtna cev: hladna voda v topli noči, potem pa ena brisača za dva.<br><b>Nocoj: komplet Intimnost, 2 karti.</b>"
+    ],
+    [
+     "Test sladoleda",
+     "Tri slaščičarne, tri kepice. Dajta točke; kdor je izbral zmagovalca, dobi poljub.<br><b>Nocoj: komplet Ogrevanje, 5 kart.</b>"
+    ],
+    [
+     "Večerja ob sončnem zahodu",
+     "Hrib, balkon ali park; preprosta hrana, nekaj hladnega za piti in sonce, ki zahaja.<br><b>Nocoj: komplet Položaji, 1 karta.</b>"
+    ],
+    [
+     "Kino na prostem",
+     "Predvajajta film na belo steno ali rjuho, s kokicami in odejo.<br><b>Nocoj: komplet Ogrevanje, 3 karte.</b>"
+    ],
+    [
+     "Turista v svojem mestu",
+     "Dan med znamenitostmi, ki si jih domačini nikoli ne ogledajo. Pošljita si razglednico.<br><b>Nocoj: komplet Akcija, 3 karte.</b>"
+    ],
+    [
+     "Zajtrk s postrežbo",
+     "Danes je eden od vaju natakar, ki izpolni vsako željo za zajtrk. Naslednji teden obratno.<br><b>Nocoj: komplet Intimnost, 4 karte.</b>"
+    ],
+    [
+     "Igre na plaži",
+     "Badminton, frizbi ali grad iz peska. Kdor izgubi, zvečer masira.<br><b>Nocoj: komplet Položaji, 2 karti.</b>"
+    ],
+    [
+     "Skrivni zmenek",
+     "Eden organizira vse; drugi pozna le uro in to, kaj naj obleče.<br><b>Nocoj: komplet Ogrevanje, 2 karti.</b>"
+    ],
+    [
+     "Koktajl bar doma",
+     "Zmešajta dva koktajla, ki ju še nikoli nista pripravila, in ju poimenujta po sebi.<br><b>Nocoj: komplet Akcija, 1 karta.</b>"
+    ],
+    [
+     "Poljub v dežju",
+     "Če pride poletna ploha, ne bežita noter. Za trenutek se ustavita in se poljubita v dežju.<br><b>Nocoj: komplet Položaji, 3 karte.</b>"
+    ],
+    [
+     "Večer z albumi",
+     "Stare fotografije, zgodbe in smeh. Izberita najljubši skupni spomin in ga povejta znova.<br><b>Nocoj: komplet Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Neznanca v baru",
+     "Nocoj se spoznata, kot da se še nikoli nista videla: nova imena, nove zgodbe.<br><b>Nocoj: komplet Ogrevanje, 4 karte.</b>"
+    ],
+    [
+     "Poletna noč",
+     "Dolg večer zunaj ali ob odprtem oknu, samo vidva in murni.<br><b>Nocoj: komplet Akcija, 2 karti.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Jesen",
+   "sub": "Bližina. Dnevi so krajši in prija se obrniti navznoter: pogovori, topli napitki in počasni večeri v dvoje.",
+   "semanas": [
+    [
+     "Sprehod po gozdu z vročo čokolado",
+     "Pisano listje, termovka in klop, na kateri se ustavita in samo poslušata gozd.<br><b>Nocoj: komplet Ogrevanje, 3 karte.</b>"
+    ],
+    [
+     "Degustacija vina v dvoje",
+     "Tri vina doma ali v vinski kleti. Zapišita, katero vama najbolj ustreza.<br><b>Nocoj: komplet Akcija, 3 karte.</b>"
+    ],
+    [
+     "Počasno kuhanje",
+     "Jed, ki potrebuje ure. Medtem se pogovarjata, okušata in nihče se nikamor ne mudi.<br><b>Nocoj: komplet Intimnost, 4 karte.</b>"
+    ],
+    [
+     "Prvenstvo družabnih iger",
+     "Tri igre, tri runde. Zmagovalec odloči, kako se nadaljuje večer.<br><b>Nocoj: komplet Položaji, 2 karti.</b>"
+    ],
+    [
+     "Zmenek v knjigarni",
+     "V petnajstih minutah izberita knjigo drug za drugega in vanjo napišita posvetilo.<br><b>Nocoj: komplet Ogrevanje, 2 karti.</b>"
+    ],
+    [
+     "Kopel ob svečah",
+     "Pena, dišeča sveča in tiha glasba. Ena kad, dva človeka, nobene naglice.<br><b>Nocoj: komplet Akcija, 1 karta.</b>"
+    ],
+    [
+     "Muzej ali razstava",
+     "Vsak izbere eno delo in drugemu pove, zakaj prav tega.<br><b>Nocoj: komplet Položaji, 3 karte.</b>"
+    ],
+    [
+     "Vprašanja v temi",
+     "Ugasnjena luč, stisnjena pod eno odejo na kavču: dvajset vprašanj, na katera se sme odgovoriti samo iskreno.<br><b>Nocoj: komplet Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Pica od začetka",
+     "Testo, dodatki in tekmovanje: čigava bo lepša? Kdor naredi najgrdo, pomije posodo.<br><b>Nocoj: komplet Ogrevanje, 4 karte.</b>"
+    ],
+    [
+     "Večer vajinih pesmi",
+     "Prinesita vsak pet pesmi, ki govorijo o vajinem odnosu, in povejta zakaj.<br><b>Nocoj: komplet Akcija, 2 karti.</b>"
+    ],
+    [
+     "Spa doma",
+     "Maska za obraz, kopel za noge, mehak kopalni plašč. Nocoj šteje samo razvajanje.<br><b>Nocoj: komplet Intimnost, 2 karti.</b>"
+    ],
+    [
+     "Tri nove stvari",
+     "Zapišita tri stvari, ki jih še nikoli nista počela skupaj, in izberita eno za nocoj.<br><b>Nocoj: komplet Ogrevanje, 5 kart.</b>"
+    ],
+    [
+     "Večer kostumov",
+     "Oba v kostumu, ki ga je izbral drugi. Fotografije so samo za vaju.<br><b>Nocoj: komplet Položaji, 1 karta.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Zima",
+   "sub": "Toplina. Zadnji tedni leta: odeje, lučke, obračun in noč, ki si jo bosta dolgo zapomnila.",
+   "semanas": [
+    [
+     "Trdnjava iz odej",
+     "Blazine, odeje, lučke in film v trdnjavi. Danes nihče ne sedi na kavču.<br><b>Nocoj: komplet Položaji, 2 karti.</b>"
+    ],
+    [
+     "Kuhano vino in luči",
+     "Sprehod po božičnem sejmu ali osvetljenih ulicah, z roko v roki.<br><b>Nocoj: komplet Ogrevanje, 2 karti.</b>"
+    ],
+    [
+     "Pečeva skupaj",
+     "Piškoti ali medenjaki, ki jih okrasita drug za drugega, s skrivnimi sporočili.<br><b>Nocoj: komplet Akcija, 1 karta.</b>"
+    ],
+    [
+     "Sprehod v mrazu",
+     "Dolg sprehod v zimski noči, potem pa skupaj vroča prha.<br><b>Nocoj: komplet Položaji, 3 karte.</b>"
+    ],
+    [
+     "Majhno darilo",
+     "Kupita si vsak malenkost, ki skoraj nič ne stane in spominja na skupni spomin.<br><b>Nocoj: komplet Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Obračun leta",
+     "Kateri je bil najlepši trenutek leta? Kaj želita skupaj doživeti naslednje leto? Zapišita oboje.<br><b>Nocoj: komplet Ogrevanje, 4 karte.</b>"
+    ],
+    [
+     "Želje opolnoči",
+     "Napišita vsak eno željo za drugega in ju opolnoči preberita naglas.<br><b>Nocoj: komplet Akcija, 2 karti.</b>"
+    ],
+    [
+     "Počasno jutro",
+     "Brez budilke, zajtrk v pižami in nobenih načrtov do poldneva.<br><b>Nocoj: komplet Intimnost, 2 karti.</b>"
+    ],
+    [
+     "Ogenj in sanje",
+     "Kamin ali veliko sveč, kozarec vina in pogovor o vajinih otroških sanjah.<br><b>Nocoj: komplet Ogrevanje, 5 kart.</b>"
+    ],
+    [
+     "Terme",
+     "Topla voda, mrzel zrak in vidva. Če term ni blizu, zadostuje vroča kopel doma.<br><b>Nocoj: komplet Položaji, 1 karta.</b>"
+    ],
+    [
+     "Dan pisem",
+     "Odprita pisma iz 6. tedna. Preberita si ju in napišita novi za naslednje leto.<br><b>Nocoj: komplet Ogrevanje, 3 karte.</b>"
+    ],
+    [
+     "Večer želja",
+     "Napišita vsak eno željo za nocoj; drugi jo izpolni, s soglasjem obeh.<br><b>Nocoj: komplet Akcija, 3 karte.</b>"
+    ],
+    [
+     "Noč leta",
+     "Ponovita najljubši zmenek iz zadnjih 51 tednov, a še lepše.<br><b>Nocoj: komplet Intimnost, 4 karte.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Najino leto",
+  "small": "Izpolnita pred prvim zmenkom in si ga znova oglejta ob koncu leta.",
+  "lineas": [
+   "Najin stalni večer za zmenke",
+   "Kdo organizira lihe tedne",
+   "Kdo organizira sode tedne",
+   "Tri stvari, ki jih letos želiva doživeti skupaj",
+   "Najlepši zmenek leta (izpolnita decembra)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Lepo leto skupaj",
+  "texto": "Dvainpetdeset večerov, dvainpetdeset spominov. Izberita dan prvega zmenka in pustita, da tedni postanejo leto, ki ga ne bosta nikoli pozabila."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} zmenkov",
+  "hecha": "Opravljeno",
+  "marcar": "Označi kot opravljeno",
+  "proxima": "Naslednji zmenek",
+  "n_cupones": "{n} kuponov",
+  "canjear": "Unovči",
+  "canjeado": "Unovčeno",
+  "deshacer": "Razveljavi",
+  "n_mensajes": "{n} sporočil",
+  "copiar": "Kopiraj",
+  "copiado": "Kopirano",
+  "enviado": "Poslano",
+  "progreso": "opravljenih"
+ }
+}

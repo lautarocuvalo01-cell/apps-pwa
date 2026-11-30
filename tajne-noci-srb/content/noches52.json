@@ -1,0 +1,285 @@
+{
+ "titulo": "52 tajne noći",
+ "sub": "Godina samo vaša",
+ "intro": {
+  "h1": "Godina samo vaša",
+  "lead": "Veza se ne gradi jednim velikim trenutkom, već vremenom koje svake nedelje poklanjate jedno drugom.",
+  "p": "Ovaj vodič vam daje jedno veče nedeljno tokom cele godine. Bez skupog restorana i komplikovane organizacije: većinu sastanaka možete da ostvarite kod kuće ili u blizini, a svi služe jednom: da se ponovo zaista vidite.",
+  "box_t": "Kako da ga koristite",
+  "box": [
+   "Izaberite stalno veče u nedelji i upišite ga u kalendar kao važan sastanak.",
+   "Organizujete naizmenično: neparne nedelje jedno, parne drugo.",
+   "Redosled je samo predlog. Ako vreme ili raspoloženje bolje odgovaraju drugoj nedelji, slobodno zamenite.",
+   "Posle svakog sastanka upišite u kalendar jednu reč o tome kako je bilo.",
+   "Svaki sastanak se završava kartama igre Tajne Noći: uz svaku nedelju piše koji špil i koliko karata izvlačite te večeri."
+  ],
+  "small": "Samo za odrasle (18+), u vezi zasnovanoj na obostranom pristanku. Svaki predlog je dobrovoljan i svako od vas uvek može da kaže ne."
+ },
+ "etiqueta_estacion": "GODIŠNJE DOBA",
+ "semana": "Nedelja {n}",
+ "estaciones": [
+  {
+   "nombre": "Proleće",
+   "sub": "Novi početak. Prve nedelje: da se setite, da se ponovo otkrijete i da se naviknete na jedno veče nedeljno koje je samo vaše.",
+   "semanas": [
+    [
+     "Prvi sastanak, ponovo",
+     "Obucite se kao na prvom sastanku, idite na isto mesto (ili slično) i ispričajte šta ste tada mislili jedno o drugom.<br><b>Večeras: špil Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Večera bez telefona",
+     "Telefoni u kutiju, sveće na sto. Svako postavi tri pitanja koja nikada niste postavili jedno drugom.<br><b>Večeras: špil Zagrevanje, 4 karte.</b>"
+    ],
+    [
+     "Piknik u dnevnoj sobi",
+     "Ćebe na podu, zalogaji koji se jedu rukama i zajednička plejlista.<br><b>Večeras: špil Akcija, 2 karte.</b>"
+    ],
+    [
+     "Šetnja u svitanje",
+     "Ustanite rano, ponesite kafu u termosu i zajedno gledajte izlazak sunca.<br><b>Večeras: špil Intimnost, 2 karte.</b>"
+    ],
+    [
+     "Skuvajte jednu zemlju",
+     "Izaberite kuhinju iz koje nikada niste kuvali i pripremite jelo zajedno, uz muziku iz te zemlje.<br><b>Večeras: špil Zagrevanje, 5 karata.</b>"
+    ],
+    [
+     "Pismo za godinu dana",
+     "Napišite jedno drugom pismo koje se otvara tek u 50. nedelji. Zatvorite ga i sakrijte.<br><b>Večeras: špil Poze, 1 karta.</b>"
+    ],
+    [
+     "Veče masaže",
+     "Ulje, prigušeno svetlo, dvadeset minuta za svakoga. Ko prima, samo usmerava: sporije, jače, tu.<br><b>Večeras: špil Zagrevanje, 3 karte.</b>"
+    ],
+    [
+     "Ekspedicija",
+     "Kraj u kome nikada niste bili. Pobeđuje onaj ko pronađe tajno mesto na koje ćete se vraćati.<br><b>Večeras: špil Akcija, 3 karte.</b>"
+    ],
+    [
+     "Popodne „da“",
+     "Jedno popodne u kome oboje kažete da na predloge onog drugog, u razumnim granicama.<br><b>Večeras: špil Intimnost, 4 karte.</b>"
+    ],
+    [
+     "Foto-šetnja",
+     "Sat vremena fotografišete samo jedno drugo. Uveče izaberite najlepšu fotografiju i odštampajte je.<br><b>Večeras: špil Poze, 2 karte.</b>"
+    ],
+    [
+     "Čas plesa kod kuće",
+     "Onlajn čas (salsa, tango ili valcer), a zatim jedna spora pesma, priljubljeni.<br><b>Večeras: špil Zagrevanje, 2 karte.</b>"
+    ],
+    [
+     "Gledanje zvezda",
+     "Ćebe, nešto toplo za piće i mapa neba na telefonu. Pronađite zvezdu koja je od sada vaša.<br><b>Večeras: špil Akcija, 1 karta.</b>"
+    ],
+    [
+     "Prolećna karta",
+     "Izvucite iz Tajnih noći kartu koju nikada niste igrali i posvetite joj celo veče.<br><b>Večeras: špil Poze, 3 karte.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Leto",
+   "sub": "Avanture. Duge večeri, tople noći i malo hrabrosti: ove nedelje su za zajedničke avanture.",
+   "semanas": [
+    [
+     "Noćno kupanje",
+     "Jezero, plaža ili samo baštensko crevo: hladna voda u toploj noći, a posle jedan peškir za dvoje.<br><b>Večeras: špil Intimnost, 2 karte.</b>"
+    ],
+    [
+     "Test sladoleda",
+     "Tri poslastičarnice, tri kugle. Dajte ocene; ko je izabrao pobednika, dobija poljubac.<br><b>Večeras: špil Zagrevanje, 5 karata.</b>"
+    ],
+    [
+     "Večera na zalasku",
+     "Brdo, terasa ili park; jednostavna hrana, nešto hladno za piće i sunce koje zalazi.<br><b>Večeras: špil Poze, 1 karta.</b>"
+    ],
+    [
+     "Bioskop na otvorenom",
+     "Pustite film na beli zid ili čaršav, uz kokice i ćebe.<br><b>Večeras: špil Zagrevanje, 3 karte.</b>"
+    ],
+    [
+     "Turisti u svom gradu",
+     "Dan među znamenitostima koje meštani nikada ne gledaju. Pošaljite jedno drugom razglednicu.<br><b>Večeras: špil Akcija, 3 karte.</b>"
+    ],
+    [
+     "Doručak uz posluženje",
+     "Danas je jedno od vas konobar koji ispunjava svaku želju za doručak. Sledeće nedelje obrnuto.<br><b>Večeras: špil Intimnost, 4 karte.</b>"
+    ],
+    [
+     "Igre na plaži",
+     "Badminton, frizbi ili kula od peska. Ko izgubi, uveče masira.<br><b>Večeras: špil Poze, 2 karte.</b>"
+    ],
+    [
+     "Tajni sastanak",
+     "Jedno organizuje sve; drugo zna samo vreme i šta da obuče.<br><b>Večeras: špil Zagrevanje, 2 karte.</b>"
+    ],
+    [
+     "Koktel-bar kod kuće",
+     "Napravite dva koktela koja nikada niste mešali i nazovite ih po sebi.<br><b>Večeras: špil Akcija, 1 karta.</b>"
+    ],
+    [
+     "Poljubac na kiši",
+     "Ako padne letnja kiša, ne bežite unutra. Zastanite na trenutak i poljubite se na kiši.<br><b>Večeras: špil Poze, 3 karte.</b>"
+    ],
+    [
+     "Veče albuma",
+     "Stare fotografije, priče i smeh. Izaberite omiljenu zajedničku uspomenu i ispričajte je ponovo.<br><b>Večeras: špil Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Stranci u baru",
+     "Večeras se upoznajete kao da se nikada niste videli: nova imena, nove priče.<br><b>Večeras: špil Zagrevanje, 4 karte.</b>"
+    ],
+    [
+     "Letnja noć",
+     "Dugo veče napolju ili kraj otvorenog prozora, samo vas dvoje i zrikavci.<br><b>Večeras: špil Akcija, 2 karte.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Jesen",
+   "sub": "Bliskost. Dani su kraći i prija vam da se okrenete sebi: razgovori, topli napici i spore večeri u dvoje.",
+   "semanas": [
+    [
+     "Šetnja šumom uz toplu čokoladu",
+     "Šareno lišće, termos i klupa na kojoj zastanete samo da slušate šumu.<br><b>Večeras: špil Zagrevanje, 3 karte.</b>"
+    ],
+    [
+     "Degustacija vina u dvoje",
+     "Tri vina kod kuće ili u vinariji. Zapišite koje vam najviše odgovara.<br><b>Večeras: špil Akcija, 3 karte.</b>"
+    ],
+    [
+     "Sporo kuvanje",
+     "Jelo kome trebaju sati. U međuvremenu pričate, probate i niko nigde ne žuri.<br><b>Večeras: špil Intimnost, 4 karte.</b>"
+    ],
+    [
+     "Prvenstvo društvenih igara",
+     "Tri igre, tri runde. Pobednik odlučuje kako se veče nastavlja.<br><b>Večeras: špil Poze, 2 karte.</b>"
+    ],
+    [
+     "Sastanak u knjižari",
+     "Za petnaest minuta izaberite jedno drugom knjigu i upišite posvetu.<br><b>Večeras: špil Zagrevanje, 2 karte.</b>"
+    ],
+    [
+     "Kupka uz sveće",
+     "Pena, mirisna sveća i tiha muzika. Jedna kada, dvoje ljudi, bez žurbe.<br><b>Večeras: špil Akcija, 1 karta.</b>"
+    ],
+    [
+     "Muzej ili izložba",
+     "Izaberite svako po jedno delo i recite onom drugom zašto baš to.<br><b>Večeras: špil Poze, 3 karte.</b>"
+    ],
+    [
+     "Pitanja u mraku",
+     "Ugašeno svetlo, sklupčani pod jednim ćebetom na kauču: dvadeset pitanja na koja se odgovara samo iskreno.<br><b>Večeras: špil Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Pica od nule",
+     "Testo, dodaci i takmičenje: čija će biti lepša? Ko napravi najružniju, pere sudove.<br><b>Večeras: špil Zagrevanje, 4 karte.</b>"
+    ],
+    [
+     "Veče vaših pesama",
+     "Donesite po pet pesama koje govore o vašoj vezi i recite zašto.<br><b>Večeras: špil Akcija, 2 karte.</b>"
+    ],
+    [
+     "Spa kod kuće",
+     "Maska za lice, kupka za stopala, mekani bade-mantil. Večeras se računa samo maženje.<br><b>Večeras: špil Intimnost, 2 karte.</b>"
+    ],
+    [
+     "Tri nove stvari",
+     "Zapišite tri stvari koje nikada niste radili zajedno i izaberite jednu za večeras.<br><b>Večeras: špil Zagrevanje, 5 karata.</b>"
+    ],
+    [
+     "Veče kostima",
+     "Oboje u kostimu koji je izabrao onaj drugi. Fotografije su samo za vas.<br><b>Večeras: špil Poze, 1 karta.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Zima",
+   "sub": "Toplina. Poslednje nedelje u godini: ćebad, lampice, svođenje računa i noć koju ćete dugo pamtiti.",
+   "semanas": [
+    [
+     "Tvrđava od ćebadi",
+     "Jastuci, ćebad, lampice i film u tvrđavi. Danas niko ne sedi na kauču.<br><b>Večeras: špil Poze, 2 karte.</b>"
+    ],
+    [
+     "Kuvano vino i svetla",
+     "Šetnja božićnim vašarom ili osvetljenim ulicama, ruku pod ruku.<br><b>Večeras: špil Zagrevanje, 2 karte.</b>"
+    ],
+    [
+     "Pečemo zajedno",
+     "Kolačići ili medenjaci koje ukrašavate jedno za drugo, sa tajnim porukama.<br><b>Večeras: špil Akcija, 1 karta.</b>"
+    ],
+    [
+     "Šetnja po hladnoći",
+     "Duga šetnja kroz zimsku noć, a posle vruć tuš zajedno.<br><b>Večeras: špil Poze, 3 karte.</b>"
+    ],
+    [
+     "Mali poklon",
+     "Kupite svako po sitnicu koja gotovo ništa ne košta i podseća na zajedničku uspomenu.<br><b>Večeras: špil Intimnost, 3 karte.</b>"
+    ],
+    [
+     "Svođenje godine",
+     "Koji je bio najlepši trenutak godine? Šta želite da doživite zajedno sledeće godine? Zapišite oboje.<br><b>Večeras: špil Zagrevanje, 4 karte.</b>"
+    ],
+    [
+     "Želje u ponoć",
+     "Napišite svako po jednu želju za onog drugog i pročitajte ih naglas u ponoć.<br><b>Večeras: špil Akcija, 2 karte.</b>"
+    ],
+    [
+     "Sporo jutro",
+     "Bez budilnika, doručak u pidžami i nikakvi planovi do podneva.<br><b>Večeras: špil Intimnost, 2 karte.</b>"
+    ],
+    [
+     "Vatra i snovi",
+     "Kamin ili mnogo sveća, čaša vina i razgovor o vašim snovima iz detinjstva.<br><b>Večeras: špil Zagrevanje, 5 karata.</b>"
+    ],
+    [
+     "Banja",
+     "Topla voda, hladan vazduh i vi. Ako banja nije blizu, dovoljna je vruća kada kod kuće.<br><b>Večeras: špil Poze, 1 karta.</b>"
+    ],
+    [
+     "Dan pisama",
+     "Otvorite pisma iz 6. nedelje. Pročitajte ih jedno drugom i napišite nova za sledeću godinu.<br><b>Večeras: špil Zagrevanje, 3 karte.</b>"
+    ],
+    [
+     "Veče želja",
+     "Napišite svako po jednu želju za večeras; onaj drugi je ispunjava, uz pristanak oboje.<br><b>Večeras: špil Akcija, 3 karte.</b>"
+    ],
+    [
+     "Noć godine",
+     "Ponovite omiljeni sastanak iz poslednjih 51 nedelje, ali još lepše.<br><b>Večeras: špil Intimnost, 4 karte.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Naša godina",
+  "small": "Popunite pre prvog sastanka i pogledajte ponovo na kraju godine.",
+  "lineas": [
+   "Naše stalno veče za sastanke",
+   "Ko organizuje neparne nedelje",
+   "Ko organizuje parne nedelje",
+   "Tri stvari koje želimo zajedno da doživimo ove godine",
+   "Najlepši sastanak godine (popunjava se u decembru)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Lepu godinu zajedno",
+  "texto": "Pedeset dve večeri, pedeset dve uspomene. Izaberite dan svog prvog sastanka i pustite da nedelje postanu godina koju nikada nećete zaboraviti."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} sastanaka",
+  "hecha": "Gotovo",
+  "marcar": "Označi kao gotovo",
+  "proxima": "Sledeći sastanak",
+  "n_cupones": "{n} kupona",
+  "canjear": "Iskoristi",
+  "canjeado": "Iskorišćen",
+  "deshacer": "Poništi",
+  "n_mensajes": "{n} poruka",
+  "copiar": "Kopiraj",
+  "copiado": "Kopirano",
+  "enviado": "Poslato",
+  "progreso": "gotovo"
+ }
+}

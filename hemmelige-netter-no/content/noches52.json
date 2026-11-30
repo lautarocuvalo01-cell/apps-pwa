@@ -1,0 +1,285 @@
+{
+ "titulo": "52 hemmelige netter",
+ "sub": "Et år som er deres",
+ "intro": {
+  "h1": "Et år som er deres",
+  "lead": "Et forhold handler ikke om ett stort øyeblikk, men om tiden dere gir hverandre hver uke.",
+  "p": "Denne guiden gir dere én kveld i uken i et helt år. Ingen dyr restaurant og ingen innviklet planlegging: de fleste datene kan gjøres hjemme eller i nærheten, og alle handler om å virkelig se hverandre igjen.",
+  "box_t": "Slik bruker dere den",
+  "box": [
+   "Velg en fast kveld i uken og skriv den i kalenderen som en viktig avtale.",
+   "Dere bytter på å planlegge: oddetallsukene den ene, partallsukene den andre.",
+   "Rekkefølgen er bare et forslag. Passer været eller lysten bedre til en annen uke, bytt gjerne.",
+   "Skriv ett ord i kalenderen etter hver date om hvordan den var.",
+   "Hver date slutter med kortene fra Hemmelige Netter: ved hver uke står det hvilken kortstokk og hvor mange kort dere trekker den kvelden."
+  ],
+  "small": "Kun for voksne (18+) i et forhold med gjensidig samtykke. Alle forslag er frivillige, og dere kan alltid si nei."
+ },
+ "etiqueta_estacion": "ÅRSTID",
+ "semana": "Uke {n}",
+ "estaciones": [
+  {
+   "nombre": "Vår",
+   "sub": "En ny begynnelse. De første ukene: minnes, oppdage hverandre på nytt og venne dere til én kveld i uken som bare er deres.",
+   "semanas": [
+    [
+     "Den første daten, igjen",
+     "Kle dere som på deres første møte, dra til samme sted (eller et lignende) og fortell hva dere tenkte om hverandre den gang.<br><b>I kveld: kortstokken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Middag uten mobiler",
+     "Mobilene i en eske, levende lys på bordet. Still hver tre spørsmål dere aldri har stilt hverandre.<br><b>I kveld: kortstokken Oppvarming, 4 kort.</b>"
+    ],
+    [
+     "Piknik i stuen",
+     "Et pledd på gulvet, fingermat og en felles spilleliste.<br><b>I kveld: kortstokken Action, 2 kort.</b>"
+    ],
+    [
+     "Tur i soloppgangen",
+     "Stå tidlig opp, ta med kaffe på termos og se solen gå opp sammen.<br><b>I kveld: kortstokken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Lag et land",
+     "Velg et kjøkken dere aldri har laget mat fra, og lag retten sammen, med musikk fra landet.<br><b>I kveld: kortstokken Oppvarming, 5 kort.</b>"
+    ],
+    [
+     "Et brev til om et år",
+     "Skriv et brev til hverandre som først kan åpnes i uke 50. Lim igjen og gjem det.<br><b>I kveld: kortstokken Stillinger, 1 kort.</b>"
+    ],
+    [
+     "Massasjekveld",
+     "Olje, dempet lys, tjue minutter hver. Den som mottar, styrer bare: saktere, hardere, der.<br><b>I kveld: kortstokken Oppvarming, 3 kort.</b>"
+    ],
+    [
+     "Oppdagelsesferd",
+     "Et strøk dere aldri har vært i. Den som finner et hemmelig sted å komme tilbake til, vinner.<br><b>I kveld: kortstokken Action, 3 kort.</b>"
+    ],
+    [
+     "Ja-ettermiddag",
+     "En ettermiddag der dere begge sier ja til den andres forslag, innenfor rimelighetens grenser.<br><b>I kveld: kortstokken Intimitet, 4 kort.</b>"
+    ],
+    [
+     "Fototur",
+     "I en time fotograferer dere bare hverandre. Velg det fineste bildet om kvelden og skriv det ut.<br><b>I kveld: kortstokken Stillinger, 2 kort.</b>"
+    ],
+    [
+     "Dansetime hjemme",
+     "En dansetime på nett (salsa, tango eller vals) og etterpå én langsom sang tett sammen.<br><b>I kveld: kortstokken Oppvarming, 2 kort.</b>"
+    ],
+    [
+     "Stjernekikking",
+     "Et pledd, noe varmt å drikke og et stjernekart på mobilen. Finn en stjerne som fra nå av er deres.<br><b>I kveld: kortstokken Action, 1 kort.</b>"
+    ],
+    [
+     "Vårens kort",
+     "Trekk et kort fra Hemmelige Netter som dere aldri har spilt, og gi det hele kvelden.<br><b>I kveld: kortstokken Stillinger, 3 kort.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Sommer",
+   "sub": "Eventyr. Lange kvelder, varme netter og litt mot: disse ukene handler om eventyr sammen.",
+   "semanas": [
+    [
+     "Nattbad",
+     "Et vann, stranden eller bare hageslangen: kjølig vann en varm natt og etterpå ett håndkle til to.<br><b>I kveld: kortstokken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Iskremtest",
+     "Tre isbarer, tre kuler. Gi poeng; den som valgte vinneren, får et kyss.<br><b>I kveld: kortstokken Oppvarming, 5 kort.</b>"
+    ],
+    [
+     "Middag i solnedgangen",
+     "En høyde, en balkong eller en park; enkel mat, noe kaldt å drikke og solen som går ned.<br><b>I kveld: kortstokken Stillinger, 1 kort.</b>"
+    ],
+    [
+     "Utekino",
+     "Vis en film på en hvit vegg eller et laken, med popkorn og pledd.<br><b>I kveld: kortstokken Oppvarming, 3 kort.</b>"
+    ],
+    [
+     "Turister i egen by",
+     "En dag blant severdighetene de lokale aldri ser. Send hverandre et postkort.<br><b>I kveld: kortstokken Action, 3 kort.</b>"
+    ],
+    [
+     "Frokost med servering",
+     "I dag er den ene servitør og oppfyller ethvert frokostønske. Neste uke bytter dere.<br><b>I kveld: kortstokken Intimitet, 4 kort.</b>"
+    ],
+    [
+     "Strandleker",
+     "Badminton, frisbee eller sandslott. Taperen gir massasje i kveld.<br><b>I kveld: kortstokken Stillinger, 2 kort.</b>"
+    ],
+    [
+     "Hemmelig date",
+     "Den ene planlegger alt; den andre vet bare tidspunktet og hva som skal på.<br><b>I kveld: kortstokken Oppvarming, 2 kort.</b>"
+    ],
+    [
+     "Cocktailbar hjemme",
+     "Bland to drinker dere aldri har laget, og oppkall dem etter dere selv.<br><b>I kveld: kortstokken Action, 1 kort.</b>"
+    ],
+    [
+     "Et kyss i regnet",
+     "Kommer det en sommerbyge, ikke løp inn. Stå stille et øyeblikk og kyss i regnet.<br><b>I kveld: kortstokken Stillinger, 3 kort.</b>"
+    ],
+    [
+     "Fotoalbumkveld",
+     "Gamle bilder, historier og latter. Velg deres fineste felles minne og fortell det igjen.<br><b>I kveld: kortstokken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Fremmede i en bar",
+     "I kveld møtes dere som om dere aldri har sett hverandre: nye navn, nye historier.<br><b>I kveld: kortstokken Oppvarming, 4 kort.</b>"
+    ],
+    [
+     "Sommernatten",
+     "En lang kveld ute eller ved et åpent vindu, bare dere to og sirissene.<br><b>I kveld: kortstokken Action, 2 kort.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Høst",
+   "sub": "Nærhet. Dagene blir kortere, og det føles godt å trekke seg inn: samtaler, varme drikker og langsomme kvelder for to.",
+   "semanas": [
+    [
+     "Skogstur med varm sjokolade",
+     "Fargede blader, en termos og en benk der dere stopper og bare lytter til skogen.<br><b>I kveld: kortstokken Oppvarming, 3 kort.</b>"
+    ],
+    [
+     "Vinsmaking for to",
+     "Tre viner hjemme eller på en vingård. Skriv ned hvilken som passer best til dere.<br><b>I kveld: kortstokken Action, 3 kort.</b>"
+    ],
+    [
+     "Langsom matlaging",
+     "En rett som tar timer. I mellomtiden prater og smaker dere, og ingen har det travelt.<br><b>I kveld: kortstokken Intimitet, 4 kort.</b>"
+    ],
+    [
+     "Brettspillmesterskap",
+     "Tre spill, tre runder. Vinneren bestemmer hvordan kvelden fortsetter.<br><b>I kveld: kortstokken Stillinger, 2 kort.</b>"
+    ],
+    [
+     "Date i bokhandelen",
+     "Velg en bok til hverandre på et kvarter og skriv en hilsen i den.<br><b>I kveld: kortstokken Oppvarming, 2 kort.</b>"
+    ],
+    [
+     "Bad i levende lys",
+     "Skum, duftlys og rolig musikk. Ett badekar, to mennesker og ingen hast.<br><b>I kveld: kortstokken Action, 1 kort.</b>"
+    ],
+    [
+     "Museum eller utstilling",
+     "Velg hvert ditt verk og fortell den andre hvorfor akkurat det.<br><b>I kveld: kortstokken Stillinger, 3 kort.</b>"
+    ],
+    [
+     "Spørsmål i mørket",
+     "Lyset slukket, krøllet sammen under ett pledd i sofaen: tjue spørsmål som bare kan besvares ærlig.<br><b>I kveld: kortstokken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Pizza fra bunnen",
+     "Deig, fyll og konkurranse: hvem lager den fineste? Den som lagde den styggeste, tar oppvasken.<br><b>I kveld: kortstokken Oppvarming, 4 kort.</b>"
+    ],
+    [
+     "Kveld med deres sanger",
+     "Ta med fem sanger hver som handler om forholdet deres, og fortell hvorfor.<br><b>I kveld: kortstokken Action, 2 kort.</b>"
+    ],
+    [
+     "Spa hjemme",
+     "Ansiktsmaske, fotbad og myk morgenkåpe. I kveld teller bare kos.<br><b>I kveld: kortstokken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Tre nye ting",
+     "Skriv ned tre ting dere aldri har gjort sammen, og velg én for i kveld.<br><b>I kveld: kortstokken Oppvarming, 5 kort.</b>"
+    ],
+    [
+     "Kostymekveld",
+     "Begge i et kostyme den andre har valgt. Bildene er bare for dere.<br><b>I kveld: kortstokken Stillinger, 1 kort.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Vinter",
+   "sub": "Varme. Årets siste uker: pledd, lys, oppsummering og en natt dere vil huske lenge.",
+   "semanas": [
+    [
+     "Pleddfort",
+     "Puter, pledd, en lysslynge og en film i fortet. I dag sitter ingen i sofaen.<br><b>I kveld: kortstokken Stillinger, 2 kort.</b>"
+    ],
+    [
+     "Gløgg og lys",
+     "En tur på julemarked eller gjennom de opplyste gatene, hånd i hånd.<br><b>I kveld: kortstokken Oppvarming, 2 kort.</b>"
+    ],
+    [
+     "Bake sammen",
+     "Kaker eller pepperkaker som dere pynter til hverandre, med hemmelige beskjeder.<br><b>I kveld: kortstokken Action, 1 kort.</b>"
+    ],
+    [
+     "Tur i kulden",
+     "En lang tur i vinternatten og etterpå en varm dusj sammen.<br><b>I kveld: kortstokken Stillinger, 3 kort.</b>"
+    ],
+    [
+     "En liten gave",
+     "Kjøp hver en liten ting som nesten ikke koster noe og minner om et felles minne.<br><b>I kveld: kortstokken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Årets oppsummering",
+     "Hva var årets fineste øyeblikk? Hva vil dere oppleve sammen neste år? Skriv ned begge deler.<br><b>I kveld: kortstokken Oppvarming, 4 kort.</b>"
+    ],
+    [
+     "Ønsker ved midnatt",
+     "Skriv hvert deres ønske til den andre og les dem høyt for hverandre ved midnatt.<br><b>I kveld: kortstokken Action, 2 kort.</b>"
+    ],
+    [
+     "Langsom morgen",
+     "Ingen vekkerklokke, frokost i pysjamas og ingen planer før lunsj.<br><b>I kveld: kortstokken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Ild og drømmer",
+     "Peis eller mange lys, et glass vin og en prat om barndomsdrømmene deres.<br><b>I kveld: kortstokken Oppvarming, 5 kort.</b>"
+    ],
+    [
+     "Varme kilder",
+     "Varmt vann, kald luft og dere. Er det ingen varme kilder i nærheten, holder et varmt bad hjemme.<br><b>I kveld: kortstokken Stillinger, 1 kort.</b>"
+    ],
+    [
+     "Brevenes dag",
+     "Åpne brevene fra uke 6. Les dem høyt for hverandre og skriv nye til neste år.<br><b>I kveld: kortstokken Oppvarming, 3 kort.</b>"
+    ],
+    [
+     "Ønskelistekveld",
+     "Skriv hvert deres ønske for kvelden; den andre oppfyller det, med gjensidig samtykke.<br><b>I kveld: kortstokken Action, 3 kort.</b>"
+    ],
+    [
+     "Årets natt",
+     "Gjenta favorittdaten deres fra de siste 51 ukene, bare enda finere.<br><b>I kveld: kortstokken Intimitet, 4 kort.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Vårt år",
+  "small": "Fyll den ut før første date, og se på den igjen på slutten av året.",
+  "lineas": [
+   "Vår faste datekveld",
+   "Hvem planlegger oddetallsukene",
+   "Hvem planlegger partallsukene",
+   "Tre ting vi vil oppleve sammen i år",
+   "Årets fineste date (fylles ut i desember)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Et godt år sammen",
+  "texto": "Femtito kvelder, femtito minner. Velg dagen for deres første date, og la ukene bli til et år dere aldri glemmer."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} dater",
+  "hecha": "Ferdig",
+  "marcar": "Marker som ferdig",
+  "proxima": "Neste date",
+  "n_cupones": "{n} kuponger",
+  "canjear": "Løs inn",
+  "canjeado": "Innløst",
+  "deshacer": "Angre",
+  "n_mensajes": "{n} meldinger",
+  "copiar": "Kopier",
+  "copiado": "Kopiert",
+  "enviado": "Sendt",
+  "progreso": "ferdige"
+ }
+}

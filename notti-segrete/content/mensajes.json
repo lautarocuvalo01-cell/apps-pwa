@@ -1,0 +1,262 @@
+{
+ "titulo": "Messaggi piccanti",
+ "sub": "Il desiderio comincia al mattino",
+ "intro": {
+  "h1": "Il desiderio comincia al mattino",
+  "lead": "",
+  "p": [
+   "Quasi tutte le coppie usano il telefono per organizzarsi: chi fa la spesa, a che ora torni. Questi 26 messaggi lo trasformano in un'altra cosa: un canale segreto dove il desiderio cresce piano piano per tutto il giorno, fino a una serata che aspettate tutti e due.",
+   "In ogni messaggio trovate quale mazzo di Notti Segrete si abbina a quella sera. Così il messaggio diventa una promessa – e la carta, il modo di mantenerla."
+  ],
+  "box_t": "Come funziona",
+  "box": [
+   "Scegliete un messaggio, copiatelo o fatelo vostro. A turno: un giorno scrive uno, il giorno dopo l'altro.",
+   "I messaggi salgono da <b>dolci</b> a <b>bollenti</b>. Partite dall'inizio o scegliete quello che si adatta al vostro umore.",
+   "La sera pescate le carte abbinate al messaggio."
+  ],
+  "small": "Solo per adulti (18+) in una relazione con consenso reciproco. Scegliete entrambi di partecipare e ognuno può sempre fare una pausa. Quello che vi mandate resta tra voi. Questa guida non chiede mai foto senza vestiti."
+ },
+ "reglas": {
+  "h1": "Gli accordi",
+  "lead": "Con accordi chiari giocate tutti e due tranquilli. Parlatene prima del primo messaggio.",
+  "pasos": [
+   [
+    "Tutti e due sì.",
+    "Si gioca insieme. Nessuno comincia senza l'ok dell'altro."
+   ],
+   [
+    "Momenti sicuri.",
+    "Decidete quando non mandate niente di piccante: riunioni, pranzi in famiglia, mentre guidate."
+   ],
+   [
+    "Un'emoji per «non ora».",
+    "Sceglietene una che vuol dire: «mi piace tantissimo, ma ora non posso rispondere». Così nessuno si sente obbligato a rispondere subito."
+   ],
+   [
+    "Una parola di pausa.",
+    "Se qualcosa non vi fa stare bene, uno dei due manda la parola di pausa e il tono si abbassa subito. Senza domande; ne parlate a casa."
+   ],
+   [
+    "Quello che si manda resta vostro.",
+    "Niente si inoltra, niente finisce in album condivisi o sul telefono di lavoro."
+   ]
+  ],
+  "oro": "Un messaggio è un invito, mai un obbligo. La sera il gioco può finire anche con un abbraccio."
+ },
+ "grupos": [
+  {
+   "nombre": "Una scintilla a metà giornata",
+   "nivel": "Dolce",
+   "sub": "Messaggi che dicono che vi state pensando. Ancora niente di audace: solo curiosità.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Mattina",
+     "m": "Mi sono svegliato/a e il primo pensiero eri tu. Il secondo te lo dico solo stasera.",
+     "tip": "Stasera: una carta del mazzo <b>Intimità</b>. Iniziate dalla prima che pescate."
+    },
+    {
+     "n": 2,
+     "mom": "Pranzo",
+     "m": "Domanda: qual è la cosa più bella che ho fatto per te e che non ricordo più?",
+     "tip": "Tenete la risposta per una carta <b>Intimità</b> sui ricordi."
+    },
+    {
+     "n": 3,
+     "mom": "Pomeriggio",
+     "m": "Oggi ho scelto una carta per te. La vedrai solo dopo cena. Indovina da quale mazzo.",
+     "tip": "Prima di cena lasciate una carta coperta sul tavolo. Il mazzo che volete."
+    },
+    {
+     "n": 4,
+     "mom": "Per strada",
+     "m": "Mandami una parola che descriva come vuoi essere accarezzato/a stasera. Una sola parola.",
+     "tip": "Quella parola diventa il tema della serata: 2 carte <b>Intimità</b>."
+    },
+    {
+     "n": 5,
+     "mom": "Sera",
+     "m": "Telefoni giù alle nove. Io e te, un bicchiere e tre carte. Ci stai?",
+     "tip": "Tre carte <b>Intimità</b>, le leggete a turno."
+    }
+   ]
+  },
+  {
+   "nombre": "La temperatura sale",
+   "nivel": "Caldo",
+   "sub": "Piccole regole e promesse. L'altra persona aspetterà la sera per tutto il giorno.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Mattina",
+     "m": "Stamattina ti ho visto vestirti e mi sono trattenuto/a a fatica. Stasera non servirà.",
+     "tip": "Stasera: <b>Preliminari</b>, 3 carte."
+    },
+    {
+     "n": 7,
+     "mom": "Pranzo",
+     "m": "Regola di oggi: puoi baciarmi solo quando te lo dico io. Vediamo quanto resisti.",
+     "tip": "Stasera: 2 carte <b>Preliminari</b> – baci solo con permesso."
+    },
+    {
+     "n": 8,
+     "mom": "Pomeriggio",
+     "m": "Scegli: caldo o freddo? Stasera scoprirai perché te lo chiedo.",
+     "tip": "La risposta decide l'atmosfera della serata: 3 carte <b>Preliminari</b>."
+    },
+    {
+     "n": 10,
+     "mom": "Sera",
+     "m": "Stasera ti benderò gli occhi. Il resto… no, quello non lo vedrai.",
+     "tip": "Basta un foulard o una mascherina per dormire. 2 carte <b>Preliminari</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Un po' di stuzzico",
+   "nivel": "Caldo",
+   "sub": "Indovinelli, voti e qualcosa che non si può ancora vedere. Desiderio senza fretta.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Mattina",
+     "m": "Stanotte ti ho sognato/a. Te lo racconto in tre parti. Prima parte: non eravamo a casa.",
+     "tip": "Raccontate la seconda e la terza parte stasera, con una carta <b>Intimità</b>."
+    },
+    {
+     "n": 12,
+     "mom": "Pranzo",
+     "m": "Datti un voto da 1 a 10: quanto mi vuoi adesso? Sinceramente.",
+     "tip": "Stasera partite dal vostro voto: 3 carte <b>Preliminari</b>."
+    },
+    {
+     "n": 13,
+     "mom": "Pomeriggio",
+     "m": "Oggi indosso qualcosa che non hai mai visto. Indovina cosa. Lo vedrai solo stasera.",
+     "tip": "Qualcosa di nuovo per 2 carte <b>Preliminari</b>."
+    },
+    {
+     "n": 14,
+     "mom": "Per strada",
+     "m": "Dimmi un punto di me dove non ti sei mai fermato/a abbastanza.",
+     "tip": "Da lì comincia la serata: 2 carte <b>Preliminari</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Una carta in borsa",
+   "nivel": "Audace",
+   "sub": "Arriva anche il mazzo Azione. Dici quel tanto che basta per accendere la curiosità.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Mattina",
+     "m": "Ho una carta Azione in borsa. Resta lì fino a stasera. L'ho già letta.",
+     "tip": "Pescate al mattino una carta <b>Azione</b> e lasciate che il partner indovini tutto il giorno."
+    },
+    {
+     "n": 17,
+     "mom": "Pranzo",
+     "m": "Stasera decidi tu il ritmo. Farò esattamente quello che dici. Pensaci da adesso.",
+     "tip": "Chi ha ricevuto il messaggio sceglie 2 carte <b>Azione</b>."
+    },
+    {
+     "n": 18,
+     "mom": "Pomeriggio",
+     "m": "Tre parole per quello che voglio stasera con te. Prima parola: piano.",
+     "tip": "Mandate la seconda parola alle quattro e la terza alle sei."
+    },
+    {
+     "n": 19,
+     "mom": "Per strada",
+     "m": "Ho ancora un'ora di strada. Usala per immaginare cosa succederà dopo.",
+     "tip": "Una carta <b>Azione</b> e una <b>Posizioni</b>, scegli tu."
+    },
+    {
+     "n": 20,
+     "mom": "Sera",
+     "m": "Chi si arrende per primo perde. E chi perde, sceglie.",
+     "tip": "Una piccola scommessa con una carta <b>Azione</b>. Chi vince pesca dalle <b>Posizioni</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Altri ruoli",
+   "nivel": "Audace",
+   "sub": "Regole dell'hotel, specchi e carte Posizioni. Giocoso, ma con un accordo chiaro.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Mattina",
+     "m": "Oggi valgono le regole dell'hotel: nessuno parla di lavoro, nessuno guarda il telefono. Camera alle dieci.",
+     "tip": "Fate finta di vedervi per la prima volta. 2 carte <b>Azione</b>."
+    },
+    {
+     "n": 23,
+     "mom": "Pomeriggio",
+     "m": "Sì, no o forse: stasera proviamo qualcosa di nuovo?",
+     "tip": "Se rispondete «sì» o «forse»: parlatene prima con una carta <b>Intimità</b>."
+    },
+    {
+     "n": 25,
+     "mom": "Sera",
+     "m": "Ho preso cinque carte dalle Posizioni. Tu ne scarti una. Io scelgo tra le altre.",
+     "tip": "Cinque carte <b>Posizioni</b>: ve ne restano quattro."
+    }
+   ]
+  },
+  {
+   "nombre": "La serata comincia adesso",
+   "nivel": "Bollente",
+   "sub": "I messaggi più bollenti. Solo se lo volete entrambi – e sempre con parola di sicurezza.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Mattina",
+     "m": "Stasera voglio una cosa che non facciamo da tanto. Indovina cos'è. Hai tempo fino a stasera.",
+     "tip": "Una carta da ogni mazzo: <b>Intimità, Preliminari, Azione, Posizioni</b>."
+    },
+    {
+     "n": 27,
+     "mom": "Pranzo",
+     "m": "Stasera non tutto subito. Voglio farti aspettare finché non ce la fai più.",
+     "tip": "Piano e con pause: 2 carte <b>Azione</b>."
+    },
+    {
+     "n": 28,
+     "mom": "Pomeriggio",
+     "m": "Il mio piano per stasera ha tre parti e nessuna pausa. La prima comincia già sulla porta.",
+     "tip": "3 carte <b>Preliminari</b>, 2 <b>Azione</b>, 1 <b>Posizioni</b>: in quest'ordine."
+    },
+    {
+     "n": 29,
+     "mom": "Per strada",
+     "m": "Quasi arrivato/a. Lascia la porta aperta e le luci spente.",
+     "tip": "Una carta <b>Azione</b> – con la vostra parola di sicurezza concordata prima."
+    },
+    {
+     "n": 30,
+     "mom": "Sera",
+     "m": "Stasera scegli tu le carte. Dico sì a tutto – a meno che non dica la nostra parola di sicurezza.",
+     "tip": "Scegli liberamente da tutti i mazzi. Chiudete con una carta <b>Intimità</b>."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} appuntamenti",
+  "hecha": "Fatto",
+  "marcar": "Segna come fatto",
+  "proxima": "Prossimo appuntamento",
+  "n_cupones": "{n} buoni",
+  "canjear": "Riscatta",
+  "canjeado": "Riscattato",
+  "deshacer": "Annulla",
+  "n_mensajes": "{n} messaggi",
+  "copiar": "Copia",
+  "copiado": "Copiato",
+  "enviado": "Inviato",
+  "progreso": "fatti"
+ }
+}

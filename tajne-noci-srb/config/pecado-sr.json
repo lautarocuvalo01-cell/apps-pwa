@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 tajne noći",
+   "lema": "Godina samo vaša",
+   "n_txt": "52 sastanaka",
+   "precio": "2.490 RSD",
+   "tachado": "8.690 RSD",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Vruće poruke",
+   "lema": "Želja počinje već ujutru",
+   "n_txt": "26 poruka",
+   "precio": "1.190 RSD",
+   "tachado": "4.190 RSD",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Kuponi ljubavi",
+   "lema": "24 kupona za iskoristiti u dvoje",
+   "n_txt": "24 kupona",
+   "precio": "1.190 RSD",
+   "tachado": "4.190 RSD",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10.000 tajni",
    "precio": "590 RSD",

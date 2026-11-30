@@ -1,0 +1,209 @@
+{
+ "titulo": "Hede beskeder",
+ "sub": "Lysten starter allerede om dagen",
+ "intro": {
+  "h1": "Lysten starter allerede om dagen",
+  "lead": "",
+  "p": [
+   "De fleste par bruger telefonen til at få hverdagen til at hænge sammen: hvem handler ind, hvornår er du hjemme. Disse beskeder gør den til noget andet: en hemmelig kanal, hvor lysten vokser langsomt hele dagen, frem mod en aften I begge glæder jer til."
+  ],
+  "box_t": "Sådan gør I",
+  "box": [
+   "Vælg en besked, kopiér den eller gør den helt til jeres egen. Skiftes: den ene dag sender den ene, næste dag den anden.",
+   "Beskederne går fra <b>blid</b> til <b>hed</b>. Start forfra, eller vælg det, der passer til jeres humør.",
+   "Om aftenen tager I kortene frem."
+  ],
+  "small": "Kun for voksne (18+) i et forhold med gensidigt samtykke. I vælger begge at være med, og I kan altid holde pause. Det, I sender hinanden, bliver mellem jer to."
+ },
+ "reglas": {
+  "h1": "Aftalerne",
+  "lead": "Klare aftaler gør, at I begge kan slappe af og lege. Tal dem igennem før den første besked.",
+  "pasos": [
+   [
+    "I siger begge ja.",
+    "I leger sammen. Ingen starter uden den andens ja."
+   ],
+   [
+    "Sikre øjeblikke.",
+    "Aftal, hvornår der ikke sendes noget hedt: møder, familiebesøg, bag rattet."
+   ],
+   [
+    "En ‘ikke lige nu’-emoji.",
+    "Vælg én, der betyder ‘jeg elsker det, men kan ikke svare nu’. Så føler ingen sig presset."
+   ],
+   [
+    "Et pauseord.",
+    "Føles noget forkert, sender en af jer pauseordet, og tonen falder med det samme. Ingen spørgsmål; I taler om det derhjemme."
+   ],
+   [
+    "Det sendte er jeres.",
+    "Videresend aldrig noget, og gem det aldrig i delte albummer eller på en arbejdstelefon."
+   ]
+  ],
+  "oro": "En besked er en invitation, aldrig en pligt. Aftenen kan altid ende med et kram."
+ },
+ "grupos": [
+  {
+   "nombre": "En gnist midt på dagen",
+   "nivel": "Blid",
+   "sub": "Beskeder, der viser, at I tænker på hinanden. Ikke noget dristigt endnu: kun nysgerrighed.",
+   "items": [
+    {
+     "n": 1,
+     "m": "Jeg vågnede, og det første, jeg tænkte på, var dig. Det andet fortæller jeg dig først senere."
+    },
+    {
+     "n": 2,
+     "m": "Hurtigt spørgsmål: hvad er det sødeste, jeg har gjort for dig, som jeg ikke engang selv husker?"
+    },
+    {
+     "n": 3,
+     "m": "Jeg har valgt et kort til dig i dag. Du får det først efter aftensmaden. Gæt hvilken bunke."
+    },
+    {
+     "n": 4,
+     "m": "Send mig ét ord, der beskriver, hvordan du vil røres senere. Kun ét ord."
+    },
+    {
+     "n": 5,
+     "m": "Telefonerne væk klokken ni. Dig, mig, et glas og tre kort. Aftale?"
+    }
+   ]
+  },
+  {
+   "nombre": "Temperaturen stiger",
+   "nivel": "Varm",
+   "sub": "Små regler og løfter. Din partner glæder sig til aftenen hele dagen.",
+   "items": [
+    {
+     "n": 6,
+     "m": "Jeg så dig klæde dig på i morges og måtte virkelig holde mig tilbage. Senere behøver jeg ikke."
+    },
+    {
+     "n": 7,
+     "m": "Dagens regel: du må kun kysse mig, når jeg siger det. Lad os se, hvor længe du holder."
+    },
+    {
+     "n": 8,
+     "m": "Vælg: varm eller kold? Du finder ud af senere, hvorfor jeg spørger."
+    },
+    {
+     "n": 10,
+     "m": "Senere dækker jeg dine øjne til. Resten vil du… ja, ikke se."
+    }
+   ]
+  },
+  {
+   "nombre": "Drilleri er tilladt",
+   "nivel": "Varm",
+   "sub": "Gåder, karakterer og noget, de ikke må se endnu. Lysten bygges op, uden hast.",
+   "items": [
+    {
+     "n": 11,
+     "m": "Jeg drømte om dig i nat. Jeg fortæller det i tre dele. Del et: vi var ikke hjemme."
+    },
+    {
+     "n": 12,
+     "m": "Giv dig selv en karakter fra 1 til 10: hvor meget vil du have mig lige nu? Vær ærlig."
+    },
+    {
+     "n": 13,
+     "m": "Jeg har noget på i dag, som du ikke har set før. Gæt hvad. Du får det først at se senere."
+    },
+    {
+     "n": 14,
+     "m": "Fortæl mig ét sted, du aldrig har dvælet længe nok."
+    }
+   ]
+  },
+  {
+   "nombre": "Et kort i tasken",
+   "nivel": "Dristig",
+   "sub": "Action-bunken er med. Du siger lige nok til at holde dem nysgerrige.",
+   "items": [
+    {
+     "n": 16,
+     "m": "Der ligger et kort fra Action-bunken i min taske. Det bliver der til senere. Jeg har allerede læst det."
+    },
+    {
+     "n": 17,
+     "m": "Senere bestemmer du tempoet. Jeg gør præcis, hvad du siger. Begynd at tænke over det."
+    },
+    {
+     "n": 18,
+     "m": "Tre ord, der beskriver, hvad jeg vil med dig senere. Første ord: langsomt."
+    },
+    {
+     "n": 19,
+     "m": "Jeg er stadig en time væk. Brug den time på at forestille dig, hvad der sker bagefter."
+    },
+    {
+     "n": 20,
+     "m": "Den, der giver op først, taber. Og den, der taber, vælger næste kort."
+    }
+   ]
+  },
+  {
+   "nombre": "Nye roller",
+   "nivel": "Dristig",
+   "sub": "Hotelregler og kort. Legende, men med en klar aftale.",
+   "items": [
+    {
+     "n": 21,
+     "m": "Hotelregler i dag: ingen spørger om arbejde, ingen tjekker telefonen. Værelse klokken ti."
+    },
+    {
+     "n": 23,
+     "m": "Ja, nej eller måske: prøve noget nyt senere?"
+    },
+    {
+     "n": 25,
+     "m": "Jeg har taget fem kort fra Stillinger. Du må smide ét væk. Jeg vælger blandt resten."
+    }
+   ]
+  },
+  {
+   "nombre": "Aftenen begynder nu",
+   "nivel": "Hed",
+   "sub": "De hedeste beskeder. Kun hvis I begge har lyst – og altid med et pauseord.",
+   "items": [
+    {
+     "n": 26,
+     "m": "Senere vil jeg have noget, vi ikke har gjort i lang tid. Du må gætte hvad. Du har til i aften."
+    },
+    {
+     "n": 27,
+     "m": "Ikke det hele på én gang senere. Jeg vil få dig til at vente, til du næsten ikke kan holde det ud."
+    },
+    {
+     "n": 28,
+     "m": "Min plan for senere har tre dele og ingen pause. Del et begynder ved hoveddøren."
+    },
+    {
+     "n": 29,
+     "m": "Næsten fremme. Lad døren stå åben og lyset være slukket."
+    },
+    {
+     "n": 30,
+     "m": "Du vælger kortene senere. Jeg siger ja til alt – medmindre jeg siger vores pauseord."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} dates",
+  "hecha": "Klaret",
+  "marcar": "Markér som klaret",
+  "proxima": "Næste date",
+  "n_cupones": "{n} kuponer",
+  "canjear": "Indløs",
+  "canjeado": "Indløst",
+  "deshacer": "Fortryd",
+  "n_mensajes": "{n} beskeder",
+  "copiar": "Kopiér",
+  "copiado": "Kopieret",
+  "enviado": "Sendt",
+  "progreso": "klaret"
+ }
+}

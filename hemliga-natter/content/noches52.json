@@ -1,0 +1,285 @@
+{
+ "titulo": "52 hemliga nätter",
+ "sub": "Ett år som är ert",
+ "intro": {
+  "h1": "Ett år som är ert",
+  "lead": "Ett förhållande handlar inte om ett enda stort ögonblick, utan om tiden ni ger varandra varje vecka.",
+  "p": "Den här guiden ger er en kväll i veckan under ett helt år. Ingen dyr restaurang och ingen krånglig planering: de flesta dejterna går att göra hemma eller i närheten, och alla handlar om att se varandra på riktigt igen.",
+  "box_t": "Så använder ni den",
+  "box": [
+   "Välj en fast kväll i veckan och skriv in den i kalendern som ett viktigt möte.",
+   "Ni turas om att planera: udda veckor den ena, jämna veckor den andra.",
+   "Ordningen är bara ett förslag. Passar vädret eller lusten bättre en annan vecka, byt gärna.",
+   "Skriv efter varje dejt ett ord i kalendern om hur den var.",
+   "Varje dejt slutar med korten från Hemliga Nätter: vid varje vecka står vilken kortlek och hur många kort ni drar den kvällen."
+  ],
+  "small": "Endast för vuxna (18+) i ett förhållande med ömsesidigt samtycke. Alla förslag är frivilliga och ni kan alltid säga nej."
+ },
+ "etiqueta_estacion": "ÅRSTID",
+ "semana": "Vecka {n}",
+ "estaciones": [
+  {
+   "nombre": "Vår",
+   "sub": "En ny början. De första veckorna: minnas, upptäcka varandra igen och vänja er vid en kväll i veckan som bara är er.",
+   "semanas": [
+    [
+     "Första dejten, igen",
+     "Klä er som på er första träff, gå till samma ställe (eller ett liknande) och berätta vad ni tänkte om varandra då.<br><b>Ikväll: kortleken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Middag utan mobiler",
+     "Mobilerna i en låda, levande ljus på bordet. Ställ var sin tre frågor ni aldrig har ställt varandra.<br><b>Ikväll: kortleken Uppvärmning, 4 kort.</b>"
+    ],
+    [
+     "Picknick i vardagsrummet",
+     "En filt på golvet, plockmat och en gemensam spellista.<br><b>Ikväll: kortleken Action, 2 kort.</b>"
+    ],
+    [
+     "Promenad i soluppgången",
+     "Gå upp tidigt, ta med kaffe i termos och se solen gå upp tillsammans.<br><b>Ikväll: kortleken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Laga ett land",
+     "Välj ett kök ni aldrig har lagat mat från och gör rätten tillsammans, med musik från landet.<br><b>Ikväll: kortleken Uppvärmning, 5 kort.</b>"
+    ],
+    [
+     "Ett brev till om ett år",
+     "Skriv ett brev till varandra som får öppnas först vecka 50. Klistra igen och göm det.<br><b>Ikväll: kortleken Ställningar, 1 kort.</b>"
+    ],
+    [
+     "Massagekväll",
+     "Olja, dämpat ljus, tjugo minuter var. Den som tar emot styr bara: långsammare, hårdare, där.<br><b>Ikväll: kortleken Uppvärmning, 3 kort.</b>"
+    ],
+    [
+     "Upptäcktsfärd",
+     "Ett område där ni aldrig har varit. Den som hittar en hemlig plats att återvända till vinner.<br><b>Ikväll: kortleken Action, 3 kort.</b>"
+    ],
+    [
+     "Ja-eftermiddag",
+     "En eftermiddag då ni båda säger ja till den andras förslag, inom rimliga gränser.<br><b>Ikväll: kortleken Intimitet, 4 kort.</b>"
+    ],
+    [
+     "Fotopromenad",
+     "I en timme fotograferar ni bara varandra. Välj på kvällen den vackraste bilden och skriv ut den.<br><b>Ikväll: kortleken Ställningar, 2 kort.</b>"
+    ],
+    [
+     "Danslektion hemma",
+     "En danslektion på nätet (salsa, tango eller vals) och sedan en långsam låt tätt intill varandra.<br><b>Ikväll: kortleken Uppvärmning, 2 kort.</b>"
+    ],
+    [
+     "Stjärnskådning",
+     "En filt, något varmt att dricka och en stjärnkarta i mobilen. Hitta en stjärna som från och med nu är er.<br><b>Ikväll: kortleken Action, 1 kort.</b>"
+    ],
+    [
+     "Vårens kort",
+     "Dra ett kort ur Hemliga Nätter som ni aldrig har spelat och ge det hela kvällen.<br><b>Ikväll: kortleken Ställningar, 3 kort.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Sommar",
+   "sub": "Äventyr. Långa kvällar, varma nätter och lite mod: de här veckorna handlar om äventyr tillsammans.",
+   "semanas": [
+    [
+     "Nattbad",
+     "En sjö, stranden eller bara trädgårdsslangen: svalt vatten en varm natt och sedan en handduk för två.<br><b>Ikväll: kortleken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Glasstest",
+     "Tre glassbarer, tre kulor. Sätt poäng; den som valde vinnaren får en kyss.<br><b>Ikväll: kortleken Uppvärmning, 5 kort.</b>"
+    ],
+    [
+     "Middag i solnedgången",
+     "En kulle, en balkong eller en park; enkel mat, något kallt att dricka och solen som går ner.<br><b>Ikväll: kortleken Ställningar, 1 kort.</b>"
+    ],
+    [
+     "Utomhusbio",
+     "Visa en film på en vit vägg eller ett lakan, med popcorn och filt.<br><b>Ikväll: kortleken Uppvärmning, 3 kort.</b>"
+    ],
+    [
+     "Turister i er egen stad",
+     "En dag bland sevärdheterna som invånarna aldrig ser. Skicka ett vykort till varandra.<br><b>Ikväll: kortleken Action, 3 kort.</b>"
+    ],
+    [
+     "Frukost med servering",
+     "I dag är den ena servitör och uppfyller varje frukostönskan. Nästa vecka byter ni.<br><b>Ikväll: kortleken Intimitet, 4 kort.</b>"
+    ],
+    [
+     "Strandlekar",
+     "Badminton, frisbee eller sandslott. Förloraren masserar i kväll.<br><b>Ikväll: kortleken Ställningar, 2 kort.</b>"
+    ],
+    [
+     "Hemlig dejt",
+     "Den ena planerar allt; den andra vet bara tiden och vad som ska tas på.<br><b>Ikväll: kortleken Uppvärmning, 2 kort.</b>"
+    ],
+    [
+     "Cocktailbar hemma",
+     "Blanda två drinkar ni aldrig har gjort och döp dem efter er själva.<br><b>Ikväll: kortleken Action, 1 kort.</b>"
+    ],
+    [
+     "En kyss i regnet",
+     "Kommer en sommarskur, spring inte in. Stanna en stund och kyss varandra i regnet.<br><b>Ikväll: kortleken Ställningar, 3 kort.</b>"
+    ],
+    [
+     "Fotoalbumskväll",
+     "Gamla bilder, historier och skratt. Välj ert finaste gemensamma minne och berätta det igen.<br><b>Ikväll: kortleken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Främlingar i en bar",
+     "I kväll träffas ni som om ni aldrig sett varandra: nya namn, nya historier.<br><b>Ikväll: kortleken Uppvärmning, 4 kort.</b>"
+    ],
+    [
+     "Sommarnatten",
+     "En lång kväll utomhus eller vid ett öppet fönster, bara ni två och syrsorna.<br><b>Ikväll: kortleken Action, 2 kort.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Höst",
+   "sub": "Närhet. Dagarna blir kortare och det känns skönt att vända inåt: samtal, varma drycker och långsamma kvällar för två.",
+   "semanas": [
+    [
+     "Skogspromenad med varm choklad",
+     "Färgade löv, en termos och en bänk där ni stannar och bara lyssnar på skogen.<br><b>Ikväll: kortleken Uppvärmning, 3 kort.</b>"
+    ],
+    [
+     "Vinprovning för två",
+     "Tre viner hemma eller på en vingård. Skriv ner vilket som passar er bäst.<br><b>Ikväll: kortleken Action, 3 kort.</b>"
+    ],
+    [
+     "Långsam matlagning",
+     "En rätt som tar timmar. Under tiden pratar och smakar ni, och ingen har bråttom.<br><b>Ikväll: kortleken Intimitet, 4 kort.</b>"
+    ],
+    [
+     "Spelmästerskap",
+     "Tre spel, tre omgångar. Vinnaren bestämmer hur kvällen fortsätter.<br><b>Ikväll: kortleken Ställningar, 2 kort.</b>"
+    ],
+    [
+     "Dejt i bokhandeln",
+     "Välj på en kvart en bok åt varandra och skriv en hälsning i den.<br><b>Ikväll: kortleken Uppvärmning, 2 kort.</b>"
+    ],
+    [
+     "Bad i levande ljus",
+     "Skum, doftljus och lugn musik. Ett badkar, två människor och ingen brådska.<br><b>Ikväll: kortleken Action, 1 kort.</b>"
+    ],
+    [
+     "Museum eller utställning",
+     "Välj var sitt verk och berätta för den andra varför just det.<br><b>Ikväll: kortleken Ställningar, 3 kort.</b>"
+    ],
+    [
+     "Frågor i mörkret",
+     "Släckt ljus, hopkrupna under en filt i soffan: tjugo frågor som bara får besvaras ärligt.<br><b>Ikväll: kortleken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Pizza från grunden",
+     "Deg, fyllning och tävling: vems pizza blir finast? Den som gjorde den fulaste diskar.<br><b>Ikväll: kortleken Uppvärmning, 4 kort.</b>"
+    ],
+    [
+     "Era låtars kväll",
+     "Ta med var sina fem låtar som handlar om ert förhållande och berätta varför.<br><b>Ikväll: kortleken Action, 2 kort.</b>"
+    ],
+    [
+     "Spa hemma",
+     "Ansiktsmask, fotbad och mjuk morgonrock. I kväll räknas bara bortskämning.<br><b>Ikväll: kortleken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Tre nya saker",
+     "Skriv ner tre saker ni aldrig gjort tillsammans och välj en för i kväll.<br><b>Ikväll: kortleken Uppvärmning, 5 kort.</b>"
+    ],
+    [
+     "Maskeradkväll",
+     "Båda i en dräkt som den andra har valt. Bilderna är bara för er.<br><b>Ikväll: kortleken Ställningar, 1 kort.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Vinter",
+   "sub": "Värme. Årets sista veckor: filtar, ljus, summering och en natt ni kommer att minnas länge.",
+   "semanas": [
+    [
+     "Filtfort",
+     "Kuddar, filtar, en ljusslinga och en film i fortet. I dag sitter ingen i soffan.<br><b>Ikväll: kortleken Ställningar, 2 kort.</b>"
+    ],
+    [
+     "Glögg och ljus",
+     "En promenad på julmarknaden eller genom de upplysta gatorna, hand i hand.<br><b>Ikväll: kortleken Uppvärmning, 2 kort.</b>"
+    ],
+    [
+     "Baka tillsammans",
+     "Kakor eller pepparkakor som ni dekorerar åt varandra, med hemliga meddelanden.<br><b>Ikväll: kortleken Action, 1 kort.</b>"
+    ],
+    [
+     "Promenad i kylan",
+     "En lång promenad i vinternatten och sedan en varm dusch tillsammans.<br><b>Ikväll: kortleken Ställningar, 3 kort.</b>"
+    ],
+    [
+     "En liten present",
+     "Köp var sin liten sak som nästan inte kostar något och påminner om ett gemensamt minne.<br><b>Ikväll: kortleken Intimitet, 3 kort.</b>"
+    ],
+    [
+     "Årets summering",
+     "Vilket var årets finaste ögonblick? Vad vill ni uppleva tillsammans nästa år? Skriv ner båda.<br><b>Ikväll: kortleken Uppvärmning, 4 kort.</b>"
+    ],
+    [
+     "Önskningar vid midnatt",
+     "Skriv var sin önskan till den andra och läs upp dem för varandra vid midnatt.<br><b>Ikväll: kortleken Action, 2 kort.</b>"
+    ],
+    [
+     "Långsam morgon",
+     "Ingen väckarklocka, frukost i pyjamas och inga planer före lunch.<br><b>Ikväll: kortleken Intimitet, 2 kort.</b>"
+    ],
+    [
+     "Eld och drömmar",
+     "En öppen spis eller många ljus, ett glas vin och ett samtal om era barndomsdrömmar.<br><b>Ikväll: kortleken Uppvärmning, 5 kort.</b>"
+    ],
+    [
+     "Varma källor",
+     "Varmt vatten, kall luft och ni. Finns inga varma källor i närheten räcker ett varmt bad hemma.<br><b>Ikväll: kortleken Ställningar, 1 kort.</b>"
+    ],
+    [
+     "Brevens dag",
+     "Öppna breven från vecka 6. Läs dem högt för varandra och skriv nya till nästa år.<br><b>Ikväll: kortleken Uppvärmning, 3 kort.</b>"
+    ],
+    [
+     "Önskelistekväll",
+     "Skriv var sin önskan för kvällen; den andra uppfyller den, med ömsesidigt samtycke.<br><b>Ikväll: kortleken Action, 3 kort.</b>"
+    ],
+    [
+     "Årets natt",
+     "Upprepa er favoritdejt från de senaste 51 veckorna, men ännu vackrare.<br><b>Ikväll: kortleken Intimitet, 4 kort.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Vårt år",
+  "small": "Fyll i den före första dejten och titta på den igen i slutet av året.",
+  "lineas": [
+   "Vår fasta dejtkväll",
+   "Vem planerar de udda veckorna",
+   "Vem planerar de jämna veckorna",
+   "Tre saker vi vill uppleva tillsammans i år",
+   "Årets finaste dejt (fylls i i december)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Ett fint år tillsammans",
+  "texto": "Femtiotvå kvällar, femtiotvå minnen. Välj dagen för er första dejt och låt veckorna bli ett år ni aldrig glömmer."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} dejter",
+  "hecha": "Klar",
+  "marcar": "Markera som klar",
+  "proxima": "Nästa dejt",
+  "n_cupones": "{n} kuponger",
+  "canjear": "Lös in",
+  "canjeado": "Inlöst",
+  "deshacer": "Ångra",
+  "n_mensajes": "{n} meddelanden",
+  "copiar": "Kopiera",
+  "copiado": "Kopierat",
+  "enviado": "Skickat",
+  "progreso": "klara"
+ }
+}

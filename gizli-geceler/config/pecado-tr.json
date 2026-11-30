@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 Gizli Gece",
+   "lema": "Size ait bir yıl",
+   "n_txt": "52 randevu",
+   "precio": "999 TL",
+   "tachado": "3.499 TL",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Ateşli mesajlar",
+   "lema": "Arzu gündüzden başlar",
+   "n_txt": "26 mesaj",
+   "precio": "399 TL",
+   "tachado": "1.399 TL",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Aşk kuponları",
+   "lema": "Birlikte kullanılacak 24 kupon",
+   "n_txt": "24 kupon",
+   "precio": "399 TL",
+   "tachado": "1.399 TL",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "sincensura",
    "nombre": "Sansürsüz Mod",
    "precio": "349 TL",

@@ -1,0 +1,209 @@
+{
+ "titulo": "Mensagens picantes",
+ "sub": "O desejo começa durante o dia",
+ "intro": {
+  "h1": "O desejo começa durante o dia",
+  "lead": "",
+  "p": [
+   "A maioria dos casais usa o telemóvel para se organizar: quem vai às compras, a que horas chegas. Estas mensagens transformam-no noutra coisa: um canal secreto onde o desejo cresce devagar o dia todo, até uma noite que os dois esperam."
+  ],
+  "box_t": "Como funciona",
+  "box": [
+   "Escolham uma mensagem, copiem-na ou tornem-na totalmente vossa. À vez: num dia envia um, no dia seguinte o outro.",
+   "As mensagens vão de <b>suave</b> a <b>escaldante</b>. Comecem pelo início ou escolham o que combina com o vosso humor.",
+   "À noite, peguem nas cartas."
+  ],
+  "small": "Só para adultos (18+), numa relação consentida. Os dois escolhem participar e qualquer um pode fazer uma pausa a qualquer momento. O que enviam um ao outro fica entre vocês."
+ },
+ "reglas": {
+  "h1": "Os acordos",
+  "lead": "Acordos claros deixam-vos relaxar e brincar. Falem sobre eles antes da primeira mensagem.",
+  "pasos": [
+   [
+    "Os dois dizem que sim.",
+    "Jogam juntos. Ninguém começa sem o sim do outro."
+   ],
+   [
+    "Momentos seguros.",
+    "Combinem quando não se envia nada picante: reuniões, visitas da família, ao volante."
+   ],
+   [
+    "Um emoji de ‘agora não’.",
+    "Escolham um que queira dizer ‘adoro, mas agora não consigo responder’. Assim ninguém se sente pressionado."
+   ],
+   [
+    "Uma palavra de pausa.",
+    "Se algo não parecer bem, qualquer um envia a palavra de pausa e o tom baixa logo. Sem perguntas; falam disso em casa."
+   ],
+   [
+    "O que se envia fica convosco.",
+    "Nunca reencaminhem nada nem guardem em álbuns partilhados ou num telemóvel de trabalho."
+   ]
+  ],
+  "oro": "Uma mensagem é um convite, nunca uma obrigação. A noite pode sempre acabar num abraço."
+ },
+ "grupos": [
+  {
+   "nombre": "Uma faísca a meio do dia",
+   "nivel": "Suave",
+   "sub": "Mensagens que mostram que pensam um no outro. Ainda nada ousado: só curiosidade.",
+   "items": [
+    {
+     "n": 1,
+     "m": "Acordei e a primeira coisa em que pensei foste tu. A segunda só te conto mais logo."
+    },
+    {
+     "n": 2,
+     "m": "Pergunta rápida: qual foi a coisa mais bonita que fiz por ti e de que eu já nem me lembro?"
+    },
+    {
+     "n": 3,
+     "m": "Escolhi uma carta para ti hoje. Só a recebes depois do jantar. Adivinha de que baralho."
+    },
+    {
+     "n": 4,
+     "m": "Manda-me uma palavra que descreva como queres ser tocado/a mais logo. Só uma palavra."
+    },
+    {
+     "n": 5,
+     "m": "Telemóveis arrumados às nove. Tu, eu, um copo e três cartas. Combinado?"
+    }
+   ]
+  },
+  {
+   "nombre": "A temperatura sobe",
+   "nivel": "Quente",
+   "sub": "Pequenas regras e promessas. O outro vai esperar pela noite o dia todo.",
+   "items": [
+    {
+     "n": 6,
+     "m": "Vi-te a vestir esta manhã e tive mesmo de me conter. Mais logo não vou ter de o fazer."
+    },
+    {
+     "n": 7,
+     "m": "Regra de hoje: só me podes beijar quando eu disser. Vamos ver quanto tempo aguentas."
+    },
+    {
+     "n": 8,
+     "m": "Escolhe: quente ou frio? Mais logo percebes porque pergunto."
+    },
+    {
+     "n": 10,
+     "m": "Mais logo vou tapar-te os olhos. O resto vais… bem, não ver."
+    }
+   ]
+  },
+  {
+   "nombre": "Provocar é permitido",
+   "nivel": "Quente",
+   "sub": "Adivinhas, notas e algo que ainda não pode ver. O desejo cresce, sem pressa.",
+   "items": [
+    {
+     "n": 11,
+     "m": "Sonhei contigo esta noite. Conto-te em três partes. Parte um: não estávamos em casa."
+    },
+    {
+     "n": 12,
+     "m": "Dá-te uma nota de 1 a 10: quanto me desejas agora mesmo? Sê sincero/a."
+    },
+    {
+     "n": 13,
+     "m": "Hoje tenho vestido algo que nunca viste. Adivinha o quê. Só o vais ver mais logo."
+    },
+    {
+     "n": 14,
+     "m": "Diz-me um sítio onde nunca te demoraste o suficiente."
+    }
+   ]
+  },
+  {
+   "nombre": "Uma carta na mala",
+   "nivel": "Ousado",
+   "sub": "O baralho Ação entra em jogo. Dizes só o suficiente para manter a curiosidade.",
+   "items": [
+    {
+     "n": 16,
+     "m": "Tenho uma carta do baralho Ação na mala. Fica lá até mais logo. Eu já a li."
+    },
+    {
+     "n": 17,
+     "m": "Mais logo és tu que marcas o ritmo. Faço exatamente o que disseres. Começa a pensar nisso."
+    },
+    {
+     "n": 18,
+     "m": "Três palavras que descrevem o que quero contigo mais logo. Primeira palavra: devagar."
+    },
+    {
+     "n": 19,
+     "m": "Ainda estou a uma hora. Usa essa hora para imaginar o que vem a seguir."
+    },
+    {
+     "n": 20,
+     "m": "Quem ceder primeiro perde. E quem perder escolhe a próxima carta."
+    }
+   ]
+  },
+  {
+   "nombre": "Novos papéis",
+   "nivel": "Ousado",
+   "sub": "Regras de hotel e cartas. Divertido, mas com um acordo claro.",
+   "items": [
+    {
+     "n": 21,
+     "m": "Regras de hotel hoje: ninguém fala de trabalho, ninguém vê o telemóvel. Quarto às dez."
+    },
+    {
+     "n": 23,
+     "m": "Sim, não ou talvez: experimentar algo novo mais logo?"
+    },
+    {
+     "n": 25,
+     "m": "Tirei cinco cartas do baralho Posições. Podes deitar uma fora. Eu escolho entre as outras."
+    }
+   ]
+  },
+  {
+   "nombre": "A noite começa agora",
+   "nivel": "Escaldante",
+   "sub": "As mensagens mais quentes. Só se os dois quiserem – e sempre com uma palavra de pausa.",
+   "items": [
+    {
+     "n": 26,
+     "m": "Mais logo quero algo que não fazemos há muito tempo. Tens de adivinhar o quê. Tens até à noite."
+    },
+    {
+     "n": 27,
+     "m": "Mais logo, nada de tudo de uma vez. Quero fazer-te esperar até quase não aguentares."
+    },
+    {
+     "n": 28,
+     "m": "O meu plano para mais logo tem três partes e nenhuma pausa. A primeira começa à porta de casa."
+    },
+    {
+     "n": 29,
+     "m": "Quase a chegar. Deixa a porta aberta e a luz apagada."
+    },
+    {
+     "n": 30,
+     "m": "Mais logo escolhes tu as cartas. Digo sim a tudo – a não ser que diga a nossa palavra de pausa."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} encontros",
+  "hecha": "Feito",
+  "marcar": "Marcar como feito",
+  "proxima": "Próximo encontro",
+  "n_cupones": "{n} vales",
+  "canjear": "Trocar",
+  "canjeado": "Trocado",
+  "deshacer": "Desfazer",
+  "n_mensajes": "{n} mensagens",
+  "copiar": "Copiar",
+  "copiado": "Copiado",
+  "enviado": "Enviada",
+  "progreso": "feitos"
+ }
+}

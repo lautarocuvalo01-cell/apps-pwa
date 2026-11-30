@@ -1,0 +1,284 @@
+{
+ "titulo": "52 hemmelige nætter",
+ "sub": "Et år, der er jeres",
+ "intro": {
+  "h1": "Et år, der er jeres",
+  "lead": "Et forhold handler ikke om ét stort øjeblik, men om den tid, I giver hinanden hver uge.",
+  "p": "Denne guide giver jer én aften om ugen i et helt år. Ingen dyr restaurant og ingen indviklet planlægning: de fleste dates kan klares hjemme eller tæt på, og de handler alle om at se hinanden igen.",
+  "box_t": "Sådan bruger I den",
+  "box": [
+   "Vælg en fast aften om ugen og skriv den i kalenderen som en vigtig aftale.",
+   "I skiftes til at planlægge: de ulige uger den ene, de lige uger den anden.",
+   "Rækkefølgen er kun et forslag. Passer vejret eller humøret bedre til en anden uge, så byt bare.",
+   "Skriv efter hver date ét ord i kalenderen om, hvordan den var."
+  ],
+  "small": "Kun for voksne (18+) i et forhold med gensidigt samtykke. Alle forslag er frivillige, og I kan altid sige nej."
+ },
+ "etiqueta_estacion": "ÅRSTID",
+ "semana": "Uge {n}",
+ "estaciones": [
+  {
+   "nombre": "Forår",
+   "sub": "En ny begyndelse. De første uger: mindes, opdage hinanden igen og vænne jer til en aften om ugen, der kun er jeres.",
+   "semanas": [
+    [
+     "Den første date igen",
+     "Klæd jer på som til jeres første møde, tag til samme sted (eller et lignende) og fortæl, hvad I tænkte om hinanden dengang."
+    ],
+    [
+     "Middag uden telefoner",
+     "Telefonerne i en kasse, stearinlys på bordet. Stil hver tre spørgsmål, I aldrig har stillet hinanden."
+    ],
+    [
+     "Picnic i stuen",
+     "Et tæppe på gulvet, mad man spiser med fingrene og en fælles playliste."
+    ],
+    [
+     "Gåtur ved solopgang",
+     "Stå tidligt op, tag kaffe med i en termokande og se solen stå op sammen."
+    ],
+    [
+     "Lav et land",
+     "Vælg et køkken, I aldrig har lavet mad fra, og lav retten sammen med musik fra landet."
+    ],
+    [
+     "Et brev til om et år",
+     "Skriv et brev til hinanden, som først må åbnes i uge 50. Luk det og gem det."
+    ],
+    [
+     "Massageaften",
+     "Olie, dæmpet lys, tyve minutter hver. Den, der modtager, styrer kun: langsommere, hårdere, dér."
+    ],
+    [
+     "Opdagelsestur",
+     "Et kvarter, hvor I aldrig har været. Den, der finder et hemmeligt sted at vende tilbage til, vinder."
+    ],
+    [
+     "Ja-eftermiddag",
+     "En eftermiddag, hvor I begge siger ja til den andens forslag, inden for rimelighedens grænser."
+    ],
+    [
+     "Fototur",
+     "I en time fotograferer I kun hinanden. Vælg om aftenen det smukkeste billede og få det printet."
+    ],
+    [
+     "Dansetime derhjemme",
+     "En dansetime online (salsa, tango eller vals) og bagefter én langsom sang tæt sammen."
+    ],
+    [
+     "Stjernekig",
+     "Et tæppe, noget varmt at drikke og et stjernekort på telefonen. Find en stjerne, der fra nu af er jeres."
+    ],
+    [
+     "Forårets kort",
+     "Træk et kort fra Hemmelige Nætter, som I aldrig har spillet, og giv det hele aftenen."
+    ]
+   ]
+  },
+  {
+   "nombre": "Sommer",
+   "sub": "Eventyr. Lange aftener, varme nætter og lidt mod: disse uger handler om eventyr sammen.",
+   "semanas": [
+    [
+     "Natlig badetur",
+     "En sø, stranden eller bare haveslangen: køligt vand en varm nat og bagefter ét håndklæde til to."
+    ],
+    [
+     "Istest",
+     "Tre isbutikker, tre kugler. Giv point; den, der valgte vinderen, får et kys."
+    ],
+    [
+     "Middag i solnedgang",
+     "En bakke, en altan eller en park; enkel mad, noget koldt at drikke og solen, der går ned."
+    ],
+    [
+     "Udendørsbio",
+     "Vis en film på en hvid væg eller et lagen, med popcorn og tæppe."
+    ],
+    [
+     "Turister i jeres egen by",
+     "En dag ved seværdighederne, som de lokale aldrig ser. Send hinanden et postkort."
+    ],
+    [
+     "Morgenmad med betjening",
+     "I dag er den ene tjener og opfylder alle morgenmadsønsker. Næste uge bytter I."
+    ],
+    [
+     "Strandlege",
+     "Badminton, frisbee eller sandslot. Taberen giver massage i aften."
+    ],
+    [
+     "Hemmelig date",
+     "Den ene planlægger alt; den anden kender kun tidspunktet og påklædningen."
+    ],
+    [
+     "Cocktailbar derhjemme",
+     "Bland to cocktails, I aldrig har lavet, og opkald dem efter jer selv."
+    ],
+    [
+     "Et kys i regnen",
+     "Kommer der en sommerbyge, så løb ikke ind. Stå stille et øjeblik og kys i regnen."
+    ],
+    [
+     "Fotoalbumaften",
+     "Gamle billeder, historier og grin. Vælg jeres yndlingsminde og fortæl det igen."
+    ],
+    [
+     "Fremmede i en bar",
+     "I aften mødes I, som om I aldrig har set hinanden: nye navne, nye historier."
+    ],
+    [
+     "Sommerens nat",
+     "En lang aften udenfor eller ved et åbent vindue, kun jer to og fårekyllingerne."
+    ]
+   ]
+  },
+  {
+   "nombre": "Efterår",
+   "sub": "Nærhed. Dagene bliver kortere, og det føles godt at gå indad: samtaler, varme drikke og langsomme aftener for to.",
+   "semanas": [
+    [
+     "Skovtur med varm kakao",
+     "Farvede blade, en termokande og en bænk, hvor I stopper op og bare lytter til skoven."
+    ],
+    [
+     "Vinsmagning for to",
+     "Tre vine derhjemme eller på en vingård. Skriv ned, hvilken der passer bedst til jer."
+    ],
+    [
+     "Langsom madlavning",
+     "En ret, der tager timer. Imens snakker I, smager til, og ingen har travlt."
+    ],
+    [
+     "Brætspilsmesterskab",
+     "Tre spil, tre runder. Vinderen bestemmer, hvordan aftenen fortsætter."
+    ],
+    [
+     "Date i boghandlen",
+     "Vælg på et kvarter en bog til hinanden og skriv en hilsen i den."
+    ],
+    [
+     "Bad i levende lys",
+     "Skum, duftlys og stille musik. Ét badekar, to mennesker og ingen hast."
+    ],
+    [
+     "Museum eller udstilling",
+     "Vælg hver ét værk og fortæl den anden, hvorfor netop det."
+    ],
+    [
+     "Spørgsmål i mørket",
+     "Lyset slukket, krøllet sammen under ét tæppe i sofaen: tyve spørgsmål, der kun må besvares ærligt."
+    ],
+    [
+     "Pizza fra bunden",
+     "Dej, fyld og konkurrence: hvis pizza bliver pænest? Den, der lavede den grimmeste, tager opvasken."
+    ],
+    [
+     "Jeres sanges aften",
+     "Tag hver fem sange med, der handler om jeres forhold, og fortæl hvorfor."
+    ],
+    [
+     "Spa derhjemme",
+     "Ansigtsmaske, fodbad og blød badekåbe. I aften tæller kun forkælelse."
+    ],
+    [
+     "Tre nye ting",
+     "Skriv tre ting ned, I aldrig har prøvet sammen, og vælg én til i aften."
+    ],
+    [
+     "Udklædningsaften",
+     "Begge i et kostume, den anden har valgt. Billederne er kun for jer."
+    ]
+   ]
+  },
+  {
+   "nombre": "Vinter",
+   "sub": "Varme. Årets sidste uger: tæpper, lys, status og en nat, I vil huske længe.",
+   "semanas": [
+    [
+     "Tæppefort",
+     "Puder, tæpper, en lyskæde og en film i fortet. I dag sidder ingen i sofaen."
+    ],
+    [
+     "Gløgg og lys",
+     "En tur på julemarked eller i de oplyste gader, hånd i hånd."
+    ],
+    [
+     "Bag sammen",
+     "Småkager eller honningkager, som I pynter til hinanden med hemmelige beskeder."
+    ],
+    [
+     "Gåtur i kulden",
+     "En lang gåtur i vinternatten og bagefter et varmt brusebad sammen."
+    ],
+    [
+     "En lille gave",
+     "Køb hver en lille ting, der næsten intet koster og minder om et fælles minde."
+    ],
+    [
+     "Årets status",
+     "Hvad var årets smukkeste øjeblik? Hvad vil I opleve sammen næste år? Skriv begge dele ned."
+    ],
+    [
+     "Ønsker ved midnat",
+     "Skriv hver et ønske til den anden og læs dem højt for hinanden ved midnat."
+    ],
+    [
+     "Langsom morgen",
+     "Intet vækkeur, morgenmad i nattøjet og ingen planer før middag."
+    ],
+    [
+     "Ild og drømme",
+     "Pejs eller mange stearinlys, et glas vin og en snak om jeres barndomsdrømme."
+    ],
+    [
+     "Varme kilder",
+     "Varmt vand, kold luft og jer. Er der ingen termalbade i nærheden, gør et varmt karbad det også."
+    ],
+    [
+     "Brevenes dag",
+     "Åbn brevene fra uge 6. Læs dem højt for hinanden og skriv nye til næste år."
+    ],
+    [
+     "Ønskeseddelaften",
+     "Skriv hver et ønske til i aften; den anden opfylder det, med gensidigt samtykke."
+    ],
+    [
+     "Årets nat",
+     "Gentag jeres yndlingsdate fra de sidste 51 uger, bare endnu smukkere."
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Vores år",
+  "small": "Udfyld den før første date, og kig på den igen sidst på året.",
+  "lineas": [
+   "Vores faste date-aften",
+   "Hvem planlægger de ulige uger",
+   "Hvem planlægger de lige uger",
+   "Tre ting, vi vil opleve sammen i år",
+   "Årets smukkeste date (udfyldes i december)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Et godt år sammen",
+  "texto": "Tooghalvtreds aftener, tooghalvtreds minder. Vælg dagen for jeres første date, og lad ugerne blive til et år, I aldrig glemmer."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} dates",
+  "hecha": "Klaret",
+  "marcar": "Markér som klaret",
+  "proxima": "Næste date",
+  "n_cupones": "{n} kuponer",
+  "canjear": "Indløs",
+  "canjeado": "Indløst",
+  "deshacer": "Fortryd",
+  "n_mensajes": "{n} beskeder",
+  "copiar": "Kopiér",
+  "copiado": "Kopieret",
+  "enviado": "Sendt",
+  "progreso": "klaret"
+ }
+}

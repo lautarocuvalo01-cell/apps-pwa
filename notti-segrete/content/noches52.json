@@ -1,0 +1,284 @@
+{
+ "titulo": "52 notti segrete",
+ "sub": "Un anno tutto vostro",
+ "intro": {
+  "h1": "Un anno tutto vostro",
+  "lead": "Una coppia non vive di un unico grande momento, ma del tempo che vi regalate ogni settimana.",
+  "p": "Questa guida vi regala una sera alla settimana per un anno intero. Niente ristoranti costosi né organizzazioni complicate: quasi tutti gli appuntamenti si fanno a casa o vicino, e hanno tutti lo stesso scopo: tornare a guardarvi davvero.",
+  "box_t": "Come usarla",
+  "box": [
+   "Scegliete una sera fissa della settimana e segnatela in agenda come un appuntamento importante.",
+   "Organizzate a turno: le settimane dispari uno, quelle pari l'altro.",
+   "L'ordine è solo un suggerimento. Se il meteo o la voglia si adattano meglio a un'altra settimana, scambiate pure.",
+   "Dopo ogni appuntamento scrivete in agenda una parola su com'è andata."
+  ],
+  "small": "Solo per adulti (18+), in una relazione basata sul consenso reciproco. Ogni proposta è facoltativa e ciascuno di voi può sempre dire di no."
+ },
+ "etiqueta_estacion": "STAGIONE",
+ "semana": "Settimana {n}",
+ "estaciones": [
+  {
+   "nombre": "Primavera",
+   "sub": "Un nuovo inizio. Le prime settimane: ricordare, riscoprirvi e abituarvi a una sera alla settimana solo vostra.",
+   "semanas": [
+    [
+     "Il primo appuntamento, di nuovo",
+     "Vestitevi come al vostro primo incontro, tornate nello stesso posto (o in uno simile) e raccontatevi cosa avevate pensato l'uno dell'altra.<br><b>Stasera: mazzo Intimità, 3 carte.</b>"
+    ],
+    [
+     "Cena senza telefoni",
+     "Telefoni in una scatola, candele in tavola. Ognuno fa tre domande che non vi siete mai fatti.<br><b>Stasera: mazzo Preliminari, 4 carte.</b>"
+    ],
+    [
+     "Picnic in salotto",
+     "Una coperta per terra, stuzzichini da mangiare con le mani e una playlist condivisa.<br><b>Stasera: mazzo Azione, 2 carte.</b>"
+    ],
+    [
+     "Passeggiata all'alba",
+     "Svegliatevi presto, portate il caffè nel thermos e guardate insieme il sorgere del sole.<br><b>Stasera: mazzo Intimità, 2 carte.</b>"
+    ],
+    [
+     "Cucinate un Paese",
+     "Scegliete una cucina che non avete mai provato a cucinare e preparate il piatto insieme, con la musica di quel Paese.<br><b>Stasera: mazzo Preliminari, 5 carte.</b>"
+    ],
+    [
+     "Una lettera tra un anno",
+     "Scrivetevi una lettera da aprire solo alla settimana 50. Chiudetela e nascondetela.<br><b>Stasera: mazzo Posizioni, 1 carta.</b>"
+    ],
+    [
+     "Serata massaggi",
+     "Olio, luce soffusa, venti minuti a testa. Chi riceve si limita a guidare: più piano, più forte, lì.<br><b>Stasera: mazzo Preliminari, 3 carte.</b>"
+    ],
+    [
+     "Spedizione",
+     "Un quartiere dove non siete mai stati. Vince chi trova un posto segreto in cui tornare.<br><b>Stasera: mazzo Azione, 3 carte.</b>"
+    ],
+    [
+     "Pomeriggio del sì",
+     "Un pomeriggio in cui entrambi dite sì alle proposte dell'altro, entro limiti ragionevoli.<br><b>Stasera: mazzo Intimità, 4 carte.</b>"
+    ],
+    [
+     "Passeggiata fotografica",
+     "Per un'ora vi fotografate solo a vicenda. La sera scegliete la foto più bella e stampatela.<br><b>Stasera: mazzo Posizioni, 2 carte.</b>"
+    ],
+    [
+     "Lezione di ballo a casa",
+     "Una lezione online (salsa, tango o valzer) e poi una canzone lenta, stretti stretti.<br><b>Stasera: mazzo Preliminari, 2 carte.</b>"
+    ],
+    [
+     "Guardare le stelle",
+     "Una coperta, qualcosa di caldo da bere e una mappa del cielo sul telefono. Trovate una stella che da oggi è vostra.<br><b>Stasera: mazzo Azione, 1 carta.</b>"
+    ],
+    [
+     "La carta di primavera",
+     "Pescate da Notti Segrete una carta che non avete mai giocato e dedicatele tutta la sera.<br><b>Stasera: mazzo Posizioni, 3 carte.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Estate",
+   "sub": "Avventure. Serate lunghe, notti calde e un po' di coraggio: queste settimane sono fatte di avventure insieme.",
+   "semanas": [
+    [
+     "Bagno di notte",
+     "Il mare, un lago o solo la pompa del giardino: acqua fresca in una notte calda e poi un solo asciugamano per due.<br><b>Stasera: mazzo Intimità, 2 carte.</b>"
+    ],
+    [
+     "Prova gelato",
+     "Tre gelaterie, tre gusti. Date i voti; chi ha scelto la vincitrice riceve un bacio.<br><b>Stasera: mazzo Preliminari, 5 carte.</b>"
+    ],
+    [
+     "Cena al tramonto",
+     "Una collina, un balcone o un parco; cibo semplice, qualcosa di fresco da bere e il sole che scende.<br><b>Stasera: mazzo Posizioni, 1 carta.</b>"
+    ],
+    [
+     "Cinema all'aperto",
+     "Proiettate un film su un muro bianco o su un lenzuolo, con popcorn e coperta.<br><b>Stasera: mazzo Preliminari, 3 carte.</b>"
+    ],
+    [
+     "Turisti nella vostra città",
+     "Una giornata tra le attrazioni che gli abitanti non vedono mai. Mandatevi una cartolina.<br><b>Stasera: mazzo Azione, 3 carte.</b>"
+    ],
+    [
+     "Colazione servita",
+     "Oggi uno dei due fa il cameriere ed esaudisce ogni desiderio per la colazione. La settimana prossima vi scambiate.<br><b>Stasera: mazzo Intimità, 4 carte.</b>"
+    ],
+    [
+     "Giochi in spiaggia",
+     "Racchettoni, frisbee o castello di sabbia. Chi perde, stasera fa il massaggio.<br><b>Stasera: mazzo Posizioni, 2 carte.</b>"
+    ],
+    [
+     "Appuntamento segreto",
+     "Uno organizza tutto; l'altro conosce solo l'ora e cosa indossare.<br><b>Stasera: mazzo Preliminari, 2 carte.</b>"
+    ],
+    [
+     "Cocktail bar in casa",
+     "Preparate due cocktail che non avete mai fatto e dategli i vostri nomi.<br><b>Stasera: mazzo Azione, 1 carta.</b>"
+    ],
+    [
+     "Un bacio sotto la pioggia",
+     "Se arriva un temporale estivo, non correte dentro. Fermatevi un attimo e baciatevi sotto la pioggia.<br><b>Stasera: mazzo Posizioni, 3 carte.</b>"
+    ],
+    [
+     "Serata album",
+     "Vecchie foto, racconti e risate. Scegliete il vostro ricordo preferito e raccontatelo di nuovo.<br><b>Stasera: mazzo Intimità, 3 carte.</b>"
+    ],
+    [
+     "Sconosciuti in un bar",
+     "Stasera vi conoscete come se non vi foste mai visti: nomi nuovi, storie nuove.<br><b>Stasera: mazzo Preliminari, 4 carte.</b>"
+    ],
+    [
+     "La notte d'estate",
+     "Una lunga serata all'aperto o accanto a una finestra spalancata, solo voi due e le cicale.<br><b>Stasera: mazzo Azione, 2 carte.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Autunno",
+   "sub": "Vicinanza. Le giornate si accorciano ed è bello raccogliersi: chiacchiere, bevande calde e serate lente in due.",
+   "semanas": [
+    [
+     "Passeggiata nel bosco con cioccolata calda",
+     "Foglie colorate, un thermos e una panchina dove fermarvi solo ad ascoltare il bosco.<br><b>Stasera: mazzo Preliminari, 3 carte.</b>"
+    ],
+    [
+     "Degustazione di vini in due",
+     "Tre vini a casa o in cantina. Annotate quale vi somiglia di più.<br><b>Stasera: mazzo Azione, 3 carte.</b>"
+    ],
+    [
+     "Cucina lenta",
+     "Un piatto che chiede ore. Nel frattempo chiacchierate, assaggiate e nessuno ha fretta.<br><b>Stasera: mazzo Intimità, 4 carte.</b>"
+    ],
+    [
+     "Campionato di giochi da tavolo",
+     "Tre giochi, tre manche. Il vincitore decide come prosegue la serata.<br><b>Stasera: mazzo Posizioni, 2 carte.</b>"
+    ],
+    [
+     "Appuntamento in libreria",
+     "In un quarto d'ora sceglietevi un libro a vicenda e scriveteci una dedica.<br><b>Stasera: mazzo Preliminari, 2 carte.</b>"
+    ],
+    [
+     "Bagno a lume di candela",
+     "Schiuma, una candela profumata e musica soffusa. Una vasca, due persone, nessuna fretta.<br><b>Stasera: mazzo Azione, 1 carta.</b>"
+    ],
+    [
+     "Museo o mostra",
+     "Ognuno sceglie un'opera e spiega all'altro perché proprio quella.<br><b>Stasera: mazzo Posizioni, 3 carte.</b>"
+    ],
+    [
+     "Domande al buio",
+     "Luci spente, rannicchiati sotto la stessa coperta sul divano: venti domande a cui si può rispondere solo con sincerità.<br><b>Stasera: mazzo Intimità, 3 carte.</b>"
+    ],
+    [
+     "Pizza da zero",
+     "Impasto, condimenti e sfida: di chi verrà più bella? Chi fa la più brutta lava i piatti.<br><b>Stasera: mazzo Preliminari, 4 carte.</b>"
+    ],
+    [
+     "La serata delle vostre canzoni",
+     "Portate cinque canzoni a testa che parlano della vostra storia e raccontate perché.<br><b>Stasera: mazzo Azione, 2 carte.</b>"
+    ],
+    [
+     "Spa in casa",
+     "Maschera viso, pediluvio, accappatoio morbido. Stasera conta solo coccolarsi.<br><b>Stasera: mazzo Intimità, 2 carte.</b>"
+    ],
+    [
+     "Tre cose nuove",
+     "Scrivete tre cose che non avete mai fatto insieme e sceglietene una per stasera.<br><b>Stasera: mazzo Preliminari, 5 carte.</b>"
+    ],
+    [
+     "Serata in maschera",
+     "Entrambi con il costume scelto dall'altro. Le foto restano solo vostre.<br><b>Stasera: mazzo Posizioni, 1 carta.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Inverno",
+   "sub": "Calore. Le ultime settimane dell'anno: coperte, lucine, bilanci e una notte che ricorderete a lungo.",
+   "semanas": [
+    [
+     "Il fortino di coperte",
+     "Cuscini, coperte, una catena di lucine e un film nel fortino. Oggi nessuno si siede sul divano.<br><b>Stasera: mazzo Posizioni, 2 carte.</b>"
+    ],
+    [
+     "Vin brulé e luci",
+     "Una passeggiata tra i mercatini di Natale o le strade illuminate, mano nella mano.<br><b>Stasera: mazzo Preliminari, 2 carte.</b>"
+    ],
+    [
+     "Si cucina insieme",
+     "Biscotti o pan di zenzero da decorare l'uno per l'altra, con messaggi segreti.<br><b>Stasera: mazzo Azione, 1 carta.</b>"
+    ],
+    [
+     "Passeggiata al freddo",
+     "Una lunga passeggiata nella notte d'inverno e poi una doccia calda insieme.<br><b>Stasera: mazzo Posizioni, 3 carte.</b>"
+    ],
+    [
+     "Un piccolo regalo",
+     "Comprate ognuno un pensierino che non costa quasi nulla e richiama un ricordo vostro.<br><b>Stasera: mazzo Intimità, 3 carte.</b>"
+    ],
+    [
+     "Il bilancio dell'anno",
+     "Qual è stato il momento più bello dell'anno? Cosa volete vivere insieme l'anno prossimo? Scrivete entrambe le cose.<br><b>Stasera: mazzo Preliminari, 4 carte.</b>"
+    ],
+    [
+     "Desideri a mezzanotte",
+     "Scrivete ognuno un desiderio per l'altro e leggeteli ad alta voce a mezzanotte.<br><b>Stasera: mazzo Azione, 2 carte.</b>"
+    ],
+    [
+     "Mattina lenta",
+     "Niente sveglia, colazione in pigiama e nessun programma fino a mezzogiorno.<br><b>Stasera: mazzo Intimità, 2 carte.</b>"
+    ],
+    [
+     "Fuoco e sogni",
+     "Un camino o tante candele, un calice di vino e una chiacchierata sui vostri sogni da bambini.<br><b>Stasera: mazzo Preliminari, 5 carte.</b>"
+    ],
+    [
+     "Terme",
+     "Acqua calda, aria fredda e voi. Se non avete terme vicino, basta un bagno caldo a casa.<br><b>Stasera: mazzo Posizioni, 1 carta.</b>"
+    ],
+    [
+     "Il giorno delle lettere",
+     "Aprite le lettere della settimana 6. Leggetevele e scrivetene di nuove per l'anno prossimo.<br><b>Stasera: mazzo Preliminari, 3 carte.</b>"
+    ],
+    [
+     "Serata dei desideri",
+     "Scrivete ognuno un desiderio per stasera; l'altro lo esaudisce, con il consenso di entrambi.<br><b>Stasera: mazzo Azione, 3 carte.</b>"
+    ],
+    [
+     "La notte dell'anno",
+     "Ripetete il vostro appuntamento preferito delle ultime 51 settimane, ma ancora più bello.<br><b>Stasera: mazzo Intimità, 4 carte.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Il nostro anno",
+  "small": "Compilatela prima del primo appuntamento e riguardatela a fine anno.",
+  "lineas": [
+   "La nostra sera fissa per gli appuntamenti",
+   "Chi organizza le settimane dispari",
+   "Chi organizza le settimane pari",
+   "Tre cose che vogliamo vivere insieme quest'anno",
+   "L'appuntamento più bello dell'anno (da compilare a dicembre)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Buon anno insieme",
+  "texto": "Cinquantadue sere, cinquantadue ricordi. Scegliete il giorno del vostro primo appuntamento e lasciate che le settimane diventino un anno che non dimenticherete mai."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} appuntamenti",
+  "hecha": "Fatto",
+  "marcar": "Segna come fatto",
+  "proxima": "Prossimo appuntamento",
+  "n_cupones": "{n} buoni",
+  "canjear": "Riscatta",
+  "canjeado": "Riscattato",
+  "deshacer": "Annulla",
+  "n_mensajes": "{n} messaggi",
+  "copiar": "Copia",
+  "copiado": "Copiato",
+  "enviado": "Inviato",
+  "progreso": "fatti"
+ }
+}

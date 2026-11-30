@@ -1,0 +1,285 @@
+{
+ "titulo": "52 titkos éjszaka",
+ "sub": "Egy év, ami a tiétek",
+ "intro": {
+  "h1": "Egy év, ami a tiétek",
+  "lead": "A kapcsolatok nem egy nagy pillanaton múlnak, hanem azon, hogy hétről hétre időt szántok egymásra.",
+  "p": "Ez a kalauz egy teljes évre ad nektek egy-egy estét hetente. Nem kell drága étterem, sem bonyolult szervezés: a legtöbb randevú otthon vagy a közelben is megvalósítható, és mindegyik arról szól, hogy újra egymásra figyeljetek.",
+  "box_t": "Hogyan használjátok",
+  "box": [
+   "Válasszatok egy állandó estét a héten, és írjátok be a naptárba, mint egy fontos találkozót.",
+   "Felváltva szervezitek: a páratlan heteken az egyikőtök, a párosokon a másik.",
+   "A sorrend csak javaslat. Ha az időjárás vagy a kedvetek mást kíván, cseréljetek nyugodtan.",
+   "Minden randevú után írjatok egy szót a naptárba arról, milyen volt.",
+   "Minden randevú a Titkos Éjszakák kártyáival zárul: minden hétnél ott áll, melyik pakliból és hány kártyát húztok aznap este."
+  ],
+  "small": "Kizárólag felnőtteknek (18+), kölcsönös beleegyezésen alapuló kapcsolatban. Minden javaslat választható, és bármelyikőtök bármikor nemet mondhat."
+ },
+ "estaciones": [
+  {
+   "nombre": "Tavasz",
+   "sub": "Újrakezdés. Az év első hetei: emlékezni, újra felfedezni egymást, és megszokni, hogy minden héten van egy este, ami csak a tiétek.",
+   "semanas": [
+    [
+     "Az első randevú újra",
+     "Öltözzetek fel úgy, mint az első találkozótokon, menjetek ugyanoda vagy egy hasonló helyre, és meséljétek el, mit gondoltatok akkor a másikról.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "Vacsora telefon nélkül",
+     "A telefonok egy dobozban, gyertya az asztalon. Mindketten feltesztek három kérdést, amit még soha nem kérdeztetek egymástól.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ],
+    [
+     "Piknik a nappaliban",
+     "Pléd a földön, kézzel ehető falatok, egy közös lejátszási lista.<br><b>Ma este: Akció pakli, 2 kártya.</b>"
+    ],
+    [
+     "Napfelkelte-séta",
+     "Keljetek korán, vigyetek termoszban kávét, és nézzétek meg együtt, ahogy felkel a nap.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Főzzetek egy országot",
+     "Válasszatok egy konyhát, amiből még soha nem főztetek, és készítsétek el együtt, abból az országból szóló zenével.<br><b>Ma este: Bemelegítés pakli, 5 kártya.</b>"
+    ],
+    [
+     "Levél egy év múlvára",
+     "Írjatok egymásnak egy-egy levelet, amit csak az 50. héten nyithattok ki. Zárjátok le, és rejtsétek el.<br><b>Ma este: Pózok pakli, 1 kártya.</b>"
+    ],
+    [
+     "Masszázsest",
+     "Olaj, tompa fény, húsz perc fejenként. Aki kapja, csak irányít: lassabban, erősebben, ott.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "Felfedezőút",
+     "Egy környék, ahol még soha nem jártatok. Az nyer, aki talál egy titkos helyet, ahová visszajöhettek.<br><b>Ma este: Akció pakli, 3 kártya.</b>"
+    ],
+    [
+     "Igen-délután",
+     "Egy délután, amikor mindketten igent mondotok a másik javaslataira, ésszerű határokon belül.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ],
+    [
+     "Fotós séta",
+     "Egy órán át csak egymást fotózzátok. Este válasszátok ki a legszebb képet, és nyomtassátok ki.<br><b>Ma este: Pózok pakli, 2 kártya.</b>"
+    ],
+    [
+     "Táncóra otthon",
+     "Egy online tánclecke (salsa, tangó vagy keringő), aztán egy lassú szám, szorosan összebújva.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Csillagnézés",
+     "Pléd, forró ital, egy csillagtérkép a telefonon. Keressetek egy csillagot, ami ezentúl a tiétek.<br><b>Ma este: Akció pakli, 1 kártya.</b>"
+    ],
+    [
+     "A tavasz kártyája",
+     "Húzzatok egy kártyát a Titkos Éjszakákból, amit még soha nem játszottatok, és az egész estét annak szenteljétek.<br><b>Ma este: Pózok pakli, 3 kártya.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Nyár",
+   "sub": "Kalandok. Hosszú esték, meleg éjszakák és egy kis merészség: ezek a hetek a közös kalandokról szólnak.",
+   "semanas": [
+    [
+     "Éjszakai fürdés",
+     "Tó, strand vagy a kerti locsoló: hűs víz a meleg éjszakában, és utána egy közös törölköző.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Fagyiteszt",
+     "Három cukrászda, három gombóc. Pontozzátok, és a győztes cukrászdát ajánló kap egy csókot.<br><b>Ma este: Bemelegítés pakli, 5 kártya.</b>"
+    ],
+    [
+     "Vacsora naplementével",
+     "Egy domb, egy erkély vagy egy park. Egyszerű étel, valami hideg ital, és a nap, ahogy lemegy.<br><b>Ma este: Pózok pakli, 1 kártya.</b>"
+    ],
+    [
+     "Szabadtéri mozi",
+     "Vetítsetek filmet egy fehér falra vagy egy lepedőre, popcornnal és pléddel.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "Turisták a saját városotokban",
+     "Egy nap a látnivalók között, amiket a helyiek soha nem néznek meg. Képeslapot is írhattok egymásnak.<br><b>Ma este: Akció pakli, 3 kártya.</b>"
+    ],
+    [
+     "Reggeli kiszolgálással",
+     "Ma az egyikőtök a pincér, aki teljesíti a vendég minden reggeli kívánságát. Jövő héten csere.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ],
+    [
+     "Strandjátékok",
+     "Tollas, frizbi vagy homokvár. A vesztes este masszíroz.<br><b>Ma este: Pózok pakli, 2 kártya.</b>"
+    ],
+    [
+     "Titkos randi",
+     "Az egyikőtök megszervez mindent; a másik csak az időpontot és az öltözéket tudja előre.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Koktélbár otthon",
+     "Keverjetek két koktélt, amit még soha nem készítettetek, és nevezzétek el őket rólatok.<br><b>Ma este: Akció pakli, 1 kártya.</b>"
+    ],
+    [
+     "Csók az esőben",
+     "Ha nyári zápor jön, ne fussatok be. Álljatok meg egy percre, és csókolózzatok az esőben.<br><b>Ma este: Pózok pakli, 3 kártya.</b>"
+    ],
+    [
+     "Fotóalbum-est",
+     "Régi képek, történetek, nevetés. Válasszátok ki a kedvenc közös emléketeket, és meséljétek el újra.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "Idegenek egy bárban",
+     "Ma este úgy ismerkedtek meg, mintha még soha nem láttátok volna egymást: új nevek, új történetek.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ],
+    [
+     "A nyár éjszakája",
+     "Egy hosszú este a szabadban vagy tárt ablaknál, csak ti ketten és a tücskök hangja.<br><b>Ma este: Akció pakli, 2 kártya.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Ősz",
+   "sub": "Közelség. Rövidülnek a napok, és jólesik befelé fordulni: beszélgetések, meleg italok, lassú esték kettesben.",
+   "semanas": [
+    [
+     "Erdei séta forró csokival",
+     "Színes levelek, egy termosz és egy pad, ahol megálltok, és csak hallgatjátok az erdőt.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "Borkóstoló kettesben",
+     "Három bor otthon vagy egy pincészetben. Jegyzeteljétek, melyik illik leginkább hozzátok.<br><b>Ma este: Akció pakli, 3 kártya.</b>"
+    ],
+    [
+     "Lassú főzés",
+     "Egy étel, aminek órák kellenek. Közben beszélgettek, kóstolgattok, és senki nem siet sehová.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ],
+    [
+     "Társasjáték-bajnokság",
+     "Három játék, három forduló. A győztes dönti el, hogyan folytatódik az este.<br><b>Ma este: Pózok pakli, 2 kártya.</b>"
+    ],
+    [
+     "Randi a könyvesboltban",
+     "Tizenöt perc alatt válasszatok egymásnak egy könyvet, és írjatok bele egy üzenetet.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Gyertyafényes fürdő",
+     "Hab, illatgyertya, halk zene. Egy kád, két ember, és semmi sietség.<br><b>Ma este: Akció pakli, 1 kártya.</b>"
+    ],
+    [
+     "Kiállítás vagy múzeum",
+     "Mindketten választotok egy művet, és elmondjátok a másiknak, miért éppen azt.<br><b>Ma este: Pózok pakli, 3 kártya.</b>"
+    ],
+    [
+     "Kérdések a sötétben",
+     "Lekapcsolt villany, egy takaró alatt összebújva a kanapén: húsz kérdés, amire csak őszintén szabad felelni.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "Pizza a nulláról",
+     "Tészta, feltétek, verseny: kié lesz a szebb. Aki a rondábbat készítette, az mosogat.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ],
+    [
+     "A ti dalaitok estéje",
+     "Mindketten hoztok öt dalt, ami a kapcsolatotokról szól, és elmesélitek, miért.<br><b>Ma este: Akció pakli, 2 kártya.</b>"
+    ],
+    [
+     "Wellness otthon",
+     "Arcpakolás, lábáztatás, puha köntös. Ma este csak a kényeztetés számít.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Három új dolog",
+     "Írjatok listát három dologról, amit még soha nem próbáltatok együtt, és válasszatok ki egyet ma estére.<br><b>Ma este: Bemelegítés pakli, 5 kártya.</b>"
+    ],
+    [
+     "Jelmezest",
+     "Mindketten a másik által választott jelmezben jelentek meg. A fotók csak a tiétek.<br><b>Ma este: Pózok pakli, 1 kártya.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Tél",
+   "sub": "Melegség. Az év utolsó hetei: takarók, fények, számvetés, és egy éjszaka, amire még sokáig emlékezni fogtok.",
+   "semanas": [
+    [
+     "Takaróvár",
+     "Párnák, takarók, égősor és egy film a várban. Ma senki nem ül a kanapén.<br><b>Ma este: Pózok pakli, 2 kártya.</b>"
+    ],
+    [
+     "Forralt bor és fények",
+     "Séta egy adventi vásárban vagy a kivilágított utcákon, kéz a kézben.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Közös sütés",
+     "Sütemény vagy mézeskalács, amit egymásnak díszítetek, titkos üzenetekkel.<br><b>Ma este: Akció pakli, 1 kártya.</b>"
+    ],
+    [
+     "Séta a hidegben",
+     "Egy hosszú séta a téli éjszakában, utána forró zuhany együtt.<br><b>Ma este: Pózok pakli, 3 kártya.</b>"
+    ],
+    [
+     "Apró ajándék",
+     "Mindketten vesztek egy kis ajándékot, legfeljebb 3000 forintért, ami egy közös emlékre utal.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "Évértékelő",
+     "Mi volt az év legszebb pillanata? Mit szeretnétek jövőre együtt? Írjátok le mindkettőt.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ],
+    [
+     "Kívánságok éjfélkor",
+     "Írjatok egy-egy kívánságot a másiknak, és olvassátok fel egymásnak éjfélkor.<br><b>Ma este: Akció pakli, 2 kártya.</b>"
+    ],
+    [
+     "Lassú reggel",
+     "Ébresztő nélkül, reggeli pizsamában, és semmilyen terv délig.<br><b>Ma este: Bemelegítés pakli, 2 kártya.</b>"
+    ],
+    [
+     "Tűz és álmok",
+     "Kandalló vagy sok gyertya, egy pohár bor, és beszélgetés a gyerekkori álmaitokról.<br><b>Ma este: Bemelegítés pakli, 5 kártya.</b>"
+    ],
+    [
+     "Termálfürdő",
+     "Meleg víz, hideg levegő és ti. Ha nincs fürdő a közelben, egy forró kád is megteszi.<br><b>Ma este: Pózok pakli, 1 kártya.</b>"
+    ],
+    [
+     "A levelek napja",
+     "Nyissátok ki a 6. héten írt leveleket. Olvassátok fel egymásnak, és írjatok újat a következő évre.<br><b>Ma este: Bemelegítés pakli, 3 kártya.</b>"
+    ],
+    [
+     "A kívánságlista-est",
+     "Mindketten leírtok egy kívánságot az estére, és a másik teljesíti, kölcsönös beleegyezéssel.<br><b>Ma este: Akció pakli, 3 kártya.</b>"
+    ],
+    [
+     "Az év éjszakája",
+     "Ismételjétek meg a kedvenc randevútokat az elmúlt 51 hétből, de még szebben.<br><b>Ma este: Bemelegítés pakli, 4 kártya.</b>"
+    ]
+   ]
+  }
+ ],
+ "etiqueta_estacion": "ÉVSZAK",
+ "semana": "{n}. hét",
+ "nuestro": {
+  "h1": "A mi évünk",
+  "small": "Töltsétek ki az első randevú előtt, és nézzétek meg újra az év végén.",
+  "lineas": [
+   "A randevúk állandó estéje",
+   "Ki szervezi a páratlan heteket",
+   "Ki szervezi a páros heteket",
+   "Három dolog, amit idén együtt szeretnénk megélni",
+   "Az év legszebb randevúja (decemberben töltsétek ki)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Jó utat az évhez",
+  "texto": "Ötvenkét este, ötvenkét emlék. Válasszátok ki az első randevú napját, és hagyjátok, hogy a hetek egy olyan évvé álljanak össze, amit soha nem felejtetek el."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} randevú",
+  "hecha": "Kész",
+  "marcar": "Megjelölöm késznek",
+  "proxima": "Következő randevú",
+  "n_cupones": "{n} kupon",
+  "canjear": "Beváltom",
+  "canjeado": "Beváltva",
+  "deshacer": "Visszavonás",
+  "n_mensajes": "{n} üzenet",
+  "copiar": "Másolás",
+  "copiado": "Kimásolva",
+  "enviado": "Elküldve",
+  "progreso": "kész"
+ }
+}

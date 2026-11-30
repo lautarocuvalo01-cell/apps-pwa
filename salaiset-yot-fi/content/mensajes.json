@@ -1,0 +1,262 @@
+{
+ "titulo": "Kuumat viestit",
+ "sub": "Halu alkaa jo aamulla",
+ "intro": {
+  "h1": "Halu alkaa jo aamulla",
+  "lead": "",
+  "p": [
+   "Useimmat parit käyttävät puhelinta järjestelyyn: kuka hakee ostokset, mihin aikaan tulet. Nämä 26 viestiä tekevät siitä jotain muuta: salaisen kanavan, jossa kaipaus kasvaa hiljalleen koko päivän, kohti iltaa, jota kumpikin odottaa.",
+   "Jokaisessa viestissä kerrotaan, mikä Salaiset Yöt -pelin pakka sopii sille illalle. Viestistä tulee lupaus – ja kortista sen täyttymys."
+  ],
+  "box_t": "Näin se toimii",
+  "box": [
+   "Valitse viesti, kopioi se tai tee siitä omasi. Vuorotellen: yhtenä päivänä lähettää toinen, seuraavana toinen.",
+   "Viestit etenevät <b>kevyistä</b> <b>kuumiin</b>. Aloittakaa alusta tai valitkaa tunnelmaan sopiva.",
+   "Illalla otatte viestiin sopivat kortit."
+  ],
+  "small": "Vain täysi-ikäisille (18+) suhteessa, jossa on molemminpuolinen suostumus. Kumpikin valitsee osallistumisen ja kumpi tahansa voi aina pitää tauon. Se, mitä lähetätte toisillenne, jää teidän välillenne. Tämä opas ei koskaan pyydä alastonkuvia."
+ },
+ "reglas": {
+  "h1": "Sopi- mukset",
+  "lead": "Selkeillä sopimuksilla pelaatte kumpikin rennosti. Puhukaa niistä ennen ensimmäistä viestiä.",
+  "pasos": [
+   [
+    "Molemmat sanovat kyllä.",
+    "Pelaatte yhdessä. Kukaan ei aloita ilman toisen suostumusta."
+   ],
+   [
+    "Turvalliset hetket.",
+    "Sopikaa, milloin ette lähetä mitään kuumaa: palaverit, sukujuhlat, ajaessa."
+   ],
+   [
+    "\"Ei nyt\" -emoji.",
+    "Valitkaa yksi, joka tarkoittaa: \"pidän tästä kovasti, mutta en voi vastata nyt\". Näin kukaan ei tunne painetta vastata heti."
+   ],
+   [
+    "Taukosana.",
+    "Jos jokin ei tunnu hyvältä, toinen lähettää taukosanan ja sävy laskee heti. Ei kysymyksiä; puhutte siitä kotona."
+   ],
+   [
+    "Lähetetty jää teille.",
+    "Mitään ei välitetä eteenpäin, mitään ei laiteta jaettuihin albumeihin tai työpuhelimeen."
+   ]
+  ],
+  "oro": "Viesti on kutsu, ei koskaan velvollisuus. Illalla peli voi päättyä myös halaukseen."
+ },
+ "grupos": [
+  {
+   "nombre": "Kipinä keskellä päivää",
+   "nivel": "Kevyt",
+   "sub": "Viestejä, jotka kertovat, että ajattelette toisianne. Ei vielä mitään rohkeaa: vain uteliaisuutta.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Aamu",
+     "m": "Heräsin ja ensimmäinen ajatukseni olit sinä. Toisen kerron vasta illalla.",
+     "tip": "Illalla: yksi kortti <b>Läheisyys</b>-pakasta. Aloittakaa ensimmäisestä, jonka nostatte."
+    },
+    {
+     "n": 2,
+     "mom": "Keskipäivä",
+     "m": "Kysymys: mikä on kaunein asia, jonka olen koskaan tehnyt sinulle ja jota en enää muista?",
+     "tip": "Säästäkää vastaus <b>Läheisyys</b>-korttiin muistoista."
+    },
+    {
+     "n": 3,
+     "mom": "Iltapäivä",
+     "m": "Valitsin sinulle tänään yhden kortin. Näet sen vasta ruoan jälkeen. Arvaa mistä pakasta.",
+     "tip": "Jättäkää ennen ruokaa yksi kortti pöydälle kuvapuoli alaspäin. Mistä pakasta tahansa."
+    },
+    {
+     "n": 4,
+     "mom": "Matkalla",
+     "m": "Lähetä minulle yksi sana, joka kertoo, miten haluat, että kosketan sinua illalla. Vain yksi sana.",
+     "tip": "Siitä sanasta tulee illan teema: 2 korttia <b>Läheisyys</b>."
+    },
+    {
+     "n": 5,
+     "mom": "Ilta",
+     "m": "Puhelimet pois yhdeksältä. Sinä ja minä, lasillinen ja kolme korttia. Sovittu?",
+     "tip": "Kolme korttia <b>Läheisyys</b>, luette ne vuorotellen."
+    }
+   ]
+  },
+  {
+   "nombre": "Lämpötila nousee",
+   "nivel": "Lämmin",
+   "sub": "Pieniä sääntöjä ja lupauksia. Toinen odottaa iltaa koko päivän.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Aamu",
+     "m": "Näin sinut aamulla pukeutumassa ja pidättelin itseäni väkisin. Illalla ei tarvitse.",
+     "tip": "Illalla: <b>Lämmittely</b>, 3 korttia."
+    },
+    {
+     "n": 7,
+     "mom": "Keskipäivä",
+     "m": "Päivän sääntö: saat suudella minua vasta kun annan luvan. Katsotaan, kauanko kestät.",
+     "tip": "Illalla: 2 korttia <b>Lämmittely</b> – suudelma vain luvalla."
+    },
+    {
+     "n": 8,
+     "mom": "Iltapäivä",
+     "m": "Valitse: lämmin vai kylmä? Saat illalla tietää, miksi kysyn.",
+     "tip": "Vastaus päättää illan tunnelman: 3 korttia <b>Lämmittely</b>."
+    },
+    {
+     "n": 10,
+     "mom": "Ilta",
+     "m": "Illalla peitän silmäsi. Loput sinä… no, et näe niitä.",
+     "tip": "Huivi tai unimaski riittää. 2 korttia <b>Lämmittely</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Vähän kiusoittelua",
+   "nivel": "Lämmin",
+   "sub": "Arvoituksia, numeroita ja jotain, mitä ei vielä saa nähdä. Halua ilman kiirettä.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Aamu",
+     "m": "Näin sinusta unta yöllä. Kerron sen kolmessa osassa. Ensimmäinen osa: emme olleet kotona.",
+     "tip": "Kertokaa toinen ja kolmas osa illalla, yhden <b>Läheisyys</b>-kortin kanssa."
+    },
+    {
+     "n": 12,
+     "mom": "Keskipäivä",
+     "m": "Anna itsellesi numero yhdestä kymmeneen: kuinka paljon kaipaat minua nyt? Rehellisesti.",
+     "tip": "Illalla aloitatte numerostanne: 3 korttia <b>Lämmittely</b>."
+    },
+    {
+     "n": 13,
+     "mom": "Iltapäivä",
+     "m": "Minulla on tänään päällä jotain, mitä et ole ennen nähnyt. Arvaa mitä. Näet sen vasta illalla.",
+     "tip": "Jotain uutta ja 2 korttia <b>Lämmittely</b>."
+    },
+    {
+     "n": 14,
+     "mom": "Matkalla",
+     "m": "Kerro yksi kohta minussa, jossa et ole koskaan viipynyt tarpeeksi kauan.",
+     "tip": "Siitä ilta alkaa: 2 korttia <b>Lämmittely</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Kortti laukussa",
+   "nivel": "Rohkea",
+   "sub": "Mukaan tulee Kiihko-pakka. Kerrot juuri sen verran, että uteliaisuus herää.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Aamu",
+     "m": "Laukussani on yksi Kiihko-kortti. Se pysyy siellä iltaan asti. Olen jo lukenut sen.",
+     "tip": "Nostakaa aamulla yksi <b>Kiihko</b>-kortti ja antakaa kumppanin arvailla koko päivä."
+    },
+    {
+     "n": 17,
+     "mom": "Keskipäivä",
+     "m": "Illalla sinä päätät tahdin. Teen täsmälleen niin kuin sanot. Mieti sitä jo nyt.",
+     "tip": "Viestin saanut valitsee 2 korttia <b>Kiihko</b>."
+    },
+    {
+     "n": 18,
+     "mom": "Iltapäivä",
+     "m": "Kolme sanaa siitä, mitä haluan kanssasi illalla. Ensimmäinen sana: hitaasti.",
+     "tip": "Lähettäkää toinen sana neljältä ja kolmas kuudelta."
+    },
+    {
+     "n": 19,
+     "mom": "Matkalla",
+     "m": "Minulla on vielä tunnin matka. Käytä se kuvittelemalla, mitä sen jälkeen tapahtuu.",
+     "tip": "Yksi kortti <b>Kiihko</b> ja yksi <b>Asennot</b>, sinä valitset."
+    },
+    {
+     "n": 20,
+     "mom": "Ilta",
+     "m": "Kumpi luovuttaa ensin, häviää. Ja häviäjä saa valita.",
+     "tip": "Pieni vedonlyönti yhdellä <b>Kiihko</b>-kortilla. Voittaja nostaa <b>Asennot</b>-pakasta."
+    }
+   ]
+  },
+  {
+   "nombre": "Toiset roolit",
+   "nivel": "Rohkea",
+   "sub": "Hotellisääntöjä, peilejä ja Asennot-kortteja. Leikkisää, mutta selvästi sovittua.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Aamu",
+     "m": "Tänään hotellisäännöt: kukaan ei kysy töistä, kukaan ei katso puhelinta. Huone kymmeneltä.",
+     "tip": "Olkaa kuin näkisitte toisenne ensimmäistä kertaa. 2 korttia <b>Kiihko</b>."
+    },
+    {
+     "n": 23,
+     "mom": "Iltapäivä",
+     "m": "Kyllä, ei vai ehkä: kokeillaanko illalla jotain uutta?",
+     "tip": "Jos vastaatte \"kyllä\" tai \"ehkä\": puhukaa ensin yhden <b>Läheisyys</b>-kortin kanssa."
+    },
+    {
+     "n": 25,
+     "mom": "Ilta",
+     "m": "Otin viisi korttia Asennot-pakasta. Sinä hylkäät yhden. Minä valitsen lopuista.",
+     "tip": "Viisi korttia <b>Asennot</b>: teille jää neljä."
+    }
+   ]
+  },
+  {
+   "nombre": "Ilta alkaa nyt",
+   "nivel": "Kuuma",
+   "sub": "Kuumimmat viestit. Vain jos molemmat haluavat – ja aina turvasanan kanssa.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Aamu",
+     "m": "Illalla haluan jotain, mitä emme ole tehneet pitkään aikaan. Arvaa mitä. Sinulla on aikaa iltaan.",
+     "tip": "Yksi kortti jokaisesta pakasta: <b>Läheisyys, Lämmittely, Kiihko, Asennot</b>."
+    },
+    {
+     "n": 27,
+     "mom": "Keskipäivä",
+     "m": "Illalla ei kaikkea kerralla. Haluan saada sinut odottamaan, kunnes et enää kestä.",
+     "tip": "Hitaasti ja tauoin: 2 korttia <b>Kiihko</b>."
+    },
+    {
+     "n": 28,
+     "mom": "Iltapäivä",
+     "m": "Illan suunnitelmassani on kolme osaa eikä yhtään taukoa. Ensimmäinen alkaa jo ovelta.",
+     "tip": "3 korttia <b>Lämmittely</b>, 2 <b>Kiihko</b>, 1 <b>Asennot</b>: tässä järjestyksessä."
+    },
+    {
+     "n": 29,
+     "mom": "Matkalla",
+     "m": "Olen melkein perillä. Jätä ovi auki ja valot pois.",
+     "tip": "Yksi <b>Kiihko</b>-kortti – turvasana sovittuna etukäteen."
+    },
+    {
+     "n": 30,
+     "mom": "Ilta",
+     "m": "Illalla sinä valitset kortit. Sanon kyllä kaikelle – paitsi jos sanon turvasanamme.",
+     "tip": "Valitset vapaasti kaikista pakoista. Lopettakaa yhdellä <b>Läheisyys</b>-kortilla."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} treffit",
+  "hecha": "Tehty",
+  "marcar": "Merkitse tehdyksi",
+  "proxima": "Seuraavat treffit",
+  "n_cupones": "{n} kuponkia",
+  "canjear": "Lunasta",
+  "canjeado": "Lunastettu",
+  "deshacer": "Kumoa",
+  "n_mensajes": "{n} viestiä",
+  "copiar": "Kopioi",
+  "copiado": "Kopioitu",
+  "enviado": "Lähetetty",
+  "progreso": "tehty"
+ }
+}

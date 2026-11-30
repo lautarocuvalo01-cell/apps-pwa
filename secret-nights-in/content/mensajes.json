@@ -1,0 +1,262 @@
+{
+ "titulo": "Spicy Messages",
+ "sub": "Desire starts in the daytime",
+ "intro": {
+  "h1": "Desire starts in the daytime",
+  "lead": "",
+  "p": [
+   "Most couples use their phones to sort things out: who's getting groceries, what time will you be home. These 26 messages turn it into something else: a secret channel where desire builds slowly all day, towards an evening you both look forward to.",
+   "Each message tells you which Secret Nights deck fits that evening. The message becomes a promise – and the card keeps it."
+  ],
+  "box_t": "How it works",
+  "box": [
+   "Pick a message, copy it or make it completely your own. Take turns: one day one of you sends, the next day the other.",
+   "The messages build from <b>soft</b> to <b>hot</b>. Start at the beginning, or pick what fits your mood.",
+   "In the evening, grab the cards that go with the message."
+  ],
+  "small": "For adults only (18+) in consensual relationships. You both choose to take part and either of you can pause at any time. What you send each other stays between the two of you. This guide never asks for explicit photos."
+ },
+ "reglas": {
+  "h1": "The agreements",
+  "lead": "Clear agreements let you both relax and play. Talk them through before the first message.",
+  "pasos": [
+   [
+    "Both say yes.",
+    "You play this together. Nobody starts without the other agreeing."
+   ],
+   [
+    "Safe moments.",
+    "Agree when nothing spicy gets sent: meetings, family visits, behind the wheel."
+   ],
+   [
+    "A ‘not right now’ emoji.",
+    "Pick one that means ‘I love this, but I can't reply now’. That way nobody feels pressure to answer straight away."
+   ],
+   [
+    "A pause word.",
+    "If something doesn't feel right, either of you sends the pause word and the tone drops right away. No questions; you talk about it at home."
+   ],
+   [
+    "What's sent stays yours.",
+    "Never forward anything, never save it in shared albums or on a work phone."
+   ]
+  ],
+  "oro": "A message is an invitation, never an obligation. The evening can always end with a cuddle."
+ },
+ "grupos": [
+  {
+   "nombre": "A spark in the daytime",
+   "nivel": "Soft",
+   "sub": "Messages that show you're thinking of each other. Nothing explicit yet: just curiosity.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Morning",
+     "m": "I woke up and the first thing I thought about was you. The second thing I'll only tell you later.",
+     "tip": "Later: one card from <b>10,000 Secrets</b>. Start with the sweetest one you find."
+    },
+    {
+     "n": 2,
+     "mom": "Lunch",
+     "m": "Quick question: what's the nicest thing I've ever done for you that I don't even remember?",
+     "tip": "Save the answer for a card from <b>10,000 Secrets</b>."
+    },
+    {
+     "n": 3,
+     "mom": "Afternoon",
+     "m": "I picked a card for you today. You only get it after dinner. Guess which deck.",
+     "tip": "Before dinner, place one card face down on the table. Any deck."
+    },
+    {
+     "n": 4,
+     "mom": "On the way",
+     "m": "Send me one word that describes how you want to be touched later. Just one word.",
+     "tip": "That word becomes the theme of your first <b>Foreplay</b> card."
+    },
+    {
+     "n": 5,
+     "mom": "Evening",
+     "m": "Phones away at nine. You, me, a glass and three cards. Deal?",
+     "tip": "Three cards from <b>10,000 Secrets</b>, read them out in turns."
+    }
+   ]
+  },
+  {
+   "nombre": "The temperature rises",
+   "nivel": "Warm",
+   "sub": "Little rules and promises. Your partner will look forward to the evening all day.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Morning",
+     "m": "I watched you get dressed this morning and I really had to hold back. Later I won't have to.",
+     "tip": "Later: <b>Foreplay</b>, 3 cards."
+    },
+    {
+     "n": 7,
+     "mom": "Lunch",
+     "m": "Rule for today: you can only kiss me when I say so. Let's see how long you last.",
+     "tip": "Play one <b>Foreplay</b> card where only one of you leads."
+    },
+    {
+     "n": 8,
+     "mom": "Afternoon",
+     "m": "Choose: warm or cold? You'll find out later why I'm asking.",
+     "tip": "The answer sets the mood of your <b>Foreplay</b> cards."
+    },
+    {
+     "n": 10,
+     "mom": "Evening",
+     "m": "Later I'm going to cover your eyes. The rest you'll… well, not see.",
+     "tip": "Draw a <b>Foreplay</b> card with eyes closed. A scarf or sleep mask is enough."
+    }
+   ]
+  },
+  {
+   "nombre": "Teasing is allowed",
+   "nivel": "Warm",
+   "sub": "Riddles, ratings and something they can't see yet. Building desire, no rush.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Morning",
+     "m": "I dreamed about you last night. I'll tell you in three parts. Part one: we weren't at home.",
+     "tip": "Tell parts two and three later, over a card from <b>10,000 Secrets</b>."
+    },
+    {
+     "n": 12,
+     "mom": "Lunch",
+     "m": "Rate yourself from 1 to 10: how much do you want me right now? Be honest.",
+     "tip": "Later: 2 cards from <b>Foreplay</b>."
+    },
+    {
+     "n": 13,
+     "mom": "Afternoon",
+     "m": "I'm wearing something today you haven't seen yet. Guess what. You only get to see it later.",
+     "tip": "Something new on (or off) for 2 cards from <b>Foreplay</b>."
+    },
+    {
+     "n": 14,
+     "mom": "On the way",
+     "m": "Tell me one place you've never lingered long enough.",
+     "tip": "That's where your first <b>Foreplay</b> card starts."
+    }
+   ]
+  },
+  {
+   "nombre": "A card in your bag",
+   "nivel": "Daring",
+   "sub": "The Action deck joins in. You say just enough to keep them curious.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Morning",
+     "m": "There's a card from the Action deck in my bag. It stays there until later. I've already read it.",
+     "tip": "Draw one <b>Action</b> card in the morning and let your partner guess all day."
+    },
+    {
+     "n": 17,
+     "mom": "Lunch",
+     "m": "Later you set the pace. I'll do exactly what you say. Start thinking about it.",
+     "tip": "One <b>Action</b> card where your partner sets the rhythm."
+    },
+    {
+     "n": 18,
+     "mom": "Afternoon",
+     "m": "Three words that describe what I want with you later. Word one: slowly.",
+     "tip": "Send word two at four o'clock and word three at six."
+    },
+    {
+     "n": 19,
+     "mom": "On the way",
+     "m": "I'm still an hour away. Use that hour to imagine what happens next.",
+     "tip": "One card from <b>Action</b> and one from <b>Poses</b>, you choose."
+    },
+    {
+     "n": 20,
+     "mom": "Evening",
+     "m": "Whoever gives in first, loses. And whoever loses picks the next card.",
+     "tip": "One <b>Action</b> card. The winner draws from <b>Poses</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "New roles",
+   "nivel": "Daring",
+   "sub": "Hotel rules, mirrors and poses. Playful, but with a clear agreement.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Morning",
+     "m": "Hotel rules today: nobody asks about work, nobody checks their phone. Room at ten.",
+     "tip": "Pretend you're meeting for the first time, then 2 <b>Action</b> cards."
+    },
+    {
+     "n": 23,
+     "mom": "Afternoon",
+     "m": "Yes, no or maybe: try something new later?",
+     "tip": "On ‘yes’ or ‘maybe’: first open a card from <b>10,000 Secrets</b> and talk about it."
+    },
+    {
+     "n": 25,
+     "mom": "Evening",
+     "m": "I've taken five cards from Poses. You get to throw one away. I choose from the rest.",
+     "tip": "Five cards from <b>Poses</b>: you keep four."
+    }
+   ]
+  },
+  {
+   "nombre": "The evening starts now",
+   "nivel": "Hot",
+   "sub": "The hottest messages. Only if you both feel like it – and always with a safe word.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Morning",
+     "m": "Later I want something we haven't done in a long time. You get to guess what. You have until tonight.",
+     "tip": "One card from every deck: <b>10,000 Secrets, Foreplay, Action, Poses</b>."
+    },
+    {
+     "n": 27,
+     "mom": "Lunch",
+     "m": "Not everything at once later. I want to make you wait until you can barely stand it.",
+     "tip": "<b>Action</b>, 2 cards, as slowly as you can."
+    },
+    {
+     "n": 28,
+     "mom": "Afternoon",
+     "m": "My plan for later has three parts and no break. Part one starts at the front door.",
+     "tip": "3 cards <b>Foreplay</b>, 2 <b>Action</b>, 1 <b>Poses</b>: in that order."
+    },
+    {
+     "n": 29,
+     "mom": "On the way",
+     "m": "Almost there. Leave the door open and the lights off.",
+     "tip": "One <b>Action</b> card, with your safe word agreed beforehand."
+    },
+    {
+     "n": 30,
+     "mom": "Evening",
+     "m": "You pick the cards later. I say yes to everything – unless I say our safe word.",
+     "tip": "Choose freely from every deck. Finish with one card from <b>10,000 Secrets</b>."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} dates",
+  "hecha": "Done",
+  "marcar": "Mark as done",
+  "proxima": "Next date",
+  "n_cupones": "{n} coupons",
+  "canjear": "Redeem",
+  "canjeado": "Redeemed",
+  "deshacer": "Undo",
+  "n_mensajes": "{n} messages",
+  "copiar": "Copy",
+  "copiado": "Copied",
+  "enviado": "Sent",
+  "progreso": "done"
+ }
+}

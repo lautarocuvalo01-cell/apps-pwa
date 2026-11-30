@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 salaista yötä",
+   "lema": "Vuosi, joka on teidän",
+   "n_txt": "52 treffit",
+   "precio": "34,90 €",
+   "tachado": "119,90 €",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Kuumat viestit",
+   "lema": "Halu alkaa jo aamulla",
+   "n_txt": "26 viestiä",
+   "precio": "9,90 €",
+   "tachado": "34,90 €",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Rakkauskupongit",
+   "lema": "24 kuponkia lunastettavaksi yhdessä",
+   "n_txt": "24 kuponkia",
+   "precio": "9,90 €",
+   "tachado": "34,90 €",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10 000 salaisuutta",
    "precio": "5,90 €",

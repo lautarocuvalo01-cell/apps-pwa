@@ -22,6 +22,10 @@ KEG = HOME / 'cerebro/_staging/kegel-upsell'
 PORTERO = json.loads((HOME / 'herramientas/portero-app/tiendas.json').read_text())
 NST = json.loads((NS / 'tiendas.json').read_text())
 KLINKS = json.loads((HOME / 'herramientas/kegel/links-kegel.json').read_text())
+EXT = HOME / 'cerebro/_staging/app-propia/extras-pwa'   # 52 noches / mensajes / cupones (ensamblar.py -> final/, precios.json)
+EXT_PRE = json.loads((EXT / 'precios.json').read_text())
+MANIF = {x['product_id']: x['archivo_nuevo'] for x in json.loads((HOME / 'cerebro/_staging/mockups-upsells-3011/manifiesto.json').read_text())}
+MODULOS = [('noches52', 'calendario', 'n_citas', '52'), ('mensajes', 'mensajes', 'n_mensajes', '✉'), ('cupones', 'cupones', 'n_cupones', '♥')]
 TXT = json.loads((MOTOR.parent / 'textos_pwa.json').read_text())
 PILOTO = RAIZ / 'geheime-nachten'
 MAZOS4 = ['secretos', 'sincensura', 'afterdark', 'sinlimites']
@@ -110,6 +114,29 @@ def mock_pack(portadas, titulos, marca):
         inner = f'<img src="{p}">' if p else tapa_css(t, marca)
         out.append(f'<div class="lib" style="width:250px;height:375px;top:{170 + abs(off) * 14:.0f}px;transform:translateX(calc(-50% + {off * 105:.0f}px)) rotate({off * 8:.0f}deg);z-index:{10 - int(abs(off) * 2)}">{inner}<div class="lom"></div></div>')
     return html_mock(''.join(out))
+
+
+def mock_modulo(titulo, sub, sello):
+    return html_mock(f'<div class="lib">{tapa_css(titulo, "", sub)}<div class="lom"></div></div>',
+                     f'<div class="sello">{sello}</div><style>.tapa h1{{font-size:{34 if len(titulo) > 16 else 40}px;overflow-wrap:normal;word-break:normal;hyphens:manual}}.tapa p{{font-size:20px}}</style>')
+
+
+def modulos(aid, lang):
+    """mazos extra de contenido: (entradas de config, {ruta: contenido})"""
+    pre = EXT_PRE.get(aid, {})
+    ents, cont = [], {}
+    for mid, tipo, kn, sello in MODULOS:
+        f = EXT / f'final/{lang}-{mid}.json'
+        if not f.exists():
+            continue
+        c = json.loads(f.read_text())
+        p = pre.get(mid, {})
+        lema = c.get('sub') if mid != 'cupones' else c.get('sub')
+        ents.append({'id': mid, 'tipo': tipo, 'nombre': c['titulo'], 'lema': lema, 'n_txt': c['ui'][kn].replace('{n}', str(c['n'])),
+                     'precio': p.get('precio', ''), 'tachado': p.get('tachado', ''), 'link_pago': p.get('link_pago', ''), 'contenido': f'content/{mid}.json',
+                     'mock': f'assets/mock-{mid}.jpg', '_sello': str(c['n']), '_mock_img': MANIF.get(p.get('product_id', ''), '')})
+        cont[f'content/{mid}.json'] = {k: v for k, v in c.items() if not k.startswith('_')}
+    return ents, cont
 
 
 def mock_kegel(titulo, sub):
@@ -215,7 +242,7 @@ def armar(key, con_mock=True):
         (dest / sub).mkdir(exist_ok=True)
     if piloto:
         cfg = json.loads((dest / 'config/pecado-nl.json').read_text())
-        cfg['mazos'] = [m for m in cfg['mazos'] if m['id'] != 'kegel']
+        cfg['mazos'] = [m for m in cfg['mazos'] if m['id'] not in ('kegel', 'noches52', 'mensajes', 'cupones')]
         for k in UI_GATE:
             cfg['ui'].setdefault(k, tx[k])
     else:
@@ -249,14 +276,22 @@ def armar(key, con_mock=True):
     for m in cfg['mazos']:
         m.setdefault('mock', f'assets/mock-{m["id"]}.jpg')
     cfg['mazos'].insert(0, kegel)
+    mods, mcont = modulos(aid, lang)
+    extra_mock = {m['id']: (m.pop('_sello'), m.pop('_mock_img')) for m in mods}
+    cfg['mazos'][1:1] = mods
     dump(dest / f'config/{aid}.json', cfg)
     dump(dest / 'content/kegel.json', kc)
+    for ruta, v in mcont.items():
+        dump(dest / ruta, v)
     # mockups
     trabajos = []
     if con_mock:
         for m in cfg['mazos']:
             out = str(dest / m['mock'])
-            if m['id'] == 'kegel':
+            if m['id'] in extra_mock:
+                sello, im = extra_mock[m['id']]
+                trabajos.append({'img': im, 'out': out} if im and Path(im).exists() else {'html': mock_modulo(m['nombre'], m.get('lema', ''), sello), 'out': out})
+            elif m['id'] == 'kegel':
                 png = KEG / f'mockup/{KLANG.get(lang, lang)}.png'
                 if png.exists():
                     trabajos.append({'img': str(png), 'out': out})
@@ -283,12 +318,12 @@ def armar(key, con_mock=True):
     dump(dest / 'manifest.webmanifest', {'id': './', 'name': cfg['marca'], 'short_name': cfg['marca'], 'lang': lc, 'start_url': './', 'scope': './', 'display': 'standalone',
                                           'background_color': '#0f0a0c', 'theme_color': '#0f0a0c',
                                           'icons': [{'src': f'icons/icon-{s}.png', 'sizes': f'{s}x{s}', 'type': 'image/png', 'purpose': 'any maskable'} for s in [192, 512]]})
-    version = hashlib.sha256(b''.join((dest / p).read_bytes() for p in ['engine.js', 'pwa.css', f'config/{aid}.json', cfg['contenido'], 'content/kegel.json'])).hexdigest()[:8]
+    version = hashlib.sha256(b''.join((dest / p).read_bytes() for p in ['engine.js', 'pwa.css', f'config/{aid}.json', cfg['contenido'], 'content/kegel.json'] + list(mcont))).hexdigest()[:8]
     shell = ['./', './index.html', './app.js', './engine.js', './legacy.css', './pwa.css', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png',
-             f'./config/{aid}.json', './' + cfg['contenido'], './content/kegel.json'] + [f'./assets/p{n}.png' for n in range(58, 74)] + ['./' + m['mock'] for m in cfg['mazos']]
+             f'./config/{aid}.json', './' + cfg['contenido'], './content/kegel.json'] + ['./' + r for r in mcont] + [f'./assets/p{n}.png' for n in range(58, 74)] + ['./' + m['mock'] for m in cfg['mazos']]
     sw = (MOTOR / 'sw.js').read_text().replace('__CACHE__', f'pwa-{aid}-{version}').replace('__PREFIJO__', f'pwa-{aid}-').replace('__SHELL__', json.dumps(shell))
     (dest / 'sw.js').write_text(sw)
-    print(f'{key} -> {carpeta}/ id={aid} lang={lang} mazos={[m["id"] for m in cfg["mazos"]]} kegel={"STUB" if stub else "ok"} precio_kegel={kegel["precio"] or "-"}')
+    print(f'{key} -> {carpeta}/ id={aid} lang={lang} mazos={[m["id"] for m in cfg["mazos"]]} kegel={"STUB" if stub else "ok"} modulos={[(m["id"], m["precio"]) for m in mods]} precio_kegel={kegel["precio"] or "-"}')
     return {'tienda': key, 'carpeta': carpeta, 'id': aid, 'sal': cfg['sal'], 'mazos': [m['id'] for m in cfg['mazos']], 'kegel_stub': stub}
 
 

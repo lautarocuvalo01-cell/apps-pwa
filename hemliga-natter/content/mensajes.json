@@ -1,0 +1,262 @@
+{
+ "titulo": "Heta meddelanden",
+ "sub": "Längtan börjar redan på dagen",
+ "intro": {
+  "h1": "Längtan börjar redan på dagen",
+  "lead": "",
+  "p": [
+   "Oftast använder par mobilen till att planera: vem handlar, när kommer du hem. De här 26 meddelandena gör något annat av den: en hemlig kanal där längtan växer långsamt hela dagen, fram till en kväll som ni båda ser fram emot.",
+   "Vid varje meddelande står vilken kortlek från Hemliga Nätter som passar den kvällen. Så blir meddelandet ett löfte – och kortet infriandet."
+  ],
+  "box_t": "Så funkar det",
+  "box": [
+   "Välj ett meddelande, kopiera det eller gör det helt till ditt eget. Turas om: ena dagen skickar den ena, nästa dag den andra.",
+   "Meddelandena går från <b>mjukt</b> till <b>hett</b>. Börja från början eller välj det som passar ert humör.",
+   "På kvällen tar ni fram korten som hör till meddelandet."
+  ],
+  "small": "Endast för vuxna (18+) i ett förhållande med ömsesidigt samtycke. Ni väljer båda att vara med och vem som helst kan alltid pausa. Det ni skickar till varandra stannar mellan er två. Den här guiden ber aldrig om nakenbilder."
+ },
+ "reglas": {
+  "h1": "Överens- kommelserna",
+  "lead": "Med tydliga överenskommelser kan ni båda slappna av och leka. Prata igenom dem före det första meddelandet.",
+  "pasos": [
+   [
+    "Båda säger ja.",
+    "Ni spelar det här tillsammans. Ingen börjar utan att den andra har sagt ja."
+   ],
+   [
+    "Trygga stunder.",
+    "Kom överens om när inget hett skickas: möten, släktbesök, bakom ratten."
+   ],
+   [
+    "En ”inte nu”-emoji.",
+    "Välj en som betyder: ”jag älskar det, men jag kan inte svara nu”. Då känner ingen press att svara direkt."
+   ],
+   [
+    "Ett pausord.",
+    "Känns något fel skickar någon av er pausordet och tonen går direkt ner. Utan frågor; ni pratar om det hemma."
+   ],
+   [
+    "Det som skickas är ert.",
+    "Inget vidarebefordras, inget sparas i delade album eller på en jobbtelefon."
+   ]
+  ],
+  "oro": "Ett meddelande är en inbjudan, aldrig ett krav. På kvällen får leken också sluta med en kram."
+ },
+ "grupos": [
+  {
+   "nombre": "En gnista mitt på dagen",
+   "nivel": "Mjukt",
+   "sub": "Meddelanden som visar att ni tänker på varandra. Inget vågat än: bara nyfikenhet.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Morgon",
+     "m": "Jag vaknade och det första jag tänkte på var du. Det andra berättar jag först ikväll.",
+     "tip": "Ikväll: ett kort ur kortleken <b>Intimitet</b>. Börja med det första ni drar."
+    },
+    {
+     "n": 2,
+     "mom": "Lunch",
+     "m": "En fråga: vad är det finaste jag har gjort för dig, som jag själv har glömt?",
+     "tip": "Spara svaret till ett kort ur <b>Intimitet</b> som handlar om minnen."
+    },
+    {
+     "n": 3,
+     "mom": "Eftermiddag",
+     "m": "Jag har valt ut ett kort åt dig idag. Du får se det först efter maten. Gissa vilken kortlek.",
+     "tip": "Lägg ett kort upp och ner på bordet före maten. Valfri kortlek."
+    },
+    {
+     "n": 4,
+     "mom": "På väg",
+     "m": "Skicka ett ord som beskriver hur du vill bli berörd ikväll. Bara ett ord.",
+     "tip": "Det ordet blir kvällens tema: 2 kort ur <b>Intimitet</b>."
+    },
+    {
+     "n": 5,
+     "mom": "Kväll",
+     "m": "Mobilerna bort klockan nio. Du och jag, ett glas och tre kort. Deal?",
+     "tip": "Tre kort ur <b>Intimitet</b>, läs dem högt i tur och ordning."
+    }
+   ]
+  },
+  {
+   "nombre": "Temperaturen stiger",
+   "nivel": "Varmt",
+   "sub": "Små regler och löften. Den andra kommer att längta till kvällen hela dagen.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Morgon",
+     "m": "Jag såg dig klä på dig i morse och fick verkligen hålla igen. Ikväll behöver jag inte det.",
+     "tip": "Ikväll: <b>Uppvärmning</b>, 3 kort."
+    },
+    {
+     "n": 7,
+     "mom": "Lunch",
+     "m": "Dagens regel: du får bara kyssa mig när jag säger till. Jag är nyfiken på hur länge du håller ut.",
+     "tip": "Ikväll: 2 kort ur <b>Uppvärmning</b> – kyss bara med lov."
+    },
+    {
+     "n": 8,
+     "mom": "Eftermiddag",
+     "m": "Välj: varmt eller kallt? Du får veta ikväll varför jag frågar.",
+     "tip": "Svaret bestämmer kvällens stämning: 3 kort ur <b>Uppvärmning</b>."
+    },
+    {
+     "n": 10,
+     "mom": "Kväll",
+     "m": "Ikväll blundar du. Resten får du… ja, inte se.",
+     "tip": "En sjal eller en sovmask räcker. 2 kort ur <b>Uppvärmning</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Lite retas får man",
+   "nivel": "Varmt",
+   "sub": "Gåtor, siffror och något man inte får se än. Bygg längtan utan brådska.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Morgon",
+     "m": "Jag drömde om dig i natt. Jag berättar i tre delar. Del ett: vi var inte hemma.",
+     "tip": "Berätta del två och tre ikväll, till ett kort ur <b>Intimitet</b>."
+    },
+    {
+     "n": 12,
+     "mom": "Lunch",
+     "m": "Ge dig själv en siffra från 1 till 10: hur mycket längtar du efter mig just nu? Var ärlig.",
+     "tip": "Ikväll börjar ni från era siffror: 3 kort ur <b>Uppvärmning</b>."
+    },
+    {
+     "n": 13,
+     "mom": "Eftermiddag",
+     "m": "Jag har på mig något idag som du aldrig har sett. Gissa vad. Du får se det först ikväll.",
+     "tip": "Något nytt till 2 kort ur <b>Uppvärmning</b>."
+    },
+    {
+     "n": 14,
+     "mom": "På väg",
+     "m": "Säg ett ställe där du aldrig har stannat tillräckligt länge hos mig.",
+     "tip": "Där börjar kvällen: 2 kort ur <b>Uppvärmning</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Ett kort i väskan",
+   "nivel": "Vågat",
+   "sub": "Kortleken Action kommer in. Du säger precis så mycket att den andra blir nyfiken.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Morgon",
+     "m": "Jag har ett kort ur Action i väskan. Det ligger kvar där till ikväll. Jag har redan läst det.",
+     "tip": "Dra ett kort ur <b>Action</b> i morse och låt din partner gissa hela dagen."
+    },
+    {
+     "n": 17,
+     "mom": "Lunch",
+     "m": "Ikväll bestämmer du tempot. Jag gör precis som du säger. Fundera redan nu.",
+     "tip": "Ikväll: 2 kort ur <b>Action</b>, du läser upp dem."
+    },
+    {
+     "n": 18,
+     "mom": "Eftermiddag",
+     "m": "Tre ord som beskriver vad jag vill med dig ikväll. Ord ett: långsamt.",
+     "tip": "Skicka ord två klockan fyra och ord tre klockan sex."
+    },
+    {
+     "n": 19,
+     "mom": "På väg",
+     "m": "Jag har en timme kvar. Använd den timmen till att föreställa dig vad som händer sen.",
+     "tip": "Ett kort ur <b>Action</b> och ett ur <b>Ställningar</b>, du väljer."
+    },
+    {
+     "n": 20,
+     "mom": "Kväll",
+     "m": "Den som ger upp först förlorar. Och den som förlorar väljer kortet.",
+     "tip": "En minuts utmaning ur <b>Action</b>. Vinnaren drar ur <b>Ställningar</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Andra roller",
+   "nivel": "Vågat",
+   "sub": "Hotellregler, speglar och Ställningar. Lekfullt, men med en tydlig överenskommelse.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Morgon",
+     "m": "Hotellregler idag: ingen frågar om jobbet, ingen tittar i mobilen. Rummet klockan tio.",
+     "tip": "Låtsas att ni ses för första gången. 2 kort ur <b>Action</b>."
+    },
+    {
+     "n": 23,
+     "mom": "Eftermiddag",
+     "m": "Ja, nej eller kanske: prova något nytt ikväll?",
+     "tip": "Vid ”ja” eller ”kanske”: börja med ett kort ur <b>Intimitet</b> och prata om det."
+    },
+    {
+     "n": 25,
+     "mom": "Kväll",
+     "m": "Jag har tagit fem kort ur Ställningar. Du får slänga ett. Jag väljer bland resten.",
+     "tip": "Fem kort ur <b>Ställningar</b>: ni behåller fyra."
+    }
+   ]
+  },
+  {
+   "nombre": "Kvällen börjar nu",
+   "nivel": "Hett",
+   "sub": "De hetaste meddelandena. Bara om ni båda vill – och alltid med stoppord.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Morgon",
+     "m": "Ikväll vill jag något vi inte har gjort på väldigt länge. Gissa vad. Du har på dig till ikväll.",
+     "tip": "Ett kort ur varje kortlek: <b>Intimitet, Uppvärmning, Action, Ställningar</b>."
+    },
+    {
+     "n": 27,
+     "mom": "Lunch",
+     "m": "Ikväll inte allt på en gång. Jag vill att du ska vänta tills du nästan inte står ut.",
+     "tip": "Ikväll: 2 kort ur <b>Action</b>, långsamt."
+    },
+    {
+     "n": 28,
+     "mom": "Eftermiddag",
+     "m": "Min plan för ikväll har tre delar och ingen paus. Del ett börjar redan vid ytterdörren.",
+     "tip": "3 kort <b>Uppvärmning</b>, 2 <b>Action</b>, 1 <b>Ställningar</b>: i den ordningen."
+    },
+    {
+     "n": 29,
+     "mom": "På väg",
+     "m": "Jag är snart hemma. Lämna dörren öppen och släck lampan.",
+     "tip": "2 kort ur <b>Action</b> – med ert stoppord avtalat innan."
+    },
+    {
+     "n": 30,
+     "mom": "Kväll",
+     "m": "Ikväll väljer du korten. Jag säger ja till allt – utom om jag säger vårt stoppord.",
+     "tip": "Du väljer fritt ur alla kortlekar. Avsluta med ett kort ur <b>Intimitet</b>."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} dejter",
+  "hecha": "Klar",
+  "marcar": "Markera som klar",
+  "proxima": "Nästa dejt",
+  "n_cupones": "{n} kuponger",
+  "canjear": "Lös in",
+  "canjeado": "Inlöst",
+  "deshacer": "Ångra",
+  "n_mensajes": "{n} meddelanden",
+  "copiar": "Kopiera",
+  "copiado": "Kopierat",
+  "enviado": "Skickat",
+  "progreso": "klara"
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "titulo": "52 Gizli Gece",
+ "sub": "Size ait bir yıl",
+ "intro": {
+  "h1": "Size ait bir yıl",
+  "lead": "Bir ilişki tek bir büyük anla kurulmaz. Her hafta birbirinize ayırdığınız zamanla kurulur.",
+  "p": "Bu program size bir yıl boyunca her hafta bir akşam veriyor. Pahalı restoranlar yok, karmaşık planlar yok: randevuların çoğu evde ya da yakınlarda geçiyor ve hepsinin amacı aynı: birbirinize yeniden tüm dikkatinizi vermek.",
+  "box_t": "Nasıl kullanılır",
+  "box": [
+   "Haftada sabit bir akşam seçin ve takvime asla kaçırmayacağınız bir randevu gibi yazın.",
+   "Sırayla planlayın: biriniz tek haftaları, diğeriniz çift haftaları alsın.",
+   "Sıra sadece bir öneri. Başka bir hafta havaya ya da ruh halinize daha uygunsa yer değiştirin.",
+   "Her randevudan sonra haftayı işaretleyin ve nasıl hissettiğinizi anlatan bir kelime saklayın."
+  ],
+  "small": "Sadece yetişkinler için (18+), karşılıklı rızaya dayanan ilişkilerde. Her fikir isteğe bağlıdır ve ikiniz de her zaman hayır diyebilirsiniz."
+ },
+ "semana": "{n}. hafta",
+ "estaciones": [
+  {
+   "nombre": "İlkbahar",
+   "sub": "Yeniden başlamak. İlk haftalar: hatırlamak, birbirinizi yeniden keşfetmek ve haftada sadece size ait bir akşama alışmak.",
+   "semanas": [
+    [
+     "Yeniden ilk randevu",
+     "İlk randevunuzdaki gibi giyinin, aynı yere (ya da benzerine) gidin ve o gün birbiriniz hakkında gerçekten ne düşündüğünüzü anlatın."
+    ],
+    [
+     "Telefonsuz akşam yemeği",
+     "Telefonlar bir kutuda, masada mumlar. Her biriniz diğerine daha önce hiç sormadığı üç soru sorsun."
+    ],
+    [
+     "Salonda piknik",
+     "Yerde bir battaniye, atıştırmalıklar ve ortak bir çalma listesi. Bu akşam kanepeye oturmak yok."
+    ],
+    [
+     "Gün doğumu yürüyüşü",
+     "Erken kalkın, termosa kahve koyun ve güneşin doğuşunu birlikte izleyin."
+    ],
+    [
+     "Bir ülke pişirin",
+     "Hiç pişirmediğiniz bir mutfak seçin ve o ülkenin müziği eşliğinde birlikte hazırlayın."
+    ],
+    [
+     "Gelecek yıla bir mektup",
+     "Birbirinize 50. haftaya kadar açılmayacak bir mektup yazın. Kapatın ve saklayın."
+    ],
+    [
+     "Masaj akşamı",
+     "Yağ, loş ışık, her birinize yirmi dakika. Masaj alan sadece yön verir: daha yavaş, daha sert, tam orası."
+    ],
+    [
+     "Kâşifler",
+     "Hiç gitmediğiniz bir semt. Tekrar gelmek isteyeceğiniz gizli bir köşe bulan kazanır."
+    ],
+    [
+     "Evet öğleden sonrası",
+     "Bir öğleden sonra boyunca, makul ölçüler içinde, birbirinizin fikirlerine evet deyin."
+    ],
+    [
+     "Fotoğraf yürüyüşü",
+     "Bir saat boyunca sadece birbirinizi fotoğraflayın. Akşam en iyi kareyi seçip bastırın."
+    ],
+    [
+     "Evde dans dersi",
+     "İnternetten bir dans dersi (salsa, tango ya da vals), ardından sarılarak yavaş bir şarkı."
+    ],
+    [
+     "Yıldızları izlemek",
+     "Bir battaniye, sıcak bir içecek ve telefonda bir yıldız haritası. Bundan sonra sizin olacak bir yıldız bulun."
+    ],
+    [
+     "İlkbahar kartı",
+     "Gizli Gece'den hiç oynamadığınız bir kart çekin ve bütün akşamı ona ayırın."
+    ]
+   ]
+  },
+  {
+   "nombre": "Yaz",
+   "sub": "Macera. Uzun akşamlar, sıcak geceler ve biraz cesaret: bu haftalar birlikte maceralar yaşamak için.",
+   "semanas": [
+    [
+     "Gece yüzmesi",
+     "Bir göl, deniz ya da sadece bahçe hortumu: sıcak bir gecede serin su, sonra ikiniz için tek bir havlu."
+    ],
+    [
+     "Dondurma düellosu",
+     "Üç dondurmacı, üç top. Puan verin; kazananı seçen bir öpücük kazanır."
+    ],
+    [
+     "Gün batımında akşam yemeği",
+     "Bir tepe, bir balkon ya da bir park; basit yemekler, soğuk bir içecek ve batan güneş."
+    ],
+    [
+     "Bahçede sinema",
+     "Beyaz bir duvara ya da çarşafa bir film yansıtın, patlamış mısır ve bir battaniyeyle."
+    ],
+    [
+     "Kendi şehrinizde turist",
+     "Yerlilerin hiç görmediği yerlerle dolu bir gün. Birbirinize kartpostal gönderin."
+    ],
+    [
+     "Tam hizmet kahvaltı",
+     "Bugün biriniz her kahvaltı isteğini yerine getiren garson. Gelecek hafta yer değiştirin."
+    ],
+    [
+     "Plaj oyunları",
+     "Badminton, frizbi ya da kumdan kale. Kaybeden bu akşam masajı yapar."
+    ],
+    [
+     "Gizli randevu",
+     "Biriniz her şeyi planlar; diğeri sadece saati ve ne giyeceğini bilir."
+    ],
+    [
+     "Evde kokteyl barı",
+     "Hiç yapmadığınız iki kokteyl hazırlayın ve onlara kendi adlarınızı verin."
+    ],
+    [
+     "Yağmurda bir öpücük",
+     "Yaz fırtınası mı geliyor? İçeri koşmayın. Bir an durun ve yağmurda öpüşün."
+    ],
+    [
+     "Fotoğraf albümü akşamı",
+     "Eski fotoğraflar, hikâyeler ve kahkahalar. En sevdiğiniz ortak anıyı seçip yeniden anlatın."
+    ],
+    [
+     "Barda iki yabancı",
+     "Bu akşam birbirinizi hiç görmemiş gibi tanışın: yeni isimler, yeni hikâyeler."
+    ],
+    [
+     "Yaz gecesi",
+     "Dışarıda ya da açık bir pencerenin önünde uzun bir akşam, sadece ikiniz ve cırcır böceklerinin sesi."
+    ]
+   ]
+  },
+  {
+   "nombre": "Sonbahar",
+   "sub": "Yakınlık. Günler kısalıyor ve içeride olmak iyi geliyor: uzun sohbetler, sıcak içecekler, birlikte ağır akan akşamlar.",
+   "semanas": [
+    [
+     "Sıcak çikolatayla orman yürüyüşü",
+     "Renkli yapraklar, bir termos ve durup sadece ormanı dinlediğiniz bir bank."
+    ],
+    [
+     "İki kişilik şarap tadımı",
+     "Evde ya da bir bağda üç şarap. Hangisinin size daha çok uyduğunu yazın."
+    ],
+    [
+     "Yavaş pişen yemek",
+     "Saatler süren bir yemek. Bu arada konuşur, tadına bakarsınız ve kimsenin acelesi yoktur."
+    ],
+    [
+     "Oyun şampiyonası",
+     "Üç oyun, üç tur. Kazanan akşamın nasıl devam edeceğine karar verir."
+    ],
+    [
+     "Kitapçıda randevu",
+     "On beş dakikada birbirinize bir kitap seçin ve içine bir not yazın."
+    ],
+    [
+     "Mum ışığında banyo",
+     "Köpük, kokulu bir mum ve yumuşak bir müzik. İki kişi, hiç acele yok."
+    ],
+    [
+     "Müze ya da galeri",
+     "Her biriniz bir eser seçsin ve diğerine neden onu seçtiğini anlatsın."
+    ],
+    [
+     "Karanlıkta sorular",
+     "Işıklar kapalı, kanepede aynı battaniyenin altında sokulmuş: sadece dürüstçe cevaplanabilecek yirmi soru."
+    ],
+    [
+     "Sıfırdan pizza",
+     "Hamur, malzemeler ve bir yarışma: kimin pizzası daha güzel? En çirkinini yapan bulaşığı yıkar."
+    ],
+    [
+     "Şarkılarınızın akşamı",
+     "Her biriniz ilişkinizin hikâyesini anlatan beş şarkı getirsin ve nedenini anlatsın."
+    ],
+    [
+     "Evde spa",
+     "Yüz maskeleri, ayak banyosu, yumuşak bornozlar. Bu akşam tamamen şımartılmak için."
+    ],
+    [
+     "Üç yeni şey",
+     "Birlikte hiç yapmadığınız üç şeyi yazın ve bu akşam için birini seçin."
+    ],
+    [
+     "Kostüm akşamı",
+     "Her biriniz diğerinin seçtiği bir kıyafeti giysin. Fotoğraflar sadece sizde kalır."
+    ]
+   ]
+  },
+  {
+   "nombre": "Kış",
+   "sub": "Sıcaklık. Yılın son haftaları: battaniyeler, ışıklar, geriye bakış ve uzun süre hatırlayacağınız bir akşam.",
+   "semanas": [
+    [
+     "Battaniyeden kale",
+     "Yastıklar, battaniyeler, ışık zincirleri ve kalenin içinde bir film. Bugün kimse kanepeye oturmuyor."
+    ],
+    [
+     "Sıcak şarap ve ışıklar",
+     "Bir yılbaşı pazarında ya da ışıklı sokaklarda el ele bir yürüyüş."
+    ],
+    [
+     "Birlikte pasta",
+     "Birbiriniz için süslediğiniz kurabiyeler ya da bir pasta, gizli mesajlarla."
+    ],
+    [
+     "Soğukta yürüyüş",
+     "Bir kış gecesinde uzun bir yürüyüş, sonra battaniyenin altında sıcak bir içecek."
+    ],
+    [
+     "Küçük bir hediye",
+     "Her biriniz neredeyse hiçbir şeye mal olmayan ve ortak bir anıyı hatırlatan küçük bir şey alsın."
+    ],
+    [
+     "Yılın özeti",
+     "Yılın en güzel anı neydi? Gelecek yıl birlikte ne yaşamak istiyorsunuz? İkiniz de yazın."
+    ],
+    [
+     "Gece yarısı dilekleri",
+     "Her biriniz diğeri için bir dilek yazsın ve gece yarısı sesli okusun."
+    ],
+    [
+     "Ağır sabah",
+     "Alarm yok, pijamalarla kahvaltı ve öğlene kadar tek bir plan bile yok."
+    ],
+    [
+     "Ateş ve hayaller",
+     "Bir şömine ya da bolca mum, bir kadeh şarap ve çocukluk hayalleriniz üzerine bir sohbet."
+    ],
+    [
+     "Kaplıca",
+     "Sıcak su, soğuk hava ve ikiniz. Yakında kaplıca yok mu? Evde sıcak bir banyo da olur."
+    ],
+    [
+     "Mektup günü",
+     "6. haftanın mektuplarını açın. Birbirinize okuyun ve gelecek yıl için yenilerini yazın."
+    ],
+    [
+     "Dilek listesi akşamı",
+     "Her biriniz bu akşam için bir dilek yazsın; diğeri karşılıklı rızayla onu gerçekleştirsin."
+    ],
+    [
+     "Yılın akşamı",
+     "Son 51 haftanın en sevdiğiniz randevusunu tekrarlayın, daha da güzel."
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Bizim yılımız",
+  "small": "İlk randevudan önce doldurun ve yıl sonunda yeniden okuyun.",
+  "lineas": [
+   "Sabit randevu akşamımız",
+   "Tek haftaları kim planlıyor",
+   "Çift haftaları kim planlıyor",
+   "Bu yıl birlikte yaşamak istediğimiz üç şey",
+   "Yılın en güzel randevusu (aralıkta doldurun)"
+  ]
+ },
+ "cierre": {
+  "titulo": "İkinize güzel bir yıl",
+  "texto": "Elli iki akşam, elli iki anı. İlk randevunuzun gününü seçin ve haftaların unutulmaz bir yıla dönüşmesine izin verin."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} randevu",
+  "hecha": "Tamam",
+  "marcar": "Yapıldı olarak işaretle",
+  "proxima": "Sıradaki randevu",
+  "n_cupones": "{n} kupon",
+  "canjear": "Kullan",
+  "canjeado": "Kullanıldı",
+  "deshacer": "Geri al",
+  "n_mensajes": "{n} mesaj",
+  "copiar": "Kopyala",
+  "copiado": "Kopyalandı",
+  "enviado": "Gönderildi",
+  "progreso": "tamam"
+ }
+}

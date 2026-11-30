@@ -1,0 +1,209 @@
+{
+ "titulo": "Messages épicés",
+ "sub": "Le désir commence dans la journée",
+ "intro": {
+  "h1": "Le désir commence dans la journée",
+  "lead": "",
+  "p": [
+   "La plupart des couples utilisent leur téléphone pour s'organiser : qui fait les courses, à quelle heure tu rentres. Ces messages en font autre chose : un canal secret où le désir monte doucement toute la journée, vers une soirée que vous attendez tous les deux."
+  ],
+  "box_t": "Comment ça marche",
+  "box": [
+   "Choisissez un message, copiez-le ou faites-le complètement vôtre. Chacun son tour : un jour l'un envoie, le lendemain l'autre.",
+   "Les messages vont de <b>doux</b> à <b>brûlant</b>. Commencez au début ou choisissez selon votre humeur.",
+   "Le soir, sortez les cartes."
+  ],
+  "small": "Réservé aux adultes (18+), dans une relation consentie. Vous choisissez tous les deux de jouer et chacun peut faire une pause à tout moment. Ce que vous vous envoyez reste entre vous."
+ },
+ "reglas": {
+  "h1": "Les accords",
+  "lead": "Des accords clairs vous permettent de vous détendre et de jouer. Parlez-en avant le premier message.",
+  "pasos": [
+   [
+    "Vous dites oui tous les deux.",
+    "Vous jouez ensemble. Personne ne commence sans l'accord de l'autre."
+   ],
+   [
+    "Moments sûrs.",
+    "Convenez des moments où rien d'épicé ne s'envoie : réunions, visites en famille, au volant."
+   ],
+   [
+    "Un emoji « pas maintenant ».",
+    "Choisissez-en un qui veut dire « j'adore, mais je ne peux pas répondre ». Ainsi, personne ne se sent pressé."
+   ],
+   [
+    "Un mot pause.",
+    "Si quelque chose ne va pas, l'un de vous envoie le mot pause et le ton redescend aussitôt. Sans questions ; vous en parlez à la maison."
+   ],
+   [
+    "Ce qui est envoyé reste à vous.",
+    "Ne transférez jamais rien, ne gardez rien dans des albums partagés ni sur un téléphone de travail."
+   ]
+  ],
+  "oro": "Un message est une invitation, jamais une obligation. La soirée peut toujours finir par un câlin."
+ },
+ "grupos": [
+  {
+   "nombre": "Une étincelle dans la journée",
+   "nivel": "Doux",
+   "sub": "Des messages qui montrent que vous pensez l'un à l'autre. Rien d'osé encore : juste de la curiosité.",
+   "items": [
+    {
+     "n": 1,
+     "m": "Je me suis réveillé·e et la première chose à laquelle j'ai pensé, c'est toi. La deuxième, je te la dirai plus tard."
+    },
+    {
+     "n": 2,
+     "m": "Petite question : quelle est la plus belle chose que j'aie faite pour toi et dont je ne me souviens même pas ?"
+    },
+    {
+     "n": 3,
+     "m": "J'ai choisi une carte pour toi aujourd'hui. Tu ne l'auras qu'après le dîner. Devine de quel paquet."
+    },
+    {
+     "n": 4,
+     "m": "Envoie-moi un seul mot qui décrit comment tu veux être touché·e plus tard. Un seul mot."
+    },
+    {
+     "n": 5,
+     "m": "Téléphones rangés à neuf heures. Toi, moi, un verre et trois cartes. Ça marche ?"
+    }
+   ]
+  },
+  {
+   "nombre": "La température monte",
+   "nivel": "Chaud",
+   "sub": "De petites règles et des promesses. L'autre attendra la soirée toute la journée.",
+   "items": [
+    {
+     "n": 6,
+     "m": "Je t'ai regardé·e t'habiller ce matin et j'ai vraiment dû me retenir. Plus tard, je n'aurai pas à le faire."
+    },
+    {
+     "n": 7,
+     "m": "Règle du jour : tu ne peux m'embrasser que quand je le dis. Voyons combien de temps tu tiens."
+    },
+    {
+     "n": 8,
+     "m": "Choisis : chaud ou froid ? Tu sauras plus tard pourquoi je demande."
+    },
+    {
+     "n": 10,
+     "m": "Plus tard, je vais te couvrir les yeux. Le reste, tu ne… le verras pas."
+    }
+   ]
+  },
+  {
+   "nombre": "Taquiner est permis",
+   "nivel": "Chaud",
+   "sub": "Des devinettes, des notes et quelque chose qu'il ou elle ne peut pas encore voir. Le désir monte, sans se presser.",
+   "items": [
+    {
+     "n": 11,
+     "m": "J'ai rêvé de toi cette nuit. Je te raconte en trois parties. Première partie : on n'était pas à la maison."
+    },
+    {
+     "n": 12,
+     "m": "Donne-toi une note de 1 à 10 : à quel point tu as envie de moi, là maintenant ? Sois honnête."
+    },
+    {
+     "n": 13,
+     "m": "Je porte aujourd'hui quelque chose que tu n'as jamais vu. Devine quoi. Tu ne le verras que plus tard."
+    },
+    {
+     "n": 14,
+     "m": "Dis-moi un endroit où tu ne t'es jamais attardé·e assez longtemps."
+    }
+   ]
+  },
+  {
+   "nombre": "Une carte dans le sac",
+   "nivel": "Osé",
+   "sub": "Le paquet Action entre en jeu. Vous en dites juste assez pour garder la curiosité.",
+   "items": [
+    {
+     "n": 16,
+     "m": "Il y a une carte du paquet Action dans mon sac. Elle y reste jusqu'à plus tard. Je l'ai déjà lue."
+    },
+    {
+     "n": 17,
+     "m": "Plus tard, c'est toi qui donnes le rythme. Je fais exactement ce que tu dis. Commence à y réfléchir."
+    },
+    {
+     "n": 18,
+     "m": "Trois mots qui décrivent ce que je veux avec toi plus tard. Premier mot : lentement."
+    },
+    {
+     "n": 19,
+     "m": "Je suis encore à une heure. Profite de cette heure pour imaginer la suite."
+    },
+    {
+     "n": 20,
+     "m": "Le premier qui craque a perdu. Et celui qui perd choisit la carte suivante."
+    }
+   ]
+  },
+  {
+   "nombre": "Nouveaux rôles",
+   "nivel": "Osé",
+   "sub": "Règles d'hôtel et cartes. Ludique, mais avec un accord clair.",
+   "items": [
+    {
+     "n": 21,
+     "m": "Règles d'hôtel aujourd'hui : personne ne parle de travail, personne ne regarde son téléphone. Chambre à dix heures."
+    },
+    {
+     "n": 23,
+     "m": "Oui, non ou peut-être : essayer quelque chose de nouveau plus tard ?"
+    },
+    {
+     "n": 25,
+     "m": "J'ai pris cinq cartes du paquet Positions. Tu peux en jeter une. Je choisis parmi les autres."
+    }
+   ]
+  },
+  {
+   "nombre": "La soirée commence maintenant",
+   "nivel": "Brûlant",
+   "sub": "Les messages les plus chauds. Seulement si vous en avez envie tous les deux – et toujours avec un mot pause.",
+   "items": [
+    {
+     "n": 26,
+     "m": "Plus tard, je veux quelque chose qu'on n'a pas fait depuis longtemps. À toi de deviner quoi. Tu as jusqu'à ce soir."
+    },
+    {
+     "n": 27,
+     "m": "Pas tout d'un coup tout à l'heure. Je veux te faire attendre jusqu'à ce que tu n'en puisses presque plus."
+    },
+    {
+     "n": 28,
+     "m": "Mon plan pour plus tard a trois parties et aucune pause. La première commence à la porte d'entrée."
+    },
+    {
+     "n": 29,
+     "m": "J'arrive bientôt. Laisse la porte ouverte et la lumière éteinte."
+    },
+    {
+     "n": 30,
+     "m": "Tu choisis les cartes plus tard. Je dis oui à tout – sauf si je dis notre mot pause."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} rendez-vous",
+  "hecha": "Fait",
+  "marcar": "Marquer comme fait",
+  "proxima": "Prochain rendez-vous",
+  "n_cupones": "{n} bons",
+  "canjear": "Utiliser",
+  "canjeado": "Utilisé",
+  "deshacer": "Annuler",
+  "n_mensajes": "{n} messages",
+  "copiar": "Copier",
+  "copiado": "Copié",
+  "enviado": "Envoyé",
+  "progreso": "faits"
+ }
+}

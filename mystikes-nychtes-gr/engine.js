@@ -927,7 +927,9 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(hojaAbierta)cerr
 const ui=CONFIG.ui;
 const moneyLink=raw=>{try{const u=new URL(raw);if(u.protocol!=='https:')return '';u.searchParams.set('utm_source','app');return u.href}catch{return ''}};
 const MZ=Object.fromEntries(CONFIG.mazos.map(m=>[m.id,m]));
-const esProg=id=>MZ[id]&&MZ[id].tipo==='programa';
+const MODS=['programa','calendario','cupones','mensajes'];
+const esMod=m=>!!m&&MODS.includes(m.tipo);
+const esProg=id=>esMod(MZ[id]);
 const conocido=x=>!!(EXTRAS[x]||MZ[x]);
 const grants=ids=>{
   const result=new Set(ids.filter(conocido));
@@ -942,25 +944,25 @@ const num=s=>{let t=String(s||'').replace(/[^\d.,]/g,'');if(!t)return 0;const c=
   if(d>=0&&t.length-d-1<=2&&t.length-d-1>0){return parseFloat(t.slice(0,d).replace(/[.,]/g,'')+'.'+t.slice(d+1))}return parseFloat(t.replace(/[.,]/g,''))||0};
 const offDe=m=>{if(m.off)return m.off;const p=num(m.precio),t=num(m.tachado);return p&&t>p?Math.round((1-p/t)*100):0};
 const nombreDe=id=>(MZ[id]&&MZ[id].nombre)||(EXTRAS[id]&&EXTRAS[id].tit)||id;
-const lemaDe=m=>m.tipo==='programa'?(m.lema||ui.programa):m.incluye?`${ui.incluye||''}: ${m.incluye.map(nombreDe).join(' + ')}`:((EXTRAS[m.id]&&EXTRAS[m.id].lema)||'');
-const nDe=m=>m.tipo==='programa'?ui.programa:m.incluye?fmt(U().n_cartas,{n:m.incluye.reduce((a,i)=>a+((EXTRAS[i]&&EXTRAS[i].cartas.length)||0),0)}):fmt(U().n_cartas,{n:(EXTRAS[m.id]&&EXTRAS[m.id].cartas.length)||0});
+const lemaDe=m=>esMod(m)?(m.lema||ui.programa):m.incluye?`${ui.incluye||''}: ${m.incluye.map(nombreDe).join(' + ')}`:((EXTRAS[m.id]&&EXTRAS[m.id].lema)||'');
+const nDe=m=>esMod(m)?esc(m.n_txt||ui.programa):m.incluye?fmt(U().n_cartas,{n:m.incluye.reduce((a,i)=>a+((EXTRAS[i]&&EXTRAS[i].cartas.length)||0),0)}):fmt(U().n_cartas,{n:(EXTRAS[m.id]&&EXTRAS[m.id].cartas.length)||0});
 const img=m=>m.mock?`<img src="${esc(m.mock)}" alt="" loading="lazy" decoding="async">`:`<span class="pwa-noimg">${esc(m.nombre)}</span>`;
 function biblioteca(){
   const mios=CONFIG.mazos.filter(m=>!m.incluye&&tiene(m.id));
   if(!mios.length)return '';
-  return `<section class="pwa-lib"><h2 class="h2">${esc(ui.library||ui.shelf)}</h2><div class="pwa-lib-l">${mios.map(m=>`<button class="pwa-lib-i" ${m.tipo==='programa'?`data-prog="${esc(m.id)}"`:`data-xmazo="${esc(m.id)}"`}>
+  return `<section class="pwa-lib"><h2 class="h2">${esc(ui.library||ui.shelf)}</h2><div class="pwa-lib-l">${mios.map(m=>`<button class="pwa-lib-i" ${esMod(m)?`data-prog="${esc(m.id)}"`:`data-xmazo="${esc(m.id)}"`}>
     <span class="pwa-lib-img">${img(m)}</span><span class="pwa-lib-tx"><b>${esc(m.nombre)}</b><small>${nDe(m)}</small></span><span class="pwa-lib-cta">${esc(ui.open)} ›</span></button>`).join('')}</div></section>`;
 }
 function shelf(){
   const venta=CONFIG.mazos.filter(m=>!tiene(m.id)&&!(m.incluye&&m.incluye.some(tiene)));
-  venta.sort((a,b)=>(b.tipo==='programa')-(a.tipo==='programa'));
+  venta.sort((a,b)=>(esMod(b)-esMod(a))||((b.tipo==='programa')-(a.tipo==='programa')));
   if(!venta.length)return biblioteca();
   return biblioteca()+`<section class="pwa-shelf"><h2 class="h2">${esc(ui.shelf)}</h2><div class="pwa-decks">${venta.map(m=>{
     const link=moneyLink(m.link_pago),off=offDe(m);
     return `<article class="pwa-deck" data-deck="${esc(m.id)}"><div class="pwa-mock">${img(m)}${off?`<span class="pwa-off">-${off}%</span>`:''}${SVG.candado}</div>
       <div class="pwa-deck-tx"><h3>${esc(m.nombre)}</h3><p class="pwa-lema">${esc(lemaDe(m))}</p><p class="pwa-n">${nDe(m)}</p>
       <p class="pwa-price">${m.tachado?`<s>${esc(m.tachado)}</s>`:''}<b>${esc(m.precio||'')}</b></p>
-      ${link?`<a class="btn btn-oro pwa-buy" href="${esc(link)}" rel="noopener noreferrer">${esc(ui.buy)} →</a>`:`<button class="btn btn-linea" disabled>${esc(ui.pending)}</button>`}</div></article>`;
+      ${link?`<a class="btn btn-oro pwa-buy" href="${esc(link)}" rel="noopener noreferrer">${esc(ui.buy)} →</a>`:(esMod(m)&&m.tipo!=='programa'?'':`<button class="btn btn-linea" disabled>${esc(ui.pending)}</button>`)}</div></article>`;
   }).join('')}</div></section>`;
 }
 function vInicio(){return legacyInicio()+shelf();}
@@ -1034,9 +1036,55 @@ function engancharPrograma(){
   document.querySelectorAll('[data-dia]').forEach(b=>b.onclick=()=>{prog.dia=+b.dataset.dia;prog.pant='dia';pintar()});
   if(prog.pant==='sesion')pintarSesion();
 }
+
+/* ---------- modulos de contenido (30/11): calendario (52 noches), cupones y mensajes; progreso solo en este equipo ---------- */
+const rico=s=>esc(s).replace(/&lt;(\/?)b&gt;/g,'<$1b>').replace(/&lt;br\s*\/?&gt;/g,'<br>');
+const MU=()=>PC[prog.id].ui||{};
+const mst=(k,d)=>store.get(k+'-'+prog.id,d);
+const fecha=iso=>{try{return new Date(iso).toLocaleDateString(CONFIG.locale,{day:'numeric',month:'short'})}catch(e){return ''}};
+const fmtN=(t,n)=>String(t||'').replace('{n}',n);
+function modHero(c,extra=''){const m=MZ[prog.id];return `<div class="barra"><button class="btn btn-texto" id="pg-salir">${SVG.atras} ${esc(U().volver)}</button></div><section class="pg md">
+  <div class="pg-hero">${m.mock?`<img src="${esc(m.mock)}" alt="">`:''}</div><h1 class="h1 dorado">${esc(c.titulo)}</h1>${c.sub?`<p class="lead it">${esc(c.sub)}</p>`:''}${extra}`}
+function calHTML(){const c=PC[prog.id],u=MU(),h=mst('prog',{hechos:{}}).hechos,nq=mst('nuestro',{});let n=0;
+  const todas=c.estaciones.flatMap(e=>e.semanas);const hechas=Object.keys(h).length;const prox=(todas.findIndex((w,i)=>!h[i+1])+1)||todas.length;
+  const I=c.intro||{};
+  return modHero(c,`${I.lead?`<p class="lead">${rico(I.lead)}</p>`:''}
+    <div class="pg-stats"><div><b>${hechas}/${todas.length}</b><small>${esc(u.progreso)}</small></div><div><b>${prox}</b><small>${esc(u.proxima)}</small></div></div>
+    <button class="btn btn-oro" data-acc="ir" data-n="${prox}">${esc(u.proxima)} · ${esc(fmtN(c.semana,prox))}</button>
+    <details class="md-box"><summary>${esc(I.h1||I.box_t)}</summary>${I.p?`<p>${rico(I.p)}</p>`:''}${(I.box||[]).length?`<h3>${esc(I.box_t)}</h3><ul>${I.box.map(x=>`<li>${rico(x)}</li>`).join('')}</ul>`:''}${I.small?`<p class="pg-nota">${rico(I.small)}</p>`:''}</details>
+    ${c.estaciones.map(e=>`<h2 class="md-est">${esc(e.nombre)}</h2><p class="pg-nota">${rico(e.sub)}</p><ol class="md-sem">${e.semanas.map(w=>{n++;const ok=!!h[n];return `<li id="sem-${n}"><details${n===prox&&!ok?' open':''}><summary class="${ok?'ok':''}${n===prox?' prox':''}"><span class="pg-chk">${ok?SVG.tick:n}</span><span class="pg-dt"><b>${esc(w[0])}</b><small>${esc(fmtN(c.semana,n))}${ok?' · ✓ '+esc(fecha(h[n])):''}</small></span></summary>
+      <div class="md-txt"><p>${rico(w[1])}</p><button class="btn ${ok?'btn-linea':'btn-oro'}" data-acc="sem" data-n="${n}">${ok?'✓ '+esc(u.hecha):esc(u.marcar)}</button></div></details></li>`}).join('')}</ol>`).join('')}
+    ${c.nuestro?`<details class="md-box"><summary>${esc(c.nuestro.h1)}</summary><p class="pg-nota">${rico(c.nuestro.small)}</p>${c.nuestro.lineas.map((l,i)=>`<label class="md-lin">${esc(l)}<input data-nq="${i}" value="${esc(nq[i]||'')}" maxlength="140"></label>`).join('')}</details>`:''}
+    ${c.cierre?`<div class="md-cierre"><h2 class="h2 dorado">${esc(c.cierre.titulo)}</h2><p>${rico(c.cierre.texto)}</p></div>`:''}</section>`)}
+function cupHTML(){const c=PC[prog.id],u=MU(),k=mst('cup',{});const usados=Object.keys(k).length;
+  return modHero(c,`<p class="lead">${rico(c.intro)}</p><div class="pg-stats"><div><b>${usados}/${c.items.length}</b><small>${esc(u.canjeado)}</small></div><div><b>${c.items.length-usados}</b><small>${esc(fmtN(u.n_cupones,''))}</small></div></div>
+    <ol class="md-cup">${c.items.map((x,i)=>{const ok=k[i];return `<li class="${ok?'ok':''}"><span class="md-cup-n">${String(i+1).padStart(2,'0')}</span><p>${esc(x)}</p>
+      ${ok?`<span class="md-sello">✓ ${esc(u.canjeado)} · ${esc(fecha(ok))}</span><button class="btn btn-texto md-mini" data-acc="cup" data-n="${i}">${esc(u.deshacer)}</button>`:`<button class="btn btn-oro" data-acc="cup" data-n="${i}">${esc(u.canjear)}</button>`}</li>`}).join('')}</ol></section>`)}
+function msgHTML(){const c=PC[prog.id],u=MU(),k=mst('msg',{}),I=c.intro||{},R=c.reglas;let j=0;
+  return modHero(c,`${(I.p||[]).map(p=>`<p class="lead">${rico(p)}</p>`).join('')}
+    ${(I.box||[]).length?`<div class="pg-caja"><h3>${esc(I.box_t)}</h3><ul>${I.box.map(x=>`<li>${rico(x)}</li>`).join('')}</ul></div>`:''}
+    ${R?`<details class="md-box"><summary>${esc(R.h1)}</summary>${R.lead?`<p>${rico(R.lead)}</p>`:''}<ol class="pg-pasos">${R.pasos.map(p=>`<li><b>${esc(p[0])}</b> ${rico(p[1])}</li>`).join('')}</ol>${R.oro?`<p class="pg-nota">${rico(R.oro)}</p>`:''}</details>`:''}
+    ${I.small?`<p class="pg-nota">${rico(I.small)}</p>`:''}
+    ${c.grupos.map(g=>`<h2 class="md-est"><small>${esc(g.nivel||'')}</small>${esc(g.nombre)}</h2>${g.sub?`<p class="pg-nota">${rico(g.sub)}</p>`:''}${g.regla?`<div class="pg-caja"><p>${rico(g.regla)}</p></div>`:''}
+      <ul class="md-msg">${g.items.map(x=>{const id=j++,ok=k[id];return `<li class="${ok?'ok':''}">${x.mom?`<small>${esc(x.mom)}</small>`:''}<p class="md-burb">${rico(x.m)}</p>${x.tip?`<p class="pg-nota">🃏 ${rico(x.tip)}</p>`:''}
+        <div class="md-acc"><button class="btn btn-linea" data-acc="copy" data-n="${id}">${esc(u.copiar)}</button><button class="btn ${ok?'btn-oro':'btn-linea'}" data-acc="msg" data-n="${id}">${ok?'✓ ':''}${esc(u.enviado)}</button></div></li>`}).join('')}</ul>${g.noche?`<p class="pg-nota">✦ ${rico(g.noche)}</p>`:''}`).join('')}</section>`)}
+function modHTML(){const t=MZ[prog.id].tipo;return t==='calendario'?calHTML():t==='cupones'?cupHTML():msgHTML()}
+function textoMsg(n){let j=0;for(const g of PC[prog.id].grupos)for(const x of g.items){if(j++===n)return x.m.replace(/<br\s*\/?>/g,'\n').replace(/<[^>]+>/g,'')}return ''}
+function engancharMod(){
+  const s=document.getElementById('pg-salir');if(s)s.onclick=salirPrograma;
+  $app.querySelectorAll('[data-nq]').forEach(i=>i.onchange=()=>{const v=mst('nuestro',{});v[i.dataset.nq]=i.value.slice(0,140);store.set('nuestro-'+prog.id,v)});
+  $app.querySelectorAll('[data-acc]').forEach(b=>b.onclick=async()=>{const n=+b.dataset.n,a=b.dataset.acc,ahora=new Date().toISOString();
+    if(a==='ir'){const el=document.getElementById('sem-'+n);if(el){el.querySelector('details').open=true;el.scrollIntoView({behavior:'smooth',block:'center'})}return}
+    if(a==='copy'){const t=textoMsg(n);try{await navigator.clipboard.writeText(t)}catch(e){const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(_){}x.remove()}b.textContent='✓ '+MU().copiado;return}
+    const key={sem:'prog',cup:'cup',msg:'msg'}[a];let st=mst(key,key==='prog'?{hechos:{}}:{});const o=key==='prog'?st.hechos:st;const idx=key==='prog'?n:n;
+    if(o[idx])delete o[idx];else{o[idx]=ahora;vibrar(60)}
+    store.set(key+'-'+prog.id,st);const y=window.scrollY;prog.keep=true;pintar();try{window.scrollTo(0,y)}catch(e){}
+    if(a==='sem'){const d=document.querySelector(`#sem-${n} details`);if(d)d.open=true}});
+}
 const pintarMotor=pintar;
 pintar=function(){
-  if(prog&&PC[prog.id]){$app.dataset.vista='programa';$app.innerHTML=`<div class="vista">${progHTML()}</div>`;try{window.scrollTo(0,0)}catch(e){}engancharPrograma();return}
+  if(prog&&PC[prog.id]){const t=MZ[prog.id].tipo;$app.dataset.vista=t;if(t!=='programa'){$app.innerHTML=`<div class="vista">${modHTML()}</div>`;if(!prog.keep)try{window.scrollTo(0,0)}catch(e){}prog.keep=false;engancharMod();return}
+    $app.innerHTML=`<div class="vista">${progHTML()}</div>`;try{window.scrollTo(0,0)}catch(e){}engancharPrograma();return}
   pintarMotor();
   document.querySelectorAll('[data-prog]').forEach(b=>b.onclick=()=>abrirPrograma(b.dataset.prog));
 };

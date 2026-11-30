@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 hemmelige netter",
+   "lema": "Et år som er deres",
+   "n_txt": "52 dater",
+   "precio": "279 kr",
+   "tachado": "979 kr",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Hete meldinger",
+   "lema": "Lengselen begynner allerede på dagen",
+   "n_txt": "26 meldinger",
+   "precio": "119 kr",
+   "tachado": "419 kr",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Kjærlighetskuponger",
+   "lema": "24 kuponger dere kan løse inn sammen",
+   "n_txt": "24 kuponger",
+   "precio": "119 kr",
+   "tachado": "419 kr",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10 000 Hemmeligheter",
    "precio": "69 kr",

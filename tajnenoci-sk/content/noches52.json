@@ -1,0 +1,285 @@
+{
+ "titulo": "52 tajných nocí",
+ "sub": "Rok, ktorý patrí vám",
+ "intro": {
+  "h1": "Rok, ktorý patrí vám",
+  "lead": "Vzťah nestojí na jednej veľkej chvíli, ale na čase, ktorý si každý týždeň venujete.",
+  "p": "Tento sprievodca vám dáva jeden večer týždenne na celý rok. Bez drahej reštaurácie a bez zložitého plánovania: väčšinu rande zvládnete doma alebo neďaleko a všetky majú jediný cieľ: aby ste sa opäť naozaj videli.",
+  "box_t": "Ako ho používať",
+  "box": [
+   "Vyberte si stály večer v týždni a zapíšte si ho do kalendára ako dôležité stretnutie.",
+   "Organizujete na striedačku: nepárne týždne jeden, párne druhý.",
+   "Poradie je len návrh. Ak počasie alebo nálada lepšie sedí inému týždňu, pokojne si ich vymeňte.",
+   "Po každom rande zapíšte do kalendára jedno slovo o tom, aké bolo.",
+   "Každé rande sa končí kartami z hry Tajné noci: pri každom týždni je napísané, z ktorého balíčka a koľko kariet si v ten večer vytiahnete."
+  ],
+  "small": "Len pre dospelých (18+) vo vzťahu založenom na vzájomnom súhlase. Každý návrh je dobrovoľný a každý z vás môže kedykoľvek povedať nie."
+ },
+ "etiqueta_estacion": "ROČNÉ OBDOBIE",
+ "semana": "Týždeň {n}",
+ "estaciones": [
+  {
+   "nombre": "Jar",
+   "sub": "Nový začiatok. Prvé týždne: spomínať, znovu sa objavovať a zvykať si na jeden večer v týždni, ktorý patrí len vám.",
+   "semanas": [
+    [
+     "Prvé rande znova",
+     "Oblečte sa ako na prvé stretnutie, choďte na to isté miesto (alebo podobné) a povedzte si, čo ste si o sebe vtedy mysleli.<br><b>Na rande: balíček Intimita, 3 karty.</b>"
+    ],
+    [
+     "Večera bez telefónov",
+     "Telefóny do krabice, sviečky na stôl. Každý položí tri otázky, ktoré ste si ešte nikdy nepoložili.<br><b>Na rande: balíček Rozohriatie, 4 karty.</b>"
+    ],
+    [
+     "Piknik v obývačke",
+     "Deka na zemi, jedlo, ktoré sa je rukami, a spoločný playlist.<br><b>Na rande: balíček Akcia, 2 karty.</b>"
+    ],
+    [
+     "Prechádzka pri východe slnka",
+     "Vstaňte skoro, vezmite si kávu v termoske a spolu sledujte východ slnka.<br><b>Na rande: balíček Intimita, 2 karty.</b>"
+    ],
+    [
+     "Uvarte krajinu",
+     "Vyberte si kuchyňu, z ktorej ste ešte nikdy nevarili, a pripravte jedlo spolu, pri hudbe z tej krajiny.<br><b>Na rande: balíček Rozohriatie, 5 kariet.</b>"
+    ],
+    [
+     "List o rok",
+     "Napíšte si listy, ktoré sa otvoria až v 50. týždni. Zalepte ich a schovajte.<br><b>Na rande: balíček Polohy, 1 karta.</b>"
+    ],
+    [
+     "Večer masáží",
+     "Olej, tlmené svetlo, dvadsať minút pre každého. Kto dostáva, len navádza: pomalšie, silnejšie, tam.<br><b>Na rande: balíček Rozohriatie, 3 karty.</b>"
+    ],
+    [
+     "Výprava",
+     "Štvrť, kde ste ešte nikdy neboli. Vyhráva ten, kto nájde tajné miesto, kam sa budete vracať.<br><b>Na rande: balíček Akcia, 3 karty.</b>"
+    ],
+    [
+     "Popoludnie áno",
+     "Jedno popoludnie, keď obaja hovoríte áno na návrhy toho druhého, v rozumných medziach.<br><b>Na rande: balíček Intimita, 4 karty.</b>"
+    ],
+    [
+     "Fotoprechádzka",
+     "Hodinu fotíte len seba navzájom. Večer vyberte najkrajšiu fotku a dajte ju vytlačiť.<br><b>Na rande: balíček Polohy, 2 karty.</b>"
+    ],
+    [
+     "Hodina tanca doma",
+     "Online lekcia (salsa, tango alebo valčík) a potom jedna pomalá pieseň, tesne pri sebe.<br><b>Na rande: balíček Rozohriatie, 2 karty.</b>"
+    ],
+    [
+     "Pozorovanie hviezd",
+     "Deka, niečo teplé na pitie a mapa oblohy v telefóne. Nájdite hviezdu, ktorá je odteraz vaša.<br><b>Na rande: balíček Akcia, 1 karta.</b>"
+    ],
+    [
+     "Jarná karta",
+     "Vytiahnite z Tajných nocí kartu, ktorú ste ešte nikdy nehrali, a venujte jej celý večer.<br><b>Na rande: balíček Polohy, 3 karty.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Leto",
+   "sub": "Dobrodružstvá. Dlhé večery, teplé noci a trochu odvahy: tieto týždne sú o spoločných dobrodružstvách.",
+   "semanas": [
+    [
+     "Nočné kúpanie",
+     "Jazero, pláž alebo len záhradná hadica: chladná voda v teplej noci a potom jeden uterák pre dvoch.<br><b>Na rande: balíček Intimita, 2 karty.</b>"
+    ],
+    [
+     "Test zmrzliny",
+     "Tri zmrzlinárne, tri kopčeky. Bodujte; kto vybral víťaza, dostane pusu.<br><b>Na rande: balíček Rozohriatie, 5 kariet.</b>"
+    ],
+    [
+     "Večera pri západe slnka",
+     "Kopec, balkón alebo park; jednoduché jedlo, niečo studené na pitie a zapadajúce slnko.<br><b>Na rande: balíček Polohy, 1 karta.</b>"
+    ],
+    [
+     "Letné kino",
+     "Premietnite si film na bielu stenu alebo plachtu, s pukancami a dekou.<br><b>Na rande: balíček Rozohriatie, 3 karty.</b>"
+    ],
+    [
+     "Turisti vo vlastnom meste",
+     "Deň medzi pamiatkami, na ktoré sa miestni nikdy nepozrú. Pošlite si pohľadnicu.<br><b>Na rande: balíček Akcia, 3 karty.</b>"
+    ],
+    [
+     "Raňajky s obsluhou",
+     "Dnes je jeden z vás čašník a splní každé raňajkové želanie. Budúci týždeň naopak.<br><b>Na rande: balíček Intimita, 4 karty.</b>"
+    ],
+    [
+     "Hry na pláži",
+     "Bedminton, frisbee alebo hrad z piesku. Kto prehrá, večer masíruje.<br><b>Na rande: balíček Polohy, 2 karty.</b>"
+    ],
+    [
+     "Tajné rande",
+     "Jeden zorganizuje všetko; druhý vie len čas a čo si obliecť.<br><b>Na rande: balíček Rozohriatie, 2 karty.</b>"
+    ],
+    [
+     "Koktailový bar doma",
+     "Namiešajte dva koktaily, ktoré ste ešte nikdy nerobili, a pomenujte ich po sebe.<br><b>Na rande: balíček Akcia, 1 karta.</b>"
+    ],
+    [
+     "Bozk v daždi",
+     "Ak príde letná prehánka, neutekajte dnu. Zastavte sa na chvíľu a pobozkajte sa v daždi.<br><b>Na rande: balíček Polohy, 3 karty.</b>"
+    ],
+    [
+     "Večer s albumami",
+     "Staré fotky, príbehy a smiech. Vyberte svoju najmilšiu spoločnú spomienku a porozprávajte ju znova.<br><b>Na rande: balíček Intimita, 3 karty.</b>"
+    ],
+    [
+     "Cudzinci v bare",
+     "Dnes večer sa zoznamujete, akoby ste sa nikdy nevideli: nové mená, nové príbehy.<br><b>Na rande: balíček Rozohriatie, 4 karty.</b>"
+    ],
+    [
+     "Letná noc",
+     "Dlhý večer vonku alebo pri otvorenom okne, len vy dvaja a svrčky.<br><b>Na rande: balíček Akcia, 2 karty.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Jeseň",
+   "sub": "Blízkosť. Dni sa skracujú a je fajn obrátiť sa dovnútra: rozhovory, teplé nápoje a pomalé večery vo dvojici.",
+   "semanas": [
+    [
+     "Prechádzka lesom s horúcou čokoládou",
+     "Farebné lístie, termoska a lavička, kde sa zastavíte a len počúvate les.<br><b>Na rande: balíček Rozohriatie, 3 karty.</b>"
+    ],
+    [
+     "Ochutnávka vína vo dvojici",
+     "Tri vína doma alebo vo vinárstve. Zapíšte si, ktoré k vám sedí najviac.<br><b>Na rande: balíček Akcia, 3 karty.</b>"
+    ],
+    [
+     "Pomalé varenie",
+     "Jedlo, ktoré potrebuje hodiny. Medzitým sa rozprávate, ochutnávate a nikto sa nikam neponáhľa.<br><b>Na rande: balíček Intimita, 4 karty.</b>"
+    ],
+    [
+     "Šampionát spoločenských hier",
+     "Tri hry, tri kolá. Víťaz rozhodne, ako bude večer pokračovať.<br><b>Na rande: balíček Polohy, 2 karty.</b>"
+    ],
+    [
+     "Rande v kníhkupectve",
+     "Za štvrťhodinu si navzájom vyberte knihu a napíšte do nej venovanie.<br><b>Na rande: balíček Rozohriatie, 2 karty.</b>"
+    ],
+    [
+     "Kúpeľ pri sviečkach",
+     "Pena, vonná sviečka a tichá hudba. Jedna vaňa, dvaja ľudia, žiadny zhon.<br><b>Na rande: balíček Akcia, 1 karta.</b>"
+    ],
+    [
+     "Múzeum alebo výstava",
+     "Vyberte si každý jedno dielo a povedzte tomu druhému, prečo práve to.<br><b>Na rande: balíček Polohy, 3 karty.</b>"
+    ],
+    [
+     "Otázky v tme",
+     "Zhasnuté svetlo, schúlení pod jednou dekou na gauči: dvadsať otázok, na ktoré sa smie odpovedať len úprimne.<br><b>Na rande: balíček Intimita, 3 karty.</b>"
+    ],
+    [
+     "Pizza od nuly",
+     "Cesto, prísady a súťaž: čia bude krajšia? Kto urobí tú najškaredšiu, umýva riad.<br><b>Na rande: balíček Rozohriatie, 4 karty.</b>"
+    ],
+    [
+     "Večer vašich piesní",
+     "Prineste každý päť piesní, ktoré hovoria o vašom vzťahu, a povedzte prečo.<br><b>Na rande: balíček Akcia, 2 karty.</b>"
+    ],
+    [
+     "Spa doma",
+     "Pleťová maska, kúpeľ nôh, mäkký župan. Dnes večer sa počíta len rozmaznávanie.<br><b>Na rande: balíček Intimita, 2 karty.</b>"
+    ],
+    [
+     "Tri nové veci",
+     "Zapíšte tri veci, ktoré ste spolu nikdy nerobili, a vyberte jednu na dnešný večer.<br><b>Na rande: balíček Rozohriatie, 5 kariet.</b>"
+    ],
+    [
+     "Večer kostýmov",
+     "Obaja v kostýme, ktorý vybral ten druhý. Fotky sú len pre vás.<br><b>Na rande: balíček Polohy, 1 karta.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Zima",
+   "sub": "Teplo. Posledné týždne roka: deky, svetielka, bilancovanie a noc, na ktorú budete dlho spomínať.",
+   "semanas": [
+    [
+     "Pevnosť z diek",
+     "Vankúše, deky, svetielka a film v pevnosti. Dnes nikto nesedí na gauči.<br><b>Na rande: balíček Polohy, 2 karty.</b>"
+    ],
+    [
+     "Varené víno a svetlá",
+     "Prechádzka vianočnými trhmi alebo osvetlenými ulicami, ruka v ruke.<br><b>Na rande: balíček Rozohriatie, 2 karty.</b>"
+    ],
+    [
+     "Pečieme spolu",
+     "Koláčiky alebo medovníky, ktoré si navzájom zdobíte, s tajnými odkazmi.<br><b>Na rande: balíček Akcia, 1 karta.</b>"
+    ],
+    [
+     "Prechádzka v mraze",
+     "Dlhá prechádzka zimnou nocou a potom spolu horúca sprcha.<br><b>Na rande: balíček Polohy, 3 karty.</b>"
+    ],
+    [
+     "Malý darček",
+     "Kúpte si každý maličkosť, ktorá takmer nič nestojí a pripomína spoločnú spomienku.<br><b>Na rande: balíček Intimita, 3 karty.</b>"
+    ],
+    [
+     "Bilancia roka",
+     "Čo bolo najkrajšou chvíľou roka? Čo chcete spolu zažiť budúci rok? Zapíšte oboje.<br><b>Na rande: balíček Rozohriatie, 4 karty.</b>"
+    ],
+    [
+     "Želania o polnoci",
+     "Napíšte si každý jedno želanie pre toho druhého a o polnoci si ich nahlas prečítajte.<br><b>Na rande: balíček Akcia, 2 karty.</b>"
+    ],
+    [
+     "Pomalé ráno",
+     "Bez budíka, raňajky v pyžame a žiadne plány do obeda.<br><b>Na rande: balíček Intimita, 2 karty.</b>"
+    ],
+    [
+     "Oheň a sny",
+     "Krb alebo veľa sviečok, pohár vína a rozhovor o vašich detských snoch.<br><b>Na rande: balíček Rozohriatie, 5 kariet.</b>"
+    ],
+    [
+     "Termálne kúpele",
+     "Teplá voda, studený vzduch a vy. Ak nemáte kúpele nablízku, stačí horúci kúpeľ doma.<br><b>Na rande: balíček Polohy, 1 karta.</b>"
+    ],
+    [
+     "Deň listov",
+     "Otvorte listy zo 6. týždňa. Prečítajte si ich navzájom a napíšte nové na ďalší rok.<br><b>Na rande: balíček Rozohriatie, 3 karty.</b>"
+    ],
+    [
+     "Večer želaní",
+     "Napíšte si každý jedno želanie na dnešný večer; ten druhý ho splní, so súhlasom oboch.<br><b>Na rande: balíček Akcia, 3 karty.</b>"
+    ],
+    [
+     "Noc roka",
+     "Zopakujte si najobľúbenejšie rande z posledných 51 týždňov, ale ešte krajšie.<br><b>Na rande: balíček Intimita, 4 karty.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Náš rok",
+  "small": "Vyplňte pred prvým rande a pozrite sa naň znova na konci roka.",
+  "lineas": [
+   "Náš stály večer na rande",
+   "Kto organizuje nepárne týždne",
+   "Kto organizuje párne týždne",
+   "Tri veci, ktoré chceme tento rok spolu zažiť",
+   "Najkrajšie rande roka (vyplňte v decembri)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Krásny rok spolu",
+  "texto": "Päťdesiatdva večerov, päťdesiatdva spomienok. Vyberte si deň prvého rande a nechajte týždne, aby sa z nich stal rok, na ktorý nikdy nezabudnete."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} rande",
+  "hecha": "Hotovo",
+  "marcar": "Označiť ako hotové",
+  "proxima": "Ďalšie rande",
+  "n_cupones": "{n} kupónov",
+  "canjear": "Uplatniť",
+  "canjeado": "Uplatnené",
+  "deshacer": "Vrátiť",
+  "n_mensajes": "{n} správ",
+  "copiar": "Kopírovať",
+  "copiado": "Skopírované",
+  "enviado": "Odoslané",
+  "progreso": "hotovo"
+ }
+}

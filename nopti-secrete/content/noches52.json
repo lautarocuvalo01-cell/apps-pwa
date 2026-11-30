@@ -1,0 +1,285 @@
+{
+ "titulo": "52 de nopți secrete",
+ "sub": "Un an doar al vostru",
+ "intro": {
+  "h1": "Un an doar al vostru",
+  "lead": "O relație nu se construiește dintr-un singur moment mare, ci din timpul pe care vi-l dăruiți unul altuia în fiecare săptămână.",
+  "p": "Acest ghid vă oferă o seară pe săptămână timp de un an întreg. Fără restaurant scump și fără organizare complicată: cele mai multe întâlniri se pot face acasă sau aproape, și toate au același scop: să vă priviți din nou cu adevărat.",
+  "box_t": "Cum îl folosiți",
+  "box": [
+   "Alegeți o seară fixă pe săptămână și treceți-o în calendar ca pe o întâlnire importantă.",
+   "Organizați pe rând: săptămânile impare unul dintre voi, cele pare celălalt.",
+   "Ordinea e doar o propunere. Dacă vremea sau cheful se potrivesc mai bine cu altă săptămână, schimbați liniștiți.",
+   "După fiecare întâlnire scrieți în calendar un cuvânt despre cum a fost.",
+   "Fiecare întâlnire se încheie cu cărțile Nopți Secrete: la fiecare săptămână scrie din ce pachet și câte cărți trageți în seara aceea."
+  ],
+  "small": "Doar pentru adulți (18+), într-o relație bazată pe consimțământ reciproc. Fiecare propunere e opțională și oricare dintre voi poate spune oricând nu."
+ },
+ "etiqueta_estacion": "ANOTIMP",
+ "semana": "Săptămâna {n}",
+ "estaciones": [
+  {
+   "nombre": "Primăvara",
+   "sub": "Un nou început. Primele săptămâni: să vă amintiți, să vă redescoperiți și să vă obișnuiți cu o seară pe săptămână doar a voastră.",
+   "semanas": [
+    [
+     "Prima întâlnire, din nou",
+     "Îmbrăcați-vă ca la prima voastră întâlnire, mergeți în același loc (sau într-unul asemănător) și povestiți ce ați crezut atunci unul despre celălalt.<br><b>Diseară: pachetul Intimitate, 3 cărți.</b>"
+    ],
+    [
+     "Cină fără telefoane",
+     "Telefoanele într-o cutie, lumânări pe masă. Fiecare pune trei întrebări pe care nu vi le-ați pus niciodată.<br><b>Diseară: pachetul Încălzire, 4 cărți.</b>"
+    ],
+    [
+     "Picnic în sufragerie",
+     "O pătură pe jos, gustări de mâncat cu mâna și un playlist comun.<br><b>Diseară: pachetul Acțiune, 2 cărți.</b>"
+    ],
+    [
+     "Plimbare la răsărit",
+     "Treziți-vă devreme, luați cafea într-un termos și priviți împreună răsăritul.<br><b>Diseară: pachetul Intimitate, 2 cărți.</b>"
+    ],
+    [
+     "Gătiți o țară",
+     "Alegeți o bucătărie din care n-ați gătit niciodată și pregătiți mâncarea împreună, pe muzică din acea țară.<br><b>Diseară: pachetul Încălzire, 5 cărți.</b>"
+    ],
+    [
+     "O scrisoare pentru peste un an",
+     "Scrieți-vă câte o scrisoare care se deschide abia în săptămâna 50. Sigilați-o și ascundeți-o.<br><b>Diseară: pachetul Poziții, 1 carte.</b>"
+    ],
+    [
+     "Seară de masaj",
+     "Ulei, lumină difuză, douăzeci de minute fiecare. Cine primește doar ghidează: mai încet, mai apăsat, acolo.<br><b>Diseară: pachetul Încălzire, 3 cărți.</b>"
+    ],
+    [
+     "Expediție",
+     "Un cartier în care n-ați fost niciodată. Câștigă cine găsește un loc secret în care să vă întoarceți.<br><b>Diseară: pachetul Acțiune, 3 cărți.</b>"
+    ],
+    [
+     "După-amiaza lui „da”",
+     "O după-amiază în care amândoi spuneți da propunerilor celuilalt, în limite rezonabile.<br><b>Diseară: pachetul Intimitate, 4 cărți.</b>"
+    ],
+    [
+     "Plimbare foto",
+     "Timp de o oră vă fotografiați doar unul pe celălalt. Seara alegeți cea mai frumoasă poză și printați-o.<br><b>Diseară: pachetul Poziții, 2 cărți.</b>"
+    ],
+    [
+     "Lecție de dans acasă",
+     "O lecție online (salsa, tango sau vals), apoi o melodie lentă, strâns îmbrățișați.<br><b>Diseară: pachetul Încălzire, 2 cărți.</b>"
+    ],
+    [
+     "Privit stelele",
+     "O pătură, ceva cald de băut și o hartă a cerului pe telefon. Găsiți o stea care de acum e a voastră.<br><b>Diseară: pachetul Acțiune, 1 carte.</b>"
+    ],
+    [
+     "Cartea primăverii",
+     "Trageți din Nopți Secrete o carte pe care n-ați jucat-o niciodată și dedicați-i toată seara.<br><b>Diseară: pachetul Poziții, 3 cărți.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Vara",
+   "sub": "Aventuri. Seri lungi, nopți calde și puțin curaj: aceste săptămâni sunt despre aventuri împreună.",
+   "semanas": [
+    [
+     "Baie de noapte",
+     "Un lac, plaja sau doar furtunul din grădină: apă rece într-o noapte caldă și apoi un singur prosop pentru doi.<br><b>Diseară: pachetul Intimitate, 2 cărți.</b>"
+    ],
+    [
+     "Testul înghețatei",
+     "Trei gelaterii, trei cupe. Dați note; cine a ales câștigătoarea primește un sărut.<br><b>Diseară: pachetul Încălzire, 5 cărți.</b>"
+    ],
+    [
+     "Cină la apus",
+     "Un deal, un balcon sau un parc; mâncare simplă, ceva rece de băut și soarele care apune.<br><b>Diseară: pachetul Poziții, 1 carte.</b>"
+    ],
+    [
+     "Cinema în aer liber",
+     "Proiectați un film pe un perete alb sau pe un cearșaf, cu popcorn și pătură.<br><b>Diseară: pachetul Încălzire, 3 cărți.</b>"
+    ],
+    [
+     "Turiști în orașul vostru",
+     "O zi printre obiectivele pe care localnicii nu le văd niciodată. Trimiteți-vă o carte poștală.<br><b>Diseară: pachetul Acțiune, 3 cărți.</b>"
+    ],
+    [
+     "Mic dejun, cu servire",
+     "Azi unul dintre voi e ospătar și îndeplinește orice dorință de mic dejun. Săptămâna viitoare, invers.<br><b>Diseară: pachetul Intimitate, 4 cărți.</b>"
+    ],
+    [
+     "Jocuri pe plajă",
+     "Badminton, frisbee sau castel de nisip. Cine pierde face masaj seara.<br><b>Diseară: pachetul Poziții, 2 cărți.</b>"
+    ],
+    [
+     "Întâlnire secretă",
+     "Unul organizează totul; celălalt știe doar ora și ce să poarte.<br><b>Diseară: pachetul Încălzire, 2 cărți.</b>"
+    ],
+    [
+     "Bar de cocktailuri acasă",
+     "Faceți două cocktailuri pe care nu le-ați preparat niciodată și botezați-le după voi.<br><b>Diseară: pachetul Acțiune, 1 carte.</b>"
+    ],
+    [
+     "Un sărut în ploaie",
+     "Dacă vine o ploaie de vară, nu fugiți înăuntru. Opriți-vă o clipă și sărutați-vă în ploaie.<br><b>Diseară: pachetul Poziții, 3 cărți.</b>"
+    ],
+    [
+     "Seară cu albume foto",
+     "Poze vechi, povești și râsete. Alegeți amintirea voastră preferată și povestiți-o din nou.<br><b>Diseară: pachetul Intimitate, 3 cărți.</b>"
+    ],
+    [
+     "Străini într-un bar",
+     "În seara asta vă cunoașteți ca și cum nu v-ați fi văzut niciodată: nume noi, povești noi.<br><b>Diseară: pachetul Încălzire, 4 cărți.</b>"
+    ],
+    [
+     "Noaptea verii",
+     "O seară lungă afară sau lângă o fereastră deschisă, doar voi doi și greierii.<br><b>Diseară: pachetul Acțiune, 2 cărți.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Toamna",
+   "sub": "Apropiere. Zilele se scurtează și e bine să vă retrageți în voi: discuții, băuturi calde și seri lente în doi.",
+   "semanas": [
+    [
+     "Plimbare prin pădure cu ciocolată caldă",
+     "Frunze colorate, un termos și o bancă unde vă opriți doar ca să ascultați pădurea.<br><b>Diseară: pachetul Încălzire, 3 cărți.</b>"
+    ],
+    [
+     "Degustare de vin în doi",
+     "Trei vinuri acasă sau la o cramă. Notați care vi se potrivește cel mai bine.<br><b>Diseară: pachetul Acțiune, 3 cărți.</b>"
+    ],
+    [
+     "Gătit fără grabă",
+     "Un fel de mâncare care cere ore. Între timp vorbiți, gustați și nimeni nu se grăbește.<br><b>Diseară: pachetul Intimitate, 4 cărți.</b>"
+    ],
+    [
+     "Campionat de jocuri",
+     "Trei jocuri, trei runde. Câștigătorul decide cum continuă seara.<br><b>Diseară: pachetul Poziții, 2 cărți.</b>"
+    ],
+    [
+     "Întâlnire în librărie",
+     "În cincisprezece minute alegeți-vă unul altuia o carte și scrieți în ea o dedicație.<br><b>Diseară: pachetul Încălzire, 2 cărți.</b>"
+    ],
+    [
+     "Baie la lumina lumânărilor",
+     "Spumă, o lumânare parfumată și muzică liniștită. O cadă, doi oameni, zero grabă.<br><b>Diseară: pachetul Acțiune, 1 carte.</b>"
+    ],
+    [
+     "Muzeu sau expoziție",
+     "Alegeți fiecare o operă și spuneți-i celuilalt de ce tocmai aceea.<br><b>Diseară: pachetul Poziții, 3 cărți.</b>"
+    ],
+    [
+     "Întrebări în întuneric",
+     "Lumina stinsă, ghemuiți sub aceeași pătură pe canapea: douăzeci de întrebări la care se răspunde doar sincer.<br><b>Diseară: pachetul Intimitate, 3 cărți.</b>"
+    ],
+    [
+     "Pizza de la zero",
+     "Aluat, toppinguri și concurs: a cui iese mai frumoasă? Cine o face pe cea mai urâtă spală vasele.<br><b>Diseară: pachetul Încălzire, 4 cărți.</b>"
+    ],
+    [
+     "Seara melodiilor voastre",
+     "Aduceți fiecare cinci melodii care vorbesc despre relația voastră și spuneți de ce.<br><b>Diseară: pachetul Acțiune, 2 cărți.</b>"
+    ],
+    [
+     "Spa acasă",
+     "Mască de față, baie la picioare, halat moale. În seara asta contează doar răsfățul.<br><b>Diseară: pachetul Intimitate, 2 cărți.</b>"
+    ],
+    [
+     "Trei lucruri noi",
+     "Scrieți trei lucruri pe care nu le-ați făcut niciodată împreună și alegeți unul pentru diseară.<br><b>Diseară: pachetul Încălzire, 5 cărți.</b>"
+    ],
+    [
+     "Seară de costume",
+     "Amândoi în costumul ales de celălalt. Pozele sunt doar pentru voi.<br><b>Diseară: pachetul Poziții, 1 carte.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Iarna",
+   "sub": "Căldură. Ultimele săptămâni ale anului: pături, luminițe, bilanț și o noapte pe care o veți ține minte mult timp.",
+   "semanas": [
+    [
+     "Fortăreață din pături",
+     "Perne, pături, o instalație de lumini și un film în fortăreață. Azi nimeni nu stă pe canapea.<br><b>Diseară: pachetul Poziții, 2 cărți.</b>"
+    ],
+    [
+     "Vin fiert și luminițe",
+     "O plimbare prin târgul de Crăciun sau pe străzile luminate, mână în mână.<br><b>Diseară: pachetul Încălzire, 2 cărți.</b>"
+    ],
+    [
+     "Coacem împreună",
+     "Biscuiți sau turtă dulce pe care le decorați unul pentru altul, cu mesaje secrete.<br><b>Diseară: pachetul Acțiune, 1 carte.</b>"
+    ],
+    [
+     "Plimbare în frig",
+     "O plimbare lungă în noaptea de iarnă și apoi un duș fierbinte împreună.<br><b>Diseară: pachetul Poziții, 3 cărți.</b>"
+    ],
+    [
+     "Un mic cadou",
+     "Cumpărați fiecare un lucrușor care nu costă aproape nimic și amintește de o amintire comună.<br><b>Diseară: pachetul Intimitate, 3 cărți.</b>"
+    ],
+    [
+     "Bilanțul anului",
+     "Care a fost cel mai frumos moment al anului? Ce vreți să trăiți împreună anul viitor? Scrieți-le pe amândouă.<br><b>Diseară: pachetul Încălzire, 4 cărți.</b>"
+    ],
+    [
+     "Dorințe la miezul nopții",
+     "Scrieți fiecare o dorință pentru celălalt și citiți-le cu voce tare la miezul nopții.<br><b>Diseară: pachetul Acțiune, 2 cărți.</b>"
+    ],
+    [
+     "Dimineață lentă",
+     "Fără alarmă, mic dejun în pijama și niciun plan până la prânz.<br><b>Diseară: pachetul Intimitate, 2 cărți.</b>"
+    ],
+    [
+     "Foc și vise",
+     "Șemineu sau multe lumânări, un pahar de vin și o discuție despre visurile voastre din copilărie.<br><b>Diseară: pachetul Încălzire, 5 cărți.</b>"
+    ],
+    [
+     "Ape termale",
+     "Apă caldă, aer rece și voi. Dacă nu aveți terme aproape, ajunge o baie fierbinte acasă.<br><b>Diseară: pachetul Poziții, 1 carte.</b>"
+    ],
+    [
+     "Ziua scrisorilor",
+     "Deschideți scrisorile din săptămâna 6. Citiți-le unul altuia și scrieți altele noi pentru anul viitor.<br><b>Diseară: pachetul Încălzire, 3 cărți.</b>"
+    ],
+    [
+     "Seara dorințelor",
+     "Scrieți fiecare o dorință pentru seara asta; celălalt o îndeplinește, cu acordul amândurora.<br><b>Diseară: pachetul Acțiune, 3 cărți.</b>"
+    ],
+    [
+     "Noaptea anului",
+     "Repetați întâlnirea voastră preferată din ultimele 51 de săptămâni, dar și mai frumos.<br><b>Diseară: pachetul Intimitate, 4 cărți.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Anul nostru",
+  "small": "Completați-o înainte de prima întâlnire și recitiți-o la sfârșitul anului.",
+  "lineas": [
+   "Seara noastră fixă de întâlnire",
+   "Cine organizează săptămânile impare",
+   "Cine organizează săptămânile pare",
+   "Trei lucruri pe care vrem să le trăim împreună anul acesta",
+   "Cea mai frumoasă întâlnire a anului (se completează în decembrie)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Un an frumos împreună",
+  "texto": "Cincizeci și două de seri, cincizeci și două de amintiri. Alegeți ziua primei voastre întâlniri și lăsați săptămânile să devină un an pe care nu-l veți uita niciodată."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} întâlniri",
+  "hecha": "Gata",
+  "marcar": "Marchează ca făcut",
+  "proxima": "Următoarea întâlnire",
+  "n_cupones": "{n} cupoane",
+  "canjear": "Folosește",
+  "canjeado": "Folosit",
+  "deshacer": "Anulează",
+  "n_mensajes": "{n} mesaje",
+  "copiar": "Copiază",
+  "copiado": "Copiat",
+  "enviado": "Trimis",
+  "progreso": "făcute"
+ }
+}

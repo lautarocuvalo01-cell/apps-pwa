@@ -1,0 +1,285 @@
+{
+ "titulo": "52 geheime nachten",
+ "sub": "Een jaar van jullie samen",
+ "intro": {
+  "h1": "Een jaar van jullie samen",
+  "lead": "Een relatie draait niet om één groot moment, maar om de tijd die jullie elke week voor elkaar maken.",
+  "p": "Deze gids geeft jullie een heel jaar lang één avond per week. Geen duur restaurant, geen ingewikkelde planning: de meeste dates kunnen thuis of dichtbij, en ze draaien allemaal om hetzelfde: weer echt aandacht voor elkaar hebben.",
+  "box_t": "Zo gebruiken jullie hem",
+  "box": [
+   "Kies een vaste avond in de week en zet die in de agenda, als een belangrijke afspraak.",
+   "Jullie organiseren om de beurt: de oneven weken de een, de even weken de ander.",
+   "De volgorde is een voorstel. Past het weer of jullie zin beter bij een andere week, ruil dan gerust.",
+   "Schrijf na elke date één woord in de agenda over hoe het was.",
+   "Elke date eindigt met de kaarten van Geheime Nachten: bij elke week staat welke set en hoeveel kaarten jullie die avond trekken."
+  ],
+  "small": "Alleen voor volwassenen (18+), in een relatie met wederzijdse instemming. Elk voorstel is vrijblijvend en ieder van jullie mag altijd nee zeggen."
+ },
+ "etiqueta_estacion": "SEIZOEN",
+ "semana": "Week {n}",
+ "estaciones": [
+  {
+   "nombre": "Lente",
+   "sub": "Opnieuw beginnen. De eerste weken: herinneren, elkaar opnieuw ontdekken en wennen aan een avond per week die alleen van jullie is.",
+   "semanas": [
+    [
+     "De eerste date, opnieuw",
+     "Kleed je zoals op jullie eerste afspraak, ga naar dezelfde plek (of een die erop lijkt) en vertel elkaar wat je toen van de ander dacht.<br><b>Vanavond: set Intimiteit, 3 kaarten.</b>"
+    ],
+    [
+     "Diner zonder telefoon",
+     "Telefoons in een doos, kaarsen op tafel. Stel elkaar allebei drie vragen die jullie elkaar nog nooit gesteld hebben.<br><b>Vanavond: set Opwarming, 4 kaarten.</b>"
+    ],
+    [
+     "Picknick in de woonkamer",
+     "Een plaid op de vloer, hapjes die je met je handen eet en een gedeelde playlist.<br><b>Vanavond: set Actie, 2 kaarten.</b>"
+    ],
+    [
+     "Wandeling bij zonsopgang",
+     "Sta vroeg op, neem koffie mee in een thermosfles en kijk samen hoe de zon opkomt.<br><b>Vanavond: set Intimiteit, 2 kaarten.</b>"
+    ],
+    [
+     "Kook een land",
+     "Kies een keuken die jullie nog nooit gekookt hebben en maak het samen, met muziek uit dat land.<br><b>Vanavond: set Opwarming, 5 kaarten.</b>"
+    ],
+    [
+     "Een brief voor over een jaar",
+     "Schrijf elkaar een brief die pas in week 50 open mag. Plak hem dicht en verstop hem.<br><b>Vanavond: set Posities, 1 kaart.</b>"
+    ],
+    [
+     "Massageavond",
+     "Olie, gedempt licht, twintig minuten per persoon. Wie ontvangt, stuurt alleen bij: langzamer, steviger, daar.<br><b>Vanavond: set Opwarming, 3 kaarten.</b>"
+    ],
+    [
+     "Op ontdekkingstocht",
+     "Een buurt waar jullie nog nooit geweest zijn. Wie een geheime plek vindt om naar terug te keren, wint.<br><b>Vanavond: set Actie, 3 kaarten.</b>"
+    ],
+    [
+     "Ja-middag",
+     "Een middag waarop jullie allebei ja zeggen op de voorstellen van de ander, binnen redelijke grenzen.<br><b>Vanavond: set Intimiteit, 4 kaarten.</b>"
+    ],
+    [
+     "Fotowandeling",
+     "Een uur lang fotograferen jullie alleen elkaar. Kies 's avonds de mooiste foto en laat hem afdrukken.<br><b>Vanavond: set Posities, 2 kaarten.</b>"
+    ],
+    [
+     "Danles thuis",
+     "Een online dansles (salsa, tango of wals) en daarna één langzaam nummer, dicht tegen elkaar aan.<br><b>Vanavond: set Opwarming, 2 kaarten.</b>"
+    ],
+    [
+     "Sterren kijken",
+     "Een plaid, iets warms te drinken en een sterrenkaart op je telefoon. Zoek een ster die voortaan van jullie is.<br><b>Vanavond: set Actie, 1 kaart.</b>"
+    ],
+    [
+     "De lentekaart",
+     "Trek een kaart uit Geheime Nachten die jullie nog nooit gespeeld hebben en wijd er de hele avond aan.<br><b>Vanavond: set Posities, 3 kaarten.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Zomer",
+   "sub": "Avonturen. Lange avonden, warme nachten en een beetje durf: deze weken draaien om avonturen samen.",
+   "semanas": [
+    [
+     "Nachtelijk zwemmen",
+     "Een meer, het strand of gewoon de tuinslang: koel water in een warme nacht, en daarna één handdoek voor twee.<br><b>Vanavond: set Intimiteit, 2 kaarten.</b>"
+    ],
+    [
+     "IJsjestest",
+     "Drie ijssalons, drie bolletjes. Geef punten; wie de winnende salon koos, krijgt een kus.<br><b>Vanavond: set Opwarming, 5 kaarten.</b>"
+    ],
+    [
+     "Diner bij zonsondergang",
+     "Een heuvel, een balkon of een park; eenvoudig eten, iets kouds te drinken en de zon die ondergaat.<br><b>Vanavond: set Posities, 1 kaart.</b>"
+    ],
+    [
+     "Openluchtbioscoop",
+     "Projecteer een film op een witte muur of een laken, met popcorn en een plaid.<br><b>Vanavond: set Opwarming, 3 kaarten.</b>"
+    ],
+    [
+     "Toeristen in je eigen stad",
+     "Een dag langs de bezienswaardigheden waar de inwoners nooit naar kijken. Stuur elkaar een ansichtkaart.<br><b>Vanavond: set Actie, 3 kaarten.</b>"
+    ],
+    [
+     "Ontbijt met bediening",
+     "Vandaag is één van jullie de ober die elke ontbijtwens vervult. Volgende week wisselen.<br><b>Vanavond: set Intimiteit, 4 kaarten.</b>"
+    ],
+    [
+     "Strandspelletjes",
+     "Badminton, frisbee of een zandkasteel. Wie verliest, masseert vanavond.<br><b>Vanavond: set Posities, 2 kaarten.</b>"
+    ],
+    [
+     "Geheime date",
+     "Eén van jullie regelt alles; de ander weet alleen het tijdstip en wat hij of zij moet aantrekken.<br><b>Vanavond: set Opwarming, 2 kaarten.</b>"
+    ],
+    [
+     "Cocktailbar thuis",
+     "Maak twee cocktails die jullie nog nooit gemaakt hebben en noem ze naar jullie zelf.<br><b>Vanavond: set Actie, 1 kaart.</b>"
+    ],
+    [
+     "Een kus in de regen",
+     "Komt er een zomerse bui? Ren niet naar binnen. Blijf even staan en zoen in de regen.<br><b>Vanavond: set Posities, 3 kaarten.</b>"
+    ],
+    [
+     "Fotoalbumavond",
+     "Oude foto's, verhalen en lachen. Kies jullie liefste gezamenlijke herinnering en vertel hem opnieuw.<br><b>Vanavond: set Intimiteit, 3 kaarten.</b>"
+    ],
+    [
+     "Vreemden in een bar",
+     "Vanavond leren jullie elkaar kennen alsof jullie elkaar nooit gezien hebben: nieuwe namen, nieuwe verhalen.<br><b>Vanavond: set Opwarming, 4 kaarten.</b>"
+    ],
+    [
+     "De zomernacht",
+     "Een lange avond buiten of bij een open raam, alleen jullie twee en het geluid van de krekels.<br><b>Vanavond: set Actie, 2 kaarten.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Herfst",
+   "sub": "Nabijheid. De dagen worden korter en naar binnen keren voelt goed: gesprekken, warme drankjes, trage avonden samen.",
+   "semanas": [
+    [
+     "Boswandeling met warme chocolademelk",
+     "Gekleurde bladeren, een thermosfles en een bankje waar jullie stilstaan en alleen naar het bos luisteren.<br><b>Vanavond: set Opwarming, 3 kaarten.</b>"
+    ],
+    [
+     "Wijnproeven met z'n tweeën",
+     "Drie wijnen thuis of bij een wijnhuis. Noteer welke het best bij jullie past.<br><b>Vanavond: set Actie, 3 kaarten.</b>"
+    ],
+    [
+     "Langzaam koken",
+     "Een gerecht dat uren nodig heeft. Ondertussen praten en proeven jullie, en niemand heeft haast.<br><b>Vanavond: set Intimiteit, 4 kaarten.</b>"
+    ],
+    [
+     "Spelletjeskampioenschap",
+     "Drie spellen, drie rondes. De winnaar bepaalt hoe de avond verdergaat.<br><b>Vanavond: set Posities, 2 kaarten.</b>"
+    ],
+    [
+     "Date in de boekwinkel",
+     "Kies in een kwartier een boek voor elkaar en schrijf er een boodschap in.<br><b>Vanavond: set Opwarming, 2 kaarten.</b>"
+    ],
+    [
+     "Bad bij kaarslicht",
+     "Schuim, een geurkaars en zachte muziek. Eén bad, twee mensen, geen haast.<br><b>Vanavond: set Actie, 1 kaart.</b>"
+    ],
+    [
+     "Museum of tentoonstelling",
+     "Kies allebei één werk en vertel de ander waarom juist dat.<br><b>Vanavond: set Posities, 3 kaarten.</b>"
+    ],
+    [
+     "Vragen in het donker",
+     "Licht uit, samen onder één deken op de bank: twintig vragen die je alleen eerlijk mag beantwoorden.<br><b>Vanavond: set Intimiteit, 3 kaarten.</b>"
+    ],
+    [
+     "Pizza vanaf nul",
+     "Deeg, toppings en een wedstrijd: wiens pizza is het mooist? Wie de lelijkste maakte, doet de afwas.<br><b>Vanavond: set Opwarming, 4 kaarten.</b>"
+    ],
+    [
+     "Avond van jullie liedjes",
+     "Neem allebei vijf nummers mee die over jullie relatie gaan en vertel waarom.<br><b>Vanavond: set Actie, 2 kaarten.</b>"
+    ],
+    [
+     "Wellness thuis",
+     "Gezichtsmasker, voetenbad, zachte badjas. Vanavond telt alleen verwennen.<br><b>Vanavond: set Intimiteit, 2 kaarten.</b>"
+    ],
+    [
+     "Drie nieuwe dingen",
+     "Schrijf drie dingen op die jullie nog nooit samen gedaan hebben en kies er één voor vanavond.<br><b>Vanavond: set Opwarming, 5 kaarten.</b>"
+    ],
+    [
+     "Verkleedavond",
+     "Allebei in een kostuum dat de ander heeft uitgekozen. De foto's zijn alleen voor jullie.<br><b>Vanavond: set Posities, 1 kaart.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Winter",
+   "sub": "Warmte. De laatste weken van het jaar: dekens, lichtjes, terugblikken en een nacht die jullie nog lang zullen onthouden.",
+   "semanas": [
+    [
+     "Dekenfort",
+     "Kussens, dekens, een lichtsnoer en een film in het fort. Vandaag zit niemand op de bank.<br><b>Vanavond: set Posities, 2 kaarten.</b>"
+    ],
+    [
+     "Glühwein en lichtjes",
+     "Een wandeling over een kerstmarkt of door de verlichte straten, hand in hand.<br><b>Vanavond: set Opwarming, 2 kaarten.</b>"
+    ],
+    [
+     "Samen bakken",
+     "Koekjes of een taart die jullie voor elkaar versieren, met geheime boodschappen.<br><b>Vanavond: set Actie, 1 kaart.</b>"
+    ],
+    [
+     "Wandeling in de kou",
+     "Een lange wandeling in de winternacht, daarna samen onder een warme douche.<br><b>Vanavond: set Posities, 3 kaarten.</b>"
+    ],
+    [
+     "Klein cadeautje",
+     "Koop allebei iets kleins dat bijna niets kost en verwijst naar een gezamenlijke herinnering.<br><b>Vanavond: set Intimiteit, 3 kaarten.</b>"
+    ],
+    [
+     "Jaaroverzicht",
+     "Wat was het mooiste moment van het jaar? Wat willen jullie volgend jaar samen? Schrijf allebei op.<br><b>Vanavond: set Opwarming, 4 kaarten.</b>"
+    ],
+    [
+     "Wensen om middernacht",
+     "Schrijf allebei een wens voor de ander en lees die om middernacht aan elkaar voor.<br><b>Vanavond: set Actie, 2 kaarten.</b>"
+    ],
+    [
+     "Trage ochtend",
+     "Geen wekker, ontbijt in je pyjama en geen enkel plan tot de middag.<br><b>Vanavond: set Intimiteit, 2 kaarten.</b>"
+    ],
+    [
+     "Vuur en dromen",
+     "Een open haard of veel kaarsen, een glas wijn en een gesprek over jullie kinderdromen.<br><b>Vanavond: set Opwarming, 5 kaarten.</b>"
+    ],
+    [
+     "Thermaal bad",
+     "Warm water, koude lucht en jullie. Geen thermen in de buurt? Een heet bad thuis doet het ook.<br><b>Vanavond: set Posities, 1 kaart.</b>"
+    ],
+    [
+     "De dag van de brieven",
+     "Open de brieven uit week 6. Lees ze aan elkaar voor en schrijf een nieuwe voor volgend jaar.<br><b>Vanavond: set Opwarming, 3 kaarten.</b>"
+    ],
+    [
+     "Verlanglijstavond",
+     "Schrijf allebei een wens op voor vanavond; de ander vervult hem, met wederzijdse instemming.<br><b>Vanavond: set Actie, 3 kaarten.</b>"
+    ],
+    [
+     "De nacht van het jaar",
+     "Herhaal jullie favoriete date van de afgelopen 51 weken, maar dan nog mooier.<br><b>Vanavond: set Intimiteit, 4 kaarten.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Ons jaar",
+  "small": "Vul dit in voor de eerste date en bekijk het opnieuw aan het eind van het jaar.",
+  "lineas": [
+   "Onze vaste date-avond",
+   "Wie organiseert de oneven weken",
+   "Wie organiseert de even weken",
+   "Drie dingen die we dit jaar samen willen beleven",
+   "De mooiste date van het jaar (in december invullen)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Een mooi jaar samen",
+  "texto": "Tweeënvijftig avonden, tweeënvijftig herinneringen. Kies de dag van jullie eerste date en laat de weken uitgroeien tot een jaar dat jullie nooit vergeten."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} dates",
+  "hecha": "Gedaan",
+  "marcar": "Markeer als gedaan",
+  "proxima": "Volgende date",
+  "n_cupones": "{n} bonnen",
+  "canjear": "Inwisselen",
+  "canjeado": "Ingewisseld",
+  "deshacer": "Ongedaan maken",
+  "n_mensajes": "{n} berichten",
+  "copiar": "Kopiëren",
+  "copiado": "Gekopieerd",
+  "enviado": "Verstuurd",
+  "progreso": "gedaan"
+ }
+}

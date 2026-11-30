@@ -1,0 +1,283 @@
+{
+ "titulo": "52 Nuits Secrètes",
+ "sub": "Une année rien qu'à vous",
+ "intro": {
+  "h1": "Une année rien qu'à vous",
+  "lead": "Un couple ne se construit pas sur un seul grand moment. Il se construit sur le temps que vous vous accordez, chaque semaine.",
+  "p": "Ce programme vous offre un soir par semaine pendant toute une année. Pas de restaurants hors de prix, pas d'organisation compliquée : la plupart des rendez-vous se passent à la maison ou tout près, et tous ont le même but : vous accorder à nouveau toute votre attention.",
+  "box_t": "Comment l'utiliser",
+  "box": [
+   "Choisissez un soir fixe par semaine et notez-le dans l'agenda comme un rendez-vous que vous ne manqueriez jamais.",
+   "Organisez à tour de rôle : l'un prend les semaines impaires, l'autre les semaines paires.",
+   "L'ordre n'est qu'une suggestion. Si une autre semaine colle mieux à la météo ou à votre humeur, échangez-les.",
+   "Après chaque rendez-vous, cochez la semaine et gardez un mot sur ce que vous avez ressenti."
+  ],
+  "small": "Réservé aux adultes (18+), dans une relation consentie. Chaque idée est facultative et chacun peut toujours dire non."
+ },
+ "semana": "Semaine {n}",
+ "estaciones": [
+  {
+   "nombre": "Printemps",
+   "sub": "Recommencer. Les premières semaines : se souvenir, se redécouvrir et prendre l'habitude d'un soir par semaine rien qu'à vous.",
+   "semanas": [
+    [
+     "Le premier rendez-vous, encore une fois",
+     "Habillez-vous comme lors de votre premier rendez-vous, retournez au même endroit (ou à un endroit qui lui ressemble) et dites-vous ce que vous pensiez vraiment à l'époque."
+    ],
+    [
+     "Dîner sans téléphone",
+     "Les téléphones dans une boîte, des bougies sur la table. Chacun pose trois questions qu'il n'a jamais posées à l'autre."
+    ],
+    [
+     "Pique-nique au salon",
+     "Une couverture par terre, des bouchées à partager et une playlist commune. Ce soir, on oublie le canapé."
+    ],
+    [
+     "Balade au lever du soleil",
+     "Levez-vous tôt, emportez du café dans un thermos et regardez ensemble le soleil se lever."
+    ],
+    [
+     "Cuisiner un pays",
+     "Choisissez une cuisine que vous n'avez jamais préparée et cuisinez-la ensemble, avec la musique de ce pays en fond."
+    ],
+    [
+     "Une lettre pour l'an prochain",
+     "Écrivez-vous une lettre qui ne s'ouvre qu'à la semaine 50. Fermez-la et cachez-la."
+    ],
+    [
+     "Soirée massage",
+     "De l'huile, une lumière douce, vingt minutes chacun. Celui qui reçoit ne fait que guider : plus lentement, plus fort, juste là."
+    ],
+    [
+     "Explorateurs",
+     "Un quartier où vous n'êtes jamais allés. Celui qui trouve un coin secret où vous aurez envie de revenir gagne."
+    ],
+    [
+     "L'après-midi du oui",
+     "Un après-midi où vous dites oui aux idées de l'autre, dans la limite du raisonnable."
+    ],
+    [
+     "Balade photo",
+     "Pendant une heure, vous ne photographiez que l'autre. Le soir, choisissez la meilleure photo et faites-la imprimer."
+    ],
+    [
+     "Cours de danse à la maison",
+     "Un cours de danse en ligne (salsa, tango ou valse), puis une chanson lente, l'un contre l'autre."
+    ],
+    [
+     "Sous les étoiles",
+     "Une couverture, une boisson chaude et une carte du ciel sur le téléphone. Trouvez une étoile qui sera la vôtre."
+    ],
+    [
+     "La carte du printemps",
+     "Tirez une carte de Nuits Secrètes que vous n'avez jamais jouée et consacrez-lui toute la soirée."
+    ]
+   ]
+  },
+  {
+   "nombre": "Été",
+   "sub": "Aventure. Longues soirées, nuits chaudes et un peu d'audace : ces semaines sont faites pour vivre des aventures à deux.",
+   "semanas": [
+    [
+     "Baignade de nuit",
+     "Un lac, la mer ou simplement le tuyau d'arrosage : de l'eau fraîche par une nuit chaude, puis une seule serviette pour deux."
+    ],
+    [
+     "Duel de glaces",
+     "Trois glaciers, trois boules. Donnez des notes ; celui qui a choisi la gagnante reçoit un baiser."
+    ],
+    [
+     "Dîner au coucher du soleil",
+     "Une colline, un balcon ou un parc ; un repas simple, une boisson fraîche et le soleil qui descend."
+    ],
+    [
+     "Cinéma au jardin",
+     "Projetez un film sur un mur blanc ou un drap, avec du pop-corn et une couverture."
+    ],
+    [
+     "Touristes dans votre ville",
+     "Une journée à voir ce que les habitants ne visitent jamais. Envoyez-vous une carte postale."
+    ],
+    [
+     "Petit-déjeuner, service complet",
+     "Aujourd'hui, l'un de vous est le serveur qui exauce chaque envie de petit-déjeuner. La semaine prochaine, on échange."
+    ],
+    [
+     "Jeux de plage",
+     "Badminton, frisbee ou château de sable. Le perdant offre le massage ce soir."
+    ],
+    [
+     "Rendez-vous secret",
+     "L'un organise tout ; l'autre ne connaît que l'heure et la tenue à porter."
+    ],
+    [
+     "Bar à cocktails maison",
+     "Préparez deux cocktails que vous n'avez jamais faits et donnez-leur vos prénoms."
+    ],
+    [
+     "Un baiser sous la pluie",
+     "Un orage d'été arrive ? Ne rentrez pas en courant. Restez un instant et embrassez-vous sous la pluie."
+    ],
+    [
+     "Soirée album photo",
+     "De vieilles photos, des histoires et des rires. Choisissez votre souvenir commun préféré et racontez-le encore."
+    ],
+    [
+     "Inconnus au bar",
+     "Ce soir, vous vous rencontrez comme si vous ne vous étiez jamais vus : nouveaux prénoms, nouvelles histoires."
+    ],
+    [
+     "La nuit d'été",
+     "Une longue soirée dehors ou près d'une fenêtre ouverte, rien que vous deux et le chant des grillons."
+    ]
+   ]
+  },
+  {
+   "nombre": "Automne",
+   "sub": "Proximité. Les jours raccourcissent et on aime se retrouver : longues conversations, boissons chaudes, soirées lentes à deux.",
+   "semanas": [
+    [
+     "Balade en forêt et chocolat chaud",
+     "Des feuilles colorées, un thermos et un banc où vous vous arrêtez pour écouter la forêt."
+    ],
+    [
+     "Dégustation de vin pour deux",
+     "Trois vins à la maison ou dans un domaine. Notez celui qui vous ressemble le plus."
+    ],
+    [
+     "Cuisine lente",
+     "Un plat qui demande des heures. Pendant ce temps, vous parlez, vous goûtez, et personne n'est pressé."
+    ],
+    [
+     "Championnat de jeux",
+     "Trois jeux, trois manches. Le gagnant décide de la suite de la soirée."
+    ],
+    [
+     "Rendez-vous en librairie",
+     "En quinze minutes, choisissez un livre pour l'autre et écrivez un message à l'intérieur."
+    ],
+    [
+     "Bain aux chandelles",
+     "De la mousse, une bougie parfumée et une musique douce. Deux personnes, aucune hâte."
+    ],
+    [
+     "Musée ou galerie",
+     "Chacun choisit une œuvre et explique à l'autre pourquoi celle-là."
+    ],
+    [
+     "Questions dans le noir",
+     "Lumières éteintes, blottis sous la même couverture sur le canapé : vingt questions auxquelles on ne peut répondre qu'honnêtement."
+    ],
+    [
+     "Pizza maison",
+     "La pâte, les garnitures et un concours : quelle pizza est la plus belle ? Celui qui a fait la plus moche fait la vaisselle."
+    ],
+    [
+     "La soirée de vos chansons",
+     "Chacun apporte cinq chansons qui racontent votre histoire et explique pourquoi."
+    ],
+    [
+     "Spa à la maison",
+     "Masques, bain de pieds, peignoirs moelleux. Ce soir, tout est question de se chouchouter."
+    ],
+    [
+     "Trois choses nouvelles",
+     "Notez trois choses que vous n'avez jamais faites ensemble et choisissez-en une pour ce soir."
+    ],
+    [
+     "Soirée déguisée",
+     "Chacun porte une tenue choisie par l'autre. Les photos restent entre vous."
+    ]
+   ]
+  },
+  {
+   "nombre": "Hiver",
+   "sub": "Chaleur. Les dernières semaines de l'année : couvertures, lumières, regard en arrière et une soirée dont vous vous souviendrez longtemps.",
+   "semanas": [
+    [
+     "Cabane de couvertures",
+     "Coussins, couvertures, guirlandes lumineuses et un film dans la cabane. Personne ne s'assoit sur le canapé aujourd'hui."
+    ],
+    [
+     "Vin chaud et lumières",
+     "Une promenade dans un marché de Noël ou dans les rues illuminées, main dans la main."
+    ],
+    [
+     "Pâtisserie à deux",
+     "Des biscuits ou un gâteau que vous décorez l'un pour l'autre, avec des messages cachés."
+    ],
+    [
+     "Promenade dans le froid",
+     "Une longue marche par une nuit d'hiver, puis une boisson chaude sous un plaid."
+    ],
+    [
+     "Un petit cadeau",
+     "Chacun achète un petit quelque chose qui ne coûte presque rien et qui rappelle un souvenir commun."
+    ],
+    [
+     "Le bilan de l'année",
+     "Quel a été le plus beau moment de l'année ? Que voulez-vous vivre ensemble l'an prochain ? Écrivez-le, tous les deux."
+    ],
+    [
+     "Vœux de minuit",
+     "Chacun écrit un vœu pour l'autre et le lit à voix haute à minuit."
+    ],
+    [
+     "Matin tranquille",
+     "Pas de réveil, petit-déjeuner en pyjama et aucun projet avant midi."
+    ],
+    [
+     "Feu et rêves",
+     "Une cheminée ou beaucoup de bougies, un verre de vin et une conversation sur vos rêves d'enfance."
+    ],
+    [
+     "Sources chaudes",
+     "De l'eau chaude, l'air froid et vous deux. Pas de sources chaudes près de chez vous ? Un bain bien chaud à la maison fera l'affaire."
+    ],
+    [
+     "Le jour des lettres",
+     "Ouvrez les lettres de la semaine 6. Lisez-les l'un à l'autre et écrivez-en de nouvelles pour l'an prochain."
+    ],
+    [
+     "Soirée liste de souhaits",
+     "Chacun note un souhait pour ce soir ; l'autre le réalise, d'un commun accord."
+    ],
+    [
+     "La soirée de l'année",
+     "Refaites votre rendez-vous préféré des 51 dernières semaines, en encore mieux."
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Notre année",
+  "small": "Remplissez-le avant votre premier rendez-vous et relisez-le à la fin de l'année.",
+  "lineas": [
+   "Notre soir de rendez-vous",
+   "Qui organise les semaines impaires",
+   "Qui organise les semaines paires",
+   "Trois choses que nous voulons vivre ensemble cette année",
+   "Le plus beau rendez-vous de l'année (à remplir en décembre)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Une belle année à deux",
+  "texto": "Cinquante-deux soirées, cinquante-deux souvenirs. Choisissez le jour de votre premier rendez-vous et laissez les semaines devenir une année inoubliable."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} rendez-vous",
+  "hecha": "Fait",
+  "marcar": "Marquer comme fait",
+  "proxima": "Prochain rendez-vous",
+  "n_cupones": "{n} bons",
+  "canjear": "Utiliser",
+  "canjeado": "Utilisé",
+  "deshacer": "Annuler",
+  "n_mensajes": "{n} messages",
+  "copiar": "Copier",
+  "copiado": "Copié",
+  "enviado": "Envoyé",
+  "progreso": "faits"
+ }
+}

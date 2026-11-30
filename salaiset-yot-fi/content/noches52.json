@@ -1,0 +1,285 @@
+{
+ "titulo": "52 salaista yötä",
+ "sub": "Vuosi, joka on teidän",
+ "intro": {
+  "h1": "Vuosi, joka on teidän",
+  "lead": "Parisuhde ei rakennu yhdestä suuresta hetkestä vaan ajasta, jonka annatte toisillenne joka viikko.",
+  "p": "Tämä opas antaa teille yhden illan viikossa koko vuodeksi. Ei kallista ravintolaa eikä monimutkaista järjestelyä: useimmat treffit onnistuvat kotona tai lähellä, ja kaikki ne auttavat teitä taas oikeasti näkemään toisenne.",
+  "box_t": "Näin käytätte sitä",
+  "box": [
+   "Valitkaa viikosta vakioilta ja merkitkää se kalenteriin kuin tärkeä tapaaminen.",
+   "Järjestätte vuorotellen: parittomat viikot toinen, parilliset viikot toinen.",
+   "Järjestys on vain ehdotus. Jos sää tai mieliala sopii paremmin toiselle viikolle, vaihtakaa rohkeasti.",
+   "Kirjoittakaa jokaisen treffin jälkeen kalenteriin yksi sana siitä, millaista oli.",
+   "Jokainen treffi päättyy Salaiset Yöt -pelin kortteihin: joka viikolla kerrotaan, mistä pakasta ja montako korttia nostatte sinä iltana."
+  ],
+  "small": "Vain aikuisille (18+), molemminpuoliseen suostumukseen perustuvassa suhteessa. Jokainen ehdotus on vapaaehtoinen, ja kumpi tahansa voi aina sanoa ei."
+ },
+ "etiqueta_estacion": "VUODENAIKA",
+ "semana": "Viikko {n}",
+ "estaciones": [
+  {
+   "nombre": "Kevät",
+   "sub": "Uusi alku. Ensimmäiset viikot: muistelkaa, tutustukaa toisiinne uudelleen ja totutelkaa iltaan viikossa, joka on vain teidän.",
+   "semanas": [
+    [
+     "Ensimmäiset treffit uudestaan",
+     "Pukeutukaa kuin ensitapaamisellanne, menkää samaan paikkaan (tai samanlaiseen) ja kertokaa, mitä ajattelitte toisistanne silloin.<br><b>Illan kortit: Läheisyys-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Illallinen ilman puhelimia",
+     "Puhelimet laatikkoon, kynttilät pöytään. Kumpikin esittää kolme kysymystä, joita ette ole koskaan kysyneet toisiltanne.<br><b>Illan kortit: Lämmittely-pakka, 4 korttia.</b>"
+    ],
+    [
+     "Piknik olohuoneessa",
+     "Viltti lattialle, sormiruokaa ja yhteinen soittolista.<br><b>Illan kortit: Kiihko-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Aamunkoittokävely",
+     "Herätkää aikaisin, ottakaa kahvia termospulloon ja katsokaa yhdessä auringonnousua.<br><b>Illan kortit: Läheisyys-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Kokatkaa maa",
+     "Valitkaa keittiö, josta ette ole koskaan kokanneet, ja tehkää ruoka yhdessä sen maan musiikin tahdissa.<br><b>Illan kortit: Lämmittely-pakka, 5 korttia.</b>"
+    ],
+    [
+     "Kirje vuoden päähän",
+     "Kirjoittakaa toisillenne kirje, jonka saa avata vasta viikolla 50. Sulkekaa ja piilottakaa se.<br><b>Illan kortit: Asennot-pakka, 1 kortti.</b>"
+    ],
+    [
+     "Hierontailta",
+     "Öljyä, himmeä valo, kaksikymmentä minuuttia kummallekin. Vastaanottaja vain ohjaa: hitaammin, lujemmin, siinä.<br><b>Illan kortit: Lämmittely-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Löytöretki",
+     "Kaupunginosa, jossa ette ole koskaan käyneet. Voittaja on se, joka löytää salaisen paikan, jonne palata.<br><b>Illan kortit: Kiihko-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Kyllä-iltapäivä",
+     "Iltapäivä, jolloin kumpikin sanoo kyllä toisen ehdotuksille, kohtuuden rajoissa.<br><b>Illan kortit: Läheisyys-pakka, 4 korttia.</b>"
+    ],
+    [
+     "Valokuvakävely",
+     "Tunnin ajan kuvaatte vain toisianne. Valitkaa illalla kaunein kuva ja tulostakaa se.<br><b>Illan kortit: Asennot-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Tanssitunti kotona",
+     "Verkossa tanssitunti (salsa, tango tai valssi) ja sen jälkeen yksi hidas kappale tiiviisti yhdessä.<br><b>Illan kortit: Lämmittely-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Tähtien katselu",
+     "Viltti, jotain lämmintä juotavaa ja tähtikartta puhelimessa. Etsikää tähti, joka on tästä lähtien teidän.<br><b>Illan kortit: Kiihko-pakka, 1 kortti.</b>"
+    ],
+    [
+     "Kevään kortti",
+     "Nostakaa Salaisista Öistä kortti, jota ette ole koskaan pelanneet, ja omistakaa sille koko ilta.<br><b>Illan kortit: Asennot-pakka, 3 korttia.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Kesä",
+   "sub": "Seikkailuja. Pitkät illat, lämpimät yöt ja vähän rohkeutta: nämä viikot ovat yhteisiä seikkailuja.",
+   "semanas": [
+    [
+     "Yöuinti",
+     "Järvi, ranta tai vaikka puutarhaletku: viileää vettä lämpimänä yönä ja sitten yksi pyyhe kahdelle.<br><b>Illan kortit: Läheisyys-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Jäätelötesti",
+     "Kolme jäätelöbaaria, kolme palloa. Antakaa pisteet; voittajan valinnut saa suukon.<br><b>Illan kortit: Lämmittely-pakka, 5 korttia.</b>"
+    ],
+    [
+     "Illallinen auringonlaskussa",
+     "Mäki, parveke tai puisto; yksinkertaista ruokaa, jotain kylmää juotavaa ja laskeva aurinko.<br><b>Illan kortit: Asennot-pakka, 1 kortti.</b>"
+    ],
+    [
+     "Ulkoelokuvat",
+     "Heijastakaa elokuva valkoiselle seinälle tai lakanalle, popcornin ja viltin kera.<br><b>Illan kortit: Lämmittely-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Turisteina omassa kaupungissa",
+     "Päivä nähtävyyksillä, joita paikalliset eivät koskaan katso. Lähettäkää toisillenne postikortti.<br><b>Illan kortit: Kiihko-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Aamiainen tarjoilulla",
+     "Tänään toinen on tarjoilija, joka täyttää jokaisen aamiaistoiveen. Ensi viikolla vaihto.<br><b>Illan kortit: Läheisyys-pakka, 4 korttia.</b>"
+    ],
+    [
+     "Rantapelit",
+     "Sulkapallo, frisbee tai hiekkalinna. Häviäjä hieroo illalla.<br><b>Illan kortit: Asennot-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Salaiset treffit",
+     "Toinen järjestää kaiken; toinen tietää vain kellonajan ja pukeutumisen.<br><b>Illan kortit: Lämmittely-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Cocktailbaari kotona",
+     "Sekoittakaa kaksi drinkkiä, joita ette ole koskaan tehneet, ja nimetkää ne itsenne mukaan.<br><b>Illan kortit: Kiihko-pakka, 1 kortti.</b>"
+    ],
+    [
+     "Suudelma sateessa",
+     "Jos tulee kesäsade, älkää juosko sisään. Pysähtykää hetkeksi ja suudelkaa sateessa.<br><b>Illan kortit: Asennot-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Valokuva-albumi-ilta",
+     "Vanhoja kuvia, tarinoita ja naurua. Valitkaa rakkain yhteinen muisto ja kertokaa se uudelleen.<br><b>Illan kortit: Läheisyys-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Vieraat baarissa",
+     "Tänä iltana tutustutte kuin ette olisi koskaan nähneet: uudet nimet, uudet tarinat.<br><b>Illan kortit: Lämmittely-pakka, 4 korttia.</b>"
+    ],
+    [
+     "Kesäyö",
+     "Pitkä ilta ulkona tai avoimen ikkunan ääressä, vain te kaksi ja sirkkojen siritys.<br><b>Illan kortit: Kiihko-pakka, 2 korttia.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Syksy",
+   "sub": "Läheisyys. Päivät lyhenevät ja on hyvä kääntyä sisäänpäin: keskusteluja, lämpimiä juomia ja hitaita iltoja kahdestaan.",
+   "semanas": [
+    [
+     "Metsäkävely ja kaakao",
+     "Värikkäät lehdet, termospullo ja penkki, jolle pysähdytte vain kuuntelemaan metsää.<br><b>Illan kortit: Lämmittely-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Viininmaistelu kahdestaan",
+     "Kolme viiniä kotona tai viinitilalla. Kirjoittakaa ylös, mikä sopii teille parhaiten.<br><b>Illan kortit: Kiihko-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Hidas kokkaus",
+     "Ruoka, joka vaatii tunteja. Sillä välin juttelette ja maistelette, eikä kenelläkään ole kiire.<br><b>Illan kortit: Läheisyys-pakka, 4 korttia.</b>"
+    ],
+    [
+     "Lautapelimestaruus",
+     "Kolme peliä, kolme kierrosta. Voittaja päättää, miten ilta jatkuu.<br><b>Illan kortit: Asennot-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Treffit kirjakaupassa",
+     "Valitkaa vartissa toisillenne kirja ja kirjoittakaa siihen omistuskirjoitus.<br><b>Illan kortit: Lämmittely-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Kylpy kynttilänvalossa",
+     "Vaahtoa, tuoksukynttilä ja hiljaista musiikkia. Yksi amme, kaksi ihmistä, ei kiirettä.<br><b>Illan kortit: Kiihko-pakka, 1 kortti.</b>"
+    ],
+    [
+     "Museo tai näyttely",
+     "Valitkaa kumpikin yksi teos ja kertokaa toiselle, miksi juuri se.<br><b>Illan kortit: Asennot-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Kysymyksiä pimeässä",
+     "Valot sammutettu, käpertyneinä saman viltin alle sohvalle: kaksikymmentä kysymystä, joihin saa vastata vain rehellisesti.<br><b>Illan kortit: Läheisyys-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Pizza alusta asti",
+     "Taikina, täytteet ja kisa: kenen pizzasta tulee kaunein? Rumimman tekijä tiskaa.<br><b>Illan kortit: Lämmittely-pakka, 4 korttia.</b>"
+    ],
+    [
+     "Teidän laulujenne ilta",
+     "Tuokaa kumpikin viisi kappaletta, jotka kertovat suhteestanne, ja kertokaa miksi.<br><b>Illan kortit: Kiihko-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Kylpylä kotona",
+     "Kasvonaamio, jalkakylpy ja pehmeä kylpytakki. Tänään ratkaisee vain hemmottelu.<br><b>Illan kortit: Läheisyys-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Kolme uutta asiaa",
+     "Kirjoittakaa kolme asiaa, joita ette ole koskaan tehneet yhdessä, ja valitkaa niistä yksi tälle illalle.<br><b>Illan kortit: Lämmittely-pakka, 5 korttia.</b>"
+    ],
+    [
+     "Naamiaisilta",
+     "Kumpikin toisen valitsemassa asussa. Kuvat ovat vain teille.<br><b>Illan kortit: Asennot-pakka, 1 kortti.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Talvi",
+   "sub": "Lämpö. Vuoden viimeiset viikot: viltit, valot, tilinpäätös ja yö, jonka muistatte pitkään.",
+   "semanas": [
+    [
+     "Vilttilinna",
+     "Tyynyt, viltit, valosarja ja elokuva linnassa. Tänään kukaan ei istu sohvalla.<br><b>Illan kortit: Asennot-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Glögi ja valot",
+     "Kävely joulumarkkinoilla tai valaistuilla kaduilla, käsi kädessä.<br><b>Illan kortit: Lämmittely-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Leipominen yhdessä",
+     "Pikkuleipiä tai piparkakkuja, joita koristelette toisillenne salaisin viestein.<br><b>Illan kortit: Kiihko-pakka, 1 kortti.</b>"
+    ],
+    [
+     "Kävely pakkasessa",
+     "Pitkä kävely talviyössä ja sen jälkeen lämmin suihku yhdessä.<br><b>Illan kortit: Asennot-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Pieni lahja",
+     "Ostakaa kumpikin pieni asia, joka ei maksa juuri mitään ja muistuttaa yhteisestä muistosta.<br><b>Illan kortit: Läheisyys-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Vuoden tilinpäätös",
+     "Mikä oli vuoden kaunein hetki? Mitä haluatte kokea yhdessä ensi vuonna? Kirjoittakaa molemmat ylös.<br><b>Illan kortit: Lämmittely-pakka, 4 korttia.</b>"
+    ],
+    [
+     "Toiveita keskiyöllä",
+     "Kirjoittakaa kumpikin toive toiselle ja lukekaa ne ääneen keskiyöllä.<br><b>Illan kortit: Kiihko-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Hidas aamu",
+     "Ei herätyskelloa, aamiainen pyjamassa eikä mitään suunnitelmia ennen puoltapäivää.<br><b>Illan kortit: Läheisyys-pakka, 2 korttia.</b>"
+    ],
+    [
+     "Tuli ja unelmat",
+     "Takka tai paljon kynttilöitä, lasi viiniä ja keskustelu lapsuuden unelmistanne.<br><b>Illan kortit: Lämmittely-pakka, 5 korttia.</b>"
+    ],
+    [
+     "Kylpylä ja höyry",
+     "Lämmin vesi, kylmä ilma ja te. Jos kylpylää ei ole lähellä, kuuma kylpy tai sauna kotona ajaa saman asian.<br><b>Illan kortit: Asennot-pakka, 1 kortti.</b>"
+    ],
+    [
+     "Kirjeiden päivä",
+     "Avatkaa viikon 6 kirjeet. Lukekaa ne toisillenne ja kirjoittakaa uudet ensi vuodeksi.<br><b>Illan kortit: Lämmittely-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Toivelistailta",
+     "Kirjoittakaa kumpikin toive tälle illalle; toinen täyttää sen, molempien suostumuksella.<br><b>Illan kortit: Kiihko-pakka, 3 korttia.</b>"
+    ],
+    [
+     "Vuoden yö",
+     "Toistakaa lempitreffinne viimeisten 51 viikon ajalta, mutta vielä kauniimmin.<br><b>Illan kortit: Läheisyys-pakka, 4 korttia.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Meidän vuotemme",
+  "small": "Täyttäkää tämä ennen ensimmäisiä treffejä ja katsokaa uudelleen vuoden lopussa.",
+  "lineas": [
+   "Vakituinen treffi-iltamme",
+   "Kuka järjestää parittomat viikot",
+   "Kuka järjestää parilliset viikot",
+   "Kolme asiaa, jotka haluamme kokea yhdessä tänä vuonna",
+   "Vuoden kauneimmat treffit (täytetään joulukuussa)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Hyvää vuotta yhdessä",
+  "texto": "Viisikymmentäkaksi iltaa, viisikymmentäkaksi muistoa. Valitkaa ensimmäisten treffien päivä ja antakaa viikkojen muodostaa vuosi, jota ette koskaan unohda."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} treffit",
+  "hecha": "Tehty",
+  "marcar": "Merkitse tehdyksi",
+  "proxima": "Seuraavat treffit",
+  "n_cupones": "{n} kuponkia",
+  "canjear": "Lunasta",
+  "canjeado": "Lunastettu",
+  "deshacer": "Kumoa",
+  "n_mensajes": "{n} viestiä",
+  "copiar": "Kopioi",
+  "copiado": "Kopioitu",
+  "enviado": "Lähetetty",
+  "progreso": "tehty"
+ }
+}

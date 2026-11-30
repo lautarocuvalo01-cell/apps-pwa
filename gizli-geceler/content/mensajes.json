@@ -1,0 +1,209 @@
+{
+ "titulo": "Ateşli mesajlar",
+ "sub": "Arzu gündüzden başlar",
+ "intro": {
+  "h1": "Arzu gündüzden başlar",
+  "lead": "",
+  "p": [
+   "Çoğu çift telefonu işleri ayarlamak için kullanır: alışverişi kim yapacak, kaçta evde olursun. Bu mesajlar onu başka bir şeye dönüştürür: arzunun gün boyu yavaş yavaş büyüdüğü, ikinizin de beklediği bir akşama uzanan gizli bir kanal."
+  ],
+  "box_t": "Nasıl işler",
+  "box": [
+   "Bir mesaj seçin, kopyalayın ya da tamamen kendinize göre yazın. Sırayla: bir gün biri gönderir, ertesi gün diğeri.",
+   "Mesajlar <b>yumuşaktan</b> <b>ateşliye</b> doğru ilerler. Baştan başlayın ya da ruh halinize uyanı seçin.",
+   "Akşam kartları çıkarın."
+  ],
+  "small": "Sadece yetişkinler için (18+), karşılıklı rızaya dayanan ilişkilerde. İkiniz de katılmayı seçersiniz ve biriniz istediği an ara verebilir. Birbirinize gönderdikleriniz aranızda kalır."
+ },
+ "reglas": {
+  "h1": "Anlaşmalar",
+  "lead": "Net anlaşmalar ikinizin de rahatlayıp oynamasını sağlar. İlk mesajdan önce konuşun.",
+  "pasos": [
+   [
+    "İkiniz de evet diyorsunuz.",
+    "Birlikte oynarsınız. Kimse diğerinin onayı olmadan başlamaz."
+   ],
+   [
+    "Güvenli anlar.",
+    "Ateşli bir şey gönderilmeyecek anları belirleyin: toplantılar, aile ziyaretleri, direksiyon başı."
+   ],
+   [
+    "Bir ‘şimdi olmaz’ emojisi.",
+    "‘Bayıldım ama şimdi cevap veremem’ anlamına gelen bir emoji seçin. Böylece kimse baskı hissetmez."
+   ],
+   [
+    "Bir mola kelimesi.",
+    "Bir şey doğru gelmezse biriniz mola kelimesini gönderir ve ton hemen düşer. Soru yok; evde konuşursunuz."
+   ],
+   [
+    "Gönderilen sizde kalır.",
+    "Hiçbir şeyi iletmeyin, ortak albümlere ya da iş telefonuna kaydetmeyin."
+   ]
+  ],
+  "oro": "Bir mesaj bir davettir, asla bir zorunluluk değil. Akşam her zaman bir sarılmayla bitebilir."
+ },
+ "grupos": [
+  {
+   "nombre": "Gün ortasında bir kıvılcım",
+   "nivel": "Yumuşak",
+   "sub": "Birbirinizi düşündüğünüzü gösteren mesajlar. Henüz cesur bir şey yok: sadece merak.",
+   "items": [
+    {
+     "n": 1,
+     "m": "Uyandım ve aklıma gelen ilk şey sendin. İkincisini sana sonra söyleyeceğim."
+    },
+    {
+     "n": 2,
+     "m": "Kısa bir soru: senin için yaptığım ama benim bile hatırlamadığım en güzel şey ne?"
+    },
+    {
+     "n": 3,
+     "m": "Bugün senin için bir kart seçtim. Ancak akşam yemeğinden sonra alacaksın. Hangi desteden, tahmin et."
+    },
+    {
+     "n": 4,
+     "m": "Bana sonra nasıl dokunulmak istediğini anlatan tek bir kelime gönder. Sadece bir kelime."
+    },
+    {
+     "n": 5,
+     "m": "Dokuzda telefonlar kenara. Sen, ben, bir kadeh ve üç kart. Anlaştık mı?"
+    }
+   ]
+  },
+  {
+   "nombre": "Sıcaklık artıyor",
+   "nivel": "Sıcak",
+   "sub": "Küçük kurallar ve sözler. Partneriniz bütün gün akşamı bekleyecek.",
+   "items": [
+    {
+     "n": 6,
+     "m": "Bu sabah giyinişini izledim ve kendimi gerçekten zor tuttum. Sonra tutmak zorunda kalmayacağım."
+    },
+    {
+     "n": 7,
+     "m": "Bugünün kuralı: beni sadece ben söylediğimde öpebilirsin. Bakalım ne kadar dayanacaksın."
+    },
+    {
+     "n": 8,
+     "m": "Seç: sıcak mı soğuk mu? Neden sorduğumu sonra öğreneceksin."
+    },
+    {
+     "n": 10,
+     "m": "Sonra gözlerini kapatacağım. Gerisini… eh, görmeyeceksin."
+    }
+   ]
+  },
+  {
+   "nombre": "Kızdırmak serbest",
+   "nivel": "Sıcak",
+   "sub": "Bilmeceler, puanlar ve henüz göremediği bir şey. Arzu acele etmeden büyür.",
+   "items": [
+    {
+     "n": 11,
+     "m": "Dün gece rüyamda seni gördüm. Üç parça halinde anlatacağım. Birinci parça: evde değildik."
+    },
+    {
+     "n": 12,
+     "m": "Kendine 1'den 10'a puan ver: şu an beni ne kadar istiyorsun? Dürüst ol."
+    },
+    {
+     "n": 13,
+     "m": "Bugün üzerimde hiç görmediğin bir şey var. Tahmin et. Ancak sonra göreceksin."
+    },
+    {
+     "n": 14,
+     "m": "Bana hiç yeterince oyalanmadığın bir yer söyle."
+    }
+   ]
+  },
+  {
+   "nombre": "Çantada bir kart",
+   "nivel": "Cesur",
+   "sub": "Aksiyon destesi oyuna giriyor. Merakı canlı tutacak kadarını söylersin.",
+   "items": [
+    {
+     "n": 16,
+     "m": "Çantamda Aksiyon destesinden bir kart var. Sonrasına kadar orada kalacak. Ben çoktan okudum."
+    },
+    {
+     "n": 17,
+     "m": "Sonra ritmi sen belirleyeceksin. Ne dersen aynen onu yapacağım. Düşünmeye başla."
+    },
+    {
+     "n": 18,
+     "m": "Sonra seninle ne istediğimi anlatan üç kelime. Birinci kelime: yavaşça."
+    },
+    {
+     "n": 19,
+     "m": "Daha bir saat uzaktayım. O saati sonra ne olacağını hayal ederek geçir."
+    },
+    {
+     "n": 20,
+     "m": "İlk pes eden kaybeder. Kaybeden de bir sonraki kartı seçer."
+    }
+   ]
+  },
+  {
+   "nombre": "Yeni roller",
+   "nivel": "Cesur",
+   "sub": "Otel kuralları ve kartlar. Eğlenceli, ama net bir anlaşmayla.",
+   "items": [
+    {
+     "n": 21,
+     "m": "Bugün otel kuralları: kimse işten bahsetmiyor, kimse telefona bakmıyor. Saat onda oda."
+    },
+    {
+     "n": 23,
+     "m": "Evet, hayır ya da belki: sonra yeni bir şey denemek?"
+    },
+    {
+     "n": 25,
+     "m": "Pozisyonlar destesinden beş kart aldım. Birini atabilirsin. Kalanlardan ben seçeceğim."
+    }
+   ]
+  },
+  {
+   "nombre": "Akşam şimdi başlıyor",
+   "nivel": "Ateşli",
+   "sub": "En ateşli mesajlar. Sadece ikiniz de istiyorsanız – ve her zaman bir mola kelimesiyle.",
+   "items": [
+    {
+     "n": 26,
+     "m": "Sonra uzun zamandır yapmadığımız bir şey istiyorum. Ne olduğunu tahmin et. Akşama kadar vaktin var."
+    },
+    {
+     "n": 27,
+     "m": "Sonra her şey bir anda değil. Seni neredeyse dayanamayacağın kadar bekletmek istiyorum."
+    },
+    {
+     "n": 28,
+     "m": "Sonrası için planımın üç bölümü var ve molası yok. Birinci bölüm kapıda başlıyor."
+    },
+    {
+     "n": 29,
+     "m": "Az kaldı. Kapıyı açık, ışıkları kapalı bırak."
+    },
+    {
+     "n": 30,
+     "m": "Sonra kartları sen seçeceksin. Her şeye evet diyorum – mola kelimemizi söylemediğim sürece."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} randevu",
+  "hecha": "Tamam",
+  "marcar": "Yapıldı olarak işaretle",
+  "proxima": "Sıradaki randevu",
+  "n_cupones": "{n} kupon",
+  "canjear": "Kullan",
+  "canjeado": "Kullanıldı",
+  "deshacer": "Geri al",
+  "n_mensajes": "{n} mesaj",
+  "copiar": "Kopyala",
+  "copiado": "Kopyalandı",
+  "enviado": "Gönderildi",
+  "progreso": "tamam"
+ }
+}

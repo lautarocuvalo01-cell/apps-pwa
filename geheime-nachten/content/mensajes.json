@@ -1,0 +1,262 @@
+{
+ "titulo": "Pikante berichten",
+ "sub": "Verlangen begint al overdag",
+ "intro": {
+  "h1": "Verlangen begint al overdag",
+  "lead": "",
+  "p": [
+   "Meestal gebruiken koppels hun telefoon om dingen te regelen: wie haalt de boodschappen, hoe laat ben je thuis. Deze 26 berichten maken er iets anders van: een geheim kanaal waarin het verlangen de hele dag langzaam groeit, tot een avond waar jullie allebei naar uitkijken.",
+   "Bij elk bericht staat welke kaart of set van Geheime Nachten er die avond bij past. Zo wordt het bericht een belofte – en de kaart de inlossing."
+  ],
+  "box_t": "Zo werkt het",
+  "box": [
+   "Kies een bericht, kopieer het of maak het helemaal van jezelf. Om de beurt: de ene dag stuurt de een, de volgende dag de ander.",
+   "De berichten lopen op van <b>zacht</b> naar <b>heet</b>. Begin bij het begin, of kies wat bij jullie zin past.",
+   "’s Avonds pakken jullie de kaarten die bij het bericht horen."
+  ],
+  "small": "Alleen voor volwassenen (18+) in een relatie met wederzijdse instemming. Jullie kiezen er allebei voor om mee te doen en iedereen mag altijd pauzeren. Wat jullie elkaar sturen, blijft tussen jullie twee. Deze gids vraagt nooit om naaktfoto’s."
+ },
+ "reglas": {
+  "h1": "De afspraken",
+  "lead": "Met duidelijke afspraken kunnen jullie allebei ontspannen spelen. Bespreek ze vóór het eerste bericht.",
+  "pasos": [
+   [
+    "Allebei ja.",
+    "Je speelt dit samen. Niemand begint zonder dat de ander heeft ingestemd."
+   ],
+   [
+    "Veilige momenten.",
+    "Spreek af wanneer er niets pikants komt: vergaderingen, familiebezoek, achter het stuur."
+   ],
+   [
+    "Een ‘nu even niet’-emoji.",
+    "Kies er een die betekent: ‘ik vind het heerlijk, maar ik kan nu niet reageren’. Dan voelt niemand druk om meteen te antwoorden."
+   ],
+   [
+    "Een pauzewoord.",
+    "Voelt iets niet goed, dan stuurt een van jullie het pauzewoord en gaat de toon direct omlaag. Zonder vragen; jullie praten er thuis over."
+   ],
+   [
+    "Wat gestuurd wordt, blijft van jullie.",
+    "Niets doorsturen, niets bewaren in gedeelde albums of op een werktelefoon."
+   ]
+  ],
+  "oro": "Een bericht is een uitnodiging, nooit een verplichting. ’s Avonds mag het spel ook eindigen bij een knuffel."
+ },
+ "grupos": [
+  {
+   "nombre": "Een vonk overdag",
+   "nivel": "Zacht",
+   "sub": "Berichten die laten merken dat je aan elkaar denkt. Nog niets expliciets: alleen nieuwsgierigheid.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Ochtend",
+     "m": "Ik werd wakker en het eerste waar ik aan dacht, was jij. Het tweede ga ik je vanavond pas vertellen.",
+     "tip": "Vanavond: één kaart uit de set <b>Intimiteit</b>. Begin met De eerste vonk."
+    },
+    {
+     "n": 2,
+     "mom": "Lunch",
+     "m": "Vraagje: wat is het mooiste wat ik ooit met je gedaan heb, dat ik zelf niet meer weet?",
+     "tip": "Bewaar het antwoord voor de kaart Hete herinnering (Intimiteit)."
+    },
+    {
+     "n": 3,
+     "mom": "Middag",
+     "m": "Ik heb vandaag een kaart voor je uitgekozen. Je krijgt hem pas na het eten. Raad maar uit welke set.",
+     "tip": "Leg vóór het eten één kaart omgekeerd op tafel. Set naar keuze."
+    },
+    {
+     "n": 4,
+     "mom": "Onderweg",
+     "m": "Stuur me één woord dat beschrijft hoe je vanavond aangeraakt wilt worden. Alleen één woord.",
+     "tip": "Dat woord wordt het thema van Lichaam in woorden (Intimiteit)."
+    },
+    {
+     "n": 5,
+     "mom": "Avond",
+     "m": "Telefoon weg om negen uur. Jij en ik, een glas en drie kaarten. Afgesproken?",
+     "tip": "Drie kaarten uit <b>Intimiteit</b>, om de beurt voorlezen."
+    }
+   ]
+  },
+  {
+   "nombre": "De temperatuur stijgt",
+   "nivel": "Warm",
+   "sub": "Kleine spelregels en beloftes. De ander gaat de hele dag uitkijken naar de avond.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Ochtend",
+     "m": "Ik heb je vanochtend zien aankleden en ik moest me echt inhouden. Vanavond hoeft dat niet meer.",
+     "tip": "Vanavond: <b>Opwarming</b>, 3 kaarten. Begin met Adem."
+    },
+    {
+     "n": 7,
+     "mom": "Lunch",
+     "m": "Spelregel voor vandaag: je mag me pas zoenen als ik het zeg. Ik ben benieuwd hoe lang jij het volhoudt.",
+     "tip": "Speel vanavond Vijf centimeter (Opwarming)."
+    },
+    {
+     "n": 8,
+     "mom": "Middag",
+     "m": "Kies: warm of koud? Je hoort vanavond waarom ik het vraag.",
+     "tip": "Het antwoord bepaalt hoe jullie Temperatuur spelen (Opwarming)."
+    },
+    {
+     "n": 10,
+     "mom": "Avond",
+     "m": "Ik ga vanavond je ogen dichtdoen. De rest zie je… nou ja, niet.",
+     "tip": "Speel Ogen dicht (Opwarming). Een sjaal of slaapmasker is genoeg."
+    }
+   ]
+  },
+  {
+   "nombre": "Plagen mag",
+   "nivel": "Warm",
+   "sub": "Raadsels, cijfers en iets wat je nog niet mag zien. Zin opbouwen zonder haast.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Ochtend",
+     "m": "Ik heb vannacht over je gedroomd. Ik vertel het je in drie delen. Deel één: we waren niet thuis.",
+     "tip": "Vertel deel twee en drie vanavond, bij de kaart Geheime fantasie (Intimiteit)."
+    },
+    {
+     "n": 12,
+     "mom": "Lunch",
+     "m": "Geef jezelf een cijfer van 1 tot 10: hoeveel zin heb je nu in mij? Eerlijk zijn.",
+     "tip": "Speel vanavond Geef een cijfer! (Opwarming)."
+    },
+    {
+     "n": 13,
+     "mom": "Middag",
+     "m": "Ik draag vandaag iets wat je nog niet kent. Je mag raden wat. Je mag het pas vanavond zien.",
+     "tip": "Iets nieuws aan (of uit) voor 2 kaarten uit <b>Opwarming</b>."
+    },
+    {
+     "n": 14,
+     "mom": "Onderweg",
+     "m": "Noem één plek op mijn lichaam waar je nog nooit lang genoeg bent gebleven.",
+     "tip": "Daar begint vanavond Onzichtbaar spoor (Opwarming)."
+    }
+   ]
+  },
+  {
+   "nombre": "Een kaart in je tas",
+   "nivel": "Gewaagd",
+   "sub": "De set Actie komt erbij. Je zegt net genoeg om de ander nieuwsgierig te maken.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Ochtend",
+     "m": "Ik heb een kaart uit de set Actie in mijn tas. Hij blijft daar tot vanavond. Ik heb hem al gelezen.",
+     "tip": "Trek vanochtend één kaart uit <b>Actie</b> en laat je partner de hele dag raden."
+    },
+    {
+     "n": 17,
+     "mom": "Lunch",
+     "m": "Vanavond ben jij de baas van het ritme. Ik doe precies wat je zegt. Bedenk het maar vast.",
+     "tip": "Speel Baas van het ritme (Actie)."
+    },
+    {
+     "n": 18,
+     "mom": "Middag",
+     "m": "Drie woorden die beschrijven wat ik vanavond met je wil. Woord één: langzaam.",
+     "tip": "Stuur om vier uur woord twee en om zes uur woord drie."
+    },
+    {
+     "n": 19,
+     "mom": "Onderweg",
+     "m": "Ik ben nog een uur onderweg. Gebruik dat uur maar om je voor te stellen wat er straks gebeurt.",
+     "tip": "Eén kaart uit <b>Actie</b> en één uit <b>Posities</b>, jij kiest."
+    },
+    {
+     "n": 20,
+     "mom": "Avond",
+     "m": "Wie het eerst opgeeft, verliest. En wie verliest, kiest de positie.",
+     "tip": "Speel Gouden minuut (Actie). De winnaar trekt uit <b>Posities</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Andere rollen",
+   "nivel": "Gewaagd",
+   "sub": "Hotelregels, spiegels en posities. Speels, maar met een duidelijke afspraak.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Ochtend",
+     "m": "Vandaag hotelregels: niemand vraagt wat je doet voor je werk, niemand kijkt op zijn telefoon. Kamer om tien uur.",
+     "tip": "Speel Hotel (Actie). Doe alsof jullie elkaar voor het eerst zien."
+    },
+    {
+     "n": 23,
+     "mom": "Middag",
+     "m": "Ja, nee of misschien: vanavond iets nieuws proberen?",
+     "tip": "Bij ‘ja’ of ‘misschien’: open eerst de kaart Ja, nee, misschien (Intimiteit)."
+    },
+    {
+     "n": 25,
+     "mom": "Avond",
+     "m": "Ik heb vijf kaarten uit Posities gepakt. Jij mag er één weggooien. Ik kies uit de rest.",
+     "tip": "Vijf kaarten uit <b>Posities</b>: jullie houden er vier over."
+    }
+   ]
+  },
+  {
+   "nombre": "De avond begint nu",
+   "nivel": "Heet",
+   "sub": "De heetste berichten. Alleen als jullie allebei zin hebben – en altijd met stopwoord.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Ochtend",
+     "m": "Ik wil vanavond iets wat we al heel lang niet gedaan hebben. Jij mag raden wat het is. Je hebt tot vanavond.",
+     "tip": "Eén kaart uit elke set: <b>Intimiteit, Opwarming, Actie, Posities</b>."
+    },
+    {
+     "n": 27,
+     "mom": "Lunch",
+     "m": "Vanavond niet alles in één keer. Ik wil je laten wachten tot je het bijna niet meer houdt.",
+     "tip": "Speel Onvervuld verlangen (Actie)."
+    },
+    {
+     "n": 28,
+     "mom": "Middag",
+     "m": "Mijn plan voor vanavond heeft drie delen en geen pauze. Deel één begint al bij de voordeur.",
+     "tip": "3 kaarten <b>Opwarming</b>, 2 <b>Actie</b>, 1 <b>Posities</b>: in die volgorde."
+    },
+    {
+     "n": 29,
+     "mom": "Onderweg",
+     "m": "Ik ben er bijna. Laat de deur maar open en het licht uit.",
+     "tip": "Speel Overgave (Actie) – met jullie stopwoord vooraf afgesproken."
+    },
+    {
+     "n": 30,
+     "mom": "Avond",
+     "m": "Jij kiest vanavond de kaarten. Ik zeg op alles ja – behalve als ik ons stopwoord zeg.",
+     "tip": "Jij kiest vrij uit alle sets. Sluit af met Nieuw ritueel (Intimiteit)."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} dates",
+  "hecha": "Gedaan",
+  "marcar": "Markeer als gedaan",
+  "proxima": "Volgende date",
+  "n_cupones": "{n} bonnen",
+  "canjear": "Inwisselen",
+  "canjeado": "Ingewisseld",
+  "deshacer": "Ongedaan maken",
+  "n_mensajes": "{n} berichten",
+  "copiar": "Kopiëren",
+  "copiado": "Gekopieerd",
+  "enviado": "Verstuurd",
+  "progreso": "gedaan"
+ }
+}

@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 de nopți secrete",
+   "lema": "Un an doar al vostru",
+   "n_txt": "52 întâlniri",
+   "precio": "124,90 lei",
+   "tachado": "434,90 lei",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Mesaje picante",
+   "lema": "Dorința începe de peste zi",
+   "n_txt": "26 mesaje",
+   "precio": "49,90 lei",
+   "tachado": "174,90 lei",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Cupoane de iubire",
+   "lema": "24 de cupoane de folosit în doi",
+   "n_txt": "24 cupoane",
+   "precio": "49,90 lei",
+   "tachado": "174,90 lei",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10.000 de secrete",
    "precio": "30,90 lei",

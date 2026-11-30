@@ -1,0 +1,262 @@
+{
+ "titulo": "Pikantné správy",
+ "sub": "Túžba sa začína už ráno",
+ "intro": {
+  "h1": "Túžba sa začína už ráno",
+  "lead": "",
+  "p": [
+   "Väčšina párov používa mobil na organizáciu: kto kúpi nákup, kedy prídeš domov. Týchto 26 správ z neho urobí niečo iné: tajný kanál, v ktorom túžba rastie pomaly celý deň, až k večeru, na ktorý sa tešíte obaja.",
+   "Pri každej správe je napísané, ktorý balíček z hry Tajné noci sa k tomu večeru hodí. Správa sa tak stane sľubom – a karta jeho splnením."
+  ],
+  "box_t": "Ako to funguje",
+  "box": [
+   "Vyberte správu, skopírujte ju alebo ju prepíšte po svojom. Striedajte sa: jeden deň posiela jeden, ďalší deň druhý.",
+   "Správy stúpajú od <b>jemných</b> po <b>horúce</b>. Začnite od začiatku, alebo vyberte, čo sedí vašej nálade.",
+   "Večer si vezmete karty, ktoré k správe patria."
+  ],
+  "small": "Len pre dospelých (18+) vo vzťahu so vzájomným súhlasom. Obaja sa rozhodujete hrať a každý môže kedykoľvek urobiť pauzu. Čo si posielate, zostáva medzi vami. Tento sprievodca nikdy nežiada nahé fotky."
+ },
+ "reglas": {
+  "h1": "Naše dohody",
+  "lead": "S jasnými dohodami hráte obaja v pokoji. Porozprávajte sa o nich pred prvou správou.",
+  "pasos": [
+   [
+    "Obaja áno.",
+    "Hráte to spolu. Nikto nezačína bez súhlasu toho druhého."
+   ],
+   [
+    "Bezpečné chvíle.",
+    "Dohodnite sa, kedy nič horúce neposielate: porady, rodinné obedy, šoférovanie."
+   ],
+   [
+    "Emoji „teraz nie“.",
+    "Vyberte jedno, ktoré znamená: „veľmi sa mi to páči, ale teraz nemôžem odpovedať“. Nikto tak necíti tlak odpovedať hneď."
+   ],
+   [
+    "Slovo na pauzu.",
+    "Keď vám niečo nesedí, jeden z vás pošle slovo na pauzu a tón hneď klesne. Bez otázok, prebratie sa to doma."
+   ],
+   [
+    "Čo sa pošle, zostáva vaše.",
+    "Nič sa nepreposiela, nič nejde do zdieľaných albumov ani do pracovného mobilu."
+   ]
+  ],
+  "oro": "Správa je pozvánka, nikdy povinnosť. Večer môže hra skončiť aj obyčajným objatím."
+ },
+ "grupos": [
+  {
+   "nombre": "Iskra uprostred dňa",
+   "nivel": "Jemné",
+   "sub": "Správy, ktoré ukazujú, že na seba myslíte. Zatiaľ nič odvážne: len zvedavosť.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Ráno",
+     "m": "Zobudil(a) som sa a prvé, na čo som myslel(a), si bol(a) ty. To druhé ti poviem až večer.",
+     "tip": "Večer: jedna karta z balíčka <b>Intimita</b>. Začnite tou prvou, ktorú vytiahnete."
+    },
+    {
+     "n": 2,
+     "mom": "Obed",
+     "m": "Otázka: čo najkrajšie som pre teba kedy urobil(a) a už si to nepamätám?",
+     "tip": "Odpoveď si nechajte na kartu z balíčka <b>Intimita</b> o spomienkach."
+    },
+    {
+     "n": 3,
+     "mom": "Popoludnie",
+     "m": "Vybral(a) som ti dnes kartu. Uvidíš ju až po večeri. Hádaj, z ktorého balíčka.",
+     "tip": "Pred večerou nechajte na stole jednu kartu lícom nadol. Z akéhokoľvek balíčka."
+    },
+    {
+     "n": 4,
+     "mom": "Na ceste",
+     "m": "Pošli mi jedno slovo, ktoré opisuje, ako sa ťa mám večer dotýkať. Len jedno slovo.",
+     "tip": "To slovo je téma večera: 2 karty z balíčka <b>Intimita</b>."
+    },
+    {
+     "n": 5,
+     "mom": "Večer",
+     "m": "Mobily o deviatej dolu. Ty a ja, pohárik a tri karty. Platí?",
+     "tip": "Tri karty z balíčka <b>Intimita</b>, čítate ich striedavo."
+    }
+   ]
+  },
+  {
+   "nombre": "Teplota stúpa",
+   "nivel": "Hrejivé",
+   "sub": "Malé pravidlá a sľuby. Ten druhý bude celý deň čakať na večer.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Ráno",
+     "m": "Videl(a) som ťa ráno, ako sa obliekaš, a ledva som sa udržal(a). Večer to nebude treba.",
+     "tip": "Večer: balíček <b>Rozohriatie</b>, 3 karty."
+    },
+    {
+     "n": 7,
+     "mom": "Obed",
+     "m": "Pravidlo na dnes: pobozkať ma smieš, len keď ti to poviem. Som zvedavý(á), ako dlho vydržíš.",
+     "tip": "Večer: 2 karty z balíčka <b>Rozohriatie</b> – bozk len so súhlasom."
+    },
+    {
+     "n": 8,
+     "mom": "Popoludnie",
+     "m": "Vyber si: teplo, alebo chlad? Prečo sa pýtam, sa dozvieš večer.",
+     "tip": "Odpoveď rozhodne o nálade večera: 3 karty z balíčka <b>Rozohriatie</b>."
+    },
+    {
+     "n": 10,
+     "mom": "Večer",
+     "m": "Večer ti zaviažem oči. Zvyšok uvidíš… vlastne nie, neuvidíš.",
+     "tip": "Stačí šatka alebo maska na spanie. 2 karty z balíčka <b>Rozohriatie</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Trochu podpichovania",
+   "nivel": "Hrejivé",
+   "sub": "Hádanky, hodnotenia a niečo, čo ešte nesmie vidieť. Túžba bez zhonu.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Ráno",
+     "m": "Včera sa mi o tebe snívalo. Poviem ti to v troch častiach. Prvá časť: neboli sme doma.",
+     "tip": "Druhú a tretiu časť si povedzte večer, s jednou kartou z balíčka <b>Intimita</b>."
+    },
+    {
+     "n": 12,
+     "mom": "Obed",
+     "m": "Ohodnoť sa od 1 do 10: ako veľmi ma teraz chceš? Úprimne.",
+     "tip": "Večer začínate od svojho čísla: 3 karty z balíčka <b>Rozohriatie</b>."
+    },
+    {
+     "n": 13,
+     "mom": "Popoludnie",
+     "m": "Mám dnes na sebe niečo, čo si ešte nevidel(a). Hádaj čo. Uvidíš to až večer.",
+     "tip": "Niečo nové k 2 kartám z balíčka <b>Rozohriatie</b>."
+    },
+    {
+     "n": 14,
+     "mom": "Na ceste",
+     "m": "Povedz mi miesto, kde si sa pri mne nikdy nezdržal(a) dosť dlho.",
+     "tip": "Odtiaľ sa večer začína: 2 karty z balíčka <b>Rozohriatie</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Karta v kabelke",
+   "nivel": "Odvážne",
+   "sub": "Prichádza aj balíček Akcia. Povieš len toľko, aby sa rozbehla zvedavosť.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Ráno",
+     "m": "V kabelke mám kartu z balíčka Akcia. Zostane tam do večera. Už som si ju prečítal(a).",
+     "tip": "Ráno vytiahnite jednu kartu z balíčka <b>Akcia</b> a nechajte partnera hádať celý deň."
+    },
+    {
+     "n": 17,
+     "mom": "Obed",
+     "m": "Večer udávaš tempo ty. Urobím presne, čo povieš. Premysli si to už teraz.",
+     "tip": "Kto dostal správu, vyberá 2 karty z balíčka <b>Akcia</b>."
+    },
+    {
+     "n": 18,
+     "mom": "Popoludnie",
+     "m": "Tri slová o tom, čo s tebou večer chcem. Prvé slovo: pomaly.",
+     "tip": "Druhé slovo pošlite o štvrtej a tretie o šiestej."
+    },
+    {
+     "n": 19,
+     "mom": "Na ceste",
+     "m": "Mám pred sebou ešte hodinu cesty. Využi ju a predstav si, čo bude potom.",
+     "tip": "Jedna karta z balíčka <b>Akcia</b> a jedna z balíčka <b>Polohy</b>, vyberáš ty."
+    },
+    {
+     "n": 20,
+     "mom": "Večer",
+     "m": "Kto sa vzdá prvý, prehral. A kto prehrá, vyberá.",
+     "tip": "Malá stávka s jednou kartou z balíčka <b>Akcia</b>. Víťaz ťahá z balíčka <b>Polohy</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Iné roly",
+   "nivel": "Odvážne",
+   "sub": "Hotelové pravidlá, zrkadlá a karty z balíčka Polohy. Hravo, ale s jasnou dohodou.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Ráno",
+     "m": "Dnes platia hotelové pravidlá: nikto sa nepýta na prácu, nikto nepozerá do mobilu. Izba o desiatej.",
+     "tip": "Robte, akoby ste sa videli prvýkrát. 2 karty z balíčka <b>Akcia</b>."
+    },
+    {
+     "n": 23,
+     "mom": "Popoludnie",
+     "m": "Áno, nie, alebo možno: skúsime večer niečo nové?",
+     "tip": "Keď odpoviete „áno“ alebo „možno“: najprv sa porozprávajte s jednou kartou z balíčka <b>Intimita</b>."
+    },
+    {
+     "n": 25,
+     "mom": "Večer",
+     "m": "Vzal(a) som päť kariet z balíčka Polohy. Ty jednu vyhodíš. Ja vyberiem zo zvyšku.",
+     "tip": "Päť kariet z balíčka <b>Polohy</b>: zostanú vám štyri."
+    }
+   ]
+  },
+  {
+   "nombre": "Večer sa začína teraz",
+   "nivel": "Horúce",
+   "sub": "Tie najhorúcejšie správy. Len keď to chcete obaja – a vždy s bezpečným slovom.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Ráno",
+     "m": "Večer chcem niečo, čo sme už dlho nerobili. Hádaj, čo to je. Máš čas do večera.",
+     "tip": "Jedna karta z každého balíčka: <b>Intimita, Rozohriatie, Akcia, Polohy</b>."
+    },
+    {
+     "n": 27,
+     "mom": "Obed",
+     "m": "Večer nie všetko naraz. Chcem ťa nechať čakať, kým to nevydržíš.",
+     "tip": "Pomaly a s prestávkami: 2 karty z balíčka <b>Akcia</b>."
+    },
+    {
+     "n": 28,
+     "mom": "Popoludnie",
+     "m": "Môj plán na večer má tri časti a žiadnu prestávku. Prvá sa začína už pri dverách.",
+     "tip": "3 karty z balíčka <b>Rozohriatie</b>, 2 z balíčka <b>Akcia</b>, 1 z balíčka <b>Polohy</b>: v tomto poradí."
+    },
+    {
+     "n": 29,
+     "mom": "Na ceste",
+     "m": "Skoro som tam. Nechaj dvere odomknuté a svetlá zhasnuté.",
+     "tip": "Jedna karta z balíčka <b>Akcia</b> – s bezpečným slovom dohodnutým vopred."
+    },
+    {
+     "n": 30,
+     "mom": "Večer",
+     "m": "Večer vyberáš karty ty. Na všetko poviem áno – pokiaľ nepoviem naše bezpečné slovo.",
+     "tip": "Vyberáte voľne zo všetkých balíčkov. Zakončite jednou kartou z balíčka <b>Intimita</b>."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} rande",
+  "hecha": "Hotovo",
+  "marcar": "Označiť ako hotové",
+  "proxima": "Ďalšie rande",
+  "n_cupones": "{n} kupónov",
+  "canjear": "Uplatniť",
+  "canjeado": "Uplatnené",
+  "deshacer": "Vrátiť",
+  "n_mensajes": "{n} správ",
+  "copiar": "Kopírovať",
+  "copiado": "Skopírované",
+  "enviado": "Odoslané",
+  "progreso": "hotovo"
+ }
+}

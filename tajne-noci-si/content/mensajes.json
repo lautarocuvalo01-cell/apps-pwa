@@ -1,0 +1,262 @@
+{
+ "titulo": "Vroča sporočila",
+ "sub": "Želja se začne že zjutraj",
+ "intro": {
+  "h1": "Želja se začne že zjutraj",
+  "lead": "",
+  "p": [
+   "Večina parov uporablja telefon za organizacijo: kdo kupi vse za v hladilnik, kdaj prideš domov. Teh 26 sporočil ga spremeni v nekaj drugega: skrivni kanal, v katerem želja ves dan tiho raste, vse do večera, ki ga oba komaj čakata.",
+   "Pri vsakem sporočilu piše, kateri komplet igre Tajne noči se poda temu večeru. Tako sporočilo postane obljuba – karta pa njena izpolnitev."
+  ],
+  "box_t": "Kako deluje",
+  "box": [
+   "Izberita sporočilo, ga prepišita ali prilagodita sebi. Izmenično: en dan pošlje eden, drugi dan drugi.",
+   "Sporočila gredo od <b>nežnih</b> do <b>vročih</b>. Začnita na začetku ali izberita, kar ustreza vajinemu razpoloženju.",
+   "Zvečer vzameta karte, ki sodijo k sporočilu."
+  ],
+  "small": "Samo za odrasle (18+) v razmerju z obojestranskim soglasjem. Oba se odločita za igro in vsak lahko kadarkoli naredi premor. Kar si pošljeta, ostane med vama. Ta vodnik nikoli ne zahteva golih fotografij."
+ },
+ "reglas": {
+  "h1": "Dogovori",
+  "lead": "Z jasnimi dogovori se oba igrata sproščeno. Pogovorita se o njih pred prvim sporočilom.",
+  "pasos": [
+   [
+    "Oba ja.",
+    "Igrata skupaj. Nihče ne začne brez soglasja drugega."
+   ],
+   [
+    "Varni trenutki.",
+    "Dogovorita se, kdaj ne pošiljata ničesar vročega: sestanki, družinska kosila, vožnja."
+   ],
+   [
+    "Emoji „ne zdaj“.",
+    "Izberita enega, ki pomeni: „zelo mi je všeč, a zdaj ne morem odgovoriti“. Tako nihče ne čuti pritiska, da bi moral takoj odgovoriti."
+   ],
+   [
+    "Beseda za premor.",
+    "Če vama kaj ni prijetno, eden pošlje besedo za premor in ton takoj pade. Brez vprašanj; pogovorita se doma."
+   ],
+   [
+    "Kar se pošlje, ostane vajino.",
+    "Nič se ne posreduje, nič ne gre v skupne albume ali na službeni telefon."
+   ]
+  ],
+  "oro": "Sporočilo je povabilo, nikoli obveznost. Zvečer se igra lahko konča tudi z objemom."
+ },
+ "grupos": [
+  {
+   "nombre": "Iskrica sredi dneva",
+   "nivel": "Nežno",
+   "sub": "Sporočila, ki pokažejo, da mislita drug na drugega. Še nič drznega: samo radovednost.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Jutro",
+     "m": "Zbudil/a sem se in prva misel si bil/a ti. Drugo ti povem šele nocoj.",
+     "tip": "Nocoj: ena karta iz kompleta <b>Intimnost</b>. Začnita s prvo, ki jo izvlečeta."
+    },
+    {
+     "n": 2,
+     "mom": "Opoldne",
+     "m": "Vprašanje: kaj je najlepše, kar sem kdaj naredil/a zate, pa se tega niti ne spomnim več?",
+     "tip": "Odgovor shranita za eno karto <b>Intimnosti</b> s spomini."
+    },
+    {
+     "n": 3,
+     "mom": "Popoldne",
+     "m": "Danes sem ti izbral/a eno karto. Videl/a jo boš šele po večerji. Ugani, iz katerega kompleta.",
+     "tip": "Pred večerjo pustita eno karto obrnjeno na mizi. Iz kateregakoli kompleta."
+    },
+    {
+     "n": 4,
+     "mom": "Mimogrede",
+     "m": "Pošlji mi eno besedo, ki opiše, kako želiš, da se te nocoj dotaknem. Samo eno besedo.",
+     "tip": "Ta beseda postane tema večera: 2 karti <b>Intimnost</b>."
+    },
+    {
+     "n": 5,
+     "mom": "Večer",
+     "m": "Telefona dol ob devetih. Ti in jaz, en kozarec in tri karte. Velja?",
+     "tip": "Tri karte <b>Intimnost</b>, berete jih izmenično."
+    }
+   ]
+  },
+  {
+   "nombre": "Temperatura se dviga",
+   "nivel": "Toplo",
+   "sub": "Mala pravila in obljube. Drugi bo ves dan komaj čakal večer.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Jutro",
+     "m": "Zjutraj sem te gledal/a, ko si se oblačil/a, in komaj sem se zadržal/a. Nocoj ne bo treba.",
+     "tip": "Nocoj: <b>Ogrevanje</b>, 3 karte."
+    },
+    {
+     "n": 7,
+     "mom": "Opoldne",
+     "m": "Pravilo za danes: poljubiš me lahko samo, ko ti rečem. Komaj čakam, da vidim, koliko zdržiš.",
+     "tip": "Nocoj: 2 karti <b>Ogrevanje</b> – poljub samo z dovoljenjem."
+    },
+    {
+     "n": 8,
+     "mom": "Popoldne",
+     "m": "Izberi: toplo ali hladno? Nocoj boš izvedel/a, zakaj sprašujem.",
+     "tip": "Odgovor določi razpoloženje večera: 3 karte <b>Ogrevanje</b>."
+    },
+    {
+     "n": 10,
+     "mom": "Večer",
+     "m": "Nocoj ti bom zavezal/a oči. Ostalo boš… ne, ostalega ne boš videl/a.",
+     "tip": "Dovolj je šal ali maska za spanje. 2 karti <b>Ogrevanje</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Malo dražljivo",
+   "nivel": "Toplo",
+   "sub": "Uganke, ocene in nekaj, česar še ne sme videti. Želja brez naglice.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Jutro",
+     "m": "Sinoči sem sanjal/a o tebi. Povem ti v treh delih. Prvi del: nisva bila doma.",
+     "tip": "Drugi in tretji del povejta nocoj, ob eni karti <b>Intimnost</b>."
+    },
+    {
+     "n": 12,
+     "mom": "Opoldne",
+     "m": "Daj si oceno od 1 do 10: kako zelo si me zdaj želiš? Iskreno.",
+     "tip": "Nocoj začneta pri svoji oceni: 3 karte <b>Ogrevanje</b>."
+    },
+    {
+     "n": 13,
+     "mom": "Popoldne",
+     "m": "Danes nosim nekaj, česar še nisi videl/a. Ugani, kaj. Videl/a boš šele nocoj.",
+     "tip": "Nekaj novega za 2 karti <b>Ogrevanje</b>."
+    },
+    {
+     "n": 14,
+     "mom": "Mimogrede",
+     "m": "Povej mi eno mesto na meni, kjer se nisi še nikoli dovolj dolgo zadržal/a.",
+     "tip": "Tam se začne večer: 2 karti <b>Ogrevanje</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Karta v torbici",
+   "nivel": "Drzno",
+   "sub": "Pride še komplet Akcija. Poveš ravno dovolj, da prebudiš radovednost.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Jutro",
+     "m": "V torbici imam eno karto Akcije. Tam ostane do nocoj. Prebral/a sem jo že.",
+     "tip": "Zjutraj izvlecita eno karto <b>Akcija</b> in naj partner ves dan ugiba."
+    },
+    {
+     "n": 17,
+     "mom": "Opoldne",
+     "m": "Nocoj ti določaš tempo. Naredil/a bom točno to, kar rečeš. Razmisli že zdaj.",
+     "tip": "Kdor je dobil sporočilo, izbere 2 karti <b>Akcija</b>."
+    },
+    {
+     "n": 18,
+     "mom": "Popoldne",
+     "m": "Tri besede o tem, kaj si nocoj želim s tabo. Prva beseda: počasi.",
+     "tip": "Drugo besedo pošljita ob štirih, tretjo ob šestih."
+    },
+    {
+     "n": 19,
+     "mom": "Mimogrede",
+     "m": "Do doma imam še eno uro. Izkoristi jo, da si predstavljaš, kaj bo potem.",
+     "tip": "Ena karta <b>Akcija</b> in ena <b>Položaji</b>, ti izbiraš."
+    },
+    {
+     "n": 20,
+     "mom": "Večer",
+     "m": "Kdor prvi odneha, izgubi. In kdor izgubi, izbira.",
+     "tip": "Mala stava ob eni karti <b>Akcija</b>. Zmagovalec vleče iz <b>Položajev</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Druge vloge",
+   "nivel": "Drzno",
+   "sub": "Hotelska pravila, ogledala in karte Položajev. Igrivo, a z jasnim dogovorom.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Jutro",
+     "m": "Danes veljajo hotelska pravila: nihče ne sprašuje o službi, nihče ne gleda v telefon. Soba ob desetih.",
+     "tip": "Delajta se, kot da se vidita prvič. 2 karti <b>Akcija</b>."
+    },
+    {
+     "n": 23,
+     "mom": "Popoldne",
+     "m": "Ja, ne ali morda: bi nocoj poskusila nekaj novega?",
+     "tip": "Če odgovorita „ja“ ali „morda“: najprej se pogovorita ob eni karti <b>Intimnost</b>."
+    },
+    {
+     "n": 25,
+     "mom": "Večer",
+     "m": "Iz Položajev sem vzel/a pet kart. Ti eno zavržeš. Jaz izberem med ostalimi.",
+     "tip": "Pet kart <b>Položaji</b>: ostanejo vama štiri."
+    }
+   ]
+  },
+  {
+   "nombre": "Večer se začne zdaj",
+   "nivel": "Vroče",
+   "sub": "Najbolj vroča sporočila. Samo če si oba to želita – in vedno z varnostno besedo.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Jutro",
+     "m": "Nocoj si želim nekaj, česar dolgo nisva počela. Ugani, kaj. Čas imaš do večera.",
+     "tip": "Po ena karta iz vsakega kompleta: <b>Intimnost, Ogrevanje, Akcija, Položaji</b>."
+    },
+    {
+     "n": 27,
+     "mom": "Opoldne",
+     "m": "Nocoj ne vsega naenkrat. Želim, da čakaš, dokler ne boš več zdržal/a.",
+     "tip": "Počasi in s premori: 2 karti <b>Akcija</b>."
+    },
+    {
+     "n": 28,
+     "mom": "Popoldne",
+     "m": "Moj načrt za nocoj ima tri dele in nobenega premora. Prvi se začne že pri vratih.",
+     "tip": "3 karte <b>Ogrevanje</b>, 2 <b>Akcija</b>, 1 <b>Položaji</b>: v tem vrstnem redu."
+    },
+    {
+     "n": 29,
+     "mom": "Mimogrede",
+     "m": "Skoraj sem že tam. Pusti vrata odprta in luči ugasnjene.",
+     "tip": "Ena karta <b>Akcija</b> – z vnaprej dogovorjeno varnostno besedo."
+    },
+    {
+     "n": 30,
+     "mom": "Večer",
+     "m": "Nocoj ti izbiraš karte. Na vse rečem ja – razen če izgovorim najino varnostno besedo.",
+     "tip": "Prosto izbirata iz vseh kompletov. Končajta z eno karto <b>Intimnost</b>."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} zmenkov",
+  "hecha": "Opravljeno",
+  "marcar": "Označi kot opravljeno",
+  "proxima": "Naslednji zmenek",
+  "n_cupones": "{n} kuponov",
+  "canjear": "Unovči",
+  "canjeado": "Unovčeno",
+  "deshacer": "Razveljavi",
+  "n_mensajes": "{n} sporočil",
+  "copiar": "Kopiraj",
+  "copiado": "Kopirano",
+  "enviado": "Poslano",
+  "progreso": "opravljenih"
+ }
+}

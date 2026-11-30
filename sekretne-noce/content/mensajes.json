@@ -1,0 +1,262 @@
+{
+ "titulo": "Pikantne wiadomości",
+ "sub": "Pożądanie zaczyna się już rano",
+ "intro": {
+  "h1": "Pożądanie zaczyna się już rano",
+  "lead": "",
+  "p": [
+   "Większość par używa telefonu do organizacji: kto zrobi zakupy, o której wrócisz. Tych 26 wiadomości zmienia go w coś innego: sekretny kanał, w którym pożądanie rośnie powoli przez cały dzień, aż do wieczoru, na który czekacie oboje.",
+   "Przy każdej wiadomości jest napisane, która talia z gry Sekretne Noce pasuje do tego wieczoru. Wiadomość staje się obietnicą – a karta jej spełnieniem."
+  ],
+  "box_t": "Jak to działa",
+  "box": [
+   "Wybierz wiadomość, skopiuj ją albo przepisz po swojemu. Na zmianę: jednego dnia pisze jedno, następnego drugie.",
+   "Wiadomości idą od <b>delikatnych</b> do <b>gorących</b>. Zacznijcie od początku albo wybierzcie to, co pasuje do nastroju.",
+   "Wieczorem sięgacie po karty, które pasują do wiadomości."
+  ],
+  "small": "Wyłącznie dla dorosłych (18+) w związku opartym na wzajemnej zgodzie. Oboje decydujecie się grać i każde z was może w każdej chwili zrobić przerwę. To, co sobie wysyłacie, zostaje między wami. Ten przewodnik nigdy nie prosi o nagie zdjęcia."
+ },
+ "reglas": {
+  "h1": "Nasze umowy",
+  "lead": "Z jasnymi umowami oboje gracie spokojnie. Porozmawiajcie o nich przed pierwszą wiadomością.",
+  "pasos": [
+   [
+    "Oboje mówicie tak.",
+    "Gracie razem. Nikt nie zaczyna bez zgody drugiej osoby."
+   ],
+   [
+    "Bezpieczne pory.",
+    "Ustalcie, kiedy nie wysyłacie nic gorącego: spotkania, obiady u rodziny, prowadzenie auta."
+   ],
+   [
+    "Emoji „nie teraz”.",
+    "Wybierzcie jedno, które znaczy: „bardzo mi się podoba, ale teraz nie mogę odpisać”. Nikt nie czuje presji, by odpowiadać od razu."
+   ],
+   [
+    "Słowo na przerwę.",
+    "Jeśli coś wam nie pasuje, jedno z was wysyła słowo na przerwę i ton od razu łagodnieje. Bez pytań, porozmawiacie w domu."
+   ],
+   [
+    "Co wysłane, zostaje wasze.",
+    "Niczego się nie przekazuje dalej, nic nie trafia do wspólnych albumów ani na służbowy telefon."
+   ]
+  ],
+  "oro": "Wiadomość to zaproszenie, nigdy obowiązek. Wieczorem gra może się skończyć zwykłym przytuleniem."
+ },
+ "grupos": [
+  {
+   "nombre": "Iskra w środku dnia",
+   "nivel": "Delikatne",
+   "sub": "Wiadomości, które pokazują, że o sobie myślicie. Jeszcze nic śmiałego: tylko ciekawość.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Rano",
+     "m": "Obudziłam/em się i pierwsze, o czym pomyślałam/em, to ty. O drugiej rzeczy powiem ci dopiero wieczorem.",
+     "tip": "Wieczorem: jedna karta z talii <b>Bliskość</b>. Zacznijcie od pierwszej, którą wyciągniecie."
+    },
+    {
+     "n": 2,
+     "mom": "W południe",
+     "m": "Pytanie: co najpiękniejszego kiedykolwiek dla ciebie zrobiłam/em, a ja już tego nie pamiętam?",
+     "tip": "Odpowiedź zostawcie na kartę z talii <b>Bliskość</b> o wspomnieniach."
+    },
+    {
+     "n": 3,
+     "mom": "Po południu",
+     "m": "Wybrałam/em dziś dla ciebie kartę. Zobaczysz ją dopiero po kolacji. Zgadnij, z której talii.",
+     "tip": "Przed kolacją połóżcie na stole jedną kartę rewersem do góry. Z dowolnej talii."
+    },
+    {
+     "n": 4,
+     "mom": "W drodze",
+     "m": "Napisz mi jedno słowo, które mówi, jak mam cię wieczorem dotykać. Tylko jedno.",
+     "tip": "To słowo jest tematem wieczoru: 2 karty z talii <b>Bliskość</b>."
+    },
+    {
+     "n": 5,
+     "mom": "Wieczorem",
+     "m": "Telefony o dziewiątej odkładamy. Ty i ja, kieliszek i trzy karty. Umowa?",
+     "tip": "Trzy karty z talii <b>Bliskość</b>, czytacie je na zmianę."
+    }
+   ]
+  },
+  {
+   "nombre": "Temperatura rośnie",
+   "nivel": "Ciepłe",
+   "sub": "Małe zasady i obietnice. Druga osoba przez cały dzień będzie czekać na wieczór.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Rano",
+     "m": "Widziałam/em, jak się rano ubierasz, i ledwo się powstrzymałam/em. Wieczorem nie będę musiał(a).",
+     "tip": "Wieczorem: talia <b>Rozgrzewka</b>, 3 karty."
+    },
+    {
+     "n": 7,
+     "mom": "W południe",
+     "m": "Zasada na dziś: możesz mnie pocałować tylko wtedy, gdy ci pozwolę. Ciekawe, ile wytrzymasz.",
+     "tip": "Wieczorem: 2 karty z talii <b>Rozgrzewka</b> – pocałunek tylko za pozwoleniem."
+    },
+    {
+     "n": 8,
+     "mom": "Po południu",
+     "m": "Wybierz: ciepło czy chłód? Po co pytam, dowiesz się wieczorem.",
+     "tip": "Odpowiedź ustawia nastrój wieczoru: 3 karty z talii <b>Rozgrzewka</b>."
+    },
+    {
+     "n": 10,
+     "mom": "Wieczorem",
+     "m": "Wieczorem zawiążę ci oczy. Resztę zobaczysz… a właściwie nie, nie zobaczysz.",
+     "tip": "Wystarczy apaszka albo opaska do spania. 2 karty z talii <b>Rozgrzewka</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Trochę droczenia się",
+   "nivel": "Ciepłe",
+   "sub": "Zagadki, oceny i coś, czego jeszcze nie wolno zobaczyć. Pożądanie bez pośpiechu.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Rano",
+     "m": "Śniłeś/śniłaś mi się dzisiaj. Opowiem ci ten sen w trzech częściach. Część pierwsza: nie byliśmy w domu.",
+     "tip": "Drugą i trzecią część opowiedzcie sobie wieczorem, z jedną kartą z talii <b>Bliskość</b>."
+    },
+    {
+     "n": 12,
+     "mom": "W południe",
+     "m": "Oceń w skali od 1 do 10: jak bardzo mnie teraz pragniesz? Szczerze.",
+     "tip": "Wieczorem zaczynacie od swojej liczby: 3 karty z talii <b>Rozgrzewka</b>."
+    },
+    {
+     "n": 13,
+     "mom": "Po południu",
+     "m": "Mam dziś na sobie coś, czego jeszcze nie widziałeś/widziałaś. Zgadnij co. Zobaczysz dopiero wieczorem.",
+     "tip": "Coś nowego do 2 kart z talii <b>Rozgrzewka</b>."
+    },
+    {
+     "n": 14,
+     "mom": "W drodze",
+     "m": "Powiedz mi, gdzie jeszcze nigdy nie zatrzymałeś/zatrzymałaś się przy mnie wystarczająco długo.",
+     "tip": "Stamtąd zaczyna się wieczór: 2 karty z talii <b>Rozgrzewka</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Karta w torebce",
+   "nivel": "Śmiałe",
+   "sub": "Dochodzi talia Akcja. Mówisz tylko tyle, żeby rozbudzić ciekawość.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Rano",
+     "m": "Mam w torebce kartę z talii Akcja. Zostanie tam do wieczora. Już ją przeczytałam/em.",
+     "tip": "Rano wyciągnijcie jedną kartę z talii <b>Akcja</b> i każcie partnerowi zgadywać cały dzień."
+    },
+    {
+     "n": 17,
+     "mom": "W południe",
+     "m": "Wieczorem to ty nadajesz tempo. Zrobię dokładnie to, co powiesz. Przemyśl to już teraz.",
+     "tip": "Kto dostał wiadomość, wybiera 2 karty z talii <b>Akcja</b>."
+    },
+    {
+     "n": 18,
+     "mom": "Po południu",
+     "m": "Trzy słowa o tym, czego chcę z tobą wieczorem. Pierwsze słowo: powoli.",
+     "tip": "Drugie słowo wyślijcie o szesnastej, trzecie o osiemnastej."
+    },
+    {
+     "n": 19,
+     "mom": "W drodze",
+     "m": "Mam przed sobą jeszcze godzinę drogi. Wykorzystaj ją i wyobraź sobie, co będzie potem.",
+     "tip": "Jedna karta z talii <b>Akcja</b> i jedna z talii <b>Pozycje</b>, wybierasz ty."
+    },
+    {
+     "n": 20,
+     "mom": "Wieczorem",
+     "m": "Kto pierwszy się podda, przegrywa. A kto przegra, wybiera.",
+     "tip": "Mały zakład z jedną kartą z talii <b>Akcja</b>. Zwycięzca ciągnie z talii <b>Pozycje</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Inne role",
+   "nivel": "Śmiałe",
+   "sub": "Zasady hotelowe, lustra i karty z talii Pozycje. Z humorem, ale z jasną umową.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Rano",
+     "m": "Dziś obowiązują zasady hotelowe: nikt nie pyta o pracę, nikt nie patrzy w telefon. Pokój o dziesiątej.",
+     "tip": "Udawajcie, że widzicie się pierwszy raz. 2 karty z talii <b>Akcja</b>."
+    },
+    {
+     "n": 23,
+     "mom": "Po południu",
+     "m": "Tak, nie czy może: spróbujemy dziś czegoś nowego?",
+     "tip": "Jeśli odpowiedź to „tak” albo „może”: najpierw porozmawiajcie przy jednej karcie z talii <b>Bliskość</b>."
+    },
+    {
+     "n": 25,
+     "mom": "Wieczorem",
+     "m": "Wzięłam/wziąłem pięć kart z talii Pozycje. Ty jedną odrzucasz. Ja wybieram z reszty.",
+     "tip": "Pięć kart z talii <b>Pozycje</b>: zostaną wam cztery."
+    }
+   ]
+  },
+  {
+   "nombre": "Wieczór zaczyna się teraz",
+   "nivel": "Gorące",
+   "sub": "Najgorętsze wiadomości. Tylko gdy oboje tego chcecie – i zawsze z hasłem bezpieczeństwa.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Rano",
+     "m": "Wieczorem chcę czegoś, czego dawno nie robiliśmy. Zgadnij czego. Masz czas do wieczora.",
+     "tip": "Po jednej karcie z każdej talii: <b>Bliskość, Rozgrzewka, Akcja, Pozycje</b>."
+    },
+    {
+     "n": 27,
+     "mom": "W południe",
+     "m": "Dziś wieczorem nie wszystko naraz. Chcę, żebyś czekał(a), aż nie wytrzymasz.",
+     "tip": "Powoli i z przerwami: 2 karty z talii <b>Akcja</b>."
+    },
+    {
+     "n": 28,
+     "mom": "Po południu",
+     "m": "Mój plan na wieczór ma trzy części i żadnej przerwy. Pierwsza zaczyna się już w drzwiach.",
+     "tip": "3 karty z talii <b>Rozgrzewka</b>, 2 z talii <b>Akcja</b>, 1 z talii <b>Pozycje</b>: w tej kolejności."
+    },
+    {
+     "n": 29,
+     "mom": "W drodze",
+     "m": "Prawie jestem. Zostaw drzwi otwarte i zgaszone światło.",
+     "tip": "Jedna karta z talii <b>Akcja</b> – z hasłem bezpieczeństwa ustalonym wcześniej."
+    },
+    {
+     "n": 30,
+     "mom": "Wieczorem",
+     "m": "Dziś karty wybierasz ty. Na wszystko powiem tak – chyba że powiem nasze hasło.",
+     "tip": "Wybieracie dowolnie ze wszystkich talii. Na koniec jedna karta z talii <b>Bliskość</b>."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} randek",
+  "hecha": "Zrobione",
+  "marcar": "Oznacz jako zrobione",
+  "proxima": "Następna randka",
+  "n_cupones": "{n} kuponów",
+  "canjear": "Wymień",
+  "canjeado": "Wymieniony",
+  "deshacer": "Cofnij",
+  "n_mensajes": "{n} wiadomości",
+  "copiar": "Kopiuj",
+  "copiado": "Skopiowano",
+  "enviado": "Wysłane",
+  "progreso": "zrobione"
+ }
+}

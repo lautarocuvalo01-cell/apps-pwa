@@ -1,0 +1,283 @@
+{
+ "titulo": "52 Noites Secretas",
+ "sub": "Um ano só vosso",
+ "intro": {
+  "h1": "Um ano só vosso",
+  "lead": "Uma relação não se constrói num único grande momento. Constrói-se com o tempo que reservam um para o outro, todas as semanas.",
+  "p": "Este programa dá-vos uma noite por semana durante um ano inteiro. Sem restaurantes caros nem planos complicados: a maioria dos encontros acontece em casa ou perto, e todos têm o mesmo objetivo: voltarem a dar toda a atenção um ao outro.",
+  "box_t": "Como usar",
+  "box": [
+   "Escolham uma noite fixa por semana e marquem-na na agenda como um compromisso a que nunca faltariam.",
+   "Organizem à vez: um fica com as semanas ímpares, o outro com as pares.",
+   "A ordem é só uma sugestão. Se outra semana combinar melhor com o tempo ou com o vosso estado de espírito, troquem.",
+   "Depois de cada encontro, marquem a semana e guardem uma palavra sobre como se sentiram."
+  ],
+  "small": "Só para adultos (18+), numa relação consentida. Cada ideia é opcional e qualquer um pode sempre dizer que não."
+ },
+ "semana": "Semana {n}",
+ "estaciones": [
+  {
+   "nombre": "Primavera",
+   "sub": "Recomeçar. As primeiras semanas: recordar, redescobrir-se e habituar-se a uma noite por semana só vossa.",
+   "semanas": [
+    [
+     "O primeiro encontro, outra vez",
+     "Vistam-se como no vosso primeiro encontro, voltem ao mesmo sítio (ou a um parecido) e contem um ao outro o que pensaram realmente naquele dia."
+    ],
+    [
+     "Jantar sem telemóveis",
+     "Telemóveis numa caixa, velas na mesa. Cada um faz três perguntas que nunca fez ao outro."
+    ],
+    [
+     "Piquenique na sala",
+     "Uma manta no chão, petiscos e uma playlist partilhada. Hoje o sofá fica de fora."
+    ],
+    [
+     "Passeio ao nascer do sol",
+     "Acordem cedo, levem café num termo e vejam juntos o sol nascer."
+    ],
+    [
+     "Cozinhar um país",
+     "Escolham uma cozinha que nunca experimentaram e cozinhem-na juntos, com música desse país a tocar."
+    ],
+    [
+     "Uma carta para o próximo ano",
+     "Escrevam uma carta um ao outro que só se abre na semana 50. Fechem-na e escondam-na."
+    ],
+    [
+     "Noite de massagens",
+     "Óleo, luz suave, vinte minutos cada um. Quem recebe só dá indicações: mais devagar, mais forte, mesmo aí."
+    ],
+    [
+     "Exploradores",
+     "Um bairro onde nunca estiveram. Ganha quem encontrar um cantinho secreto onde vão querer voltar."
+    ],
+    [
+     "Tarde do sim",
+     "Uma tarde em que dizem sim às ideias do outro, dentro do razoável."
+    ],
+    [
+     "Passeio fotográfico",
+     "Durante uma hora, só fotografam o outro. À noite escolham a melhor foto e mandem-na imprimir."
+    ],
+    [
+     "Aula de dança em casa",
+     "Uma aula de dança online (salsa, tango ou valsa) e depois uma música lenta, bem juntinhos."
+    ],
+    [
+     "Ver as estrelas",
+     "Uma manta, algo quente para beber e um mapa do céu no telemóvel. Encontrem uma estrela que passa a ser vossa."
+    ],
+    [
+     "A carta da primavera",
+     "Tirem uma carta de Noites Secretas que nunca jogaram e dediquem-lhe a noite inteira."
+    ]
+   ]
+  },
+  {
+   "nombre": "Verão",
+   "sub": "Aventura. Fins de tarde longos, noites quentes e um pouco de ousadia: estas semanas são para aventuras a dois.",
+   "semanas": [
+    [
+     "Mergulho noturno",
+     "Um lago, o mar ou só a mangueira do jardim: água fresca numa noite quente e depois uma toalha para os dois."
+    ],
+    [
+     "Duelo de gelados",
+     "Três geladarias, três bolas. Deem notas; quem escolheu a vencedora ganha um beijo."
+    ],
+    [
+     "Jantar ao pôr do sol",
+     "Um miradouro, uma varanda ou um jardim; comida simples, algo fresco para beber e o sol a descer."
+    ],
+    [
+     "Cinema no quintal",
+     "Projetem um filme numa parede branca ou num lençol, com pipocas e uma manta."
+    ],
+    [
+     "Turistas na vossa cidade",
+     "Um dia a ver o que os locais nunca visitam. Enviem um postal um ao outro."
+    ],
+    [
+     "Pequeno-almoço com serviço completo",
+     "Hoje um de vocês é o empregado que satisfaz todos os desejos do pequeno-almoço. Na próxima semana trocam."
+    ],
+    [
+     "Jogos de praia",
+     "Badminton, frisbee ou um castelo de areia. Quem perder dá a massagem hoje à noite."
+    ],
+    [
+     "Encontro secreto",
+     "Um planeia tudo; o outro só sabe a hora e o que vestir."
+    ],
+    [
+     "Bar de cocktails em casa",
+     "Preparem dois cocktails que nunca fizeram e deem-lhes os vossos nomes."
+    ],
+    [
+     "Um beijo à chuva",
+     "Vem aí uma trovoada de verão? Não corram para dentro. Fiquem um momento e beijem-se à chuva."
+    ],
+    [
+     "Noite do álbum de fotos",
+     "Fotos antigas, histórias e gargalhadas. Escolham a vossa memória favorita e contem-na outra vez."
+    ],
+    [
+     "Desconhecidos num bar",
+     "Hoje conhecem-se como se nunca se tivessem visto: nomes novos, histórias novas."
+    ],
+    [
+     "A noite de verão",
+     "Um serão longo lá fora ou junto a uma janela aberta, só vocês os dois e o som dos grilos."
+    ]
+   ]
+  },
+  {
+   "nombre": "Outono",
+   "sub": "Proximidade. Os dias ficam mais curtos e sabe bem estar perto: conversas longas, bebidas quentes, serões lentos a dois.",
+   "semanas": [
+    [
+     "Passeio no bosque com chocolate quente",
+     "Folhas coloridas, um termo e um banco onde param só para ouvir o bosque."
+    ],
+    [
+     "Prova de vinhos a dois",
+     "Três vinhos em casa ou numa quinta. Anotem qual tem mais a ver convosco."
+    ],
+    [
+     "Cozinha lenta",
+     "Um prato que demora horas. Entretanto conversam e provam, e ninguém tem pressa."
+    ],
+    [
+     "Campeonato de jogos",
+     "Três jogos, três rondas. Quem ganhar decide como continua a noite."
+    ],
+    [
+     "Encontro na livraria",
+     "Em quinze minutos, escolham um livro um para o outro e escrevam uma mensagem lá dentro."
+    ],
+    [
+     "Banho à luz das velas",
+     "Espuma, uma vela perfumada e música suave. Dois, sem pressa nenhuma."
+    ],
+    [
+     "Museu ou galeria",
+     "Cada um escolhe uma obra e explica ao outro porquê essa."
+    ],
+    [
+     "Perguntas no escuro",
+     "Luzes apagadas, aninhados debaixo da mesma manta no sofá: vinte perguntas a que só se pode responder com sinceridade."
+    ],
+    [
+     "Pizza feita de raiz",
+     "Massa, ingredientes e um concurso: qual é a pizza mais bonita? Quem fizer a mais feia lava a loiça."
+    ],
+    [
+     "Noite das vossas músicas",
+     "Cada um traz cinco músicas que contam a história da vossa relação e explica porquê."
+    ],
+    [
+     "Spa em casa",
+     "Máscaras, banho de pés, roupões macios. Hoje é tudo sobre mimos."
+    ],
+    [
+     "Três coisas novas",
+     "Escrevam três coisas que nunca fizeram juntos e escolham uma para hoje."
+    ],
+    [
+     "Noite de disfarces",
+     "Cada um veste uma roupa escolhida pelo outro. As fotos ficam só para vocês."
+    ]
+   ]
+  },
+  {
+   "nombre": "Inverno",
+   "sub": "Calor. As últimas semanas do ano: mantas, luzes, olhar para trás e uma noite de que se vão lembrar por muito tempo.",
+   "semanas": [
+    [
+     "Forte de mantas",
+     "Almofadas, mantas, luzinhas e um filme dentro do forte. Hoje ninguém se senta no sofá."
+    ],
+    [
+     "Vinho quente e luzes",
+     "Um passeio por um mercado de Natal ou pelas ruas iluminadas, de mão dada."
+    ],
+    [
+     "Bolos a dois",
+     "Bolachas ou um bolo que decoram um para o outro, com mensagens secretas."
+    ],
+    [
+     "Passeio ao frio",
+     "Uma longa caminhada numa noite de inverno e depois uma bebida quente debaixo da manta."
+    ],
+    [
+     "Um pequeno presente",
+     "Cada um compra uma coisa pequena que custe quase nada e lembre uma memória partilhada."
+    ],
+    [
+     "O balanço do ano",
+     "Qual foi o melhor momento do ano? O que querem viver juntos no próximo? Escrevam-no, os dois."
+    ],
+    [
+     "Desejos da meia-noite",
+     "Cada um escreve um desejo para o outro e lê-o em voz alta à meia-noite."
+    ],
+    [
+     "Manhã sem pressa",
+     "Sem despertador, pequeno-almoço de pijama e nenhum plano até ao meio-dia."
+    ],
+    [
+     "Lareira e sonhos",
+     "Uma lareira ou muitas velas, um copo de vinho e uma conversa sobre os vossos sonhos de infância."
+    ],
+    [
+     "Águas termais",
+     "Água quente, ar frio e vocês os dois. Não há termas perto? Um banho bem quente em casa também serve."
+    ],
+    [
+     "Dia das cartas",
+     "Abram as cartas da semana 6. Leiam-nas um ao outro e escrevam novas para o próximo ano."
+    ],
+    [
+     "Noite da lista de desejos",
+     "Cada um escreve um desejo para hoje; o outro realiza-o, de comum acordo."
+    ],
+    [
+     "A noite do ano",
+     "Repitam o vosso encontro favorito das últimas 51 semanas, ainda melhor."
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "O nosso ano",
+  "small": "Preencham antes do primeiro encontro e voltem a ler no fim do ano.",
+  "lineas": [
+   "A nossa noite fixa",
+   "Quem planeia as semanas ímpares",
+   "Quem planeia as semanas pares",
+   "Três coisas que queremos viver juntos este ano",
+   "O melhor encontro do ano (preencher em dezembro)"
+  ]
+ },
+ "cierre": {
+  "titulo": "Um ano bonito a dois",
+  "texto": "Cinquenta e duas noites, cinquenta e duas memórias. Escolham o dia do vosso primeiro encontro e deixem as semanas tornarem-se um ano inesquecível."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} encontros",
+  "hecha": "Feito",
+  "marcar": "Marcar como feito",
+  "proxima": "Próximo encontro",
+  "n_cupones": "{n} vales",
+  "canjear": "Trocar",
+  "canjeado": "Trocado",
+  "deshacer": "Desfazer",
+  "n_mensajes": "{n} mensagens",
+  "copiar": "Copiar",
+  "copiado": "Copiado",
+  "enviado": "Enviada",
+  "progreso": "feitos"
+ }
+}

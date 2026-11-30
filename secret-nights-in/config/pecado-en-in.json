@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 Secret Nights",
+   "lema": "A year that's yours",
+   "n_txt": "52 dates",
+   "precio": "₹1,499",
+   "tachado": "₹5,249",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Spicy Messages",
+   "lema": "Desire starts in the daytime",
+   "n_txt": "26 messages",
+   "precio": "₹749",
+   "tachado": "₹2,599",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Love Coupons",
+   "lema": "24 coupons to redeem as a couple",
+   "n_txt": "24 coupons",
+   "precio": "₹749",
+   "tachado": "₹2,599",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10,000 Secrets",
    "precio": "₹159",

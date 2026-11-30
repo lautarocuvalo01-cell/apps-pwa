@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 Secret Nights",
+   "lema": "A year that's yours",
+   "n_txt": "52 dates",
+   "precio": "$35",
+   "tachado": "$119.90",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Spicy Messages",
+   "lema": "Desire starts in the daytime",
+   "n_txt": "26 messages",
+   "precio": "$9.90",
+   "tachado": "$34.90",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Love Coupons",
+   "lema": "24 coupons to redeem as a couple",
+   "n_txt": "24 coupons",
+   "precio": "$7.90",
+   "tachado": "$27.90",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "sincensura",
    "nombre": "Uncensored Mode",
    "precio": "$14.90",

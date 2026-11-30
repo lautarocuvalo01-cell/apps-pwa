@@ -24,6 +24,42 @@
    "mock": "assets/mock-kegel.jpg"
   },
   {
+   "id": "noches52",
+   "tipo": "calendario",
+   "nombre": "52 тайни нощи",
+   "lema": "Една година, която е ваша",
+   "n_txt": "52 срещи",
+   "precio": "34,90 €",
+   "tachado": "119,90 €",
+   "link_pago": "",
+   "contenido": "content/noches52.json",
+   "mock": "assets/mock-noches52.jpg"
+  },
+  {
+   "id": "mensajes",
+   "tipo": "mensajes",
+   "nombre": "Горещи съобщения",
+   "lema": "Желанието започва от сутринта",
+   "n_txt": "26 съобщения",
+   "precio": "9,90 €",
+   "tachado": "34,90 €",
+   "link_pago": "",
+   "contenido": "content/mensajes.json",
+   "mock": "assets/mock-mensajes.jpg"
+  },
+  {
+   "id": "cupones",
+   "tipo": "cupones",
+   "nombre": "Купони за любов",
+   "lema": "24 купона, които да използвате двамата",
+   "n_txt": "24 купона",
+   "precio": "9,90 €",
+   "tachado": "34,90 €",
+   "link_pago": "",
+   "contenido": "content/cupones.json",
+   "mock": "assets/mock-cupones.jpg"
+  },
+  {
    "id": "secretos",
    "nombre": "10 000 тайни",
    "precio": "5,90 €",

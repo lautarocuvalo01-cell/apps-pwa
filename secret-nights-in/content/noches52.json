@@ -1,0 +1,285 @@
+{
+ "titulo": "52 Secret Nights",
+ "sub": "A year that's yours",
+ "intro": {
+  "h1": "A year that's yours",
+  "lead": "A relationship isn't built on one big moment. It's built on the time you make for each other, every single week.",
+  "p": "This guide gives you one night a week for a whole year. No pricey restaurants, no complicated planning: most dates happen at home or close by, and every one of them is about the same thing: giving each other your full attention again.",
+  "box_t": "How to use it",
+  "box": [
+   "Pick one fixed night a week and put it in your calendar like an appointment you'd never miss.",
+   "Take turns planning: one of you takes the odd weeks, the other the even weeks.",
+   "The order is just a suggestion. If another week suits the weather or your mood better, swap it.",
+   "After each date, write one word in the calendar about how it felt.",
+   "Every date ends with the Secret Nights cards: each week tells you which deck and how many cards to draw that night."
+  ],
+  "small": "For adults only (18+), in consensual relationships. Every idea is optional, and either of you can always say no."
+ },
+ "etiqueta_estacion": "SEASON",
+ "semana": "Week {n}",
+ "estaciones": [
+  {
+   "nombre": "Spring",
+   "sub": "Starting over. The first weeks: remembering, rediscovering each other and getting used to one night a week that belongs only to you.",
+   "semanas": [
+    [
+     "The first date, again",
+     "Dress like you did on your first date, go back to the same place (or one like it) and tell each other what you really thought back then.<br><b>Your cards: 10,000 Secrets deck, 3 cards.</b>"
+    ],
+    [
+     "Phone-free dinner",
+     "Phones in a box, candles on the table. Each of you asks three questions you've never asked each other.<br><b>Your cards: Foreplay deck, 4 cards.</b>"
+    ],
+    [
+     "Living-room picnic",
+     "A blanket on the floor, finger food and a shared playlist.<br><b>Your cards: Action deck, 2 cards.</b>"
+    ],
+    [
+     "Sunrise walk",
+     "Get up early, take coffee in a thermos and watch the sun come up together.<br><b>Your cards: 10,000 Secrets deck, 2 cards.</b>"
+    ],
+    [
+     "Cook a country",
+     "Pick a cuisine you've never cooked and make it together, with music from that country playing.<br><b>Your cards: Foreplay deck, 5 cards.</b>"
+    ],
+    [
+     "A letter for next year",
+     "Write each other a letter that can't be opened until week 50. Seal it and hide it.<br><b>Your cards: Poses deck, 1 card.</b>"
+    ],
+    [
+     "Massage night",
+     "Oil, low light, twenty minutes each. Whoever's receiving only gives directions: slower, harder, right there.<br><b>Your cards: Foreplay deck, 3 cards.</b>"
+    ],
+    [
+     "Explorers",
+     "A neighborhood you've never been to. Whoever finds a secret spot you'll want to come back to wins.<br><b>Your cards: Action deck, 3 cards.</b>"
+    ],
+    [
+     "Yes afternoon",
+     "An afternoon where you both say yes to each other's ideas, within reason.<br><b>Your cards: 10,000 Secrets deck, 4 cards.</b>"
+    ],
+    [
+     "Photo walk",
+     "For one hour you only photograph each other. That night, pick the best shot and get it printed.<br><b>Your cards: Poses deck, 2 cards.</b>"
+    ],
+    [
+     "Dance class at home",
+     "An online dance lesson (salsa, tango or waltz), then one slow song, close together.<br><b>Your cards: Foreplay deck, 2 cards.</b>"
+    ],
+    [
+     "Stargazing",
+     "A blanket, something warm to drink and a star map on your phone. Find a star that's yours from now on.<br><b>Your cards: Action deck, 1 card.</b>"
+    ],
+    [
+     "The spring card",
+     "Draw a card from Secret Nights you've never played and give it the whole night.<br><b>Your cards: Poses deck, 3 cards.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Summer",
+   "sub": "Adventure. Long evenings, warm nights and a little daring: these weeks are about adventures together.",
+   "semanas": [
+    [
+     "Night swim",
+     "A lake, the sea or just the garden hose: cool water on a warm night, then one towel for two.<br><b>Your cards: 10,000 Secrets deck, 2 cards.</b>"
+    ],
+    [
+     "Ice cream showdown",
+     "Three ice cream shops, three scoops. Score them; whoever picked the winner gets a kiss.<br><b>Your cards: Foreplay deck, 5 cards.</b>"
+    ],
+    [
+     "Sunset dinner",
+     "A hill, a balcony or a park; simple food, something cold to drink and the sun going down.<br><b>Your cards: Poses deck, 1 card.</b>"
+    ],
+    [
+     "Backyard cinema",
+     "Project a movie onto a white wall or a sheet, with popcorn and a blanket.<br><b>Your cards: Foreplay deck, 3 cards.</b>"
+    ],
+    [
+     "Tourists in your own town",
+     "A day of the sights locals never see. Send each other a postcard.<br><b>Your cards: Action deck, 3 cards.</b>"
+    ],
+    [
+     "Breakfast, full service",
+     "Today one of you is the waiter who grants every breakfast wish. Next week you switch.<br><b>Your cards: 10,000 Secrets deck, 4 cards.</b>"
+    ],
+    [
+     "Beach games",
+     "Badminton, frisbee or a sandcastle. Whoever loses gives the massage tonight.<br><b>Your cards: Poses deck, 2 cards.</b>"
+    ],
+    [
+     "Secret date",
+     "One of you plans everything; the other only knows the time and what to wear.<br><b>Your cards: Foreplay deck, 2 cards.</b>"
+    ],
+    [
+     "Home cocktail bar",
+     "Mix two cocktails you've never made and name them after yourselves.<br><b>Your cards: Action deck, 1 card.</b>"
+    ],
+    [
+     "A kiss in the rain",
+     "Summer storm rolling in? Don't run inside. Stand still for a moment and kiss in the rain.<br><b>Your cards: Poses deck, 3 cards.</b>"
+    ],
+    [
+     "Photo album night",
+     "Old photos, stories and laughter. Pick your favorite shared memory and tell it again.<br><b>Your cards: 10,000 Secrets deck, 3 cards.</b>"
+    ],
+    [
+     "Strangers at a bar",
+     "Tonight you meet as if you'd never seen each other: new names, new stories.<br><b>Your cards: Foreplay deck, 4 cards.</b>"
+    ],
+    [
+     "The summer night",
+     "A long evening outside or by an open window, just the two of you and the sound of crickets.<br><b>Your cards: Action deck, 2 cards.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Fall",
+   "sub": "Closeness. The days get shorter and turning inward feels good: long talks, warm drinks, slow evenings together.",
+   "semanas": [
+    [
+     "Forest walk with hot chocolate",
+     "Colored leaves, a thermos and a bench where you stop and just listen to the woods.<br><b>Your cards: Foreplay deck, 3 cards.</b>"
+    ],
+    [
+     "Wine tasting for two",
+     "Three wines at home or at a winery. Write down which one suits you best.<br><b>Your cards: Action deck, 3 cards.</b>"
+    ],
+    [
+     "Slow cooking",
+     "A dish that takes hours. Meanwhile you talk and taste, and nobody's in a hurry.<br><b>Your cards: 10,000 Secrets deck, 4 cards.</b>"
+    ],
+    [
+     "Game championship",
+     "Three games, three rounds. The winner decides how the night goes on.<br><b>Your cards: Poses deck, 2 cards.</b>"
+    ],
+    [
+     "Bookstore date",
+     "In fifteen minutes, choose a book for each other and write a message inside.<br><b>Your cards: Foreplay deck, 2 cards.</b>"
+    ],
+    [
+     "Candlelit bath",
+     "Bubbles, a scented candle and soft music. One tub, two people, no rush.<br><b>Your cards: Action deck, 1 card.</b>"
+    ],
+    [
+     "Museum or gallery",
+     "Each of you picks one piece and tells the other why that one.<br><b>Your cards: Poses deck, 3 cards.</b>"
+    ],
+    [
+     "Questions in the dark",
+     "Lights off, curled up under one blanket on the couch: twenty questions you can only answer honestly.<br><b>Your cards: 10,000 Secrets deck, 3 cards.</b>"
+    ],
+    [
+     "Pizza from scratch",
+     "Dough, toppings and a contest: whose pizza looks best? Whoever made the ugliest does the dishes.<br><b>Your cards: Foreplay deck, 4 cards.</b>"
+    ],
+    [
+     "Your songs night",
+     "Each of you brings five songs that tell the story of your relationship, and explains why.<br><b>Your cards: Action deck, 2 cards.</b>"
+    ],
+    [
+     "Spa night at home",
+     "Face masks, a foot soak, soft robes. Tonight is all about pampering.<br><b>Your cards: 10,000 Secrets deck, 2 cards.</b>"
+    ],
+    [
+     "Three new things",
+     "Write down three things you've never done together and pick one for tonight.<br><b>Your cards: Foreplay deck, 5 cards.</b>"
+    ],
+    [
+     "Dress-up night",
+     "Each of you wears an outfit the other picked. The photos are for your eyes only.<br><b>Your cards: Poses deck, 1 card.</b>"
+    ]
+   ]
+  },
+  {
+   "nombre": "Winter",
+   "sub": "Warmth. The last weeks of the year: blankets, lights, looking back and a night you'll remember for a long time.",
+   "semanas": [
+    [
+     "Blanket fort",
+     "Pillows, blankets, string lights and a movie inside the fort. Nobody sits on the couch today.<br><b>Your cards: Poses deck, 2 cards.</b>"
+    ],
+    [
+     "Mulled wine and lights",
+     "A stroll through a Christmas market or the lit-up streets, hand in hand.<br><b>Your cards: Foreplay deck, 2 cards.</b>"
+    ],
+    [
+     "Bake together",
+     "Cookies or a cake you decorate for each other, with secret messages.<br><b>Your cards: Action deck, 1 card.</b>"
+    ],
+    [
+     "Walk in the cold",
+     "A long walk on a winter night, then a hot shower together.<br><b>Your cards: Poses deck, 3 cards.</b>"
+    ],
+    [
+     "A small gift",
+     "Each of you buys something small that costs almost nothing and points to a shared memory.<br><b>Your cards: 10,000 Secrets deck, 3 cards.</b>"
+    ],
+    [
+     "Year in review",
+     "What was the best moment of the year? What do you want to live together next year? Write it down, both of you.<br><b>Your cards: Foreplay deck, 4 cards.</b>"
+    ],
+    [
+     "Midnight wishes",
+     "Each of you writes a wish for the other and reads it out at midnight.<br><b>Your cards: Action deck, 2 cards.</b>"
+    ],
+    [
+     "Slow morning",
+     "No alarm, breakfast in your pajamas and not a single plan until noon.<br><b>Your cards: 10,000 Secrets deck, 2 cards.</b>"
+    ],
+    [
+     "Fire and dreams",
+     "A fireplace or lots of candles, a glass of wine and a talk about your childhood dreams.<br><b>Your cards: Foreplay deck, 5 cards.</b>"
+    ],
+    [
+     "Hot springs",
+     "Warm water, cold air and the two of you. No hot springs nearby? A hot bath at home works too.<br><b>Your cards: Poses deck, 1 card.</b>"
+    ],
+    [
+     "Letter day",
+     "Open the letters from week 6. Read them to each other and write new ones for next year.<br><b>Your cards: Foreplay deck, 3 cards.</b>"
+    ],
+    [
+     "Wish list night",
+     "Each of you writes down a wish for tonight; the other makes it happen, with mutual consent.<br><b>Your cards: Action deck, 3 cards.</b>"
+    ],
+    [
+     "The night of the year",
+     "Repeat your favorite date of the past 51 weeks, only better.<br><b>Your cards: 10,000 Secrets deck, 4 cards.</b>"
+    ]
+   ]
+  }
+ ],
+ "nuestro": {
+  "h1": "Our year",
+  "small": "Fill this in before your first date and look at it again at the end of the year.",
+  "lineas": [
+   "Our fixed date night",
+   "Who plans the odd weeks",
+   "Who plans the even weeks",
+   "Three things we want to experience together this year",
+   "The best date of the year (fill in in December)"
+  ]
+ },
+ "cierre": {
+  "titulo": "A beautiful year together",
+  "texto": "Fifty-two nights, fifty-two memories. Pick the day of your first date and let the weeks grow into a year you'll never forget."
+ },
+ "n": 52,
+ "ui": {
+  "n_citas": "{n} dates",
+  "hecha": "Done",
+  "marcar": "Mark as done",
+  "proxima": "Next date",
+  "n_cupones": "{n} coupons",
+  "canjear": "Redeem",
+  "canjeado": "Redeemed",
+  "deshacer": "Undo",
+  "n_mensajes": "{n} messages",
+  "copiar": "Copy",
+  "copiado": "Copied",
+  "enviado": "Sent",
+  "progreso": "done"
+ }
+}

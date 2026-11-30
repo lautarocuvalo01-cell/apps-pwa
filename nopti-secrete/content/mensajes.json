@@ -1,0 +1,262 @@
+{
+ "titulo": "Mesaje picante",
+ "sub": "Dorința începe de peste zi",
+ "intro": {
+  "h1": "Dorința începe de peste zi",
+  "lead": "",
+  "p": [
+   "De obicei cuplurile folosesc telefonul ca să organizeze: cine ia cumpărăturile, la ce oră ajungi acasă. Aceste 26 de mesaje îl transformă în altceva: un canal secret în care dorința crește încet toată ziua, până la o seară pe care o așteptați amândoi.",
+   "La fiecare mesaj scrie ce pachet Nopți Secrete se potrivește în seara aceea. Așa mesajul devine o promisiune – iar cartea, împlinirea ei."
+  ],
+  "box_t": "Cum funcționează",
+  "box": [
+   "Alege un mesaj, copiază-l sau fă-l cu totul al tău. Pe rând: o zi trimite unul, a doua zi celălalt.",
+   "Mesajele cresc de la <b>blând</b> la <b>fierbinte</b>. Începeți cu începutul sau alegeți ce se potrivește cu cheful vostru.",
+   "Seara luați cărțile care se potrivesc cu mesajul."
+  ],
+  "small": "Doar pentru adulți (18+), într-o relație cu acord reciproc. Amândoi alegeți să participați și oricine poate face pauză oricând. Ce vă trimiteți rămâne între voi doi. Ghidul acesta nu cere niciodată fotografii nud."
+ },
+ "reglas": {
+  "h1": "Înțele- gerile",
+  "lead": "Cu înțelegeri clare puteți juca amândoi relaxați. Discutați-le înainte de primul mesaj.",
+  "pasos": [
+   [
+    "Amândoi da.",
+    "Jucați asta împreună. Nimeni nu începe fără acordul celuilalt."
+   ],
+   [
+    "Momente sigure.",
+    "Stabiliți când nu vine nimic picant: ședințe, vizite la familie, la volan."
+   ],
+   [
+    "Un emoji „acum nu pot”.",
+    "Alegeți unul care înseamnă: „îmi place la nebunie, dar acum nu pot răspunde”. Așa nimeni nu simte presiunea să răspundă imediat."
+   ],
+   [
+    "Un cuvânt de pauză.",
+    "Dacă ceva nu e în regulă, unul dintre voi trimite cuvântul de pauză și tonul scade imediat. Fără întrebări; vorbiți acasă."
+   ],
+   [
+    "Ce se trimite rămâne al vostru.",
+    "Nimic redirecționat, nimic păstrat în albume comune sau pe un telefon de serviciu."
+   ]
+  ],
+  "oro": "Un mesaj e o invitație, niciodată o obligație. Seara, jocul se poate încheia și cu o îmbrățișare."
+ },
+ "grupos": [
+  {
+   "nombre": "O scânteie peste zi",
+   "nivel": "Blând",
+   "sub": "Mesaje care arată că vă gândiți unul la altul. Nimic explicit încă: doar curiozitate.",
+   "items": [
+    {
+     "n": 1,
+     "mom": "Dimineața",
+     "m": "M-am trezit și primul lucru la care m-am gândit ai fost tu. Al doilea ți-l spun abia diseară.",
+     "tip": "Diseară: o carte din pachetul <b>Intimitate</b>. Începeți cu prima pe care o trageți."
+    },
+    {
+     "n": 2,
+     "mom": "La prânz",
+     "m": "Întrebare: care e cel mai frumos lucru pe care l-am făcut vreodată pentru tine și pe care eu nu-l mai țin minte?",
+     "tip": "Păstrați răspunsul pentru o carte <b>Intimitate</b> despre amintiri."
+    },
+    {
+     "n": 3,
+     "mom": "După-amiaza",
+     "m": "Ți-am ales azi o carte. O primești abia după cină. Ghicește din ce pachet e.",
+     "tip": "Înainte de cină, puneți o carte cu fața în jos pe masă. Pachetul îl alegeți voi."
+    },
+    {
+     "n": 4,
+     "mom": "Pe drum",
+     "m": "Trimite-mi un singur cuvânt care spune cum vrei să fii atins diseară. Doar un cuvânt.",
+     "tip": "Cuvântul acela devine tema serii: 2 cărți <b>Intimitate</b>."
+    },
+    {
+     "n": 5,
+     "mom": "Seara",
+     "m": "Telefoanele jos la nouă. Tu și eu, un pahar și trei cărți. Ne-am înțeles?",
+     "tip": "Trei cărți <b>Intimitate</b>, citite pe rând."
+    }
+   ]
+  },
+  {
+   "nombre": "Temperatura crește",
+   "nivel": "Cald",
+   "sub": "Mici reguli de joc și promisiuni. Celălalt așteaptă seara toată ziua.",
+   "items": [
+    {
+     "n": 6,
+     "mom": "Dimineața",
+     "m": "Te-am văzut azi-dimineață îmbrăcându-te și abia m-am abținut. Diseară nu mai trebuie.",
+     "tip": "Diseară: <b>Încălzire</b>, 3 cărți."
+    },
+    {
+     "n": 7,
+     "mom": "La prânz",
+     "m": "Regula zilei: mă poți săruta doar când îți spun eu. Abia aștept să văd cât reziști.",
+     "tip": "Diseară: 2 cărți <b>Încălzire</b> – sărut doar cu permisiune."
+    },
+    {
+     "n": 8,
+     "mom": "După-amiaza",
+     "m": "Alege: cald sau rece? Afli diseară de ce te întreb.",
+     "tip": "Răspunsul hotărăște atmosfera serii: 3 cărți <b>Încălzire</b>."
+    },
+    {
+     "n": 10,
+     "mom": "Seara",
+     "m": "Diseară îți acopăr ochii. Restul îl vezi… ei bine, nu-l vezi.",
+     "tip": "O eșarfă sau o mască de somn e de ajuns. 2 cărți <b>Încălzire</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Tachinatul e permis",
+   "nivel": "Cald",
+   "sub": "Ghicitori, note și ceva ce încă nu ai voie să vezi. Dorință construită fără grabă.",
+   "items": [
+    {
+     "n": 11,
+     "mom": "Dimineața",
+     "m": "Te-am visat azi-noapte. Îți povestesc în trei părți. Partea întâi: nu eram acasă.",
+     "tip": "Spuneți partea a doua și a treia diseară, la o carte <b>Intimitate</b>."
+    },
+    {
+     "n": 12,
+     "mom": "La prânz",
+     "m": "Dă-ți o notă de la 1 la 10: cât de mult chef ai de mine acum? Sincer.",
+     "tip": "Diseară: fiecare dă o notă înainte de fiecare carte <b>Încălzire</b>."
+    },
+    {
+     "n": 13,
+     "mom": "După-amiaza",
+     "m": "Port azi ceva ce n-ai mai văzut. Poți ghici ce. Îl vezi abia diseară.",
+     "tip": "Ceva nou pe voi și 2 cărți <b>Încălzire</b>."
+    },
+    {
+     "n": 14,
+     "mom": "Pe drum",
+     "m": "Spune-mi un loc pe corpul meu unde n-ai zăbovit niciodată destul.",
+     "tip": "Acolo începe seara: 3 cărți <b>Încălzire</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "O carte în geantă",
+   "nivel": "Îndrăzneț",
+   "sub": "Intră pachetul Acțiune. Spui exact cât să-l faci pe celălalt curios.",
+   "items": [
+    {
+     "n": 16,
+     "mom": "Dimineața",
+     "m": "Am în geantă o carte din pachetul Acțiune. Rămâne acolo până diseară. Eu am citit-o deja.",
+     "tip": "Trageți azi-dimineață o carte <b>Acțiune</b> și lăsați-l pe celălalt să ghicească toată ziua."
+    },
+    {
+     "n": 17,
+     "mom": "La prânz",
+     "m": "Diseară tu ești șeful ritmului. Fac exact ce spui. Gândește-te de pe acum.",
+     "tip": "Diseară: cine e șeful alege 2 cărți <b>Acțiune</b>."
+    },
+    {
+     "n": 18,
+     "mom": "După-amiaza",
+     "m": "Trei cuvinte care spun ce vreau diseară cu tine. Primul cuvânt: încet.",
+     "tip": "Trimite al doilea cuvânt la patru și al treilea la șase."
+    },
+    {
+     "n": 19,
+     "mom": "Pe drum",
+     "m": "Mai am o oră de drum. Folosește ora asta ca să-ți imaginezi ce urmează.",
+     "tip": "O carte <b>Acțiune</b> și una <b>Poziții</b>, alegi tu."
+    },
+    {
+     "n": 20,
+     "mom": "Seara",
+     "m": "Cine cedează primul pierde. Și cine pierde alege poziția.",
+     "tip": "Câștigătorul trage o carte din <b>Poziții</b>."
+    }
+   ]
+  },
+  {
+   "nombre": "Alte roluri",
+   "nivel": "Îndrăzneț",
+   "sub": "Reguli de hotel, oglinzi și poziții. Jucăuș, dar cu o înțelegere clară.",
+   "items": [
+    {
+     "n": 21,
+     "mom": "Dimineața",
+     "m": "Azi, reguli de hotel: nimeni nu întreabă cu ce se ocupă celălalt, nimeni nu se uită pe telefon. Camera la ora zece.",
+     "tip": "Prefaceți-vă că vă vedeți pentru prima dată și trageți 2 cărți <b>Acțiune</b>."
+    },
+    {
+     "n": 23,
+     "mom": "După-amiaza",
+     "m": "Da, nu sau poate: încercăm diseară ceva nou?",
+     "tip": "La „da” sau „poate”: începeți cu o carte <b>Intimitate</b> și vorbiți întâi despre ce v-ar plăcea."
+    },
+    {
+     "n": 25,
+     "mom": "Seara",
+     "m": "Am luat cinci cărți din Poziții. Tu poți arunca una. Eu aleg din rest.",
+     "tip": "Cinci cărți <b>Poziții</b>: vă rămân patru."
+    }
+   ]
+  },
+  {
+   "nombre": "Seara începe acum",
+   "nivel": "Fierbinte",
+   "sub": "Cele mai fierbinți mesaje. Doar dacă aveți amândoi chef – și mereu cu cuvânt de oprire.",
+   "items": [
+    {
+     "n": 26,
+     "mom": "Dimineața",
+     "m": "Vreau diseară ceva ce n-am mai făcut de mult. Poți ghici ce. Ai timp până diseară.",
+     "tip": "O carte din fiecare pachet: <b>Intimitate, Încălzire, Acțiune, Poziții</b>."
+    },
+    {
+     "n": 27,
+     "mom": "La prânz",
+     "m": "Diseară nu totul deodată. Vreau să te las să aștepți până aproape nu mai reziști.",
+     "tip": "Diseară: 3 cărți <b>Încălzire</b> înainte de prima carte <b>Acțiune</b>."
+    },
+    {
+     "n": 28,
+     "mom": "După-amiaza",
+     "m": "Planul meu pentru diseară are trei părți și nicio pauză. Prima parte începe deja la ușă.",
+     "tip": "3 cărți <b>Încălzire</b>, 2 <b>Acțiune</b>, 1 <b>Poziții</b>: în ordinea asta."
+    },
+    {
+     "n": 29,
+     "mom": "Pe drum",
+     "m": "Aproape am ajuns. Lasă ușa deschisă și lumina stinsă.",
+     "tip": "2 cărți <b>Acțiune</b> – cu cuvântul vostru de oprire stabilit dinainte."
+    },
+    {
+     "n": 30,
+     "mom": "Seara",
+     "m": "Diseară tu alegi cărțile. Spun da la tot – în afară de cazul în care spun cuvântul nostru de oprire.",
+     "tip": "Alegi liber din toate pachetele. Încheiați cu o carte <b>Intimitate</b>."
+    }
+   ]
+  }
+ ],
+ "n": 26,
+ "ui": {
+  "n_citas": "{n} întâlniri",
+  "hecha": "Gata",
+  "marcar": "Marchează ca făcut",
+  "proxima": "Următoarea întâlnire",
+  "n_cupones": "{n} cupoane",
+  "canjear": "Folosește",
+  "canjeado": "Folosit",
+  "deshacer": "Anulează",
+  "n_mensajes": "{n} mesaje",
+  "copiar": "Copiază",
+  "copiado": "Copiat",
+  "enviado": "Trimis",
+  "progreso": "făcute"
+ }
+}

@@ -982,7 +982,9 @@ async function offers(){
     offerTimer=setTimeout(()=>{banner.hidden=true;banner.replaceChildren()},Math.min(until-now,2147483647));
     if(desbloqueados().includes(o.mazo))return;
     const link=moneyLink(o.link);banner.hidden=false;
-    banner.innerHTML=`<p class="eyebrow">${esc(ui.offer)}</p><strong>${esc(o.titulo)}</strong><div class="pwa-price"><s>${esc(o.tachado)}</s> <b>${esc(o.precio)}</b></div>${link?`<a class="btn btn-oro" href="${esc(link)}" rel="noopener noreferrer">${esc(ui.buy)}</a>`:`<small>${esc(ui.pending)}</small>`}`;
+    banner.innerHTML=`<div class="of-l1"><span class="of-tag">${esc(o.etiqueta||ui.offer)}</span>${o.off?`<span class="of-off">-${esc(o.off)}%</span>`:''}</div><div class="of-reloj"><small>${esc(o.termina||'')}</small><i data-r="h">00</i><em>:</em><i data-r="m">00</i><em>:</em><i data-r="s">00</i></div><strong>${esc(o.titulo)}</strong><div class="pwa-price"><s>${esc(o.tachado)}</s> <b>${esc(o.precio)}</b></div>${link?`<a class="btn of-btn" href="${esc(link)}" rel="noopener noreferrer">${esc(o.boton||ui.buy)} →</a>`:`<small>${esc(ui.pending)}</small>`}`;
+    const z=n=>String(n).padStart(2,'0'),tick=()=>{const s=Math.max(0,Math.floor((until-Date.now())/1000));const q=k=>banner.querySelector(`[data-r="${k}"]`);if(!q('h'))return;q('h').textContent=z(Math.floor(s/3600));q('m').textContent=z(Math.floor(s%3600/60));q('s').textContent=z(s%60);if(s>0)setTimeout(tick,1000)};
+    if(isFinite(until)&&until-Date.now()<7*864e5)tick();else banner.querySelector('.of-reloj').remove();
   }catch{/* No stale offer is displayed offline. */}
 }
 async function refresh(){await purchases();await offers();}

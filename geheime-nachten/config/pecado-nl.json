@@ -44,7 +44,7 @@
    "nombre": "Duo Zonder Grenzen",
    "precio": "€ 14,90",
    "tachado": "€ 18,80",
-   "link_pago": "",
+   "link_pago": "https://buy.stripe.com/cNi3cu2PI2lMgSt7nKc7v0i",
    "incluye": [
     "sincensura",
     "sinlimites"

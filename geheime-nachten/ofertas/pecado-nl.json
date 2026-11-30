@@ -1,9 +1,4 @@
-{
- "titulo": "Duo Zonder Grenzen",
- "precio": "€ 14,90",
- "tachado": "€ 18,80",
- "desde": "2026-01-01T00:00:00Z",
- "hasta": "2027-01-01T00:00:00Z",
- "link": "https://buy.stripe.com/cNi3cu2PI2lMgSt7nKc7v0i",
- "mazo": "duo-zonder-grenzen"
-}
+[
+ {"titulo":"Black Friday: alle 4 sets samen","precio":"€ 17,90","tachado":"€ 25,90","desde":"2026-11-29T00:00:00Z","hasta":"2026-11-30T23:00:00Z","link":"https://buy.stripe.com/eVq4gy2PIgcC1Xz37uc7u2S","mazo":"todo"},
+ {"titulo":"Duo Zonder Grenzen","precio":"€ 14,90","tachado":"€ 18,80","desde":"2026-11-30T23:00:00Z","hasta":"2027-01-01T00:00:00Z","link":"https://buy.stripe.com/cNi3cu2PI2lMgSt7nKc7v0i","mazo":"duo-zonder-grenzen"}
+]

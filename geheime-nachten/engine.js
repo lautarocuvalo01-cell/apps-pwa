@@ -975,7 +975,7 @@ const banner=document.getElementById('offer'); let offerTimer;
 async function offers(){
   clearTimeout(offerTimer);banner.replaceChildren();banner.hidden=true;
   try{const r=await fetch(`ofertas/${CONFIG.id}.json`,{cache:'no-store'});if(!r.ok)return;
-    const o=await r.json(),from=Date.parse(o.desde),until=Date.parse(o.hasta),now=Date.now();
+    let L=await r.json();L=Array.isArray(L)?L:[L];const n0=Date.now();const o=L.find(x=>Date.parse(x.desde)<=n0&&n0<Date.parse(x.hasta)&&!desbloqueados().includes(x.mazo))||L.find(x=>n0<Date.parse(x.desde))||L[0],from=Date.parse(o.desde),until=Date.parse(o.hasta),now=Date.now();
     if(!Number.isFinite(from)||!Number.isFinite(until)||until<=from)return;
     if(now<from){offerTimer=setTimeout(offers,Math.min(from-now,2147483647));return;}
     if(now>=until)return;

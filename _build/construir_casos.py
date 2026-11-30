@@ -27,6 +27,11 @@ def armar(key):
     html = (CA / 'tiendas' / f'app-{key}.html').read_text()
     html = html.replace('<html ', f'<html data-app="{aid}" ', 1)
     html = re.sub(r'\s*[(（]PDF[)）]', '', html)  # 'Abrir el caso (PDF)' -> 'Abrir el caso'
+    for a, b in TX['_sin_pdf'].get(lang, []):  # regla: la palabra PDF no se ve en la app
+        if a not in html: print(f'  aviso {key}: no encontre {a!r}')
+        html = html.replace(a, b)
+    resto = sorted(set(re.findall(r'[^"<>]{0,40}(?<![A-Za-z0-9+/])PDF(?![A-Za-z0-9+/=])[^"<>]{0,20}', html)))
+    if resto: print(f'  PDF VISIBLE en {key}: {resto}')
     head = ('<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e0b08"><meta name="apple-mobile-web-app-capable" content="yes">'
             '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">'
             '<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="pwa-casos.css">')

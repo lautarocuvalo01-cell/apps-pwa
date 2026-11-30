@@ -1,12 +1,720 @@
 {
-"de":{"emailTitle":"Gib deine E-Mail ein","emailSub":"Nutze die E-Mail deines Kaufs. Gekaufte Extras werden automatisch freigeschaltet.","emailLabel":"E-Mail","continue":"Meine Akten öffnen","privacy":"Auf diesem Gerät speichern wir nur einen Prüfcode. Deine E-Mail wird nirgendwohin gesendet.","refresh":"Käufe aktualisieren","change":"Andere E-Mail","offline":"Du bist offline. Bereits geöffnete Inhalte bleiben verfügbar.","error":"Deine Käufe konnten nicht geladen werden. Versuch es noch einmal.","empty":"Noch keine Käufe gefunden. Gerade bezahlt? Aktualisiere in ein paar Minuten.","install":"Zum Home-Bildschirm","ios":"Tippe auf das Teilen-Symbol und wähle „Zum Home-Bildschirm“.","installOther":"Öffne das Browsermenü und wähle „App installieren“ oder „Zum Startbildschirm hinzufügen“.","close":"Schließen","skip":"Weiter ohne E-Mail"},
-"hr":{"emailTitle":"Upiši svoj e-mail","emailSub":"Koristi e-mail s kupnje. Kupljeni dodaci otključat će se sami.","emailLabel":"E-mail","continue":"Otvori moje spise","privacy":"Na ovom uređaju čuvamo samo kontrolni kod. Tvoj e-mail se nikamo ne šalje.","refresh":"Osvježi kupnje","change":"Drugi e-mail","offline":"Nisi na mreži. Ranije otvoreno ostaje dostupno.","error":"Kupnje se nisu mogle učitati. Pokušaj ponovno.","empty":"Još nema pronađenih kupnji. Upravo si platio? Osvježi za nekoliko minuta.","install":"Dodaj na početni zaslon","ios":"Dodirni ikonu dijeljenja i odaberi „Dodaj na početni zaslon”.","installOther":"Otvori izbornik preglednika i odaberi „Instaliraj aplikaciju” ili „Dodaj na početni zaslon”.","close":"Zatvori","skip":"Nastavi bez e-maila"},
-"ru":{"emailTitle":"Введите свой e-mail","emailSub":"Укажите e-mail, с которым делали покупку. Купленные материалы откроются сами.","emailLabel":"E-mail","continue":"Открыть мои дела","privacy":"На этом устройстве хранится только проверочный код. Ваш e-mail никуда не отправляется.","refresh":"Обновить покупки","change":"Другой e-mail","offline":"Нет сети. Уже открытые материалы доступны.","error":"Не удалось загрузить покупки. Попробуйте ещё раз.","empty":"Покупки пока не найдены. Только что оплатили? Обновите через несколько минут.","install":"На экран «Домой»","ios":"Нажмите значок «Поделиться» и выберите «На экран „Домой“».","installOther":"Откройте меню браузера и выберите «Установить приложение» или «Добавить на главный экран».","close":"Закрыть","skip":"Продолжить без e-mail"},
-"lv":{"emailTitle":"Ievadi savu e-pastu","emailSub":"Izmanto pirkuma e-pastu. Nopirktie papildinājumi atvērsies paši.","emailLabel":"E-pasts","continue":"Atvērt manas lietas","privacy":"Šajā ierīcē glabājam tikai pārbaudes kodu. Tavs e-pasts netiek nekur sūtīts.","refresh":"Atjaunot pirkumus","change":"Cits e-pasts","offline":"Tu esi bezsaistē. Iepriekš atvērtais paliek pieejams.","error":"Neizdevās ielādēt pirkumus. Mēģini vēlreiz.","empty":"Pirkumi vēl nav atrasti. Tikko samaksāji? Atjauno pēc dažām minūtēm.","install":"Pievienot sākuma ekrānam","ios":"Pieskaries kopīgošanas ikonai un izvēlies “Pievienot sākuma ekrānam”.","installOther":"Atver pārlūka izvēlni un izvēlies “Instalēt lietotni” vai “Pievienot sākuma ekrānam”.","close":"Aizvērt","skip":"Turpināt bez e-pasta"},
-"lt":{"emailTitle":"Įvesk savo el. paštą","emailSub":"Naudok pirkimo el. paštą. Nupirkti priedai atsirakins patys.","emailLabel":"El. paštas","continue":"Atidaryti mano bylas","privacy":"Šiame įrenginyje saugome tik patikros kodą. Tavo el. paštas niekur nesiunčiamas.","refresh":"Atnaujinti pirkinius","change":"Kitas el. paštas","offline":"Esi neprisijungęs. Anksčiau atidaryta lieka prieinama.","error":"Nepavyko įkelti pirkinių. Bandyk dar kartą.","empty":"Pirkinių dar nerasta. Ką tik sumokėjai? Atnaujink po kelių minučių.","install":"Pridėti prie pradžios ekrano","ios":"Paliesk bendrinimo piktogramą ir pasirink „Pridėti prie pradžios ekrano“.","installOther":"Atidaryk naršyklės meniu ir pasirink „Įdiegti programą“ arba „Pridėti prie pradžios ekrano“.","close":"Uždaryti","skip":"Tęsti be el. pašto"},
-"et":{"emailTitle":"Sisesta oma e-post","emailSub":"Kasuta ostul kasutatud e-posti. Ostetud lisad avanevad ise.","emailLabel":"E-post","continue":"Ava minu toimikud","privacy":"Selles seadmes hoiame ainult kontrollkoodi. Sinu e-posti ei saadeta kuhugi.","refresh":"Värskenda oste","change":"Muu e-post","offline":"Oled võrguühenduseta. Varem avatu jääb kättesaadavaks.","error":"Oste ei õnnestunud laadida. Proovi uuesti.","empty":"Oste veel ei leitud. Maksid just? Värskenda mõne minuti pärast.","install":"Lisa avakuvale","ios":"Puuduta jagamisikooni ja vali „Lisa avakuvale”.","installOther":"Ava brauseri menüü ja vali „Installi rakendus” või „Lisa avakuvale”.","close":"Sulge","skip":"Jätka ilma e-postita"},
-"sq":{"emailTitle":"Shkruaj email-in tënd","emailSub":"Përdor email-in e blerjes. Shtesat e blera hapen vetë.","emailLabel":"Email","continue":"Hap dosjet e mia","privacy":"Në këtë pajisje ruajmë vetëm një kod kontrolli. Email-i yt nuk dërgohet askund.","refresh":"Rifresko blerjet","change":"Email tjetër","offline":"Je jashtë linje. Ato që ke hapur më parë mbeten në dispozicion.","error":"Blerjet nuk u ngarkuan. Provo sërish.","empty":"Ende nuk u gjet asnjë blerje. Sapo pagove? Rifresko pas pak minutash.","install":"Shto në ekranin kryesor","ios":"Prek ikonën e ndarjes dhe zgjidh “Shto në ekranin bazë”.","installOther":"Hap menunë e shfletuesit dhe zgjidh “Instalo aplikacionin” ose “Shto në ekranin kryesor”.","close":"Mbyll","skip":"Vazhdo pa email"},
-"ar":{"emailTitle":"اكتب بريدك الإلكتروني","emailSub":"استخدم البريد الذي اشتريت به. ستُفتح الإضافات التي اشتريتها تلقائيًا.","emailLabel":"البريد الإلكتروني","continue":"افتح ملفاتي","privacy":"نحتفظ على هذا الجهاز برمز تحقق فقط. لا يُرسَل بريدك إلى أي مكان.","refresh":"تحديث المشتريات","change":"بريد آخر","offline":"أنت غير متصل. ما فتحته سابقًا يبقى متاحًا.","error":"تعذّر تحميل مشترياتك. حاول مرة أخرى.","empty":"لم نجد مشتريات بعد. دفعت للتو؟ حدّث بعد بضع دقائق.","install":"أضف إلى الشاشة الرئيسية","ios":"اضغط على أيقونة المشاركة واختر «إضافة إلى الشاشة الرئيسية».","installOther":"افتح قائمة المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».","close":"إغلاق","skip":"متابعة بدون بريد"},
-"he":{"emailTitle":"הקלידו את כתובת המייל","emailSub":"השתמשו במייל של הרכישה. התוספות שקניתם ייפתחו לבד.","emailLabel":"מייל","continue":"פתחו את התיקים שלי","privacy":"במכשיר הזה נשמר רק קוד אימות. המייל שלכם לא נשלח לשום מקום.","refresh":"רענון רכישות","change":"מייל אחר","offline":"אין חיבור. מה שכבר נפתח נשאר זמין.","error":"לא הצלחנו לטעון את הרכישות. נסו שוב.","empty":"עדיין לא נמצאו רכישות. שילמתם הרגע? רעננו בעוד כמה דקות.","install":"הוספה למסך הבית","ios":"הקישו על סמל השיתוף ובחרו „הוספה למסך הבית”.","installOther":"פתחו את תפריט הדפדפן ובחרו „התקנת אפליקציה” או „הוספה למסך הבית”.","close":"סגירה","skip":"המשך בלי מייל"},
-"ja":{"emailTitle":"メールアドレスを入力","emailSub":"購入時のメールアドレスを使ってください。購入した特典が自動で開きます。","emailLabel":"メールアドレス","continue":"ファイルを開く","privacy":"この端末には確認用コードだけを保存します。メールアドレスはどこにも送信されません。","refresh":"購入を更新","change":"別のメールアドレス","offline":"オフラインです。開いたことのある内容はそのまま使えます。","error":"購入情報を読み込めませんでした。もう一度お試しください。","empty":"まだ購入が見つかりません。お支払い直後の場合は数分後に更新してください。","install":"ホーム画面に追加","ios":"共有アイコンをタップして「ホーム画面に追加」を選んでください。","installOther":"ブラウザのメニューを開き「アプリをインストール」または「ホーム画面に追加」を選んでください。","close":"閉じる","skip":"メールなしで続ける"}
+ "de": {
+  "emailTitle": "Gib deine E-Mail ein",
+  "emailSub": "Nutze die E-Mail deines Kaufs. Gekaufte Extras werden automatisch freigeschaltet.",
+  "emailLabel": "E-Mail",
+  "continue": "Meine Akten öffnen",
+  "privacy": "Auf diesem Gerät speichern wir nur einen Prüfcode. Deine E-Mail wird nirgendwohin gesendet.",
+  "refresh": "Käufe aktualisieren",
+  "change": "Andere E-Mail",
+  "offline": "Du bist offline. Bereits geöffnete Inhalte bleiben verfügbar.",
+  "error": "Deine Käufe konnten nicht geladen werden. Versuch es noch einmal.",
+  "empty": "Noch keine Käufe gefunden. Gerade bezahlt? Aktualisiere in ein paar Minuten.",
+  "install": "Zum Home-Bildschirm",
+  "ios": "Tippe auf das Teilen-Symbol und wähle „Zum Home-Bildschirm“.",
+  "installOther": "Öffne das Browsermenü und wähle „App installieren“ oder „Zum Startbildschirm hinzufügen“.",
+  "close": "Schließen",
+  "skip": "Weiter ohne E-Mail"
+ },
+ "hr": {
+  "emailTitle": "Upiši svoj e-mail",
+  "emailSub": "Koristi e-mail s kupnje. Kupljeni dodaci otključat će se sami.",
+  "emailLabel": "E-mail",
+  "continue": "Otvori moje spise",
+  "privacy": "Na ovom uređaju čuvamo samo kontrolni kod. Tvoj e-mail se nikamo ne šalje.",
+  "refresh": "Osvježi kupnje",
+  "change": "Drugi e-mail",
+  "offline": "Nisi na mreži. Ranije otvoreno ostaje dostupno.",
+  "error": "Kupnje se nisu mogle učitati. Pokušaj ponovno.",
+  "empty": "Još nema pronađenih kupnji. Upravo si platio? Osvježi za nekoliko minuta.",
+  "install": "Dodaj na početni zaslon",
+  "ios": "Dodirni ikonu dijeljenja i odaberi „Dodaj na početni zaslon”.",
+  "installOther": "Otvori izbornik preglednika i odaberi „Instaliraj aplikaciju” ili „Dodaj na početni zaslon”.",
+  "close": "Zatvori",
+  "skip": "Nastavi bez e-maila"
+ },
+ "ru": {
+  "emailTitle": "Введите свой e-mail",
+  "emailSub": "Укажите e-mail, с которым делали покупку. Купленные материалы откроются сами.",
+  "emailLabel": "E-mail",
+  "continue": "Открыть мои дела",
+  "privacy": "На этом устройстве хранится только проверочный код. Ваш e-mail никуда не отправляется.",
+  "refresh": "Обновить покупки",
+  "change": "Другой e-mail",
+  "offline": "Нет сети. Уже открытые материалы доступны.",
+  "error": "Не удалось загрузить покупки. Попробуйте ещё раз.",
+  "empty": "Покупки пока не найдены. Только что оплатили? Обновите через несколько минут.",
+  "install": "На экран «Домой»",
+  "ios": "Нажмите значок «Поделиться» и выберите «На экран „Домой“».",
+  "installOther": "Откройте меню браузера и выберите «Установить приложение» или «Добавить на главный экран».",
+  "close": "Закрыть",
+  "skip": "Продолжить без e-mail"
+ },
+ "lv": {
+  "emailTitle": "Ievadi savu e-pastu",
+  "emailSub": "Izmanto pirkuma e-pastu. Nopirktie papildinājumi atvērsies paši.",
+  "emailLabel": "E-pasts",
+  "continue": "Atvērt manas lietas",
+  "privacy": "Šajā ierīcē glabājam tikai pārbaudes kodu. Tavs e-pasts netiek nekur sūtīts.",
+  "refresh": "Atjaunot pirkumus",
+  "change": "Cits e-pasts",
+  "offline": "Tu esi bezsaistē. Iepriekš atvērtais paliek pieejams.",
+  "error": "Neizdevās ielādēt pirkumus. Mēģini vēlreiz.",
+  "empty": "Pirkumi vēl nav atrasti. Tikko samaksāji? Atjauno pēc dažām minūtēm.",
+  "install": "Pievienot sākuma ekrānam",
+  "ios": "Pieskaries kopīgošanas ikonai un izvēlies “Pievienot sākuma ekrānam”.",
+  "installOther": "Atver pārlūka izvēlni un izvēlies “Instalēt lietotni” vai “Pievienot sākuma ekrānam”.",
+  "close": "Aizvērt",
+  "skip": "Turpināt bez e-pasta"
+ },
+ "lt": {
+  "emailTitle": "Įvesk savo el. paštą",
+  "emailSub": "Naudok pirkimo el. paštą. Nupirkti priedai atsirakins patys.",
+  "emailLabel": "El. paštas",
+  "continue": "Atidaryti mano bylas",
+  "privacy": "Šiame įrenginyje saugome tik patikros kodą. Tavo el. paštas niekur nesiunčiamas.",
+  "refresh": "Atnaujinti pirkinius",
+  "change": "Kitas el. paštas",
+  "offline": "Esi neprisijungęs. Anksčiau atidaryta lieka prieinama.",
+  "error": "Nepavyko įkelti pirkinių. Bandyk dar kartą.",
+  "empty": "Pirkinių dar nerasta. Ką tik sumokėjai? Atnaujink po kelių minučių.",
+  "install": "Pridėti prie pradžios ekrano",
+  "ios": "Paliesk bendrinimo piktogramą ir pasirink „Pridėti prie pradžios ekrano“.",
+  "installOther": "Atidaryk naršyklės meniu ir pasirink „Įdiegti programą“ arba „Pridėti prie pradžios ekrano“.",
+  "close": "Uždaryti",
+  "skip": "Tęsti be el. pašto"
+ },
+ "et": {
+  "emailTitle": "Sisesta oma e-post",
+  "emailSub": "Kasuta ostul kasutatud e-posti. Ostetud lisad avanevad ise.",
+  "emailLabel": "E-post",
+  "continue": "Ava minu toimikud",
+  "privacy": "Selles seadmes hoiame ainult kontrollkoodi. Sinu e-posti ei saadeta kuhugi.",
+  "refresh": "Värskenda oste",
+  "change": "Muu e-post",
+  "offline": "Oled võrguühenduseta. Varem avatu jääb kättesaadavaks.",
+  "error": "Oste ei õnnestunud laadida. Proovi uuesti.",
+  "empty": "Oste veel ei leitud. Maksid just? Värskenda mõne minuti pärast.",
+  "install": "Lisa avakuvale",
+  "ios": "Puuduta jagamisikooni ja vali „Lisa avakuvale”.",
+  "installOther": "Ava brauseri menüü ja vali „Installi rakendus” või „Lisa avakuvale”.",
+  "close": "Sulge",
+  "skip": "Jätka ilma e-postita"
+ },
+ "sq": {
+  "emailTitle": "Shkruaj email-in tënd",
+  "emailSub": "Përdor email-in e blerjes. Shtesat e blera hapen vetë.",
+  "emailLabel": "Email",
+  "continue": "Hap dosjet e mia",
+  "privacy": "Në këtë pajisje ruajmë vetëm një kod kontrolli. Email-i yt nuk dërgohet askund.",
+  "refresh": "Rifresko blerjet",
+  "change": "Email tjetër",
+  "offline": "Je jashtë linje. Ato që ke hapur më parë mbeten në dispozicion.",
+  "error": "Blerjet nuk u ngarkuan. Provo sërish.",
+  "empty": "Ende nuk u gjet asnjë blerje. Sapo pagove? Rifresko pas pak minutash.",
+  "install": "Shto në ekranin kryesor",
+  "ios": "Prek ikonën e ndarjes dhe zgjidh “Shto në ekranin bazë”.",
+  "installOther": "Hap menunë e shfletuesit dhe zgjidh “Instalo aplikacionin” ose “Shto në ekranin kryesor”.",
+  "close": "Mbyll",
+  "skip": "Vazhdo pa email"
+ },
+ "ar": {
+  "emailTitle": "اكتب بريدك الإلكتروني",
+  "emailSub": "استخدم البريد الذي اشتريت به. ستُفتح الإضافات التي اشتريتها تلقائيًا.",
+  "emailLabel": "البريد الإلكتروني",
+  "continue": "افتح ملفاتي",
+  "privacy": "نحتفظ على هذا الجهاز برمز تحقق فقط. لا يُرسَل بريدك إلى أي مكان.",
+  "refresh": "تحديث المشتريات",
+  "change": "بريد آخر",
+  "offline": "أنت غير متصل. ما فتحته سابقًا يبقى متاحًا.",
+  "error": "تعذّر تحميل مشترياتك. حاول مرة أخرى.",
+  "empty": "لم نجد مشتريات بعد. دفعت للتو؟ حدّث بعد بضع دقائق.",
+  "install": "أضف إلى الشاشة الرئيسية",
+  "ios": "اضغط على أيقونة المشاركة واختر «إضافة إلى الشاشة الرئيسية».",
+  "installOther": "افتح قائمة المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».",
+  "close": "إغلاق",
+  "skip": "متابعة بدون بريد"
+ },
+ "he": {
+  "emailTitle": "הקלידו את כתובת המייל",
+  "emailSub": "השתמשו במייל של הרכישה. התוספות שקניתם ייפתחו לבד.",
+  "emailLabel": "מייל",
+  "continue": "פתחו את התיקים שלי",
+  "privacy": "במכשיר הזה נשמר רק קוד אימות. המייל שלכם לא נשלח לשום מקום.",
+  "refresh": "רענון רכישות",
+  "change": "מייל אחר",
+  "offline": "אין חיבור. מה שכבר נפתח נשאר זמין.",
+  "error": "לא הצלחנו לטעון את הרכישות. נסו שוב.",
+  "empty": "עדיין לא נמצאו רכישות. שילמתם הרגע? רעננו בעוד כמה דקות.",
+  "install": "הוספה למסך הבית",
+  "ios": "הקישו על סמל השיתוף ובחרו „הוספה למסך הבית”.",
+  "installOther": "פתחו את תפריט הדפדפן ובחרו „התקנת אפליקציה” או „הוספה למסך הבית”.",
+  "close": "סגירה",
+  "skip": "המשך בלי מייל"
+ },
+ "ja": {
+  "emailTitle": "メールアドレスを入力",
+  "emailSub": "購入時のメールアドレスを使ってください。購入した特典が自動で開きます。",
+  "emailLabel": "メールアドレス",
+  "continue": "ファイルを開く",
+  "privacy": "この端末には確認用コードだけを保存します。メールアドレスはどこにも送信されません。",
+  "refresh": "購入を更新",
+  "change": "別のメールアドレス",
+  "offline": "オフラインです。開いたことのある内容はそのまま使えます。",
+  "error": "購入情報を読み込めませんでした。もう一度お試しください。",
+  "empty": "まだ購入が見つかりません。お支払い直後の場合は数分後に更新してください。",
+  "install": "ホーム画面に追加",
+  "ios": "共有アイコンをタップして「ホーム画面に追加」を選んでください。",
+  "installOther": "ブラウザのメニューを開き「アプリをインストール」または「ホーム画面に追加」を選んでください。",
+  "close": "閉じる",
+  "skip": "メールなしで続ける"
+ },
+ "_sin_pdf": {
+  "en": [
+   [
+    "Open its PDF",
+    "Open its file"
+   ],
+   [
+    "this case's own PDF",
+    "this case's own file"
+   ],
+   [
+    "The solution as PDF",
+    "The printable solution"
+   ],
+   [
+    "All 4 case files in one PDF",
+    "All 4 case files in one printable file"
+   ],
+   [
+    "Open the PDF,",
+    "Open the file,"
+   ],
+   [
+    "Archive in one PDF",
+    "Archive in one printable file"
+   ],
+   [
+    "Printable PDF.",
+    "Ready to print."
+   ],
+   [
+    "printable A4 pages in PDF.",
+    "printable A4 pages."
+   ],
+   [
+    "case files in one PDF:",
+    "case files in one printable file:"
+   ]
+  ],
+  "fr": [
+   [
+    "Ouvrez le PDF et",
+    "Ouvrez le fichier et"
+   ],
+   [
+    "renvoient au PDF à part de",
+    "renvoient au fichier à part de"
+   ],
+   [
+    "La solution en PDF",
+    "La solution à imprimer"
+   ],
+   [
+    "Les 4 dossiers dans un seul PDF",
+    "Les 4 dossiers dans un seul fichier à imprimer"
+   ],
+   [
+    "Ouvrez son PDF",
+    "Ouvrez son fichier"
+   ],
+   [
+    "SOLUTION. PDF à imprimer.",
+    "SOLUTION. Prêt à imprimer."
+   ],
+   [
+    "A4 à imprimer, en PDF.",
+    "A4 à imprimer."
+   ]
+  ],
+  "el": [
+   [
+    "Ανοίξτε το PDF και",
+    "Ανοίξτε το αρχείο και"
+   ],
+   [
+    "το ξεχωριστό PDF αυτής",
+    "το ξεχωριστό αρχείο αυτής"
+   ],
+   [
+    "Η λύση σε PDF",
+    "Η λύση για εκτύπωση"
+   ],
+   [
+    "Και οι 4 δικογραφίες σε ένα PDF",
+    "Και οι 4 δικογραφίες σε ένα αρχείο για εκτύπωση"
+   ],
+   [
+    "Ανοίξτε το PDF του",
+    "Ανοίξτε το αρχείο του"
+   ],
+   [
+    "ΛΥΣΗ. PDF για εκτύπωση.",
+    "ΛΥΣΗ. Έτοιμο για εκτύπωση."
+   ],
+   [
+    "για εκτύπωση, σε PDF.",
+    "για εκτύπωση."
+   ]
+  ],
+  "no": [
+   [
+    "Åpne PDF-en og velg",
+    "Åpne filen og velg"
+   ],
+   [
+    "den egne PDF-en for",
+    "den egne filen for"
+   ],
+   [
+    "Løsningen som PDF",
+    "Løsningen til utskrift"
+   ],
+   [
+    "Alle de 4 saksmappene i én PDF",
+    "Alle de 4 saksmappene i én utskriftsfil"
+   ],
+   [
+    "Åpne PDF-en og trykk",
+    "Åpne filen og trykk"
+   ],
+   [
+    "LØSNINGEN. PDF til utskrift.",
+    "LØSNINGEN. Klar til utskrift."
+   ],
+   [
+    "A4-sider i PDF.",
+    "A4-sider."
+   ]
+  ],
+  "sr": [
+   [
+    "poseban PDF ovog",
+    "poseban fajl ovog"
+   ],
+   [
+    "Otvorite PDF i u meniju",
+    "Otvorite fajl i u meniju"
+   ],
+   [
+    "Rešenje u PDF-u",
+    "Rešenje za štampu"
+   ],
+   [
+    "Sva 4 dosijea u jednom PDF-u",
+    "Sva 4 dosijea u jednom fajlu za štampu"
+   ],
+   [
+    "Otvorite njegov PDF",
+    "Otvorite njegov fajl"
+   ],
+   [
+    "REŠENJE. PDF za štampu.",
+    "REŠENJE. Spremno za štampu."
+   ],
+   [
+    "A4 za štampu, u PDF-u.",
+    "A4 za štampu."
+   ]
+  ],
+  "ro": [
+   [
+    "Deschideți-i PDF-ul",
+    "Deschideți-i fișierul"
+   ],
+   [
+    "din PDF-ul separat al",
+    "din fișierul separat al"
+   ],
+   [
+    "Soluția în PDF",
+    "Soluția de tipărit"
+   ],
+   [
+    "Toate cele 4 dosare într-un singur PDF",
+    "Toate cele 4 dosare într-un singur fișier de tipărit"
+   ],
+   [
+    "Deschideți PDF-ul și alegeți",
+    "Deschideți fișierul și alegeți"
+   ],
+   [
+    "Dosare Secrete într-un singur PDF",
+    "Dosare Secrete într-un singur fișier de tipărit"
+   ],
+   [
+    "SOLUȚIE. PDF de tipărit.",
+    "SOLUȚIE. Gata de tipărit."
+   ],
+   [
+    "A4 printabile, în PDF.",
+    "A4 printabile."
+   ],
+   [
+    "criminale noi într-un singur PDF:",
+    "criminale noi într-un singur fișier de tipărit:"
+   ]
+  ],
+  "pt": [
+   [
+    "Abram o PDF e toquem",
+    "Abram o ficheiro e toquem"
+   ],
+   [
+    "ao PDF próprio deste",
+    "ao ficheiro próprio deste"
+   ],
+   [
+    "A solução em PDF",
+    "A solução para imprimir"
+   ],
+   [
+    "Os 4 processos num só PDF",
+    "Os 4 processos num só ficheiro para imprimir"
+   ],
+   [
+    "Abram o PDF e, no menu",
+    "Abram o ficheiro e, no menu"
+   ],
+   [
+    "SOLUÇÃO. PDF para imprimir.",
+    "SOLUÇÃO. Pronto a imprimir."
+   ],
+   [
+    "para imprimir, em PDF.",
+    "para imprimir."
+   ]
+  ],
+  "de": [
+   [
+    "Alle 4 Fallakten in einer PDF",
+    "Alle 4 Fallakten in einer Druckdatei"
+   ],
+   [
+    "Die Lösung als PDF",
+    "Die Lösung zum Ausdrucken"
+   ],
+   [
+    "Öffnet die zugehörige PDF",
+    "Öffnet die zugehörige Datei"
+   ]
+  ],
+  "et": [
+   [
+    "Avage selle PDF",
+    "Avage selle fail"
+   ],
+   [
+    "ühes PDF-is",
+    "ühes prinditavas failis"
+   ],
+   [
+    "Lahendus PDF-ina",
+    "Lahendus printimiseks"
+   ],
+   [
+    "juhtumi enda PDF-ile",
+    "juhtumi enda failile"
+   ],
+   [
+    "Avage PDF,",
+    "Avage fail,"
+   ]
+  ],
+  "fi": [
+   [
+    "Avatkaa sen PDF",
+    "Avatkaa sen tiedosto"
+   ],
+   [
+    "yhdessä PDF:ssä",
+    "yhdessä tulostettavassa tiedostossa"
+   ],
+   [
+    "Ratkaisu PDF:nä",
+    "Ratkaisu tulostettavana"
+   ]
+  ],
+  "he": [
+   [
+    "הפתרון כ-PDF",
+    "הפתרון להדפסה"
+   ],
+   [
+    "פתחו את ה-PDF שלו",
+    "פתחו את הקובץ שלו"
+   ],
+   [
+    "ב-PDF אחד",
+    "בקובץ אחד להדפסה"
+   ],
+   [
+    "מתייחסים ל-PDF של",
+    "מתייחסים לקובץ של"
+   ],
+   [
+    "פתחו את ה-PDF,",
+    "פתחו את הקובץ,"
+   ]
+  ],
+  "it": [
+   [
+    "Aprite il suo PDF",
+    "Aprite il suo file"
+   ],
+   [
+    "La soluzione in PDF",
+    "La soluzione da stampare"
+   ],
+   [
+    "in un unico PDF",
+    "in un unico file da stampare"
+   ]
+  ],
+  "ja": [
+   [
+    "そのPDFを開いて",
+    "そのファイルを開いて"
+   ],
+   [
+    "この事件のPDF（",
+    "この事件のファイル（"
+   ],
+   [
+    "事件ファイル4件をまとめたPDF",
+    "事件ファイル4件をまとめた印刷用ファイル"
+   ],
+   [
+    "PDFを開いて共有",
+    "ファイルを開いて共有"
+   ],
+   [
+    "解答をPDFで",
+    "印刷用の解答"
+   ]
+  ],
+  "lt": [
+   [
+    "Atverkite jo PDF",
+    "Atverkite jo failą"
+   ],
+   [
+    "Sprendimas PDF formatu",
+    "Sprendimas spausdinti"
+   ],
+   [
+    "viename PDF",
+    "viename spausdinamame faile"
+   ]
+  ],
+  "lv": [
+   [
+    "Atrisinājums PDF formātā",
+    "Atrisinājums drukāšanai"
+   ],
+   [
+    "Atveriet tā PDF",
+    "Atveriet tā failu"
+   ],
+   [
+    "vienā PDF",
+    "vienā drukājamā failā"
+   ]
+  ],
+  "nl": [
+   [
+    "Open het bijbehorende PDF",
+    "Open het bijbehorende bestand"
+   ],
+   [
+    "in één PDF",
+    "in één printbestand"
+   ],
+   [
+    "De oplossing als PDF",
+    "De oplossing om te printen"
+   ]
+  ],
+  "ru": [
+   [
+    "в одном PDF",
+    "в одном файле для печати"
+   ],
+   [
+    "Разгадка в PDF",
+    "Разгадка для печати"
+   ],
+   [
+    "Откройте этот PDF",
+    "Откройте этот файл"
+   ]
+  ],
+  "ar": [
+   [
+    "ملف PDF الخاص بهذه",
+    "الملف الخاص بهذه"
+   ],
+   [
+    "افتحوا ملف PDF الخاص به",
+    "افتحوا الملف الخاص به"
+   ],
+   [
+    "الحل بصيغة PDF",
+    "الحل للطباعة"
+   ],
+   [
+    "افتحوا ملف PDF،",
+    "افتحوا الملف،"
+   ],
+   [
+    "في PDF واحد",
+    "في ملف واحد للطباعة"
+   ]
+  ],
+  "sl": [
+   [
+    "Odprite PDF,",
+    "Odprite datoteko,"
+   ],
+   [
+    "Rešitev v PDF",
+    "Rešitev za tisk"
+   ],
+   [
+    "Odprite njegov PDF",
+    "Odprite njegovo datoteko"
+   ],
+   [
+    "v enem PDF",
+    "v eni datoteki za tisk"
+   ],
+   [
+    "nanašajo na PDF tega",
+    "nanašajo na datoteko tega"
+   ],
+   [
+    "REŠITEV. PDF za tisk.",
+    "REŠITEV. Pripravljeno za tisk."
+   ]
+  ],
+  "sk": [
+   [
+    "Otvorte PDF,",
+    "Otvorte súbor,"
+   ],
+   [
+    "Riešenie v PDF",
+    "Riešenie na tlač"
+   ],
+   [
+    "Otvorte jeho PDF",
+    "Otvorte jeho súbor"
+   ],
+   [
+    "v jednom PDF",
+    "v jednom súbore na tlač"
+   ],
+   [
+    "vzťahujú na PDF tohto",
+    "vzťahujú na súbor tohto"
+   ],
+   [
+    "RIEŠENIA. PDF na tlač.",
+    "RIEŠENIA. Pripravené na tlač."
+   ]
+  ],
+  "sq": [
+   [
+    "Hapni PDF-në, prekni",
+    "Hapni skedarin, prekni"
+   ],
+   [
+    "Hapni PDF-në e saj",
+    "Hapni skedarin e saj"
+   ],
+   [
+    "referohen PDF-së së",
+    "referohen skedarit të"
+   ],
+   [
+    "në një PDF",
+    "në një skedar për printim"
+   ],
+   [
+    "Zgjidhja në PDF",
+    "Zgjidhja për printim"
+   ]
+  ],
+  "cs": [
+   [
+    "Otevřete PDF a v",
+    "Otevřete soubor a v"
+   ],
+   [
+    "Otevřete jeho PDF",
+    "Otevřete jeho soubor"
+   ],
+   [
+    "v jednom PDF",
+    "v jednom souboru k tisku"
+   ],
+   [
+    "samostatné PDF tohoto",
+    "samostatný soubor tohoto"
+   ],
+   [
+    "Řešení v PDF",
+    "Řešení k tisku"
+   ],
+   [
+    "ŘEŠENÍM. PDF k tisku.",
+    "ŘEŠENÍM. Připraveno k tisku."
+   ],
+   [
+    "A4 k tisku v PDF.",
+    "A4 k tisku."
+   ]
+  ],
+  "hu": [
+   [
+    "A megoldás PDF-ben",
+    "A megoldás nyomtatható formában"
+   ],
+   [
+    "az ügy külön PDF-jére",
+    "az ügy külön fájljára"
+   ],
+   [
+    "egy PDF-ben",
+    "egy nyomtatható fájlban"
+   ],
+   [
+    "Nyissátok meg a PDF-jét",
+    "Nyissátok meg a fájlját"
+   ],
+   [
+    "Nyissátok meg a PDF-et",
+    "Nyissátok meg a fájlt"
+   ],
+   [
+    "MEGOLDÁS előtt. Nyomtatható PDF.",
+    "MEGOLDÁS előtt. Nyomtatható."
+   ],
+   [
+    "A4-es oldal PDF-ben.",
+    "A4-es oldal."
+   ]
+  ]
+ }
 }

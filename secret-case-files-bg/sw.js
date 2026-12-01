@@ -1,4 +1,4 @@
-const CACHE='pwa-casos-bg-f87d368e';
+const CACHE='pwa-casos-bg-08fe9d59';
 const SHELL=["./", "./index.html", "./pwa-casos.js", "./pwa-casos.css", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./config/casos-bg.json"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('pwa-casos-bg-')||k.startsWith('geheime-pwa-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

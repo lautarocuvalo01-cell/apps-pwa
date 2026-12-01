@@ -35,6 +35,7 @@ def armar(key):
     head = ('<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e0b08"><meta name="apple-mobile-web-app-capable" content="yes">'
             '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">'
             '<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="pwa-casos.css">')
+    head += '<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zlidqbfo2t");</script>'
     html = html.replace('</head>', head + '</head>', 1)
     html = html.replace('</body>', '<script src="pwa-casos.js" defer></script></body>', 1)
     (d / 'index.html').write_text(html)

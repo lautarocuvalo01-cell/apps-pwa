@@ -714,6 +714,31 @@
     "b": "Maszturbálj az arcomra 2 percig.",
     "n": null
    },
+   "w09": {
+    "t": "20 MÁSODPERC",
+    "b": "Szopd le kéz nélkül. A kezed végig a hátad mögött marad.",
+    "n": null
+   },
+   "w10": {
+    "t": "AMÍG BE NEM PÁRÁSODIK AZ ÜVEG",
+    "b": "Parkolj le ott, ahol sötét van. Hátsó ülés. Te nem mozdulsz, én diktálom a ritmust.",
+    "n": null
+   },
+   "w11": {
+    "t": "3 DAL",
+    "b": "Ülj le, kezeket hátra. Az öledben táncolok. Ha hozzám érsz, vége.",
+    "n": null
+   },
+   "w12": {
+    "t": "10 PERC",
+    "b": "Ma én parancsolok. Te csak annyit mondasz: igen. Bármit kérek, megcsinálod.",
+    "n": null
+   },
+   "w13": {
+    "t": "2 PERC",
+    "b": "A tükör előtt. Nézz rám, miközben duglak. Ha becsukod a szemed, kezdjük elölről.",
+    "n": null
+   },
    "h11": {
     "t": "A SZUPERERŐ",
     "b": "Ha a párodnak titkos szuperereje lenne a hétköznapokban, mi lenne az? Mondd el, miért, egy valós példával.",
@@ -1738,6 +1763,7 @@
      "m2-09",
      "m2-15",
      "w01",
+     "w11",
      "m2-31",
      "m2-32",
      "m2-33",
@@ -1771,6 +1797,7 @@
      "m3-02",
      "m3-12",
      "w04",
+     "w09",
      "m3-20",
      "m3-21",
      "m3-22",
@@ -1813,6 +1840,9 @@
      "w06",
      "w07",
      "w08",
+     "w10",
+     "w12",
+     "w13",
      "m3-40",
      "m3-41",
      "m3-42",
@@ -2902,6 +2932,35 @@
    "z09": {
     "q": "D",
     "s": 120
+   },
+   "w09": {
+    "q": "A",
+    "s": 20,
+    "fl": 3,
+    "tags": [
+     "oral"
+    ]
+   },
+   "w10": {
+    "q": "D",
+    "fl": 3
+   },
+   "w11": {
+    "q": "A",
+    "fl": 2
+   },
+   "w12": {
+    "q": "A",
+    "s": 600,
+    "fl": 3,
+    "tags": [
+     "roles"
+    ]
+   },
+   "w13": {
+    "q": "D",
+    "s": 120,
+    "fl": 4
    }
   },
   "extras": [

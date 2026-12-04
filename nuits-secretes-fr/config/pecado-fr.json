@@ -13,13 +13,31 @@
  "contenido": "content/fr.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Tout débloqué",
+   "precio": "19,90 €",
+   "tachado": "131,90 €",
+   "link_pago": "https://buy.stripe.com/28E5kC1LE2lMgSteQcc7v3A",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Contrôle Total",
    "lema": "Kegel pour hommes : 21 jours pour durer plus longtemps",
-   "precio": "14,90 €",
+   "precio": "10,90 €",
    "tachado": "52,90 €",
-   "link_pago": "https://buy.stripe.com/bJefZgbmef8yeKl6jGc7v1I",
+   "link_pago": "https://buy.stripe.com/00wcN4eyqbWm6dP9vSc7v3B",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 Nuits Secrètes",
    "lema": "Une année rien qu'à vous",
    "n_txt": "52 rendez-vous",
-   "precio": "24,90 €",
+   "precio": "18,90 €",
    "tachado": "86,90 €",
-   "link_pago": "https://buy.stripe.com/28E6oGbme5xYeKl37uc7v2l",
+   "link_pago": "https://buy.stripe.com/eVq3cu75Y2lMby9fUgc7v3C",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Messages épicés",
    "lema": "Le désir commence dans la journée",
    "n_txt": "26 messages",
-   "precio": "14,90 €",
+   "precio": "10,90 €",
    "tachado": "52,90 €",
-   "link_pago": "https://buy.stripe.com/28EdR89e6aSi59L5fCc7v2m",
+   "link_pago": "https://buy.stripe.com/cNibJ09e60dE8lX37uc7v3D",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Bons d'amour",
    "lema": "24 bons à échanger à deux",
    "n_txt": "24 bons",
-   "precio": "14,90 €",
+   "precio": "10,90 €",
    "tachado": "52,90 €",
-   "link_pago": "https://buy.stripe.com/aFacN48a26C231DgYkc7v2n",
+   "link_pago": "https://buy.stripe.com/28EeVc2PIbWm59L7nKc7v3E",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Mode non censuré",
-   "precio": "15,90 €",
+   "precio": "11,90 €",
    "tachado": "19,95 €",
    "off": 20,
-   "link_pago": "https://buy.stripe.com/dRm7sK1LE1hI6dP6jGc7u22",
+   "link_pago": "https://buy.stripe.com/3cI8wO9e6f8y0Tv7nKc7v3F",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

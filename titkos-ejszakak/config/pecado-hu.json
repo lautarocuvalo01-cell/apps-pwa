@@ -13,13 +13,31 @@
  "contenido": "content/hu.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Minden feloldva",
+   "precio": "7 990 Ft",
+   "tachado": "35 190 Ft",
+   "link_pago": "https://buy.stripe.com/8x28wOfCu7G6eKlgYkc7v3e",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Teljes Kontroll",
    "lema": "Kegel férfiaknak: 21 nap a hosszabb kitartásért",
-   "precio": "3 990 Ft",
+   "precio": "3 090 Ft",
    "tachado": "13 990 Ft",
-   "link_pago": "https://buy.stripe.com/14A28q61Uf8ycCdfUgc7v1D",
+   "link_pago": "https://buy.stripe.com/14AbJ0fCue4ugSt8rOc7v3f",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 titkos éjszaka",
    "lema": "Egy év, ami a tiétek",
    "n_txt": "52 randevú",
-   "precio": "12 490 Ft",
+   "precio": "9 890 Ft",
    "tachado": "42 990 Ft",
-   "link_pago": "https://buy.stripe.com/5kQ00i61UbWm8lX9vSc7v26",
+   "link_pago": "https://buy.stripe.com/4gM8wO1LEaSieKlazWc7v3g",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Hét forró nap",
    "lema": "A vágy az érintés előtt kezdődik",
    "n_txt": "20 üzenet",
-   "precio": "3 490 Ft",
+   "precio": "2 690 Ft",
    "tachado": "12 490 Ft",
-   "link_pago": "https://buy.stripe.com/7sYdR89e68Ka6dP4byc7v27",
+   "link_pago": "https://buy.stripe.com/7sY7sK1LEe4ufOpdM8c7v3h",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Szerelemkuponok",
    "lema": "24 kupon, amit együtt válthattok be",
    "n_txt": "24 kupon",
-   "precio": "3 490 Ft",
+   "precio": "2 690 Ft",
    "tachado": "12 490 Ft",
-   "link_pago": "https://buy.stripe.com/3cI5kC0HA8KaeKleQcc7v28",
+   "link_pago": "https://buy.stripe.com/14AaEWfCugcC0TvbE0c7v3i",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Cenzúrázatlan mód",
-   "precio": "4 090 Ft",
+   "precio": "3 190 Ft",
    "tachado": "5 090 Ft",
    "off": 20,
-   "link_pago": "https://buy.stripe.com/8x2eVcaia0dEby99vSc7u0N",
+   "link_pago": "https://buy.stripe.com/5kQbJ00HA0dEgSteQcc7v3j",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

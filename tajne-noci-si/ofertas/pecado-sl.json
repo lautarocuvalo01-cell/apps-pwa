@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "titulo": "Black Friday ves december: vse, kar vam še manjka, naenkrat",
+  "precio": "19,90 €",
+  "tachado": "84,90 €",
+  "desde": "2026-12-04T00:00:00Z",
+  "hasta": "2027-01-01T03:00:00Z",
+  "link": "https://buy.stripe.com/9B68wO9e65xY7hT23qc7w0k",
+  "mazo": "bf-dic",
+  "etiqueta": "Black Friday",
+  "off": "77",
+  "termina": "Poteče čez",
+  "boton": "Hočem vse"
+ }
+]

@@ -13,13 +13,31 @@
  "contenido": "content/ro.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Totul deblocat",
+   "precio": "99,90 lei",
+   "tachado": "429,90 lei",
+   "link_pago": "https://buy.stripe.com/5kQ5kCbmed0qeKl37uc7v3G",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Control Total",
    "lema": "Kegel pentru bărbați: 21 de zile ca să reziști mai mult",
-   "precio": "49,90 lei",
+   "precio": "38,90 lei",
    "tachado": "174,90 lei",
-   "link_pago": "https://buy.stripe.com/4gM6oGcqi9Oe7hTcI4c7v1J",
+   "link_pago": "https://buy.stripe.com/5kQbJ0fCugcC59L23qc7v3H",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 de nopți secrete",
    "lema": "Un an doar al vostru",
    "n_txt": "52 întâlniri",
-   "precio": "124,90 lei",
+   "precio": "98,90 lei",
    "tachado": "434,90 lei",
-   "link_pago": "https://buy.stripe.com/dRm8wO0HAf8y6dPdM8c7v2o",
+   "link_pago": "https://buy.stripe.com/bJe6oGgGy9OefOpeQcc7v3I",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Mesaje picante",
    "lema": "Dorința începe de peste zi",
    "n_txt": "26 mesaje",
-   "precio": "49,90 lei",
+   "precio": "38,90 lei",
    "tachado": "174,90 lei",
-   "link_pago": "https://buy.stripe.com/28E9AS8a2gcC31D0Zmc7v2p",
+   "link_pago": "https://buy.stripe.com/9B63cu3TM8Kaby90Zmc7v3J",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Cupoane de iubire",
    "lema": "24 de cupoane de folosit în doi",
    "n_txt": "24 cupoane",
-   "precio": "49,90 lei",
+   "precio": "38,90 lei",
    "tachado": "174,90 lei",
-   "link_pago": "https://buy.stripe.com/8x29AS8a23pQ31DcI4c7v2q",
+   "link_pago": "https://buy.stripe.com/14A9AS75Y6C2cCd0Zmc7v3K",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Modul Fără Cenzură",
-   "precio": "54,90 lei",
+   "precio": "42,90 lei",
    "tachado": "69 lei",
    "off": 20,
-   "link_pago": "https://buy.stripe.com/cNi28qaia7G6fOpgYkc7u1e",
+   "link_pago": "https://buy.stripe.com/6oU6oG3TM9Oe1XzcI4c7v3L",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

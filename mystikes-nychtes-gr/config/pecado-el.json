@@ -13,13 +13,31 @@
  "contenido": "content/el.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Όλα ξεκλείδωτα",
+   "precio": "19,90 €",
+   "tachado": "94,90 €",
+   "link_pago": "https://buy.stripe.com/14A00ifCue4uau54byc7w0e",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Απόλυτος Έλεγχος",
    "lema": "Kegel για άνδρες: 21 μέρες για να αντέχεις περισσότερο",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/00w3cu1LE4tUau54byc7v1R",
+   "link_pago": "https://buy.stripe.com/bJecN42PI4tU0TvbE0c7w0f",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 μυστικές νύχτες",
    "lema": "Ένας χρόνος μόνο δικός σας",
    "n_txt": "52 ραντεβού",
-   "precio": "34,90 €",
+   "precio": "26,90 €",
    "tachado": "119,90 €",
-   "link_pago": "https://buy.stripe.com/14A6oGcqi1hIeKl0Zmc7v2J",
+   "link_pago": "https://buy.stripe.com/5kQ5kCbmed0q45HfUgc7w0g",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Καυτά μηνύματα",
    "lema": "Ο πόθος ξεκινά από το πρωί",
    "n_txt": "26 μηνύματα",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/9B64gycqid0q9q15fCc7v2K",
+   "link_pago": "https://buy.stripe.com/eVq00idum8KadGh4byc7w0h",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Κουπόνια αγάπης",
    "lema": "24 κουπόνια για να τα εξαργυρώσετε μαζί",
    "n_txt": "24 κουπόνια",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/14A8wOfCu7G68lX0Zmc7v2L",
+   "link_pago": "https://buy.stripe.com/eVq9AS1LEd0q9q1cI4c7w0i",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Χωρίς λογοκρισία",
-   "precio": "10,90 €",
+   "precio": "7,90 €",
    "tachado": "13,90 €",
    "off": 22,
-   "link_pago": "https://buy.stripe.com/28E00icqi7G6dGhbE0c7u1N",
+   "link_pago": "https://buy.stripe.com/3cI4gyfCud0qfOp0Zmc7w0j",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

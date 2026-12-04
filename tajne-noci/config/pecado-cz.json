@@ -13,13 +13,31 @@
  "contenido": "content/cz.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Všechno odemčené",
+   "precio": "499 Kč",
+   "tachado": "2 379 Kč",
+   "link_pago": "https://buy.stripe.com/3cI3cu61UbWmeKl7nKc7v34",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Plná Kontrola",
    "lema": "Kegelovy cviky pro muže: 21 dní k delší výdrži",
-   "precio": "249 Kč",
+   "precio": "189 Kč",
    "tachado": "869 Kč",
-   "link_pago": "https://buy.stripe.com/dRmeVc3TMgcCeKldM8c7v1B",
+   "link_pago": "https://buy.stripe.com/00wcN4fCu6C27hTbE0c7v35",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 tajných nocí",
    "lema": "Rok, který patří vám",
    "n_txt": "52 rande",
-   "precio": "849 Kč",
+   "precio": "669 Kč",
    "tachado": "2 990 Kč",
-   "link_pago": "https://buy.stripe.com/bJe9AS9e69Oe6dPbE0c7v20",
+   "link_pago": "https://buy.stripe.com/28E5kCaia3pQ59LdM8c7v36",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Pikantní zprávy",
    "lema": "Touha začíná už ráno",
    "n_txt": "26 zpráv",
-   "precio": "249 Kč",
+   "precio": "189 Kč",
    "tachado": "849 Kč",
-   "link_pago": "https://buy.stripe.com/5kQfZg0HAf8yby94byc7v21",
+   "link_pago": "https://buy.stripe.com/aFa9AS61U5xY1Xz4byc7v37",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Kupony lásky",
    "lema": "24 kuponů k uplatnění ve dvou",
    "n_txt": "24 kuponů",
-   "precio": "249 Kč",
+   "precio": "189 Kč",
    "tachado": "849 Kč",
-   "link_pago": "https://buy.stripe.com/28E00iaia5xY0TvfUgc7v22",
+   "link_pago": "https://buy.stripe.com/4gMfZgaiae4u8lXeQcc7v38",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Necenzurovaný režim",
-   "precio": "269 Kč",
+   "precio": "209 Kč",
    "tachado": "339 Kč",
    "off": 21,
-   "link_pago": "https://buy.stripe.com/8x2bJ0dum5xY1Xz6jGc7u0X",
+   "link_pago": "https://buy.stripe.com/fZu4gycqi6C259LbE0c7v39",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

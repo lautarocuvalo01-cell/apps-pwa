@@ -954,7 +954,7 @@ function biblioteca(){
     <span class="pwa-lib-img">${img(m)}</span><span class="pwa-lib-tx"><b>${esc(m.nombre)}</b><small>${nDe(m)}</small></span><span class="pwa-lib-cta">${esc(ui.open)} ›</span></button>`).join('')}</div></section>`;
 }
 function shelf(){
-  const venta=CONFIG.mazos.filter(m=>!tiene(m.id)&&!(m.incluye&&m.incluye.some(tiene)));
+  const venta=CONFIG.mazos.filter(m=>!tiene(m.id)&&!(m.incluye&&m.id!=='bf-dic'&&m.incluye.some(tiene)));
   venta.sort((a,b)=>(esMod(b)-esMod(a))||((b.tipo==='programa')-(a.tipo==='programa')));
   if(!venta.length)return biblioteca();
   return biblioteca()+`<section class="pwa-shelf"><h2 class="h2">${esc(ui.shelf)}</h2><div class="pwa-decks">${venta.map(m=>{

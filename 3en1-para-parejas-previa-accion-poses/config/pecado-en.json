@@ -13,13 +13,29 @@
  "contenido": "content/en.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Everything unlocked",
+   "precio": "$19.90",
+   "tachado": "$89.90",
+   "link_pago": "https://buy.stripe.com/4gM5kCeyqe4u9q15fCc7v3v",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "sincensura",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Total Control",
    "lema": "Kegel for men: 21 days to last longer",
-   "precio": "$11.90",
+   "precio": "$8.90",
    "tachado": "$41.90",
-   "link_pago": "https://buy.stripe.com/14AaEWdum9Oeau523qc7v1H",
+   "link_pago": "https://buy.stripe.com/9B68wO61U1hI8lX0Zmc7v3w",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +45,9 @@
    "nombre": "52 Secret Nights",
    "lema": "A year that's yours",
    "n_txt": "52 dates",
-   "precio": "$35",
+   "precio": "$27",
    "tachado": "$119.90",
-   "link_pago": "https://buy.stripe.com/aFa28q1LE7G6dGh37uc7v2i",
+   "link_pago": "https://buy.stripe.com/14A14m75Y8Ka1Xz8rOc7v3x",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +57,9 @@
    "nombre": "Spicy Messages",
    "lema": "Desire starts in the daytime",
    "n_txt": "26 messages",
-   "precio": "$9.90",
+   "precio": "$7.90",
    "tachado": "$34.90",
-   "link_pago": "https://buy.stripe.com/bJe9AS9e6aSieKlazWc7v2j",
+   "link_pago": "https://buy.stripe.com/9B67sKcqi2lMfOp4byc7v3y",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -62,10 +78,10 @@
   {
    "id": "sincensura",
    "nombre": "Uncensored Mode",
-   "precio": "$14.90",
+   "precio": "$10.90",
    "tachado": "$18.99",
    "off": 22,
-   "link_pago": "https://buy.stripe.com/14A8wOeyq0dEby923qc7u11",
+   "link_pago": "https://buy.stripe.com/eVqcN48a26C231D7nKc7v3z",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

@@ -12,13 +12,32 @@
  "contenido": "content/nl.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Alles ontgrendeld",
+   "precio": "€ 19,90",
+   "tachado": "€ 109,90",
+   "link_pago": "https://buy.stripe.com/9B628qeyqgcC8lX23qc7v2S",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites",
+    "duo-zonder-grenzen"
+   ],
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Totale Controle",
    "lema": "Kegel voor mannen: in 21 dagen langer volhouden",
-   "precio": "€ 9,90",
+   "precio": "€ 7,90",
    "tachado": "€ 34,90",
-   "link_pago": "https://buy.stripe.com/dRmaEW2PI5xYcCdazWc7v1K",
+   "link_pago": "https://buy.stripe.com/3cIaEWgGyd0qdGh23qc7v2T",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -28,9 +47,9 @@
    "nombre": "52 geheime nachten",
    "lema": "Een jaar van jullie samen",
    "n_txt": "52 dates",
-   "precio": "€ 34,90",
+   "precio": "€ 26,90",
    "tachado": "€ 119,90",
-   "link_pago": "https://buy.stripe.com/bJebJ0fCuf8y6dP37uc7v1U",
+   "link_pago": "https://buy.stripe.com/9B6cN44XQ9OecCd6jGc7v2U",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -40,9 +59,9 @@
    "nombre": "Pikante berichten",
    "lema": "Verlangen begint al overdag",
    "n_txt": "26 berichten",
-   "precio": "€ 9,90",
+   "precio": "€ 7,90",
    "tachado": "€ 34,90",
-   "link_pago": "https://buy.stripe.com/5kQ3cufCud0q59L6jGc7v1V",
+   "link_pago": "https://buy.stripe.com/5kQ8wObme2lMau537uc7v2V",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -52,9 +71,9 @@
    "nombre": "Liefdesbonnen",
    "lema": "24 bonnen om samen in te wisselen",
    "n_txt": "24 bonnen",
-   "precio": "€ 9,90",
+   "precio": "€ 7,90",
    "tachado": "€ 34,90",
-   "link_pago": "https://buy.stripe.com/6oU6oG8a2aSi31D23qc7v1W",
+   "link_pago": "https://buy.stripe.com/dRmfZg2PI5xYeKlazWc7v2W",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -69,9 +88,9 @@
   {
    "id": "sincensura",
    "nombre": "Ongecensureerde modus",
-   "precio": "€ 10,90",
+   "precio": "€ 7,90",
    "tachado": "€ 13,90",
-   "link_pago": "https://buy.stripe.com/cNiaEW2PIe4ueKl6jGc7u1j",
+   "link_pago": "https://buy.stripe.com/aFadR8gGy2lMcCd9vSc7v2X",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

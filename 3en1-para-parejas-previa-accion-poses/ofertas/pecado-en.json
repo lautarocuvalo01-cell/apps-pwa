@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "titulo": "Black Friday all December: everything you're still missing, in one go",
+  "precio": "$19.90",
+  "tachado": "$89.90",
+  "desde": "2026-12-04T00:00:00Z",
+  "hasta": "2027-01-01T03:00:00Z",
+  "link": "https://buy.stripe.com/4gM5kCeyqe4u9q15fCc7v3v",
+  "mazo": "bf-dic",
+  "etiqueta": "Black Friday",
+  "off": "78",
+  "termina": "Ends in",
+  "boton": "I want it all"
+ }
+]

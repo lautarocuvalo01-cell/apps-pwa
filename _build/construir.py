@@ -218,6 +218,41 @@ def fix_pdf(d, rutas):
         o[k] = limpiar_pdf_en(o[k], r)
 
 
+BFD = HOME / 'cerebro/_staging/app-propia/bf-2026-12'
+
+
+def bf_dic(carpeta, aid, cfg, dest):
+    """Black Friday todo diciembre (dueno 04/12): paquete con todo + bajas de precio. Se apaga solo el 01/01 (hasta)."""
+    if not (BFD / 'plan.json').exists():
+        return
+    plan, links, tx = (json.loads((BFD / f).read_text()) for f in ('plan.json', 'links.json', 'textos.json'))
+    app = next((a for a, x in plan.items() if x['carpeta'] == carpeta), None)
+    if not app:
+        return
+    x, t = plan[app], tx[cfg['idioma']]
+    for m in cfg['mazos']:
+        c = x['cortes'].get(m['id']); l = links.get(f"{app}:{m['id']}")
+        if c and l:
+            if not m.get('tachado'):
+                m['tachado'] = c['antes']
+            m['precio'], m['link_pago'] = c['precio'], l['url']
+    l = links.get(f'{app}:bf-dic')
+    if not l:
+        return
+    ids = [m['id'] for m in cfg['mazos'] if m['id'] in x['ids']]
+    cfg['mazos'] = [m for m in cfg['mazos'] if m['id'] != 'bf-dic']
+    cfg['mazos'].insert(0, {'id': 'bf-dic', 'nombre': t['nombre'], 'precio': x['bf']['precio'], 'tachado': x['bf']['tachado'], 'link_pago': l['url'],
+                            'incluye': ids, 'mock': 'assets/mock-todo.jpg' if (dest / 'assets/mock-todo.jpg').exists() else 'assets/mock-kegel.jpg'})
+    of = {'titulo': t['titulo'], 'precio': x['bf']['precio'], 'tachado': x['bf']['tachado'], 'desde': '2026-12-04T00:00:00Z', 'hasta': '2027-01-01T03:00:00Z',
+          'link': l['url'], 'mazo': 'bf-dic', 'etiqueta': 'Black Friday', 'off': str(round(100 - 100 * l['monto'] / max(1, _m(x['bf']['tachado'])))), 'termina': t['termina'], 'boton': t['boton']}
+    dump(dest / f'ofertas/{aid}.json', [of])
+
+
+def _m(s):
+    n = re.sub(r'[^\d,\.]', '', s)
+    return int(re.sub(r'\D', '', n[:-3]) + n[-2:]) if re.search(r'[,.]\d{2}$', n) else int(re.sub(r'\D', '', n)) * 100
+
+
 def armar(key, con_mock=True):
     piloto = key == 'geheime-nachten'
     t = PORTERO[key]
@@ -279,6 +314,7 @@ def armar(key, con_mock=True):
     mods, mcont = modulos(aid, lang)
     extra_mock = {m['id']: (m.pop('_sello'), m.pop('_mock_img')) for m in mods}
     cfg['mazos'][1:1] = mods
+    bf_dic(carpeta, aid, cfg, dest)
     dump(dest / f'config/{aid}.json', cfg)
     dump(dest / 'content/kegel.json', kc)
     for ruta, v in mcont.items():

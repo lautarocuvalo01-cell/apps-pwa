@@ -13,13 +13,31 @@
  "contenido": "content/bg.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Всичко отключено",
+   "precio": "19,90 €",
+   "tachado": "94,90 €",
+   "link_pago": "https://buy.stripe.com/5kQeVcdum7G66dP0Zmc7w0q",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Пълен Контрол",
    "lema": "Кегел за мъже: 21 дни, за да издържаш по-дълго",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/28EeVcaia2lMgStbE0c7v1T",
+   "link_pago": "https://buy.stripe.com/4gM6oG61U5xY6dPazWc7w0r",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 тайни нощи",
    "lema": "Една година, която е ваша",
    "n_txt": "52 срещи",
-   "precio": "34,90 €",
+   "precio": "26,90 €",
    "tachado": "119,90 €",
-   "link_pago": "https://buy.stripe.com/fZu3cu4XQ0dE9q1cI4c7v2P",
+   "link_pago": "https://buy.stripe.com/14A00i61U0dE9q123qc7w0s",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Горещи съобщения",
    "lema": "Желанието започва от сутринта",
    "n_txt": "26 съобщения",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/7sYcN4cqi5xY9q19vSc7v2Q",
+   "link_pago": "https://buy.stripe.com/bJeeVcdumgcCau5dM8c7w0t",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Купони за любов",
    "lema": "24 купона, които да използвате двамата",
    "n_txt": "24 купона",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/6oUdR89e63pQau5gYkc7v2R",
+   "link_pago": "https://buy.stripe.com/9B6cN4cqi7G6gStcI4c7w0u",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Режим без цензура",
-   "precio": "10,90 €",
+   "precio": "7,90 €",
    "tachado": "13,90 €",
    "off": 22,
-   "link_pago": "https://buy.stripe.com/4gMbJ0fCu9Oe6dP0Zmc7u1X",
+   "link_pago": "https://buy.stripe.com/dRm7sK1LEe4uby923qc7w0v",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

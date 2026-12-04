@@ -13,13 +13,31 @@
  "contenido": "content/sl.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Vse odklenjeno",
+   "precio": "19,90 €",
+   "tachado": "84,90 €",
+   "link_pago": "https://buy.stripe.com/9B68wO9e65xY7hT23qc7w0k",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Popoln Nadzor",
    "lema": "Kegel za moške: 21 dni do daljše vzdržljivosti",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/cNifZg0HAd0q8lXdM8c7v1S",
+   "link_pago": "https://buy.stripe.com/4gM5kCdum4tUby97nKc7w0l",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 skrivnih noči",
    "lema": "Leto, ki je vajino",
    "n_txt": "52 zmenkov",
-   "precio": "24,90 €",
+   "precio": "18,90 €",
    "tachado": "86,90 €",
-   "link_pago": "https://buy.stripe.com/aFa14mcqi8Ka1XzgYkc7v2M",
+   "link_pago": "https://buy.stripe.com/dRmeVc3TM2lM8lX7nKc7w0m",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Vroča sporočila",
    "lema": "Želja se začne že zjutraj",
    "n_txt": "26 sporočil",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/eVq7sK8a21hI7hTazWc7v2N",
+   "link_pago": "https://buy.stripe.com/cNi7sKaia1hI0TvazWc7w0n",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Kuponi ljubezni",
    "lema": "24 kuponov za unovčiti v dvoje",
    "n_txt": "24 kuponov",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/3cIcN4fCu9OefOp5fCc7v2O",
+   "link_pago": "https://buy.stripe.com/00w6oG2PI7G6by9gYkc7w0o",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Način brez cenzure",
-   "precio": "10,90 €",
+   "precio": "7,90 €",
    "tachado": "13,90 €",
    "off": 22,
-   "link_pago": "https://buy.stripe.com/5kQ28qdum6C2eKlgYkc7u1S",
+   "link_pago": "https://buy.stripe.com/14A14m3TMf8y6dPfUgc7w0p",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

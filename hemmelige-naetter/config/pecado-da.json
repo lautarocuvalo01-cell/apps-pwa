@@ -13,13 +13,31 @@
  "contenido": "content/da.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Alt låst op",
+   "precio": "149 kr.",
+   "tachado": "619 kr.",
+   "link_pago": "https://buy.stripe.com/5kQ4gy3TMgcC1XzeQcc7v3M",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Total Kontrol",
    "lema": "Kegel for mænd: 21 dage til at holde længere",
-   "precio": "75 kr.",
+   "precio": "59 kr.",
    "tachado": "259 kr.",
-   "link_pago": "https://buy.stripe.com/dRm5kC4XQ3pQ1Xz6jGc7v1L",
+   "link_pago": "https://buy.stripe.com/6oU3cueyq1hIby94byc7v3N",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 hemmelige nætter",
    "lema": "Et år, der er jeres",
    "n_txt": "52 dates",
-   "precio": "175 kr.",
+   "precio": "139 kr.",
    "tachado": "609 kr.",
-   "link_pago": "https://buy.stripe.com/4gMdR8gGyaSicCdeQcc7v2r",
+   "link_pago": "https://buy.stripe.com/dRm28q9e68Ka31D8rOc7v3O",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Hede beskeder",
    "lema": "Lysten starter allerede om dagen",
    "n_txt": "26 beskeder",
-   "precio": "75 kr.",
+   "precio": "59 kr.",
    "tachado": "259 kr.",
-   "link_pago": "https://buy.stripe.com/9B6fZgeyq0dE45H23qc7v2s",
+   "link_pago": "https://buy.stripe.com/9B65kC1LE9OegSt4byc7v3P",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Kærlighedskuponer",
    "lema": "24 kuponer, I kan indløse sammen",
    "n_txt": "24 kuponer",
-   "precio": "75 kr.",
+   "precio": "59 kr.",
    "tachado": "259 kr.",
-   "link_pago": "https://buy.stripe.com/14AaEWbmed0qau5bE0c7v2t",
+   "link_pago": "https://buy.stripe.com/bJe28qfCu8Kaau5fUgc7v3Q",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },
@@ -71,10 +89,10 @@
   {
    "id": "sincensura",
    "nombre": "Ucensureret – kortsæt",
-   "precio": "75 kr.",
+   "precio": "59 kr.",
    "tachado": "95 kr.",
    "off": 21,
-   "link_pago": "https://buy.stripe.com/eVqaEW4XQ9Oe59LeQcc7u1o",
+   "link_pago": "https://buy.stripe.com/bJefZg0HA4tU7hTeQcc7v3R",
    "mock": "assets/mock-sincensura.jpg"
   },
   {

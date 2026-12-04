@@ -13,6 +13,24 @@
  "contenido": "content/it.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Tutto sbloccato",
+   "precio": "19,90 €",
+   "tachado": "53,90 €",
+   "link_pago": "https://buy.stripe.com/3cI9ASeyq9OefOp0Zmc7v3a",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-kegel.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Controllo Totale",
@@ -29,9 +47,9 @@
    "nombre": "52 notti segrete",
    "lema": "Un anno tutto vostro",
    "n_txt": "52 appuntamenti",
-   "precio": "34,90 €",
+   "precio": "26,90 €",
    "tachado": "119,90 €",
-   "link_pago": "https://buy.stripe.com/9B67sKgGyd0qgSt4byc7v23",
+   "link_pago": "https://buy.stripe.com/aFa00i61U9Oeau523qc7v3b",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Messaggi piccanti",
    "lema": "Il desiderio comincia al mattino",
    "n_txt": "26 messaggi",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/aFaeVcbme3pQ8lX37uc7v24",
+   "link_pago": "https://buy.stripe.com/dRm3cu4XQ8Ka8lX37uc7v3c",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Buoni d'amore",
    "lema": "24 buoni da riscattare in coppia",
    "n_txt": "24 buoni",
-   "precio": "9,90 €",
+   "precio": "7,90 €",
    "tachado": "34,90 €",
-   "link_pago": "https://buy.stripe.com/7sYcN49e60dE0Tv8rOc7v25",
+   "link_pago": "https://buy.stripe.com/5kQaEWaia8KafOp37uc7v3d",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

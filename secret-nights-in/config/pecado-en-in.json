@@ -13,13 +13,31 @@
  "contenido": "content/en.json",
  "mazos": [
   {
+   "id": "bf-dic",
+   "nombre": "Everything unlocked",
+   "precio": "₹999",
+   "tachado": "₹4,199",
+   "link_pago": "https://buy.stripe.com/dRm00i61U9Oeau5gYkc7v3k",
+   "incluye": [
+    "kegel",
+    "noches52",
+    "mensajes",
+    "cupones",
+    "secretos",
+    "sincensura",
+    "afterdark",
+    "sinlimites"
+   ],
+   "mock": "assets/mock-todo.jpg"
+  },
+  {
    "id": "kegel",
    "tipo": "programa",
    "nombre": "Total Control",
    "lema": "Kegel for men: 21 days to last longer",
-   "precio": "₹749",
+   "precio": "₹589",
    "tachado": "₹2,599",
-   "link_pago": "https://buy.stripe.com/7sY28q8a24tU45H8rOc7v1F",
+   "link_pago": "https://buy.stripe.com/3cI6oG0HA1hI31D0Zmc7v3l",
    "contenido": "content/kegel.json",
    "mock": "assets/mock-kegel.jpg"
   },
@@ -29,9 +47,9 @@
    "nombre": "52 Secret Nights",
    "lema": "A year that's yours",
    "n_txt": "52 dates",
-   "precio": "₹1,499",
+   "precio": "₹1,189",
    "tachado": "₹5,249",
-   "link_pago": "https://buy.stripe.com/bJefZgeyq1hI0TvdM8c7v2c",
+   "link_pago": "https://buy.stripe.com/9B600i8a28Ka0Tv8rOc7v3m",
    "contenido": "content/noches52.json",
    "mock": "assets/mock-noches52.jpg"
   },
@@ -41,9 +59,9 @@
    "nombre": "Spicy Messages",
    "lema": "Desire starts in the daytime",
    "n_txt": "26 messages",
-   "precio": "₹749",
+   "precio": "₹589",
    "tachado": "₹2,599",
-   "link_pago": "https://buy.stripe.com/eVq3cugGyf8yau5bE0c7v2d",
+   "link_pago": "https://buy.stripe.com/6oUfZgdumgcC9q1gYkc7v3n",
    "contenido": "content/mensajes.json",
    "mock": "assets/mock-mensajes.jpg"
   },
@@ -53,9 +71,9 @@
    "nombre": "Love Coupons",
    "lema": "24 coupons to redeem as a couple",
    "n_txt": "24 coupons",
-   "precio": "₹749",
+   "precio": "₹589",
    "tachado": "₹2,599",
-   "link_pago": "https://buy.stripe.com/28E00i8a21hIdGhfUgc7v2e",
+   "link_pago": "https://buy.stripe.com/7sY6oG3TM2lM6dP9vSc7v3o",
    "contenido": "content/cupones.json",
    "mock": "assets/mock-cupones.jpg"
   },

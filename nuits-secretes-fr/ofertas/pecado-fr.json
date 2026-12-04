@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "titulo": "Black Friday tout décembre : tout ce qui vous manque, en une fois",
+  "precio": "19,90 €",
+  "tachado": "131,90 €",
+  "desde": "2026-12-04T00:00:00Z",
+  "hasta": "2027-01-01T03:00:00Z",
+  "link": "https://buy.stripe.com/28E5kC1LE2lMgSteQcc7v3A",
+  "mazo": "bf-dic",
+  "etiqueta": "Black Friday",
+  "off": "85",
+  "termina": "Se termine dans",
+  "boton": "Je veux tout"
+ }
+]

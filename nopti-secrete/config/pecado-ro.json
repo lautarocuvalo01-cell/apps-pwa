@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10.000 de secrete",
-   "precio": "30,90 lei",
+   "precio": "39,89 lei",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/7sY8wO61Uf8yfOpdM8c7u1d",
+   "link_pago": "https://buy.stripe.com/bJe28q8a2gcCgSt9vSc7w0J",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Pachetul Lumini Stinse",
-   "precio": "30,90 lei",
-   "tachado": "39 lei",
-   "off": 21,
-   "link_pago": "https://buy.stripe.com/6oU5kC4XQbWm59L9vSc7u1f",
+   "precio": "39,89 lei",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/00weVcbme5xY0TvcI4c7w0K",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10 000 hemligheter",
-   "precio": "59 kr",
+   "precio": "89 kr",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/fZufZgdumaSi59LcI4c7u0H",
+   "link_pago": "https://buy.stripe.com/4gM9AS8a24tUeKleQcc7w0N",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Kortleken Släckt ljus",
-   "precio": "59 kr",
-   "tachado": "79 kr",
-   "off": 25,
-   "link_pago": "https://buy.stripe.com/eVqbJ0cqi2lM6dP9vSc7u0J",
+   "precio": "89 kr",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/00weVc2PIaSidGh6jGc7w0O",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10 000 tajemství",
-   "precio": "159 Kč",
+   "precio": "199 Kč",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/00waEW4XQe4uau523qc7u0W",
+   "link_pago": "https://buy.stripe.com/14AdR8cqiaSiau537uc7w0A",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Balíček Zhasnuto",
-   "precio": "159 Kč",
-   "tachado": "199 Kč",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/7sY00i2PI3pQ31D9vSc7u0Y",
+   "precio": "199 Kč",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/5kQ9AS9e60dEfOp5fCc7w0B",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

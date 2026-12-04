@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10.000 Hemmeligheder",
-   "precio": "45 kr.",
+   "precio": "59 kr.",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/bJe00i3TMf8y1XzbE0c7u1n",
+   "link_pago": "https://buy.stripe.com/fZueVcaia3pQ0TvgYkc7w0L",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Sættet Lyset Slukket",
-   "precio": "45 kr.",
-   "tachado": "55 kr.",
-   "off": 18,
-   "link_pago": "https://buy.stripe.com/bJe5kCgGy0dEeKlcI4c7u1p",
+   "precio": "59 kr.",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/5kQ5kCbmee4uau5gYkc7w0M",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

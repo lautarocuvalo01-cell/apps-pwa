@@ -80,10 +80,11 @@
   {
    "id": "secretos",
    "nombre": "10.000 Geheimen",
-   "precio": "€ 5,90",
+   "precio": "€ 7,89",
    "tachado": "",
-   "link_pago": "https://buy.stripe.com/7sY5kCaiad0qdGhdM8c7u1i",
-   "mock": "assets/mock-secretos.jpg"
+   "link_pago": "https://buy.stripe.com/3cIdR8dum0dEau50Zmc7w0w",
+   "mock": "assets/mock-secretos.jpg",
+   "off": 0
   },
   {
    "id": "sincensura",
@@ -96,10 +97,11 @@
   {
    "id": "afterdark",
    "nombre": "Set Lichten Uit",
-   "precio": "€ 5,90",
-   "tachado": "€ 7,90",
-   "link_pago": "https://buy.stripe.com/8x29AS0HAf8y45HgYkc7u1k",
-   "mock": "assets/mock-afterdark.jpg"
+   "precio": "€ 7,89",
+   "tachado": "",
+   "link_pago": "https://buy.stripe.com/bJeeVc8a26C231DfUgc7w0x",
+   "mock": "assets/mock-afterdark.jpg",
+   "off": 0
   },
   {
    "id": "sinlimites",

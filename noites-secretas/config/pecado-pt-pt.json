@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10.000 Segredos",
-   "precio": "5,90 €",
+   "precio": "7,89 €",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/dRm9AScqibWmau56jGc7u18",
+   "link_pago": "https://buy.stripe.com/6oU14mcqi9Oe31D23qc7w0H",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Baralho Luzes Apagadas",
-   "precio": "5,90 €",
-   "tachado": "7,90 €",
-   "off": 25,
-   "link_pago": "https://buy.stripe.com/7sY28q0HAgcC8lX9vSc7u1a",
+   "precio": "7,89 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/bJebJ02PI6C2au523qc7w0I",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

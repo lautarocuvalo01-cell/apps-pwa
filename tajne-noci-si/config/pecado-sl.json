@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10.000 skrivnosti",
-   "precio": "5,90 €",
+   "precio": "7,89 €",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/cNi8wOdum1hI1Xz7nKc7u1R",
+   "link_pago": "https://buy.stripe.com/28E00iaiaaSiby95fCc7w0Z",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Komplet Ugasnjene luči",
-   "precio": "5,90 €",
-   "tachado": "7,90 €",
-   "off": 25,
-   "link_pago": "https://buy.stripe.com/6oU8wOcqi5xY1XzfUgc7u1T",
+   "precio": "7,89 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/fZufZg3TMbWmfOp5fCc7w10",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

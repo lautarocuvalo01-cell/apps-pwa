@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10 000 Sekretów",
-   "precio": "24,90 zł",
+   "precio": "33,89 zł",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/eVq14m4XQ2lM45HeQcc7u0R",
+   "link_pago": "https://buy.stripe.com/aFa4gy9e6gcC8lXbE0c7w0y",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Talia Po Zmroku",
-   "precio": "24,90 zł",
-   "tachado": "31 zł",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/cNi7sK61U4tU0TveQcc7u0T",
+   "precio": "33,89 zł",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/4gM4gyaia4tUau5dM8c7w0z",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

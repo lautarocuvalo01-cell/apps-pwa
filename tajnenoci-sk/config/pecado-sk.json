@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10 000 tajomstiev",
-   "precio": "5,90 €",
+   "precio": "7,89 €",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/00w4gybme0dE45HazWc7u1x",
+   "link_pago": "https://buy.stripe.com/00w9AS9e63pQfOpazWc7w0R",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Balíček Potme",
-   "precio": "5,90 €",
-   "tachado": "7,90 €",
-   "off": 25,
-   "link_pago": "https://buy.stripe.com/28EbJ04XQ6C20Tv7nKc7u1z",
+   "precio": "7,89 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/3cI3cucqi7G6fOpeQcc7w0S",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

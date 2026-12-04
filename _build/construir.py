@@ -233,7 +233,9 @@ def bf_dic(carpeta, aid, cfg, dest):
     for m in cfg['mazos']:
         c = x['cortes'].get(m['id']); l = links.get(f"{app}:{m['id']}")
         if c and l:
-            if not m.get('tachado'):
+            if c.get('sube'):
+                m['tachado'], m['off'] = '', 0
+            elif not m.get('tachado'):
                 m['tachado'] = c['antes']
             m['precio'], m['link_pago'] = c['precio'], l['url']
     l = links.get(f'{app}:bf-dic')

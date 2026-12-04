@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10 000 salaisuutta",
-   "precio": "5,90 €",
+   "precio": "7,89 €",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/5kQbJ0aia5xY8lXazWc7u1C",
+   "link_pago": "https://buy.stripe.com/8x24gy1LEd0q9q1cI4c7w0T",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Valot pois -pakka",
-   "precio": "5,90 €",
-   "tachado": "7,90 €",
-   "off": 25,
-   "link_pago": "https://buy.stripe.com/7sYeVc1LE5xYcCddM8c7u1E",
+   "precio": "7,89 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/6oU00i3TM8KagStbE0c7w0U",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

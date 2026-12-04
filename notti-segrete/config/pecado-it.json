@@ -89,28 +89,28 @@
   {
    "id": "sincensura",
    "nombre": "Modalità senza censure",
-   "precio": "6,90 US$",
+   "precio": "7,89 US$",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/aFaeVcdum0dEfOp9vSc7u0c",
+   "link_pago": "https://buy.stripe.com/14AeVcbmef8y7hT7nKc7w0C",
    "mock": "assets/mock-sincensura.jpg"
   },
   {
    "id": "afterdark",
    "nombre": "After Dark",
-   "precio": "5,90 US$",
+   "precio": "7,89 US$",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/eVqfZgcqif8yby9eQcc7u0d",
+   "link_pago": "https://buy.stripe.com/fZu00i0HA4tU8lXazWc7w0D",
    "mock": "assets/mock-afterdark.jpg"
   },
   {
    "id": "sinlimites",
    "nombre": "Deck senza limiti",
-   "precio": "4,90 US$",
+   "precio": "7,89 US$",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/5kQ14m1LE3pQ6dP8rOc7u0e",
+   "link_pago": "https://buy.stripe.com/eVq7sK61Uf8y6dPdM8c7w0E",
    "mock": "assets/mock-sinlimites.jpg"
   }
  ],

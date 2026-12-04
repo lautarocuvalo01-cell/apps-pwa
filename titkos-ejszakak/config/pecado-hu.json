@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10 000 titok",
-   "precio": "2 390 Ft",
+   "precio": "3 090 Ft",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/28EeVc2PI6C20Tv0Zmc7u0M",
+   "link_pago": "https://buy.stripe.com/7sYbJ0eyq8Ka1Xz4byc7w0F",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Lámpaoltás pakli",
-   "precio": "2 390 Ft",
-   "tachado": "2 990 Ft",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/7sY5kC2PId0qdGh9vSc7u0O",
+   "precio": "3 090 Ft",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/8x29AS1LE2lM1Xz0Zmc7w0G",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

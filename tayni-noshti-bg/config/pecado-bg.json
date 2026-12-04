@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10 000 тайни",
-   "precio": "5,90 €",
+   "precio": "7,89 €",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/7sYdR8eyqd0qcCd6jGc7u1W",
+   "link_pago": "https://buy.stripe.com/9B6dR8aiabWm0TvgYkc7w11",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Тесте Угасени светлини",
-   "precio": "5,90 €",
-   "tachado": "7,90 €",
-   "off": 25,
-   "link_pago": "https://buy.stripe.com/dRm5kCeyq3pQ6dPbE0c7u1Y",
+   "precio": "7,89 €",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/9B6bJ03TM3pQ45H4byc7w12",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

@@ -80,10 +80,10 @@
   {
    "id": "secretos",
    "nombre": "10.000 tajni",
-   "precio": "590 RSD",
+   "precio": "890 RSD",
    "tachado": "",
    "off": 0,
-   "link_pago": "https://buy.stripe.com/fZu9ASeyqe4u8lXbE0c7u1H",
+   "link_pago": "https://buy.stripe.com/9B628qbme4tUby94byc7w0V",
    "mock": "assets/mock-secretos.jpg"
   },
   {
@@ -98,10 +98,10 @@
   {
    "id": "afterdark",
    "nombre": "Špil Ugašeno svetlo",
-   "precio": "590 RSD",
-   "tachado": "790 RSD",
-   "off": 25,
-   "link_pago": "https://buy.stripe.com/fZufZg8a20dEdGhdM8c7u1J",
+   "precio": "890 RSD",
+   "tachado": "",
+   "off": 0,
+   "link_pago": "https://buy.stripe.com/dRm28q0HAf8y59LfUgc7w0W",
    "mock": "assets/mock-afterdark.jpg"
   },
   {

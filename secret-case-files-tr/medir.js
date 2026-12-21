@@ -8,7 +8,7 @@
   if(!dev){dev=Math.random().toString(36).slice(2)+Date.now().toString(36);L.setItem('ns-dev',dev);nuevo=true}
   const solo=matchMedia('(display-mode: standalone)').matches||!!navigator.standalone;
   const ua=navigator.userAgent,plat=/iphone|ipad|ipod/i.test(ua)?'ios':/android/i.test(ua)?'android':'pc';
-  const base={app:id,tienda:id,familia:fam,idioma:(document.documentElement.lang||'').slice(0,5),dev,solo,plat};
+  const seg=location.pathname.split('/').filter(Boolean)[0]||id;const base={app:id,tienda:seg,familia:fam,idioma:(document.documentElement.lang||'').slice(0,5),dev,solo,plat};
   const m=(t,x)=>{try{fetch(RX,{method:'POST',body:JSON.stringify(Object.assign({t,ts:Date.now()},base,x||{})),keepalive:true}).catch(()=>{})}catch(e){}};
   const k='ns-ses-'+id,ult=+S.getItem(k)||0;
   if(Date.now()-ult>30*60e3){m('sesion',{nuevo,push:typeof Notification!=='undefined'?Notification.permission:'na'})}

@@ -16,7 +16,7 @@
   tb.after(op);const msg=op.querySelector('.pwa-op-msg');
   op.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{est=+b.dataset.e;op.querySelectorAll('[data-e]').forEach(x=>x.classList.toggle('on',+x.dataset.e<=est))});
   op.querySelector('.pwa-op-env').onclick=async()=>{if(!est){msg.textContent=u.opElegi;return}const ta=op.querySelector('textarea');
-    await mandar('/resena',{tienda:C.tienda,app:id,familia:'pecado',idioma:C.idioma,estrellas:est,texto:ta.value.trim(),comprador:!!get('identity',null),ts:Date.now(),url:location.host+location.pathname});
+    await mandar('/resena',{tienda:C.tienda||location.pathname.split('/').filter(Boolean)[0],app:id,familia:'pecado',idioma:C.idioma,estrellas:est,texto:ta.value.trim(),comprador:!!get('identity',null),ts:Date.now(),url:location.host+location.pathname});
     ta.value='';msg.textContent=u.opGracias};
   const mk=(t,f)=>{const b=document.createElement('button');b.className='btn btn-texto';b.textContent=t;b.onclick=f;tb.prepend(b);return b};
   mk(u.opBtn,()=>op.scrollIntoView({behavior:'smooth'}));
@@ -28,7 +28,7 @@
     if(!pushOk)return avisar(u.avisosIos);
     if(await Notification.requestPermission()!=='granted')return avisar(u.avisosNo);
     try{const reg=await navigator.serviceWorker.ready;const sub=(await reg.pushManager.getSubscription())||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)});
-      const ok=await mandar('/suscribir',{endpoint:sub.endpoint,p256dh:kb(sub.getKey('p256dh')),auth:kb(sub.getKey('auth')),app:id,familia:'pecado',tienda:C.tienda,idioma:C.idioma,comprador:get('identity',null)||'',url:location.origin+location.pathname});
+      const ok=await mandar('/suscribir',{endpoint:sub.endpoint,p256dh:kb(sub.getKey('p256dh')),auth:kb(sub.getKey('auth')),app:id,familia:'pecado',tienda:C.tienda||location.pathname.split('/').filter(Boolean)[0],idioma:C.idioma,comprador:get('identity',null)||'',url:location.origin+location.pathname});
       if(ok){set('avisos',1);bn.textContent=u.avisosOk;avisar(u.avisosOk)}}catch(e){avisar(u.avisosNo)}});
   bn.id='pwa-av';
 })();

@@ -38,9 +38,9 @@ def armar(key):
             '<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="pwa-casos.css">')
     head += '<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zlidqbfo2t");</script>'
     html = html.replace('</head>', head + '</head>', 1)
-    html = html.replace('</body>', '<script src="pwa-casos.js" defer></script></body>', 1)
+    html = html.replace('</body>', '<script src="pwa-casos.js" defer></script><script src="medir.js" defer></script></body>', 1)
     (d / 'index.html').write_text(html)
-    for f in ['pwa-casos.js', 'pwa-casos.css']: shutil.copyfile(M / f, d / f)
+    for f in ['pwa-casos.js', 'pwa-casos.css', 'medir.js']: shutil.copyfile(M / f, d / f)
     for s in [192, 512]: shutil.copyfile(R / f'geheime-nachten/icons/icon-{s}.png', d / f'icons/icon-{s}.png')
     cfgp = d / f'config/{aid}.json'
     sal = json.loads(cfgp.read_text())['sal'] if cfgp.exists() else f'casos-{lang}-pwa-v1-public-salt'

@@ -1,4 +1,4 @@
-const CACHE='pwa-pecado-da-591e398f';
+const CACHE='pwa-pecado-da-591e398f-f1';
 const SHELL=["./", "./index.html", "./app.js", "./engine.js", "./legacy.css", "./pwa.css", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./config/pecado-da.json", "./content/da.json", "./content/kegel.json", "./content/noches52.json", "./content/mensajes.json", "./content/cupones.json", "./assets/p58.png", "./assets/p59.png", "./assets/p60.png", "./assets/p61.png", "./assets/p62.png", "./assets/p63.png", "./assets/p64.png", "./assets/p65.png", "./assets/p66.png", "./assets/p67.png", "./assets/p68.png", "./assets/p69.png", "./assets/p70.png", "./assets/p71.png", "./assets/p72.png", "./assets/p73.png", "./assets/mock-todo.jpg", "./assets/mock-kegel.jpg", "./assets/mock-noches52.jpg", "./assets/mock-mensajes.jpg", "./assets/mock-cupones.jpg", "./assets/mock-secretos.jpg", "./assets/mock-sincensura.jpg", "./assets/mock-afterdark.jpg", "./assets/mock-sinlimites.jpg", "./assets/mock-todo.jpg"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('pwa-pecado-da-')||k.startsWith('geheime-pwa-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
@@ -12,3 +12,7 @@ self.addEventListener('fetch',event=>{
   }
   event.respondWith(fetch(event.request).then(response=>{if(response.ok){const copy=response.clone();event.waitUntil(caches.open(CACHE).then(c=>c.put(event.request,copy)))}return response}).catch(()=>caches.match(event.request)));
 });
+self.addEventListener('push',event=>{let d={};try{d=event.data?event.data.json():{}}catch(e){d={cuerpo:event.data&&event.data.text()}}
+  event.waitUntil(self.registration.showNotification(d.titulo||'',{body:d.cuerpo||'',icon:'icons/icon-192.png',badge:'icons/icon-192.png',data:{url:d.url||'./'}}))});
+self.addEventListener('notificationclick',event=>{event.notification.close();const u=new URL((event.notification.data&&event.notification.data.url)||'./',self.registration.scope).href;
+  event.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{for(const c of l){if(c.url.startsWith(self.registration.scope)&&'focus' in c){c.navigate(u);return c.focus()}}return clients.openWindow(u)}))});

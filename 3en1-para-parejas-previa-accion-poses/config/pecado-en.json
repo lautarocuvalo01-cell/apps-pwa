@@ -117,5 +117,18 @@
   "offer": "Just for you two",
   "programa": "Guided program",
   "incluye": "Includes"
+ },
+ "fans": {
+  "avisos": "🔔 Turn on notifications",
+  "avisosOk": "Notifications on. We'll let you know when new cards arrive.",
+  "avisosNo": "Notifications are blocked. You can allow them in your phone settings.",
+  "avisosIos": "On iPhone: first tap Share → Add to Home Screen, open the app from there and tap this button again.",
+  "opBtn": "⭐ Rate the app",
+  "opTit": "How are your nights going?",
+  "opSub": "Your opinion helps us make the next decks even better.",
+  "opPh": "What did you like? What would you improve?",
+  "opEnviar": "Send",
+  "opGracias": "Thank you! We read every message.",
+  "opElegi": "Choose from 1 to 5 stars."
  }
 }

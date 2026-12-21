@@ -152,5 +152,18 @@
   "offer": "Bare for dere",
   "programa": "Guidet program",
   "incluye": "Inneholder"
+ },
+ "fans": {
+  "avisos": "🔔 Slå på varsler",
+  "avisosOk": "Varsler er på. Vi sier fra når nye kort kommer.",
+  "avisosNo": "Varsler er blokkert. Du kan tillate dem i innstillingene på telefonen.",
+  "avisosIos": "På iPhone: trykk først Del → Legg til på Hjem-skjerm, åpne appen derfra og trykk på denne knappen igjen.",
+  "opBtn": "⭐ Vurder appen",
+  "opTit": "Hvordan går kveldene deres?",
+  "opSub": "Meningen deres hjelper oss å gjøre de neste kortstokkene enda bedre.",
+  "opPh": "Hva likte du? Hva ville du forbedret?",
+  "opEnviar": "Send",
+  "opGracias": "Takk! Vi leser hver melding.",
+  "opElegi": "Velg fra 1 til 5 stjerner."
  }
 }

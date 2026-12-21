@@ -152,5 +152,18 @@
   "offer": "Samo za vaju",
   "programa": "Voden program",
   "incluye": "Vsebuje"
+ },
+ "fans": {
+  "avisos": "🔔 Vklopi obvestila",
+  "avisosOk": "Obvestila so vklopljena. Sporočili vama bomo, ko pridejo nove karte.",
+  "avisosNo": "Obvestila so blokirana. Dovoliš jih lahko v nastavitvah telefona.",
+  "avisosIos": "Na iPhonu: najprej tapni Deli → Dodaj na začetni zaslon, odpri aplikacijo od tam in znova tapni ta gumb.",
+  "opBtn": "⭐ Oceni aplikacijo",
+  "opTit": "Kako vama gredo večeri?",
+  "opSub": "Vajino mnenje nam pomaga izboljšati naslednje komplete kart.",
+  "opPh": "Kaj ti je bilo všeč? Kaj bi izboljšal(a)?",
+  "opEnviar": "Pošlji",
+  "opGracias": "Hvala! Preberemo vsako sporočilo.",
+  "opElegi": "Izberi od 1 do 5 zvezdic."
  }
 }

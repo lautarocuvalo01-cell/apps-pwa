@@ -152,5 +152,18 @@
   "offer": "Rien que pour vous",
   "programa": "Programme guidé",
   "incluye": "Comprend"
+ },
+ "fans": {
+  "avisos": "🔔 Activer les notifications",
+  "avisosOk": "Notifications activées. On vous prévient dès que de nouvelles cartes arrivent.",
+  "avisosNo": "Les notifications sont bloquées. Tu peux les autoriser dans les réglages du téléphone.",
+  "avisosIos": "Sur iPhone : touche d'abord Partager → Sur l'écran d'accueil, ouvre l'appli depuis là et touche à nouveau ce bouton.",
+  "opBtn": "⭐ Noter l'appli",
+  "opTit": "Comment se passent vos soirées ?",
+  "opSub": "Votre avis nous aide à améliorer les prochains jeux de cartes.",
+  "opPh": "Qu'as-tu aimé ? Que changerais-tu ?",
+  "opEnviar": "Envoyer",
+  "opGracias": "Merci ! On lit chaque message.",
+  "opElegi": "Choisis de 1 à 5 étoiles."
  }
 }

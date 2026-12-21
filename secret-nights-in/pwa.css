@@ -63,3 +63,11 @@
 .md-msg{list-style:none;padding:0;display:grid;gap:12px}.md-msg li{display:grid;gap:6px}.md-msg small{color:var(--tinta-2);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}
 .md-burb{margin:0;background:#3a1220;border:1px solid rgba(216,182,112,.25);border-radius:18px 18px 18px 4px;padding:12px 14px;line-height:1.45}
 .md-msg li.ok .md-burb{background:#1f2a1f}.md-acc{display:grid;grid-template-columns:1fr 1fr;gap:8px}.md-acc .btn{font-size:.85rem;padding:8px;min-height:42px}
+
+/* 21/12 opinion */
+#pwa-op{max-width:460px;margin:28px auto 0;padding:18px 16px;border:1px solid rgba(201,169,106,.35);border-radius:14px;color:#efe6d6;font-family:system-ui,sans-serif;display:grid;gap:10px}
+#pwa-op h2{margin:0;font:700 1.35rem Georgia,serif;color:#e3c27a}#pwa-op p{margin:0;line-height:1.45;opacity:.9}
+.pwa-est{display:flex;gap:6px}.pwa-est button{background:none;border:0;font-size:2rem;color:#5a4a36;cursor:pointer;min-width:44px;min-height:44px}.pwa-est button.on{color:#f0c85a}
+#pwa-op textarea{border-radius:10px;border:1px solid #8b7251;background:#1d1712;color:#fff;padding:12px;font:1rem system-ui,sans-serif;resize:vertical}
+.pwa-op-env{min-height:50px;border-radius:12px;border:0;background:linear-gradient(180deg,#f0d28e,#c99a44);color:#2a1a08;font:700 1rem system-ui,sans-serif;cursor:pointer}
+.pwa-op-msg:empty{display:none}#pwa-av{color:#f0d28e!important}

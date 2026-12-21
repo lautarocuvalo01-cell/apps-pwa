@@ -152,5 +152,18 @@
   "offer": "Csak nektek",
   "programa": "Vezetett program",
   "incluye": "Tartalmazza"
+ },
+ "fans": {
+  "avisos": "🔔 Értesítések bekapcsolása",
+  "avisosOk": "Az értesítések bekapcsolva. Szólunk, ha új kártyák érkeznek.",
+  "avisosNo": "Az értesítések le vannak tiltva. A telefon beállításaiban engedélyezheted őket.",
+  "avisosIos": "iPhone-on: először koppints a Megosztás → Főképernyőhöz adás lehetőségre, onnan nyisd meg az appot, és koppints újra erre a gombra.",
+  "opBtn": "⭐ Értékeld az appot",
+  "opTit": "Milyenek az estéitek?",
+  "opSub": "A véleményetek segít, hogy a következő paklik még jobbak legyenek.",
+  "opPh": "Mi tetszett? Min javítanál?",
+  "opEnviar": "Küldés",
+  "opGracias": "Köszönjük! Minden üzenetet elolvasunk.",
+  "opElegi": "Válassz 1–5 csillagot."
  }
 }

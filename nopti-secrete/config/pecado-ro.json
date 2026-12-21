@@ -152,5 +152,18 @@
   "offer": "Special pentru voi",
   "programa": "Program ghidat",
   "incluye": "Include"
+ },
+ "fans": {
+  "avisos": "🔔 Activează notificările",
+  "avisosOk": "Notificările sunt active. Vă anunțăm când apar cărți noi.",
+  "avisosNo": "Notificările sunt blocate. Le poți permite din setările telefonului.",
+  "avisosIos": "Pe iPhone: atinge întâi Partajează → Adaugă pe ecranul principal, deschide aplicația de acolo și atinge din nou acest buton.",
+  "opBtn": "⭐ Evaluează aplicația",
+  "opTit": "Cum vă merg serile?",
+  "opSub": "Părerea voastră ne ajută să facem următoarele pachete și mai bune.",
+  "opPh": "Ce ți-a plăcut? Ce ai îmbunătăți?",
+  "opEnviar": "Trimite",
+  "opGracias": "Mulțumim! Citim fiecare mesaj.",
+  "opElegi": "Alege de la 1 la 5 stele."
  }
 }

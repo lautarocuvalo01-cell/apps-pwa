@@ -152,5 +152,18 @@
   "offer": "Kun til jer",
   "programa": "Guidet program",
   "incluye": "Indeholder"
+ },
+ "fans": {
+  "avisos": "🔔 Slå notifikationer til",
+  "avisosOk": "Notifikationer er slået til. Vi giver besked, når der kommer nye kort.",
+  "avisosNo": "Notifikationer er blokeret. Du kan tillade dem i telefonens indstillinger.",
+  "avisosIos": "På iPhone: tryk først på Del → Føj til hjemmeskærm, åbn appen derfra og tryk på knappen igen.",
+  "opBtn": "⭐ Bedøm appen",
+  "opTit": "Hvordan går jeres aftener?",
+  "opSub": "Jeres mening hjælper os med at gøre de næste kortspil endnu bedre.",
+  "opPh": "Hvad kunne I lide? Hvad ville I forbedre?",
+  "opEnviar": "Send",
+  "opGracias": "Tak! Vi læser hver besked.",
+  "opElegi": "Vælg 1 til 5 stjerner."
  }
 }

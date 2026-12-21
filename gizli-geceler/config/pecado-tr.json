@@ -101,5 +101,18 @@
   "offer": "Size özel",
   "programa": "Rehberli program",
   "incluye": "İçerir"
+ },
+ "fans": {
+  "avisos": "🔔 Bildirimleri aç",
+  "avisosOk": "Bildirimler açık. Yeni kartlar geldiğinde haber vereceğiz.",
+  "avisosNo": "Bildirimler engelli. Telefonun ayarlarından izin verebilirsin.",
+  "avisosIos": "iPhone'da: önce Paylaş → Ana Ekrana Ekle'ye dokun, uygulamayı oradan aç ve bu düğmeye tekrar dokun.",
+  "opBtn": "⭐ Uygulamayı puanla",
+  "opTit": "Geceleriniz nasıl geçiyor?",
+  "opSub": "Görüşünüz sonraki desteleri daha iyi yapmamıza yardım ediyor.",
+  "opPh": "Neyi beğendin? Neyi geliştirirdin?",
+  "opEnviar": "Gönder",
+  "opGracias": "Teşekkürler! Her mesajı okuyoruz.",
+  "opElegi": "1 ile 5 yıldız arasında seç."
  }
 }

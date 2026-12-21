@@ -152,5 +152,18 @@
   "offer": "Vain teille",
   "programa": "Ohjattu ohjelma",
   "incluye": "Sisältää"
+ },
+ "fans": {
+  "avisos": "🔔 Ota ilmoitukset käyttöön",
+  "avisosOk": "Ilmoitukset ovat päällä. Kerromme, kun uusia kortteja tulee.",
+  "avisosNo": "Ilmoitukset on estetty. Voit sallia ne puhelimen asetuksista.",
+  "avisosIos": "iPhonessa: napauta ensin Jaa → Lisää Koti-valikkoon, avaa sovellus sieltä ja napauta tätä painiketta uudelleen.",
+  "opBtn": "⭐ Arvioi sovellus",
+  "opTit": "Miten iltanne sujuvat?",
+  "opSub": "Mielipiteenne auttaa meitä tekemään seuraavista pakoista vielä parempia.",
+  "opPh": "Mistä pidit? Mitä parantaisit?",
+  "opEnviar": "Lähetä",
+  "opGracias": "Kiitos! Luemme jokaisen viestin.",
+  "opElegi": "Valitse 1–5 tähteä."
  }
 }

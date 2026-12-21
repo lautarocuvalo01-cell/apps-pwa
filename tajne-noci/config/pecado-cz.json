@@ -152,5 +152,18 @@
   "offer": "Speciálně pro vás",
   "programa": "Program s průvodcem",
   "incluye": "Obsahuje"
+ },
+ "fans": {
+  "avisos": "🔔 Zapnout oznámení",
+  "avisosOk": "Oznámení zapnuta. Dáme vědět, až přibudou nové karty.",
+  "avisosNo": "Oznámení jsou zablokovaná. Povolit je můžeš v nastavení telefonu.",
+  "avisosIos": "Na iPhonu: nejdřív klepni na Sdílet → Přidat na plochu, otevři aplikaci odtud a klepni na toto tlačítko znovu.",
+  "opBtn": "⭐ Ohodnoť aplikaci",
+  "opTit": "Jak se vám daří večery?",
+  "opSub": "Váš názor nám pomůže vylepšit další balíčky.",
+  "opPh": "Co se ti líbilo? Co bys zlepšil(a)?",
+  "opEnviar": "Odeslat",
+  "opGracias": "Díky! Čteme každou zprávu.",
+  "opElegi": "Vyber 1 až 5 hvězdiček."
  }
 }

@@ -137,5 +137,18 @@
   "offer": "Solo per voi",
   "programa": "Programma guidato",
   "incluye": "Include"
+ },
+ "fans": {
+  "avisos": "🔔 Attiva le notifiche",
+  "avisosOk": "Notifiche attive. Vi avvisiamo quando arrivano nuove carte.",
+  "avisosNo": "Le notifiche sono bloccate. Puoi consentirle nelle impostazioni del telefono.",
+  "avisosIos": "Su iPhone: tocca prima Condividi → Aggiungi alla schermata Home, apri l'app da lì e tocca di nuovo questo pulsante.",
+  "opBtn": "⭐ Valuta l'app",
+  "opTit": "Come vanno le vostre serate?",
+  "opSub": "La vostra opinione ci aiuta a migliorare i prossimi mazzi.",
+  "opPh": "Cosa ti è piaciuto? Cosa miglioreresti?",
+  "opEnviar": "Invia",
+  "opGracias": "Grazie! Leggiamo ogni messaggio.",
+  "opElegi": "Scegli da 1 a 5 stelle."
  }
 }

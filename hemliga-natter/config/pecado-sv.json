@@ -152,5 +152,18 @@
   "offer": "Bara för er",
   "programa": "Guidat program",
   "incluye": "Innehåller"
+ },
+ "fans": {
+  "avisos": "🔔 Slå på aviseringar",
+  "avisosOk": "Aviseringar är på. Vi säger till när nya kort kommer.",
+  "avisosNo": "Aviseringar är blockerade. Du kan tillåta dem i telefonens inställningar.",
+  "avisosIos": "På iPhone: tryck först på Dela → Lägg till på hemskärmen, öppna appen därifrån och tryck på knappen igen.",
+  "opBtn": "⭐ Betygsätt appen",
+  "opTit": "Hur går era kvällar?",
+  "opSub": "Er åsikt hjälper oss att göra nästa kortlek ännu bättre.",
+  "opPh": "Vad gillade ni? Vad skulle ni förbättra?",
+  "opEnviar": "Skicka",
+  "opGracias": "Tack! Vi läser varje meddelande.",
+  "opElegi": "Välj 1 till 5 stjärnor."
  }
 }

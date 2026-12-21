@@ -36,6 +36,17 @@
   "ios": "Tapni ikono za deljenje in izberi »Dodaj na začetni zaslon«.",
   "installOther": "Odpri meni brskalnika in izberi »Namesti aplikacijo« ali »Dodaj na začetni zaslon«.",
   "close": "Zapri",
-  "skip": "Nadaljuj brez e-pošte"
+  "skip": "Nadaljuj brez e-pošte",
+  "avisos": "🔔 Vklopi obvestila",
+  "avisosOk": "Obvestila so vklopljena. Sporočili ti bomo, ko pride nov primer.",
+  "avisosNo": "Obvestila so blokirana. Dovoliš jih lahko v nastavitvah telefona.",
+  "avisosIos": "Na iPhonu: najprej tapni Deli → Dodaj na začetni zaslon, odpri aplikacijo od tam in znova tapni ta gumb.",
+  "opBtn": "⭐ Oceni aplikacijo",
+  "opTit": "Kako ti gredo primeri?",
+  "opSub": "Tvoje mnenje nam pomaga izboljšati naslednje primere.",
+  "opPh": "Kaj ti je bilo všeč? Kaj bi izboljšal(a)?",
+  "opEnviar": "Pošlji",
+  "opGracias": "Hvala! Preberemo vsako sporočilo.",
+  "opElegi": "Izberi od 1 do 5 zvezdic."
  }
 }

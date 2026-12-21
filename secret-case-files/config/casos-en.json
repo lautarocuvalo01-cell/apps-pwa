@@ -36,6 +36,17 @@
   "ios": "Tap the share icon and choose ‘Add to Home Screen’.",
   "installOther": "Open the browser menu and choose ‘Install app’ or ‘Add to Home screen’.",
   "close": "Close",
-  "skip": "Continue without email"
+  "skip": "Continue without email",
+  "avisos": "🔔 Turn on notifications",
+  "avisosOk": "Notifications on. We'll let you know when a new case arrives.",
+  "avisosNo": "Notifications are blocked. You can allow them in your phone settings.",
+  "avisosIos": "On iPhone: first tap Share → Add to Home Screen, open the app from there and tap this button again.",
+  "opBtn": "⭐ Rate the app",
+  "opTit": "How are the cases going?",
+  "opSub": "Your opinion helps us make the next cases better.",
+  "opPh": "What did you like? What would you improve?",
+  "opEnviar": "Send",
+  "opGracias": "Thank you! We read every message.",
+  "opElegi": "Choose from 1 to 5 stars."
  }
 }

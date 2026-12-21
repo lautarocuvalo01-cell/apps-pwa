@@ -36,6 +36,17 @@
   "ios": "Paylaş simgesine dokun ve ‘Ana Ekrana Ekle’yi seç.",
   "installOther": "Tarayıcı menüsünü aç ve ‘Uygulamayı yükle’ ya da ‘Ana ekrana ekle’yi seç.",
   "close": "Kapat",
-  "skip": "E-postasız devam et"
+  "skip": "E-postasız devam et",
+  "avisos": "🔔 Bildirimleri aç",
+  "avisosOk": "Bildirimler açık. Yeni bir dosya geldiğinde haber vereceğiz.",
+  "avisosNo": "Bildirimler engelli. Telefonun ayarlarından izin verebilirsin.",
+  "avisosIos": "iPhone'da: önce Paylaş → Ana Ekrana Ekle'ye dokun, uygulamayı oradan aç ve bu düğmeye tekrar dokun.",
+  "opBtn": "⭐ Uygulamayı puanla",
+  "opTit": "Dosyalar nasıl gidiyor?",
+  "opSub": "Görüşün, sonraki dosyaları daha iyi yapmamıza yardım ediyor.",
+  "opPh": "Neyi beğendin? Neyi geliştirirdin?",
+  "opEnviar": "Gönder",
+  "opGracias": "Teşekkürler! Her mesajı okuyoruz.",
+  "opElegi": "1 ile 5 yıldız arasında seç."
  }
 }

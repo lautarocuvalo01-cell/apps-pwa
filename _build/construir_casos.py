@@ -5,10 +5,11 @@ Lee: ~/cerebro/_staging/casos-criminales-app/{tiendas.json,tiendas/app-<tienda>.
 Mail -> sha256(mail+sal) -> compras/<id>.json {hash:[ids]} -> window.desbloquearLista(ids, config.llaves). Sin Kegel (otra familia)."""
 import hashlib, json, re, shutil, sys
 from pathlib import Path
-H = Path.home(); R = H / 'apps-pwa'; M = R / '_build/motor'; CA = H / 'cerebro/_staging/casos-criminales-app'
+H = Path.home(); R = H / 'apps-pwa'; M = R / '_build/motor'; CA = H / 'cerebro-staging/casos-criminales-app'  # 21/12: staging fuera de la boveda desde 16/12
 T = {k: v for k, v in json.loads((CA / 'tiendas.json').read_text()).items() if not k.startswith('_')}
 TX = json.loads((M.parent / 'textos_pwa.json').read_text()); TX.update(json.loads((M.parent / 'textos_casos_extra.json').read_text()))
 MAP = {'cs': 'cz', 'pt': 'pt-pt'}
+FANS = json.loads((M.parent / 'textos_casos_fans.json').read_text())  # 21/12 avisos push + opinion
 CLAVES = ['emailTitle', 'emailSub', 'emailLabel', 'continue', 'privacy', 'refresh', 'change', 'offline', 'error', 'empty', 'install', 'ios', 'installOther', 'close', 'skip']
 
 
@@ -44,7 +45,7 @@ def armar(key):
     cfgp = d / f'config/{aid}.json'
     sal = json.loads(cfgp.read_text())['sal'] if cfgp.exists() else f'casos-{lang}-pwa-v1-public-salt'
     dump(cfgp, {'id': aid, 'tienda': key, 'familia': 'casos', 'marca': t['marca'], 'idioma': lang, 'sal': sal, 'llaves': t.get('llaves', {}),
-                'extras': [x for x in t.get('orden', list(t['extras']))], 'ui': {k: tx[k] for k in CLAVES}})
+                'extras': [x for x in t.get('orden', list(t['extras']))], 'ui': {**{k: tx[k] for k in CLAVES}, **FANS['en'], **FANS.get(lang, {})}})
     for f, v in [(d / f'compras/{aid}.json', {}), (d / f'ofertas/{aid}.json', [])]:
         if not f.exists(): dump(f, v)
     dump(d / 'manifest.webmanifest', {'id': './', 'name': t['marca'], 'short_name': t['marca'][:24], 'lang': lang, 'start_url': './', 'scope': './', 'display': 'standalone',

@@ -36,6 +36,17 @@
   "ios": "Pieskaries kopīgošanas ikonai un izvēlies “Pievienot sākuma ekrānam”.",
   "installOther": "Atver pārlūka izvēlni un izvēlies “Instalēt lietotni” vai “Pievienot sākuma ekrānam”.",
   "close": "Aizvērt",
-  "skip": "Turpināt bez e-pasta"
+  "skip": "Turpināt bez e-pasta",
+  "avisos": "🔔 Ieslēgt paziņojumus",
+  "avisosOk": "Paziņojumi ieslēgti. Paziņosim, kad būs jauna lieta.",
+  "avisosNo": "Paziņojumi ir bloķēti. Tos var atļaut tālruņa iestatījumos.",
+  "avisosIos": "iPhone: vispirms pieskaries Kopīgot → Pievienot sākuma ekrānam, atver lietotni no turienes un vēlreiz pieskaries šai pogai.",
+  "opBtn": "⭐ Novērtē lietotni",
+  "opTit": "Kā tev patīk lietas?",
+  "opSub": "Tavs viedoklis palīdz mums uzlabot nākamās lietas.",
+  "opPh": "Kas tev patika? Ko tu uzlabotu?",
+  "opEnviar": "Sūtīt",
+  "opGracias": "Paldies! Mēs izlasām katru ziņu.",
+  "opElegi": "Izvēlies no 1 līdz 5 zvaigznēm."
  }
 }

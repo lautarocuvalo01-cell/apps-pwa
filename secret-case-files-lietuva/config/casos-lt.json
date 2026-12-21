@@ -34,6 +34,17 @@
   "ios": "Paliesk bendrinimo piktogramą ir pasirink „Pridėti prie pradžios ekrano“.",
   "installOther": "Atidaryk naršyklės meniu ir pasirink „Įdiegti programą“ arba „Pridėti prie pradžios ekrano“.",
   "close": "Uždaryti",
-  "skip": "Tęsti be el. pašto"
+  "skip": "Tęsti be el. pašto",
+  "avisos": "🔔 Įjungti pranešimus",
+  "avisosOk": "Pranešimai įjungti. Pranešime, kai atsiras nauja byla.",
+  "avisosNo": "Pranešimai užblokuoti. Juos galite leisti telefono nustatymuose.",
+  "avisosIos": "„iPhone“: pirmiausia bakstelėkite Bendrinti → Įtraukti į pradžios ekraną, atidarykite programėlę iš ten ir vėl bakstelėkite šį mygtuką.",
+  "opBtn": "⭐ Įvertinkite programėlę",
+  "opTit": "Kaip sekasi su bylomis?",
+  "opSub": "Jūsų nuomonė padeda mums patobulinti kitas bylas.",
+  "opPh": "Kas patiko? Ką patobulintumėte?",
+  "opEnviar": "Siųsti",
+  "opGracias": "Ačiū! Skaitome kiekvieną žinutę.",
+  "opElegi": "Pasirinkite nuo 1 iki 5 žvaigždučių."
  }
 }

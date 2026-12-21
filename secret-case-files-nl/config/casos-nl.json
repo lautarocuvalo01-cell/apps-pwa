@@ -36,6 +36,17 @@
   "ios": "Tik op het deelicoon en kies ‘Zet op beginscherm’.",
   "installOther": "Open het browsermenu en kies ‘App installeren’ of ‘Toevoegen aan startscherm’.",
   "close": "Sluiten",
-  "skip": "Doorgaan zonder e-mail"
+  "skip": "Doorgaan zonder e-mail",
+  "avisos": "🔔 Meldingen aanzetten",
+  "avisosOk": "Meldingen staan aan. We laten het je weten als er een nieuwe zaak is.",
+  "avisosNo": "Meldingen zijn geblokkeerd. Je kunt ze toestaan in de instellingen van je telefoon.",
+  "avisosIos": "Op iPhone: tik eerst op Deel → Zet op beginscherm, open de app daarvandaan en tik nog een keer op deze knop.",
+  "opBtn": "⭐ Beoordeel de app",
+  "opTit": "Hoe bevallen de zaken?",
+  "opSub": "Jouw mening helpt ons de volgende zaken nog beter te maken.",
+  "opPh": "Wat vond je leuk? Wat zou je verbeteren?",
+  "opEnviar": "Versturen",
+  "opGracias": "Bedankt! We lezen elk bericht.",
+  "opElegi": "Kies 1 tot 5 sterren."
  }
 }

@@ -36,6 +36,17 @@
   "ios": "Atinge pictograma de partajare și alege „Adaugă pe ecranul principal”.",
   "installOther": "Deschide meniul browserului și alege „Instalează aplicația” sau „Adaugă pe ecranul principal”.",
   "close": "Închide",
-  "skip": "Continuă fără e-mail"
+  "skip": "Continuă fără e-mail",
+  "avisos": "🔔 Activează notificările",
+  "avisosOk": "Notificările sunt active. Te anunțăm când apare un caz nou.",
+  "avisosNo": "Notificările sunt blocate. Le poți permite din setările telefonului.",
+  "avisosIos": "Pe iPhone: atinge întâi Partajează → Adaugă pe ecranul principal, deschide aplicația de acolo și atinge din nou acest buton.",
+  "opBtn": "⭐ Evaluează aplicația",
+  "opTit": "Cum ți se par cazurile?",
+  "opSub": "Părerea ta ne ajută să facem următoarele cazuri și mai bune.",
+  "opPh": "Ce ți-a plăcut? Ce ai îmbunătăți?",
+  "opEnviar": "Trimite",
+  "opGracias": "Mulțumim! Citim fiecare mesaj.",
+  "opElegi": "Alege de la 1 la 5 stele."
  }
 }

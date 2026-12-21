@@ -36,6 +36,17 @@
   "ios": "Stuknij ikonę udostępniania i wybierz „Do ekranu początk.”.",
   "installOther": "Otwórz menu przeglądarki i wybierz „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”.",
   "close": "Zamknij",
-  "skip": "Dalej bez e-maila"
+  "skip": "Dalej bez e-maila",
+  "avisos": "🔔 Włącz powiadomienia",
+  "avisosOk": "Powiadomienia włączone. Damy znać, gdy pojawi się nowa sprawa.",
+  "avisosNo": "Powiadomienia są zablokowane. Możesz je włączyć w ustawieniach telefonu.",
+  "avisosIos": "Na iPhonie: najpierw stuknij Udostępnij → Do ekranu początkowego, otwórz aplikację stamtąd i stuknij ten przycisk jeszcze raz.",
+  "opBtn": "⭐ Oceń aplikację",
+  "opTit": "Jak Ci idą sprawy?",
+  "opSub": "Twoja opinia pomoże nam ulepszyć kolejne sprawy.",
+  "opPh": "Co Ci się podobało? Co byś poprawił(a)?",
+  "opEnviar": "Wyślij",
+  "opGracias": "Dziękujemy! Czytamy każdą wiadomość.",
+  "opElegi": "Wybierz od 1 do 5 gwiazdek."
  }
 }

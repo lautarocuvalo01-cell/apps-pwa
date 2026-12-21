@@ -36,6 +36,17 @@
   "ios": "Napauta jakokuvaketta ja valitse ”Lisää Koti-valikkoon”.",
   "installOther": "Avaa selaimen valikko ja valitse ”Asenna sovellus” tai ”Lisää aloitusnäytölle”.",
   "close": "Sulje",
-  "skip": "Jatka ilman sähköpostia"
+  "skip": "Jatka ilman sähköpostia",
+  "avisos": "🔔 Ota ilmoitukset käyttöön",
+  "avisosOk": "Ilmoitukset ovat päällä. Kerromme, kun uusi tapaus tulee.",
+  "avisosNo": "Ilmoitukset on estetty. Voit sallia ne puhelimen asetuksista.",
+  "avisosIos": "iPhonessa: napauta ensin Jaa → Lisää Koti-valikkoon, avaa sovellus sieltä ja napauta tätä painiketta uudelleen.",
+  "opBtn": "⭐ Arvioi sovellus",
+  "opTit": "Miltä tapaukset tuntuvat?",
+  "opSub": "Mielipiteesi auttaa meitä tekemään seuraavista tapauksista vielä parempia.",
+  "opPh": "Mistä pidit? Mitä parantaisit?",
+  "opEnviar": "Lähetä",
+  "opGracias": "Kiitos! Luemme jokaisen viestin.",
+  "opElegi": "Valitse 1–5 tähteä."
  }
 }

@@ -36,6 +36,17 @@
   "ios": "Tocca l’icona di condivisione e scegli “Aggiungi alla schermata Home”.",
   "installOther": "Apri il menu del browser e scegli “Installa app” o “Aggiungi a schermata Home”.",
   "close": "Chiudi",
-  "skip": "Continua senza email"
+  "skip": "Continua senza email",
+  "avisos": "🔔 Attiva le notifiche",
+  "avisosOk": "Notifiche attive. Ti avvisiamo quando arriva un nuovo caso.",
+  "avisosNo": "Le notifiche sono bloccate. Puoi consentirle nelle impostazioni del telefono.",
+  "avisosIos": "Su iPhone: tocca prima Condividi → Aggiungi alla schermata Home, apri l'app da lì e tocca di nuovo questo pulsante.",
+  "opBtn": "⭐ Valuta l'app",
+  "opTit": "Come vanno i casi?",
+  "opSub": "La tua opinione ci aiuta a migliorare i prossimi casi.",
+  "opPh": "Cosa ti è piaciuto? Cosa miglioreresti?",
+  "opEnviar": "Invia",
+  "opGracias": "Grazie! Leggiamo ogni messaggio.",
+  "opElegi": "Scegli da 1 a 5 stelle."
  }
 }

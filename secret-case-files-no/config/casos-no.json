@@ -30,6 +30,17 @@
   "ios": "Trykk på del-ikonet og velg «Legg til på Hjem-skjerm».",
   "installOther": "Åpne nettlesermenyen og velg «Installer app» eller «Legg til på startskjermen».",
   "close": "Lukk",
-  "skip": "Fortsett uten e-post"
+  "skip": "Fortsett uten e-post",
+  "avisos": "🔔 Slå på varsler",
+  "avisosOk": "Varsler er på. Vi sier fra når en ny sak kommer.",
+  "avisosNo": "Varsler er blokkert. Du kan tillate dem i innstillingene på telefonen.",
+  "avisosIos": "På iPhone: trykk først Del → Legg til på Hjem-skjerm, åpne appen derfra og trykk på denne knappen igjen.",
+  "opBtn": "⭐ Vurder appen",
+  "opTit": "Hvordan liker du sakene?",
+  "opSub": "Meningen din hjelper oss å gjøre de neste sakene enda bedre.",
+  "opPh": "Hva likte du? Hva ville du forbedret?",
+  "opEnviar": "Send",
+  "opGracias": "Takk! Vi leser hver melding.",
+  "opElegi": "Velg fra 1 til 5 stjerner."
  }
 }

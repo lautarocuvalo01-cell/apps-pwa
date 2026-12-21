@@ -36,6 +36,17 @@
   "ios": "Klepněte na ikonu sdílení a zvolte „Přidat na plochu“.",
   "installOther": "Otevřete nabídku prohlížeče a zvolte „Instalovat aplikaci“ nebo „Přidat na plochu“.",
   "close": "Zavřít",
-  "skip": "Pokračovat bez e-mailu"
+  "skip": "Pokračovat bez e-mailu",
+  "avisos": "🔔 Zapnout oznámení",
+  "avisosOk": "Oznámení zapnuta. Dáme vědět, až přibude nový případ.",
+  "avisosNo": "Oznámení jsou zablokovaná. Povolit je můžeš v nastavení telefonu.",
+  "avisosIos": "Na iPhonu: nejdřív klepni na Sdílet → Přidat na plochu, otevři aplikaci odtud a klepni na toto tlačítko znovu.",
+  "opBtn": "⭐ Ohodnoť aplikaci",
+  "opTit": "Jak se ti líbí případy?",
+  "opSub": "Tvůj názor nám pomůže vylepšit další případy.",
+  "opPh": "Co se ti líbilo? Co bys zlepšil(a)?",
+  "opEnviar": "Odeslat",
+  "opGracias": "Díky! Čteme každou zprávu.",
+  "opElegi": "Vyber 1 až 5 hvězdiček."
  }
 }

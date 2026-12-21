@@ -36,6 +36,17 @@
   "ios": "Koppints a megosztás ikonra, és válaszd a „Főképernyőhöz adás” lehetőséget.",
   "installOther": "Nyisd meg a böngésző menüjét, és válaszd az „Alkalmazás telepítése” vagy „Hozzáadás a kezdőképernyőhöz” pontot.",
   "close": "Bezárás",
-  "skip": "Tovább e-mail nélkül"
+  "skip": "Tovább e-mail nélkül",
+  "avisos": "🔔 Értesítések bekapcsolása",
+  "avisosOk": "Az értesítések bekapcsolva. Szólunk, ha új ügy érkezik.",
+  "avisosNo": "Az értesítések le vannak tiltva. A telefon beállításaiban engedélyezheted őket.",
+  "avisosIos": "iPhone-on: először koppints a Megosztás → Főképernyőhöz adás lehetőségre, onnan nyisd meg az appot, és koppints újra erre a gombra.",
+  "opBtn": "⭐ Értékeld az appot",
+  "opTit": "Hogy tetszenek az ügyek?",
+  "opSub": "A véleményed segít, hogy a következő ügyek még jobbak legyenek.",
+  "opPh": "Mi tetszett? Min javítanál?",
+  "opEnviar": "Küldés",
+  "opGracias": "Köszönjük! Minden üzenetet elolvasunk.",
+  "opElegi": "Válassz 1–5 csillagot."
  }
 }

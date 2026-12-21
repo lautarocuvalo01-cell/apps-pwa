@@ -30,6 +30,17 @@
   "ios": "Toca no ícone de partilhar e escolhe ‘Adicionar ao ecrã principal’.",
   "installOther": "Abre o menu do navegador e escolhe ‘Instalar aplicação’ ou ‘Adicionar ao ecrã principal’.",
   "close": "Fechar",
-  "skip": "Continuar sem e-mail"
+  "skip": "Continuar sem e-mail",
+  "avisos": "🔔 Ativar notificações",
+  "avisosOk": "Notificações ativas. Avisamos-te quando chegar um caso novo.",
+  "avisosNo": "As notificações estão bloqueadas. Podes permiti-las nas definições do telemóvel.",
+  "avisosIos": "No iPhone: toca primeiro em Partilhar → Adicionar ao ecrã principal, abre a app a partir daí e toca de novo neste botão.",
+  "opBtn": "⭐ Avalia a app",
+  "opTit": "Que tal os casos?",
+  "opSub": "A tua opinião ajuda-nos a melhorar os próximos casos.",
+  "opPh": "O que gostaste? O que melhorarias?",
+  "opEnviar": "Enviar",
+  "opGracias": "Obrigado! Lemos todas as mensagens.",
+  "opElegi": "Escolhe de 1 a 5 estrelas."
  }
 }

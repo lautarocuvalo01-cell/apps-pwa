@@ -12,3 +12,7 @@ self.addEventListener('fetch',event=>{
   }
   event.respondWith(fetch(event.request).then(response=>{if(response.ok){const copy=response.clone();event.waitUntil(caches.open(CACHE).then(c=>c.put(event.request,copy)))}return response}).catch(()=>caches.match(event.request)));
 });
+self.addEventListener('push',event=>{let d={};try{d=event.data?event.data.json():{}}catch(e){d={cuerpo:event.data&&event.data.text()}}
+  event.waitUntil(self.registration.showNotification(d.titulo||'',{body:d.cuerpo||'',icon:'icons/icon-192.png',badge:'icons/icon-192.png',data:{url:d.url||'./'}}))});
+self.addEventListener('notificationclick',event=>{event.notification.close();const u=new URL((event.notification.data&&event.notification.data.url)||'./',self.registration.scope).href;
+  event.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{for(const c of l){if(c.url.startsWith(self.registration.scope)&&'focus' in c){c.navigate(u);return c.focus()}}return clients.openWindow(u)}))});

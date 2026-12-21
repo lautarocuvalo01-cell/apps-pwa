@@ -36,6 +36,17 @@
   "ios": "Dodirni ikonu dijeljenja i odaberi „Dodaj na početni zaslon”.",
   "installOther": "Otvori izbornik preglednika i odaberi „Instaliraj aplikaciju” ili „Dodaj na početni zaslon”.",
   "close": "Zatvori",
-  "skip": "Nastavi bez e-maila"
+  "skip": "Nastavi bez e-maila",
+  "avisos": "🔔 Uključi obavijesti",
+  "avisosOk": "Obavijesti su uključene. Javit ćemo ti kad stigne novi slučaj.",
+  "avisosNo": "Obavijesti su blokirane. Možeš ih dopustiti u postavkama mobitela.",
+  "avisosIos": "Na iPhoneu: prvo dodirni Dijeli → Dodaj na početni zaslon, otvori aplikaciju odande i ponovno dodirni ovaj gumb.",
+  "opBtn": "⭐ Ocijeni aplikaciju",
+  "opTit": "Kako ti se sviđaju slučajevi?",
+  "opSub": "Tvoje mišljenje pomaže nam poboljšati sljedeće slučajeve.",
+  "opPh": "Što ti se svidjelo? Što bi poboljšao/la?",
+  "opEnviar": "Pošalji",
+  "opGracias": "Hvala! Čitamo svaku poruku.",
+  "opElegi": "Odaberi od 1 do 5 zvjezdica."
  }
 }

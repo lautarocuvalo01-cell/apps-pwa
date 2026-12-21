@@ -34,6 +34,17 @@
   "ios": "Prek ikonën e ndarjes dhe zgjidh “Shto në ekranin bazë”.",
   "installOther": "Hap menunë e shfletuesit dhe zgjidh “Instalo aplikacionin” ose “Shto në ekranin kryesor”.",
   "close": "Mbyll",
-  "skip": "Vazhdo pa email"
+  "skip": "Vazhdo pa email",
+  "avisos": "🔔 Aktivizo njoftimet",
+  "avisosOk": "Njoftimet janë aktive. Do të të njoftojmë kur të vijë një rast i ri.",
+  "avisosNo": "Njoftimet janë të bllokuara. Mund t'i lejosh te cilësimet e telefonit.",
+  "avisosIos": "Në iPhone: prek fillimisht Shpërnda → Shto në ekranin bazë, hap aplikacionin prej andej dhe prek sërish këtë buton.",
+  "opBtn": "⭐ Vlerëso aplikacionin",
+  "opTit": "Si të duken rastet?",
+  "opSub": "Mendimi yt na ndihmon t'i bëjmë rastet e ardhshme edhe më të mira.",
+  "opPh": "Çfarë të pëlqeu? Çfarë do të përmirësoje?",
+  "opEnviar": "Dërgo",
+  "opGracias": "Faleminderit! I lexojmë të gjitha mesazhet.",
+  "opElegi": "Zgjidh nga 1 deri në 5 yje."
  }
 }

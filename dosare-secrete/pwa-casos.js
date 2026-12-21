@@ -23,6 +23,31 @@
   tb.querySelector('#pwa-inst').onclick=async()=>{if(prompt){const e=prompt;prompt=null;await e.prompt();return}
     const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);const h=document.createElement('div');h.id='pwa-hoja';
     h.innerHTML=`<div class="pwa-g"><h1>${esc(u.install)}</h1><p>${esc(ios?u.ios:u.installOther)}</p><button type="button">${esc(u.close)}</button></div>`;document.body.append(h);h.querySelector('button').onclick=()=>h.remove()};
+
+  // 21/12 avisos push + opinion (receptor VPS /ns/suscribir y /ns/resena; solo hash del mail, nunca el mail)
+  const RX='https://2-25-162-96.sslip.io/ns',VAPID='BGVOfOlSP_fQ8dGxwEy3QcgHrFDb66tG_b7YGiNledQ3A0E0Gj7Lu3codwx26i88VCMAfomRfUjBzz3wvyQhxNw';
+  const mandar=(r,o)=>fetch(RX+r,{method:'POST',body:JSON.stringify(o),keepalive:true}).then(x=>x.ok).catch(()=>false);
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),solo=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  const op=document.createElement('section');op.id='pwa-op';let est=0;
+  op.innerHTML=`<h2>${esc(u.opTit)}</h2><p>${esc(u.opSub)}</p><div class="pwa-est">${[1,2,3,4,5].map(n=>`<button type="button" data-e="${n}" aria-label="${n}">★</button>`).join('')}</div><textarea maxlength="2000" rows="4" placeholder="${esc(u.opPh)}"></textarea><button type="button" class="pwa-op-env">${esc(u.opEnviar)}</button><p class="pwa-op-msg" role="status"></p>`;
+  document.body.append(op);const msg=op.querySelector('.pwa-op-msg');
+  op.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{est=+b.dataset.e;op.querySelectorAll('[data-e]').forEach(x=>x.classList.toggle('on',+x.dataset.e<=est))});
+  op.querySelector('.pwa-op-env').onclick=async()=>{if(!est){msg.textContent=u.opElegi;return}const ta=op.querySelector('textarea');
+    await mandar('/resena',{tienda:C.tienda,app:id,familia:'casos',idioma:C.idioma,estrellas:est,texto:ta.value.trim(),comprador:!!get('identity',null),ts:Date.now(),url:location.host+location.pathname});
+    set('opino',Date.now());ta.value='';msg.textContent=u.opGracias};
+  const bo=document.createElement('button');bo.textContent=u.opBtn;bo.onclick=()=>op.scrollIntoView({behavior:'smooth'});tb.prepend(bo);
+  const bn=document.createElement('button');bn.id='pwa-av';
+  const b64=s=>{const p='='.repeat((4-s.length%4)%4),r=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))};
+  const kb=k=>btoa(String.fromCharCode(...new Uint8Array(k))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  const pushOk='PushManager' in window&&'serviceWorker' in navigator&&'Notification' in window;
+  if(pushOk||(ios&&!solo)){bn.textContent=get('avisos',0)&&pushOk&&Notification.permission==='granted'?u.avisosOk:u.avisos;tb.prepend(bn)}
+  bn.onclick=async()=>{
+    if(!pushOk){st.textContent=u.avisosIos;st.scrollIntoView({behavior:'smooth'});return}
+    const p=await Notification.requestPermission();if(p!=='granted'){st.textContent=u.avisosNo;return}
+    try{const reg=await navigator.serviceWorker.ready;const sub=(await reg.pushManager.getSubscription())||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)});
+      const ok=await mandar('/suscribir',{endpoint:sub.endpoint,p256dh:kb(sub.getKey('p256dh')),auth:kb(sub.getKey('auth')),app:id,familia:'casos',tienda:C.tienda,idioma:C.idioma,comprador:get('identity',null)||'',url:location.origin+location.pathname});
+      if(ok){set('avisos',1);bn.textContent=u.avisosOk;st.textContent=u.avisosOk}else st.textContent=u.error}
+    catch(e){st.textContent=u.avisosNo}};
   addEventListener('online',compras);addEventListener('offline',()=>st.textContent=u.offline);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)compras()});
   const linkAbre=new URLSearchParams(location.search).get('abrir');

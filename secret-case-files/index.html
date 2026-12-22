@@ -155,7 +155,7 @@ body{background:radial-gradient(90% 50% at 50% 0%,rgba(217,181,91,.10),transpare
 #ta .combo-fijo strong{font-size:.8rem;line-height:1.3}#ta .combo-fijo .btn{font-size:.8rem;padding:9px 12px;white-space:nowrap}
 #ta .otra-investigacion{border:1px solid var(--oro);border-radius:14px;padding:18px;display:grid;gap:12px;background:#292216;margin-top:18px}
 #ta img{content-visibility:visible}#ta .tapa img{min-width:60px;min-height:80px}
-</style>
+.grupo-casos{font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:22px 16px 8px;opacity:.85}.grupo-casos small{font-size:12px;padding:1px 8px;border-radius:10px;background:rgba(127,127,127,.2);margin-left:6px}</style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e0b08"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="pwa-casos.css"><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zlidqbfo2t");</script></head><body>
 <div id="ta"></div>
 <script>
@@ -303,11 +303,12 @@ function inicio() {
       <div class="prog">${fmt(U.progreso, {n, t})}<div class="barra"><i style="width:${Math.round(n / t * 100)}%"></i></div></div></header>
     <div class="hero">${D.portada ? `<img src="${D.portada}" alt="">` : ""}<div class="txt"><div class="kick">${esc(U.hero_kick)}</div><h1>${esc(U.hero_tit)}</h1>
       <p class="lead" style="color:var(--tinta);margin-top:6px">${esc(U.hero_sub)}</p></div></div>
-    <section class="carpetas">${D.casos.map(c => { const e = estadoDe(c.id); return `<button class="carpeta" data-caso="${c.id}">
+    ${[[U.por_resolver || ({"ar": "قضايا لم تُحل بعد", "bg": "Случаи за разрешаване", "cs": "Případy k vyřešení", "de": "Ungelöste Fälle", "el": "Υποθέσεις προς επίλυση", "en": "Cases to solve", "et": "Lahendamata juhtumid", "fi": "Ratkaisemattomat tapaukset", "fr": "Enquêtes à résoudre", "he": "תיקים לפענוח", "hr": "Slučajevi za riješiti", "hu": "Megoldásra váró ügyek", "it": "Casi da risolvere", "ja": "未解決の事件", "lt": "Neišspręstos bylos", "lv": "Neatrisinātās lietas", "nl": "Nog op te lossen", "no": "Saker å løse", "pl": "Sprawy do rozwiązania", "pt": "Casos por resolver", "ro": "Cazuri de rezolvat", "ru": "Нераскрытые дела", "sk": "Prípady na vyriešenie", "sl": "Primeri za rešiti", "sq": "Raste për t'u zgjidhur", "sr": "Slučajevi za rešavanje", "tr": "Çözülecek dosyalar"})[(document.documentElement.lang||"en").slice(0,2)] || "Cases to solve", D.casos.filter(c => estadoDe(c.id) !== "ok")], [U.estado_ok, D.casos.filter(c => estadoDe(c.id) === "ok")]].filter(g => g[1].length).map(g => `<h2 class="grupo-casos">${esc(g[0])} <small>${g[1].length}</small></h2>
+    <section class="carpetas">${g[1].map(c => { const e = estadoDe(c.id); return `<button class="carpeta" data-caso="${c.id}">
       ${e === "ok" ? `<span class="sello-ok">${esc(U.sello_resuelto)}</span>` : ""}
       <span class="tapa">${c.tapa ? `<img src="${c.tapa}" alt="" loading="lazy">` : ""}</span>
       <span><span class="num">${esc(U.expediente)} ${esc(c.numero)}</span><h3>${esc(c.nombre)}</h3><p>${esc(c.resumen)}</p>
-      <span class="estado ${e}">${esc(U["estado_" + e])}</span></span></button>` }).join("")}</section>
+      <span class="estado ${e}">${esc(U["estado_" + e])}</span></span></button>` }).join("")}</section>`).join("")}
     ${tengoHTML()}
     ${bonosHTML()}
     ${estanteHTML()}

@@ -29,7 +29,7 @@
     "change": "Muu e-post",
     "offline": "Oled võrguühenduseta. Varem avatu jääb kättesaadavaks.",
     "error": "Oste ei õnnestunud laadida. Proovi uuesti.",
-    "empty": "Oste veel ei leitud. Maksid just? Värskenda mõne minuti pärast.",
+    "empty": "Sinu põhimäng on siin juba avatud. Selle e-postiga lisasid ei leitud. Ostsid just mõne? Värskenda mõne minuti pärast.",
     "install": "Lisa avakuvale",
     "ios": "Puuduta jagamisikooni ja vali „Lisa avakuvale”.",
     "installOther": "Ava brauseri menüü ja vali „Installi rakendus” või „Lisa avakuvale”.",

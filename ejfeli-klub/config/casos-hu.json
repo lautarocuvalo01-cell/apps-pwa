@@ -31,7 +31,7 @@
     "change": "Másik e-mail-cím",
     "offline": "Nincs internet. A korábban megnyitott paklik elérhetők maradnak.",
     "error": "Nem sikerült betölteni a vásárlásokat. Próbáld újra.",
-    "empty": "Még nem találtunk vásárlást. Most fizettél? Frissítsd a vásárlásokat pár perc múlva.",
+    "empty": "Az alapjátékod itt már nyitva van. Ehhez az e-mail-címhez nem találtunk kiegészítőt. Most vettél egyet? Frissíts pár perc múlva.",
     "install": "Hozzáadás a kezdőképernyőhöz",
     "ios": "Koppints a megosztás ikonra, és válaszd a „Főképernyőhöz adás” lehetőséget.",
     "installOther": "Nyisd meg a böngésző menüjét, és válaszd az „Alkalmazás telepítése” vagy „Hozzáadás a kezdőképernyőhöz” pontot.",

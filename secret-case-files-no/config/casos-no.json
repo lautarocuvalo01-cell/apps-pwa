@@ -25,7 +25,7 @@
     "change": "Annen e-post",
     "offline": "Du er frakoblet. Sett du har åpnet før, er fortsatt her.",
     "error": "Vi fikk ikke hentet kjøpene dine. Prøv igjen.",
-    "empty": "Ingen kjøp funnet ennå. Har du nettopp betalt? Oppdater kjøpene om noen minutter.",
+    "empty": "Grunnspillet ditt er allerede åpent her. Vi fant ingen tillegg på denne e-postadressen. Nettopp kjøpt et? Oppdater om noen minutter.",
     "install": "Legg til på startskjermen",
     "ios": "Trykk på del-ikonet og velg «Legg til på Hjem-skjerm».",
     "installOther": "Åpne nettlesermenyen og velg «Installer app» eller «Legg til på startskjermen».",

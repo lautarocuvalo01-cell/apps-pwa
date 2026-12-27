@@ -31,7 +31,7 @@
     "change": "Drugi e-mail",
     "offline": "Nisi na mreži. Ranije otvoreno ostaje dostupno.",
     "error": "Kupnje se nisu mogle učitati. Pokušaj ponovno.",
-    "empty": "Još nema pronađenih kupnji. Upravo si platio? Osvježi za nekoliko minuta.",
+    "empty": "Tvoja osnovna igra već je otvorena ovdje. Nismo pronašli dodatke za ovaj e-mail. Dodatak je kupljen maloprije? Osvježi za nekoliko minuta.",
     "install": "Dodaj na početni zaslon",
     "ios": "Dodirni ikonu dijeljenja i odaberi „Dodaj na početni zaslon”.",
     "installOther": "Otvori izbornik preglednika i odaberi „Instaliraj aplikaciju” ili „Dodaj na početni zaslon”.",

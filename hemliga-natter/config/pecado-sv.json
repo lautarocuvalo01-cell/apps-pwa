@@ -139,7 +139,7 @@
     "change": "Annan e-post",
     "offline": "Du är offline. Lekar du har öppnat tidigare finns kvar.",
     "error": "Vi kunde inte hämta dina köp. Försök igen.",
-    "empty": "Inga köp hittades ännu. Har du nyss betalat? Uppdatera dina köp om några minuter.",
+    "empty": "Ditt grundspel är redan öppet här. Vi hittade inga tillägg på den här e-postadressen. Nyss köpt ett? Uppdatera om några minuter.",
     "pending": "Kommer snart",
     "buy": "Lås upp",
     "open": "Spela",

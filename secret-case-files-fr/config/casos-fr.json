@@ -28,7 +28,7 @@
     "change": "Autre e-mail",
     "offline": "Tu es hors ligne. Les jeux déjà ouverts restent disponibles.",
     "error": "Impossible de charger tes achats. Réessaie.",
-    "empty": "Aucun achat trouvé pour l’instant. Tu viens de payer ? Actualise tes achats dans quelques minutes.",
+    "empty": "Ton jeu principal est déjà ouvert ici. Aucun extra trouvé avec cet e-mail. Tu viens d’en acheter un ? Actualise dans quelques minutes.",
     "install": "Ajouter à l’écran d’accueil",
     "ios": "Touche l’icône de partage puis « Sur l’écran d’accueil ».",
     "installOther": "Ouvre le menu du navigateur et choisis « Installer l’application » ou « Ajouter à l’écran d’accueil ».",

@@ -31,7 +31,7 @@
     "change": "Toinen sähköposti",
     "offline": "Olet offline-tilassa. Aiemmin avatut pakat ovat yhä käytössä.",
     "error": "Ostoksia ei saatu ladattua. Yritä uudelleen.",
-    "empty": "Ostoksia ei vielä löytynyt. Maksoitko juuri? Päivitä ostokset parin minuutin päästä.",
+    "empty": "Peruspelisi on jo auki täällä. Tällä sähköpostilla ei löytynyt lisäosia. Ostitko juuri sellaisen? Päivitä parin minuutin päästä.",
     "install": "Lisää kotivalikkoon",
     "ios": "Napauta jakokuvaketta ja valitse ”Lisää Koti-valikkoon”.",
     "installOther": "Avaa selaimen valikko ja valitse ”Asenna sovellus” tai ”Lisää aloitusnäytölle”.",

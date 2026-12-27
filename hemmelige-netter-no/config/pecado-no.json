@@ -139,7 +139,7 @@
     "change": "Annen e-post",
     "offline": "Du er frakoblet. Sett du har åpnet før, er fortsatt her.",
     "error": "Vi fikk ikke hentet kjøpene dine. Prøv igjen.",
-    "empty": "Ingen kjøp funnet ennå. Har du nettopp betalt? Oppdater kjøpene om noen minutter.",
+    "empty": "Grunnspillet ditt er allerede åpent her. Vi fant ingen tillegg på denne e-postadressen. Nettopp kjøpt et? Oppdater om noen minutter.",
     "pending": "Kommer snart",
     "buy": "Lås opp",
     "open": "Spill",

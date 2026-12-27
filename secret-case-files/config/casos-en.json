@@ -31,7 +31,7 @@
     "change": "Use another email",
     "offline": "You're offline. Sets you opened before are still here.",
     "error": "We couldn't load your purchases. Please try again.",
-    "empty": "No purchases found yet. Just paid? Refresh your purchases in a few minutes.",
+    "empty": "Your main game is already open here. We didn't find any extras under this email. Just bought one? Tap refresh in a few minutes.",
     "install": "Add to home screen",
     "ios": "Tap the share icon and choose ‘Add to Home Screen’.",
     "installOther": "Open the browser menu and choose ‘Install app’ or ‘Add to Home screen’.",

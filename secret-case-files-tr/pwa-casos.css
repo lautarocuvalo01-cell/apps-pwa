@@ -16,3 +16,11 @@
 #pwa-op textarea{border-radius:10px;border:1px solid #8b7251;background:#1d1712;color:#fff;padding:12px;font:1rem system-ui,sans-serif;resize:vertical}
 .pwa-op-env{min-height:50px;border-radius:12px;border:0;background:linear-gradient(180deg,#f0d28e,#c99a44);color:#2a1a08;font:700 1rem system-ui,sans-serif;cursor:pointer}
 .pwa-op-msg:empty{display:none}#pwa-av{color:#f0d28e!important}
+
+/* opinion 27/12 */
+.pwa-asp{display:flex;align-items:center;justify-content:space-between;gap:10px}.pwa-asp i{display:flex;gap:4px;font-style:normal;flex:none}.pwa-asp button{background:none;border:1px solid transparent;border-radius:12px;font-size:1.5rem;min-width:44px;min-height:44px;opacity:.5;cursor:pointer}.pwa-asp button.on{opacity:1;border-color:#c9a96a;background:rgba(201,169,106,.18)}
+.pwa-falta{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.pwa-falta input{width:22px;height:22px;flex:none;accent-color:#c99a44}
+#pwa-pop{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto}
+#pwa-pop .pwa-op{width:100%;max-width:420px;margin:auto;padding:20px 16px;border:1px solid rgba(201,169,106,.5);border-radius:16px;background:#17110d;color:#efe6d6;font-family:system-ui,sans-serif;display:grid;gap:10px;box-sizing:border-box}
+#pwa-pop h2{margin:0;font:700 1.35rem Georgia,serif;color:#e3c27a}#pwa-pop p{margin:0;line-height:1.45}#pwa-pop textarea{border-radius:10px;border:1px solid #8b7251;background:#1d1712;color:#fff;padding:12px;font:1rem system-ui,sans-serif;width:100%;box-sizing:border-box}
+.pwa-luego{background:none;border:0;color:#cdbb9a;min-height:44px;font:1rem system-ui,sans-serif;cursor:pointer;text-decoration:underline}

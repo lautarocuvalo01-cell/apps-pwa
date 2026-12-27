@@ -1,169 +1,174 @@
 {
- "id": "pecado-hu",
- "tienda": "titkos-ejszakak",
- "marca": "Titkos Éjszakák",
- "idioma": "hu",
- "locale": "hu-HU",
- "sal": "pecado-hu-pwa-v1-public-salt",
- "colores": {
-  "mesa": "#0f0a0c",
-  "mesa-2": "#1c1014",
-  "oro": "#d8b670"
- },
- "contenido": "content/hu.json",
- "mazos": [
-  {
-   "id": "bf-dic",
-   "nombre": "Minden feloldva",
-   "precio": "7 990 Ft",
-   "tachado": "35 190 Ft",
-   "link_pago": "https://buy.stripe.com/8x28wOfCu7G6eKlgYkc7v3e",
-   "incluye": [
-    "kegel",
-    "noches52",
-    "mensajes",
-    "cupones",
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "id": "pecado-hu",
+  "tienda": "titkos-ejszakak",
+  "marca": "Titkos Éjszakák",
+  "idioma": "hu",
+  "locale": "hu-HU",
+  "sal": "pecado-hu-pwa-v1-public-salt",
+  "colores": {
+    "mesa": "#0f0a0c",
+    "mesa-2": "#1c1014",
+    "oro": "#d8b670"
   },
-  {
-   "id": "kegel",
-   "tipo": "programa",
-   "nombre": "Teljes Kontroll",
-   "lema": "Kegel férfiaknak: 21 nap a hosszabb kitartásért",
-   "precio": "3 090 Ft",
-   "tachado": "13 990 Ft",
-   "link_pago": "https://buy.stripe.com/14AbJ0fCue4ugSt8rOc7v3f",
-   "contenido": "content/kegel.json",
-   "mock": "assets/mock-kegel.jpg"
+  "contenido": "content/hu.json",
+  "mazos": [
+    {
+      "id": "bf-dic",
+      "nombre": "Minden feloldva",
+      "precio": "7 990 Ft",
+      "tachado": "35 190 Ft",
+      "link_pago": "https://buy.stripe.com/8x28wOfCu7G6eKlgYkc7v3e",
+      "incluye": [
+        "kegel",
+        "noches52",
+        "mensajes",
+        "cupones",
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    },
+    {
+      "id": "kegel",
+      "tipo": "programa",
+      "nombre": "Teljes Kontroll",
+      "lema": "Kegel férfiaknak: 21 nap a hosszabb kitartásért",
+      "precio": "3 090 Ft",
+      "tachado": "13 990 Ft",
+      "link_pago": "https://buy.stripe.com/14AbJ0fCue4ugSt8rOc7v3f",
+      "contenido": "content/kegel.json",
+      "mock": "assets/mock-kegel.jpg"
+    },
+    {
+      "id": "noches52",
+      "tipo": "calendario",
+      "nombre": "52 titkos éjszaka",
+      "lema": "Egy év, ami a tiétek",
+      "n_txt": "52 randevú",
+      "precio": "9 890 Ft",
+      "tachado": "42 990 Ft",
+      "link_pago": "https://buy.stripe.com/4gM8wO1LEaSieKlazWc7v3g",
+      "contenido": "content/noches52.json",
+      "mock": "assets/mock-noches52.jpg"
+    },
+    {
+      "id": "mensajes",
+      "tipo": "mensajes",
+      "nombre": "Hét forró nap",
+      "lema": "A vágy az érintés előtt kezdődik",
+      "n_txt": "20 üzenet",
+      "precio": "2 690 Ft",
+      "tachado": "12 490 Ft",
+      "link_pago": "https://buy.stripe.com/7sY7sK1LEe4ufOpdM8c7v3h",
+      "contenido": "content/mensajes.json",
+      "mock": "assets/mock-mensajes.jpg"
+    },
+    {
+      "id": "cupones",
+      "tipo": "cupones",
+      "nombre": "Szerelemkuponok",
+      "lema": "24 kupon, amit együtt válthattok be",
+      "n_txt": "24 kupon",
+      "precio": "2 690 Ft",
+      "tachado": "12 490 Ft",
+      "link_pago": "https://buy.stripe.com/14AaEWfCugcC0TvbE0c7v3i",
+      "contenido": "content/cupones.json",
+      "mock": "assets/mock-cupones.jpg"
+    },
+    {
+      "id": "secretos",
+      "nombre": "10 000 titok",
+      "precio": "3 090 Ft",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/7sYbJ0eyq8Ka1Xz4byc7w0F",
+      "mock": "assets/mock-secretos.jpg"
+    },
+    {
+      "id": "sincensura",
+      "nombre": "Cenzúrázatlan mód",
+      "precio": "3 190 Ft",
+      "tachado": "5 090 Ft",
+      "off": 20,
+      "link_pago": "https://buy.stripe.com/5kQbJ00HA0dEgSteQcc7v3j",
+      "mock": "assets/mock-sincensura.jpg"
+    },
+    {
+      "id": "afterdark",
+      "nombre": "Lámpaoltás pakli",
+      "precio": "3 090 Ft",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/8x29AS1LE2lM1Xz0Zmc7w0G",
+      "mock": "assets/mock-afterdark.jpg"
+    },
+    {
+      "id": "sinlimites",
+      "nombre": "Határtalan pakli",
+      "precio": "2 890 Ft",
+      "tachado": "3 590 Ft",
+      "off": 19,
+      "link_pago": "https://buy.stripe.com/bJe7sKaia0dEfOp23qc7u0P",
+      "mock": "assets/mock-sinlimites.jpg"
+    },
+    {
+      "id": "todo",
+      "nombre": "Mind a 4 pakli egyben",
+      "precio": "9 990 Ft",
+      "tachado": "11 760 Ft",
+      "off": 15,
+      "link_pago": "https://buy.stripe.com/8x214meyq1hIgSt9vSc7u0Q",
+      "incluye": [
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    }
+  ],
+  "ui": {
+    "emailTitle": "Add meg az e-mail-címed",
+    "emailSub": "A vásárláskor megadott címet használd. A megvett paklik maguktól megnyílnak.",
+    "emailLabel": "E-mail-cím",
+    "continue": "Pakliim megnyitása",
+    "privacy": "Ezen az eszközön csak egy ellenőrző kódot tárolunk. Az e-mail-címedet nem küldjük el sehova.",
+    "refresh": "Vásárlások frissítése",
+    "change": "Másik e-mail-cím",
+    "offline": "Nincs internet. A korábban megnyitott paklik elérhetők maradnak.",
+    "error": "Nem sikerült betölteni a vásárlásokat. Próbáld újra.",
+    "empty": "Még nem találtunk vásárlást. Most fizettél? Frissítsd a vásárlásokat pár perc múlva.",
+    "pending": "Hamarosan",
+    "buy": "Feloldás",
+    "open": "Játék",
+    "shelf": "Extra paklik kettőtöknek",
+    "library": "A könyvtáratok",
+    "install": "Hozzáadás a kezdőképernyőhöz",
+    "ios": "Koppints a megosztás ikonra, és válaszd a „Főképernyőhöz adás” lehetőséget.",
+    "installOther": "Nyisd meg a böngésző menüjét, és válaszd az „Alkalmazás telepítése” vagy „Hozzáadás a kezdőképernyőhöz” pontot.",
+    "close": "Bezárás",
+    "offer": "Csak nektek",
+    "programa": "Vezetett program",
+    "incluye": "Tartalmazza"
   },
-  {
-   "id": "noches52",
-   "tipo": "calendario",
-   "nombre": "52 titkos éjszaka",
-   "lema": "Egy év, ami a tiétek",
-   "n_txt": "52 randevú",
-   "precio": "9 890 Ft",
-   "tachado": "42 990 Ft",
-   "link_pago": "https://buy.stripe.com/4gM8wO1LEaSieKlazWc7v3g",
-   "contenido": "content/noches52.json",
-   "mock": "assets/mock-noches52.jpg"
-  },
-  {
-   "id": "mensajes",
-   "tipo": "mensajes",
-   "nombre": "Hét forró nap",
-   "lema": "A vágy az érintés előtt kezdődik",
-   "n_txt": "20 üzenet",
-   "precio": "2 690 Ft",
-   "tachado": "12 490 Ft",
-   "link_pago": "https://buy.stripe.com/7sY7sK1LEe4ufOpdM8c7v3h",
-   "contenido": "content/mensajes.json",
-   "mock": "assets/mock-mensajes.jpg"
-  },
-  {
-   "id": "cupones",
-   "tipo": "cupones",
-   "nombre": "Szerelemkuponok",
-   "lema": "24 kupon, amit együtt válthattok be",
-   "n_txt": "24 kupon",
-   "precio": "2 690 Ft",
-   "tachado": "12 490 Ft",
-   "link_pago": "https://buy.stripe.com/14AaEWfCugcC0TvbE0c7v3i",
-   "contenido": "content/cupones.json",
-   "mock": "assets/mock-cupones.jpg"
-  },
-  {
-   "id": "secretos",
-   "nombre": "10 000 titok",
-   "precio": "3 090 Ft",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/7sYbJ0eyq8Ka1Xz4byc7w0F",
-   "mock": "assets/mock-secretos.jpg"
-  },
-  {
-   "id": "sincensura",
-   "nombre": "Cenzúrázatlan mód",
-   "precio": "3 190 Ft",
-   "tachado": "5 090 Ft",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/5kQbJ00HA0dEgSteQcc7v3j",
-   "mock": "assets/mock-sincensura.jpg"
-  },
-  {
-   "id": "afterdark",
-   "nombre": "Lámpaoltás pakli",
-   "precio": "3 090 Ft",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/8x29AS1LE2lM1Xz0Zmc7w0G",
-   "mock": "assets/mock-afterdark.jpg"
-  },
-  {
-   "id": "sinlimites",
-   "nombre": "Határtalan pakli",
-   "precio": "2 890 Ft",
-   "tachado": "3 590 Ft",
-   "off": 19,
-   "link_pago": "https://buy.stripe.com/bJe7sKaia0dEfOp23qc7u0P",
-   "mock": "assets/mock-sinlimites.jpg"
-  },
-  {
-   "id": "todo",
-   "nombre": "Mind a 4 pakli egyben",
-   "precio": "9 990 Ft",
-   "tachado": "11 760 Ft",
-   "off": 15,
-   "link_pago": "https://buy.stripe.com/8x214meyq1hIgSt9vSc7u0Q",
-   "incluye": [
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "fans": {
+    "avisos": "🔔 Értesítések bekapcsolása",
+    "avisosOk": "Az értesítések bekapcsolva. Szólunk, ha új kártyák érkeznek.",
+    "avisosNo": "Az értesítések le vannak tiltva. A telefon beállításaiban engedélyezheted őket.",
+    "avisosIos": "iPhone-on: először koppints a Megosztás → Főképernyőhöz adás lehetőségre, onnan nyisd meg az appot, és koppints újra erre a gombra.",
+    "opBtn": "⭐ Értékeld az appot",
+    "opTit": "Milyenek az estéitek?",
+    "opSub": "A véleményetek segít, hogy a következő paklik még jobbak legyenek.",
+    "opPh": "Mi tetszett? Min javítanál?",
+    "opEnviar": "Küldés",
+    "opGracias": "Köszönjük! Minden üzenetet elolvasunk.",
+    "opElegi": "Válassz 1–5 csillagot.",
+    "opA1": "Megjelenés",
+    "opA2": "Könnyű használat",
+    "opA3": "A kártyák",
+    "opFalta": "Hiányzik valami, amit megvettem, vagy nem nyílik meg",
+    "opLuego": "Most nem"
   }
- ],
- "ui": {
-  "emailTitle": "Add meg az e-mail-címed",
-  "emailSub": "A vásárláskor megadott címet használd. A megvett paklik maguktól megnyílnak.",
-  "emailLabel": "E-mail-cím",
-  "continue": "Pakliim megnyitása",
-  "privacy": "Ezen az eszközön csak egy ellenőrző kódot tárolunk. Az e-mail-címedet nem küldjük el sehova.",
-  "refresh": "Vásárlások frissítése",
-  "change": "Másik e-mail-cím",
-  "offline": "Nincs internet. A korábban megnyitott paklik elérhetők maradnak.",
-  "error": "Nem sikerült betölteni a vásárlásokat. Próbáld újra.",
-  "empty": "Még nem találtunk vásárlást. Most fizettél? Frissítsd a vásárlásokat pár perc múlva.",
-  "pending": "Hamarosan",
-  "buy": "Feloldás",
-  "open": "Játék",
-  "shelf": "Extra paklik kettőtöknek",
-  "library": "A könyvtáratok",
-  "install": "Hozzáadás a kezdőképernyőhöz",
-  "ios": "Koppints a megosztás ikonra, és válaszd a „Főképernyőhöz adás” lehetőséget.",
-  "installOther": "Nyisd meg a böngésző menüjét, és válaszd az „Alkalmazás telepítése” vagy „Hozzáadás a kezdőképernyőhöz” pontot.",
-  "close": "Bezárás",
-  "offer": "Csak nektek",
-  "programa": "Vezetett program",
-  "incluye": "Tartalmazza"
- },
- "fans": {
-  "avisos": "🔔 Értesítések bekapcsolása",
-  "avisosOk": "Az értesítések bekapcsolva. Szólunk, ha új kártyák érkeznek.",
-  "avisosNo": "Az értesítések le vannak tiltva. A telefon beállításaiban engedélyezheted őket.",
-  "avisosIos": "iPhone-on: először koppints a Megosztás → Főképernyőhöz adás lehetőségre, onnan nyisd meg az appot, és koppints újra erre a gombra.",
-  "opBtn": "⭐ Értékeld az appot",
-  "opTit": "Milyenek az estéitek?",
-  "opSub": "A véleményetek segít, hogy a következő paklik még jobbak legyenek.",
-  "opPh": "Mi tetszett? Min javítanál?",
-  "opEnviar": "Küldés",
-  "opGracias": "Köszönjük! Minden üzenetet elolvasunk.",
-  "opElegi": "Válassz 1–5 csillagot."
- }
 }

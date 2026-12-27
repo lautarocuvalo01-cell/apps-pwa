@@ -1,169 +1,174 @@
 {
- "id": "pecado-sr",
- "tienda": "tajne-noci-srb",
- "marca": "Tajne Noći",
- "idioma": "sr",
- "locale": "sr-Latn-RS",
- "sal": "pecado-sr-pwa-v1-public-salt",
- "colores": {
-  "mesa": "#0f0a0c",
-  "mesa-2": "#1c1014",
-  "oro": "#d8b670"
- },
- "contenido": "content/sr.json",
- "mazos": [
-  {
-   "id": "bf-dic",
-   "nombre": "Sve otključano",
-   "precio": "2.390 RSD",
-   "tachado": "9.090 RSD",
-   "link_pago": "https://buy.stripe.com/6oUcN40HAd0qcCdgYkc7w08",
-   "incluye": [
-    "kegel",
-    "noches52",
-    "mensajes",
-    "cupones",
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "id": "pecado-sr",
+  "tienda": "tajne-noci-srb",
+  "marca": "Tajne Noći",
+  "idioma": "sr",
+  "locale": "sr-Latn-RS",
+  "sal": "pecado-sr-pwa-v1-public-salt",
+  "colores": {
+    "mesa": "#0f0a0c",
+    "mesa-2": "#1c1014",
+    "oro": "#d8b670"
   },
-  {
-   "id": "kegel",
-   "tipo": "programa",
-   "nombre": "Potpuna Kontrola",
-   "lema": "Kegel za muškarce: 21 dan da izdržiš duže",
-   "precio": "890 RSD",
-   "tachado": "4.190 RSD",
-   "link_pago": "https://buy.stripe.com/00weVcdum2lMby98rOc7w09",
-   "contenido": "content/kegel.json",
-   "mock": "assets/mock-kegel.jpg"
+  "contenido": "content/sr.json",
+  "mazos": [
+    {
+      "id": "bf-dic",
+      "nombre": "Sve otključano",
+      "precio": "2.390 RSD",
+      "tachado": "9.090 RSD",
+      "link_pago": "https://buy.stripe.com/6oUcN40HAd0qcCdgYkc7w08",
+      "incluye": [
+        "kegel",
+        "noches52",
+        "mensajes",
+        "cupones",
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    },
+    {
+      "id": "kegel",
+      "tipo": "programa",
+      "nombre": "Potpuna Kontrola",
+      "lema": "Kegel za muškarce: 21 dan da izdržiš duže",
+      "precio": "890 RSD",
+      "tachado": "4.190 RSD",
+      "link_pago": "https://buy.stripe.com/00weVcdum2lMby98rOc7w09",
+      "contenido": "content/kegel.json",
+      "mock": "assets/mock-kegel.jpg"
+    },
+    {
+      "id": "noches52",
+      "tipo": "calendario",
+      "nombre": "52 tajne noći",
+      "lema": "Godina samo vaša",
+      "n_txt": "52 sastanaka",
+      "precio": "1.890 RSD",
+      "tachado": "8.690 RSD",
+      "link_pago": "https://buy.stripe.com/9B63cubme6C2eKlazWc7w0a",
+      "contenido": "content/noches52.json",
+      "mock": "assets/mock-noches52.jpg"
+    },
+    {
+      "id": "mensajes",
+      "tipo": "mensajes",
+      "nombre": "Vruće poruke",
+      "lema": "Želja počinje već ujutru",
+      "n_txt": "26 poruka",
+      "precio": "890 RSD",
+      "tachado": "4.190 RSD",
+      "link_pago": "https://buy.stripe.com/aFa3cueyq6C245HcI4c7w0b",
+      "contenido": "content/mensajes.json",
+      "mock": "assets/mock-mensajes.jpg"
+    },
+    {
+      "id": "cupones",
+      "tipo": "cupones",
+      "nombre": "Kuponi ljubavi",
+      "lema": "24 kupona za iskoristiti u dvoje",
+      "n_txt": "24 kupona",
+      "precio": "890 RSD",
+      "tachado": "4.190 RSD",
+      "link_pago": "https://buy.stripe.com/fZu3cu4XQ2lM0TvbE0c7w0c",
+      "contenido": "content/cupones.json",
+      "mock": "assets/mock-cupones.jpg"
+    },
+    {
+      "id": "secretos",
+      "nombre": "10.000 tajni",
+      "precio": "890 RSD",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/9B628qbme4tUby94byc7w0V",
+      "mock": "assets/mock-secretos.jpg"
+    },
+    {
+      "id": "sincensura",
+      "nombre": "Režim bez cenzure",
+      "precio": "790 RSD",
+      "tachado": "1.390 RSD",
+      "off": 22,
+      "link_pago": "https://buy.stripe.com/28EbJ0bme9Oe1Xz37uc7w0d",
+      "mock": "assets/mock-sincensura.jpg"
+    },
+    {
+      "id": "afterdark",
+      "nombre": "Špil Ugašeno svetlo",
+      "precio": "890 RSD",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/dRm28q0HAf8y59LfUgc7w0W",
+      "mock": "assets/mock-afterdark.jpg"
+    },
+    {
+      "id": "sinlimites",
+      "nombre": "Špil Bez granica",
+      "precio": "790 RSD",
+      "tachado": "990 RSD",
+      "off": 20,
+      "link_pago": "https://buy.stripe.com/5kQaEWaia3pQ6dPazWc7u1K",
+      "mock": "assets/mock-sinlimites.jpg"
+    },
+    {
+      "id": "todo",
+      "nombre": "Sva 4 špila zajedno",
+      "precio": "2.590 RSD",
+      "tachado": "3.060 RSD",
+      "off": 15,
+      "link_pago": "https://buy.stripe.com/28E8wOcqie4ufOpfUgc7u1L",
+      "incluye": [
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    }
+  ],
+  "ui": {
+    "emailTitle": "Upiši svoj imejl",
+    "emailSub": "Koristi imejl sa kupovine. Kupljeni špilovi se otvaraju sami.",
+    "emailLabel": "Imejl",
+    "continue": "Otvori moje špilove",
+    "privacy": "Na ovom uređaju čuvamo samo kontrolni kod. Tvoj imejl se nikud ne šalje.",
+    "refresh": "Osveži kupovine",
+    "change": "Drugi imejl",
+    "offline": "Nisi na mreži. Ranije otvoreni špilovi su i dalje tu.",
+    "error": "Kupovine nisu mogle da se učitaju. Pokušaj ponovo.",
+    "empty": "Još nismo pronašli kupovinu. Upravo si platio? Osveži kupovine za nekoliko minuta.",
+    "pending": "Uskoro",
+    "buy": "Otključaj",
+    "open": "Igraj",
+    "shelf": "Dodatni špilovi za vas dvoje",
+    "library": "Vaša biblioteka",
+    "install": "Dodaj na početni ekran",
+    "ios": "Dodirni ikonu za deljenje i izaberi „Dodaj na početni ekran”.",
+    "installOther": "Otvori meni pregledača i izaberi „Instaliraj aplikaciju” ili „Dodaj na početni ekran”.",
+    "close": "Zatvori",
+    "offer": "Samo za vas",
+    "programa": "Vođeni program",
+    "incluye": "Sadrži"
   },
-  {
-   "id": "noches52",
-   "tipo": "calendario",
-   "nombre": "52 tajne noći",
-   "lema": "Godina samo vaša",
-   "n_txt": "52 sastanaka",
-   "precio": "1.890 RSD",
-   "tachado": "8.690 RSD",
-   "link_pago": "https://buy.stripe.com/9B63cubme6C2eKlazWc7w0a",
-   "contenido": "content/noches52.json",
-   "mock": "assets/mock-noches52.jpg"
-  },
-  {
-   "id": "mensajes",
-   "tipo": "mensajes",
-   "nombre": "Vruće poruke",
-   "lema": "Želja počinje već ujutru",
-   "n_txt": "26 poruka",
-   "precio": "890 RSD",
-   "tachado": "4.190 RSD",
-   "link_pago": "https://buy.stripe.com/aFa3cueyq6C245HcI4c7w0b",
-   "contenido": "content/mensajes.json",
-   "mock": "assets/mock-mensajes.jpg"
-  },
-  {
-   "id": "cupones",
-   "tipo": "cupones",
-   "nombre": "Kuponi ljubavi",
-   "lema": "24 kupona za iskoristiti u dvoje",
-   "n_txt": "24 kupona",
-   "precio": "890 RSD",
-   "tachado": "4.190 RSD",
-   "link_pago": "https://buy.stripe.com/fZu3cu4XQ2lM0TvbE0c7w0c",
-   "contenido": "content/cupones.json",
-   "mock": "assets/mock-cupones.jpg"
-  },
-  {
-   "id": "secretos",
-   "nombre": "10.000 tajni",
-   "precio": "890 RSD",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/9B628qbme4tUby94byc7w0V",
-   "mock": "assets/mock-secretos.jpg"
-  },
-  {
-   "id": "sincensura",
-   "nombre": "Režim bez cenzure",
-   "precio": "790 RSD",
-   "tachado": "1.390 RSD",
-   "off": 22,
-   "link_pago": "https://buy.stripe.com/28EbJ0bme9Oe1Xz37uc7w0d",
-   "mock": "assets/mock-sincensura.jpg"
-  },
-  {
-   "id": "afterdark",
-   "nombre": "Špil Ugašeno svetlo",
-   "precio": "890 RSD",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/dRm28q0HAf8y59LfUgc7w0W",
-   "mock": "assets/mock-afterdark.jpg"
-  },
-  {
-   "id": "sinlimites",
-   "nombre": "Špil Bez granica",
-   "precio": "790 RSD",
-   "tachado": "990 RSD",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/5kQaEWaia3pQ6dPazWc7u1K",
-   "mock": "assets/mock-sinlimites.jpg"
-  },
-  {
-   "id": "todo",
-   "nombre": "Sva 4 špila zajedno",
-   "precio": "2.590 RSD",
-   "tachado": "3.060 RSD",
-   "off": 15,
-   "link_pago": "https://buy.stripe.com/28E8wOcqie4ufOpfUgc7u1L",
-   "incluye": [
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "fans": {
+    "avisos": "🔔 Uključi obaveštenja",
+    "avisosOk": "Obaveštenja su uključena. Javićemo vam kad stignu nove karte.",
+    "avisosNo": "Obaveštenja su blokirana. Možeš ih dozvoliti u podešavanjima telefona.",
+    "avisosIos": "Na iPhone-u: prvo dodirni Deli → Dodaj na početni ekran, otvori aplikaciju odatle i ponovo dodirni ovo dugme.",
+    "opBtn": "⭐ Oceni aplikaciju",
+    "opTit": "Kako vam prolaze večeri?",
+    "opSub": "Vaše mišljenje nam pomaže da sledeće špilove napravimo još boljim.",
+    "opPh": "Šta ti se dopalo? Šta bi poboljšao/la?",
+    "opEnviar": "Pošalji",
+    "opGracias": "Hvala! Čitamo svaku poruku.",
+    "opElegi": "Izaberi od 1 do 5 zvezdica.",
+    "opA1": "Izgled",
+    "opA2": "Lakoća korišćenja",
+    "opA3": "Karte",
+    "opFalta": "Nedostaje nešto što sam kupio/la ili se ne otvara",
+    "opLuego": "Ne sada"
   }
- ],
- "ui": {
-  "emailTitle": "Upiši svoj imejl",
-  "emailSub": "Koristi imejl sa kupovine. Kupljeni špilovi se otvaraju sami.",
-  "emailLabel": "Imejl",
-  "continue": "Otvori moje špilove",
-  "privacy": "Na ovom uređaju čuvamo samo kontrolni kod. Tvoj imejl se nikud ne šalje.",
-  "refresh": "Osveži kupovine",
-  "change": "Drugi imejl",
-  "offline": "Nisi na mreži. Ranije otvoreni špilovi su i dalje tu.",
-  "error": "Kupovine nisu mogle da se učitaju. Pokušaj ponovo.",
-  "empty": "Još nismo pronašli kupovinu. Upravo si platio? Osveži kupovine za nekoliko minuta.",
-  "pending": "Uskoro",
-  "buy": "Otključaj",
-  "open": "Igraj",
-  "shelf": "Dodatni špilovi za vas dvoje",
-  "library": "Vaša biblioteka",
-  "install": "Dodaj na početni ekran",
-  "ios": "Dodirni ikonu za deljenje i izaberi „Dodaj na početni ekran”.",
-  "installOther": "Otvori meni pregledača i izaberi „Instaliraj aplikaciju” ili „Dodaj na početni ekran”.",
-  "close": "Zatvori",
-  "offer": "Samo za vas",
-  "programa": "Vođeni program",
-  "incluye": "Sadrži"
- },
- "fans": {
-  "avisos": "🔔 Uključi obaveštenja",
-  "avisosOk": "Obaveštenja su uključena. Javićemo vam kad stignu nove karte.",
-  "avisosNo": "Obaveštenja su blokirana. Možeš ih dozvoliti u podešavanjima telefona.",
-  "avisosIos": "Na iPhone-u: prvo dodirni Deli → Dodaj na početni ekran, otvori aplikaciju odatle i ponovo dodirni ovo dugme.",
-  "opBtn": "⭐ Oceni aplikaciju",
-  "opTit": "Kako vam prolaze večeri?",
-  "opSub": "Vaše mišljenje nam pomaže da sledeće špilove napravimo još boljim.",
-  "opPh": "Šta ti se dopalo? Šta bi poboljšao/la?",
-  "opEnviar": "Pošalji",
-  "opGracias": "Hvala! Čitamo svaku poruku.",
-  "opElegi": "Izaberi od 1 do 5 zvezdica."
- }
 }

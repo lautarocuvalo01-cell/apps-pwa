@@ -1,169 +1,174 @@
 {
- "id": "pecado-cz",
- "tienda": "tajne-noci",
- "marca": "Tajné noci",
- "idioma": "cz",
- "locale": "cs-CZ",
- "sal": "pecado-cz-pwa-v1-public-salt",
- "colores": {
-  "mesa": "#0f0a0c",
-  "mesa-2": "#1c1014",
-  "oro": "#d8b670"
- },
- "contenido": "content/cz.json",
- "mazos": [
-  {
-   "id": "bf-dic",
-   "nombre": "Všechno odemčené",
-   "precio": "499 Kč",
-   "tachado": "2 379 Kč",
-   "link_pago": "https://buy.stripe.com/3cI3cu61UbWmeKl7nKc7v34",
-   "incluye": [
-    "kegel",
-    "noches52",
-    "mensajes",
-    "cupones",
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "id": "pecado-cz",
+  "tienda": "tajne-noci",
+  "marca": "Tajné noci",
+  "idioma": "cz",
+  "locale": "cs-CZ",
+  "sal": "pecado-cz-pwa-v1-public-salt",
+  "colores": {
+    "mesa": "#0f0a0c",
+    "mesa-2": "#1c1014",
+    "oro": "#d8b670"
   },
-  {
-   "id": "kegel",
-   "tipo": "programa",
-   "nombre": "Plná Kontrola",
-   "lema": "Kegelovy cviky pro muže: 21 dní k delší výdrži",
-   "precio": "189 Kč",
-   "tachado": "869 Kč",
-   "link_pago": "https://buy.stripe.com/00wcN4fCu6C27hTbE0c7v35",
-   "contenido": "content/kegel.json",
-   "mock": "assets/mock-kegel.jpg"
+  "contenido": "content/cz.json",
+  "mazos": [
+    {
+      "id": "bf-dic",
+      "nombre": "Všechno odemčené",
+      "precio": "499 Kč",
+      "tachado": "2 379 Kč",
+      "link_pago": "https://buy.stripe.com/3cI3cu61UbWmeKl7nKc7v34",
+      "incluye": [
+        "kegel",
+        "noches52",
+        "mensajes",
+        "cupones",
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    },
+    {
+      "id": "kegel",
+      "tipo": "programa",
+      "nombre": "Plná Kontrola",
+      "lema": "Kegelovy cviky pro muže: 21 dní k delší výdrži",
+      "precio": "189 Kč",
+      "tachado": "869 Kč",
+      "link_pago": "https://buy.stripe.com/00wcN4fCu6C27hTbE0c7v35",
+      "contenido": "content/kegel.json",
+      "mock": "assets/mock-kegel.jpg"
+    },
+    {
+      "id": "noches52",
+      "tipo": "calendario",
+      "nombre": "52 tajných nocí",
+      "lema": "Rok, který patří vám",
+      "n_txt": "52 rande",
+      "precio": "669 Kč",
+      "tachado": "2 990 Kč",
+      "link_pago": "https://buy.stripe.com/28E5kCaia3pQ59LdM8c7v36",
+      "contenido": "content/noches52.json",
+      "mock": "assets/mock-noches52.jpg"
+    },
+    {
+      "id": "mensajes",
+      "tipo": "mensajes",
+      "nombre": "Pikantní zprávy",
+      "lema": "Touha začíná už ráno",
+      "n_txt": "26 zpráv",
+      "precio": "189 Kč",
+      "tachado": "849 Kč",
+      "link_pago": "https://buy.stripe.com/aFa9AS61U5xY1Xz4byc7v37",
+      "contenido": "content/mensajes.json",
+      "mock": "assets/mock-mensajes.jpg"
+    },
+    {
+      "id": "cupones",
+      "tipo": "cupones",
+      "nombre": "Kupony lásky",
+      "lema": "24 kuponů k uplatnění ve dvou",
+      "n_txt": "24 kuponů",
+      "precio": "189 Kč",
+      "tachado": "849 Kč",
+      "link_pago": "https://buy.stripe.com/4gMfZgaiae4u8lXeQcc7v38",
+      "contenido": "content/cupones.json",
+      "mock": "assets/mock-cupones.jpg"
+    },
+    {
+      "id": "secretos",
+      "nombre": "10 000 tajemství",
+      "precio": "199 Kč",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/14AdR8cqiaSiau537uc7w0A",
+      "mock": "assets/mock-secretos.jpg"
+    },
+    {
+      "id": "sincensura",
+      "nombre": "Necenzurovaný režim",
+      "precio": "209 Kč",
+      "tachado": "339 Kč",
+      "off": 21,
+      "link_pago": "https://buy.stripe.com/fZu4gycqi6C259LbE0c7v39",
+      "mock": "assets/mock-sincensura.jpg"
+    },
+    {
+      "id": "afterdark",
+      "nombre": "Balíček Zhasnuto",
+      "precio": "199 Kč",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/5kQ9AS9e60dEfOp5fCc7w0B",
+      "mock": "assets/mock-afterdark.jpg"
+    },
+    {
+      "id": "sinlimites",
+      "nombre": "Balíček Bez hranic",
+      "precio": "199 Kč",
+      "tachado": "249 Kč",
+      "off": 20,
+      "link_pago": "https://buy.stripe.com/8x214m9e66C2dGh5fCc7u0Z",
+      "mock": "assets/mock-sinlimites.jpg"
+    },
+    {
+      "id": "todo",
+      "nombre": "Všechny 4 balíčky dohromady",
+      "precio": "669 Kč",
+      "tachado": "786 Kč",
+      "off": 15,
+      "link_pago": "https://buy.stripe.com/6oUdR8dumf8y7hTfUgc7u10",
+      "incluye": [
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    }
+  ],
+  "ui": {
+    "emailTitle": "Zadejte svůj e-mail",
+    "emailSub": "Použijte e-mail z nákupu. Zakoupené balíčky se otevřou samy.",
+    "emailLabel": "E-mail",
+    "continue": "Otevřít moje balíčky",
+    "privacy": "V tomto zařízení ukládáme jen kontrolní kód. Váš e-mail se nikam neposílá.",
+    "refresh": "Obnovit nákupy",
+    "change": "Jiný e-mail",
+    "offline": "Jste offline. Dříve otevřené balíčky zůstávají k dispozici.",
+    "error": "Nákupy se nepodařilo načíst. Zkuste to znovu.",
+    "empty": "Zatím jsme nenašli žádný nákup. Právě jste platili? Obnovte nákupy za pár minut.",
+    "pending": "Již brzy",
+    "buy": "Odemknout",
+    "open": "Hrát",
+    "shelf": "Další balíčky pro vás dva",
+    "library": "Vaše knihovna",
+    "install": "Přidat na plochu",
+    "ios": "Klepněte na ikonu sdílení a zvolte „Přidat na plochu“.",
+    "installOther": "Otevřete nabídku prohlížeče a zvolte „Instalovat aplikaci“ nebo „Přidat na plochu“.",
+    "close": "Zavřít",
+    "offer": "Speciálně pro vás",
+    "programa": "Program s průvodcem",
+    "incluye": "Obsahuje"
   },
-  {
-   "id": "noches52",
-   "tipo": "calendario",
-   "nombre": "52 tajných nocí",
-   "lema": "Rok, který patří vám",
-   "n_txt": "52 rande",
-   "precio": "669 Kč",
-   "tachado": "2 990 Kč",
-   "link_pago": "https://buy.stripe.com/28E5kCaia3pQ59LdM8c7v36",
-   "contenido": "content/noches52.json",
-   "mock": "assets/mock-noches52.jpg"
-  },
-  {
-   "id": "mensajes",
-   "tipo": "mensajes",
-   "nombre": "Pikantní zprávy",
-   "lema": "Touha začíná už ráno",
-   "n_txt": "26 zpráv",
-   "precio": "189 Kč",
-   "tachado": "849 Kč",
-   "link_pago": "https://buy.stripe.com/aFa9AS61U5xY1Xz4byc7v37",
-   "contenido": "content/mensajes.json",
-   "mock": "assets/mock-mensajes.jpg"
-  },
-  {
-   "id": "cupones",
-   "tipo": "cupones",
-   "nombre": "Kupony lásky",
-   "lema": "24 kuponů k uplatnění ve dvou",
-   "n_txt": "24 kuponů",
-   "precio": "189 Kč",
-   "tachado": "849 Kč",
-   "link_pago": "https://buy.stripe.com/4gMfZgaiae4u8lXeQcc7v38",
-   "contenido": "content/cupones.json",
-   "mock": "assets/mock-cupones.jpg"
-  },
-  {
-   "id": "secretos",
-   "nombre": "10 000 tajemství",
-   "precio": "199 Kč",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/14AdR8cqiaSiau537uc7w0A",
-   "mock": "assets/mock-secretos.jpg"
-  },
-  {
-   "id": "sincensura",
-   "nombre": "Necenzurovaný režim",
-   "precio": "209 Kč",
-   "tachado": "339 Kč",
-   "off": 21,
-   "link_pago": "https://buy.stripe.com/fZu4gycqi6C259LbE0c7v39",
-   "mock": "assets/mock-sincensura.jpg"
-  },
-  {
-   "id": "afterdark",
-   "nombre": "Balíček Zhasnuto",
-   "precio": "199 Kč",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/5kQ9AS9e60dEfOp5fCc7w0B",
-   "mock": "assets/mock-afterdark.jpg"
-  },
-  {
-   "id": "sinlimites",
-   "nombre": "Balíček Bez hranic",
-   "precio": "199 Kč",
-   "tachado": "249 Kč",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/8x214m9e66C2dGh5fCc7u0Z",
-   "mock": "assets/mock-sinlimites.jpg"
-  },
-  {
-   "id": "todo",
-   "nombre": "Všechny 4 balíčky dohromady",
-   "precio": "669 Kč",
-   "tachado": "786 Kč",
-   "off": 15,
-   "link_pago": "https://buy.stripe.com/6oUdR8dumf8y7hTfUgc7u10",
-   "incluye": [
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "fans": {
+    "avisos": "🔔 Zapnout oznámení",
+    "avisosOk": "Oznámení zapnuta. Dáme vědět, až přibudou nové karty.",
+    "avisosNo": "Oznámení jsou zablokovaná. Povolit je můžeš v nastavení telefonu.",
+    "avisosIos": "Na iPhonu: nejdřív klepni na Sdílet → Přidat na plochu, otevři aplikaci odtud a klepni na toto tlačítko znovu.",
+    "opBtn": "⭐ Ohodnoť aplikaci",
+    "opTit": "Jak se vám daří večery?",
+    "opSub": "Váš názor nám pomůže vylepšit další balíčky.",
+    "opPh": "Co se ti líbilo? Co bys zlepšil(a)?",
+    "opEnviar": "Odeslat",
+    "opGracias": "Díky! Čteme každou zprávu.",
+    "opElegi": "Vyber 1 až 5 hvězdiček.",
+    "opA1": "Vzhled",
+    "opA2": "Snadné ovládání",
+    "opA3": "Karty",
+    "opFalta": "Chybí mi něco z nákupu nebo to nejde otevřít",
+    "opLuego": "Teď ne"
   }
- ],
- "ui": {
-  "emailTitle": "Zadejte svůj e-mail",
-  "emailSub": "Použijte e-mail z nákupu. Zakoupené balíčky se otevřou samy.",
-  "emailLabel": "E-mail",
-  "continue": "Otevřít moje balíčky",
-  "privacy": "V tomto zařízení ukládáme jen kontrolní kód. Váš e-mail se nikam neposílá.",
-  "refresh": "Obnovit nákupy",
-  "change": "Jiný e-mail",
-  "offline": "Jste offline. Dříve otevřené balíčky zůstávají k dispozici.",
-  "error": "Nákupy se nepodařilo načíst. Zkuste to znovu.",
-  "empty": "Zatím jsme nenašli žádný nákup. Právě jste platili? Obnovte nákupy za pár minut.",
-  "pending": "Již brzy",
-  "buy": "Odemknout",
-  "open": "Hrát",
-  "shelf": "Další balíčky pro vás dva",
-  "library": "Vaše knihovna",
-  "install": "Přidat na plochu",
-  "ios": "Klepněte na ikonu sdílení a zvolte „Přidat na plochu“.",
-  "installOther": "Otevřete nabídku prohlížeče a zvolte „Instalovat aplikaci“ nebo „Přidat na plochu“.",
-  "close": "Zavřít",
-  "offer": "Speciálně pro vás",
-  "programa": "Program s průvodcem",
-  "incluye": "Obsahuje"
- },
- "fans": {
-  "avisos": "🔔 Zapnout oznámení",
-  "avisosOk": "Oznámení zapnuta. Dáme vědět, až přibudou nové karty.",
-  "avisosNo": "Oznámení jsou zablokovaná. Povolit je můžeš v nastavení telefonu.",
-  "avisosIos": "Na iPhonu: nejdřív klepni na Sdílet → Přidat na plochu, otevři aplikaci odtud a klepni na toto tlačítko znovu.",
-  "opBtn": "⭐ Ohodnoť aplikaci",
-  "opTit": "Jak se vám daří večery?",
-  "opSub": "Váš názor nám pomůže vylepšit další balíčky.",
-  "opPh": "Co se ti líbilo? Co bys zlepšil(a)?",
-  "opEnviar": "Odeslat",
-  "opGracias": "Díky! Čteme každou zprávu.",
-  "opElegi": "Vyber 1 až 5 hvězdiček."
- }
 }

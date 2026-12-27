@@ -1,169 +1,174 @@
 {
- "id": "pecado-en-in",
- "tienda": "secret-nights-in",
- "marca": "Secret Nights",
- "idioma": "en",
- "locale": "en",
- "sal": "pecado-en-in-pwa-v1-public-salt",
- "colores": {
-  "mesa": "#0f0a0c",
-  "mesa-2": "#1c1014",
-  "oro": "#d8b670"
- },
- "contenido": "content/en.json",
- "mazos": [
-  {
-   "id": "bf-dic",
-   "nombre": "Everything unlocked",
-   "precio": "₹999",
-   "tachado": "₹4,199",
-   "link_pago": "https://buy.stripe.com/dRm00i61U9Oeau5gYkc7v3k",
-   "incluye": [
-    "kegel",
-    "noches52",
-    "mensajes",
-    "cupones",
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "id": "pecado-en-in",
+  "tienda": "secret-nights-in",
+  "marca": "Secret Nights",
+  "idioma": "en",
+  "locale": "en",
+  "sal": "pecado-en-in-pwa-v1-public-salt",
+  "colores": {
+    "mesa": "#0f0a0c",
+    "mesa-2": "#1c1014",
+    "oro": "#d8b670"
   },
-  {
-   "id": "kegel",
-   "tipo": "programa",
-   "nombre": "Total Control",
-   "lema": "Kegel for men: 21 days to last longer",
-   "precio": "₹589",
-   "tachado": "₹2,599",
-   "link_pago": "https://buy.stripe.com/3cI6oG0HA1hI31D0Zmc7v3l",
-   "contenido": "content/kegel.json",
-   "mock": "assets/mock-kegel.jpg"
+  "contenido": "content/en.json",
+  "mazos": [
+    {
+      "id": "bf-dic",
+      "nombre": "Everything unlocked",
+      "precio": "₹999",
+      "tachado": "₹4,199",
+      "link_pago": "https://buy.stripe.com/dRm00i61U9Oeau5gYkc7v3k",
+      "incluye": [
+        "kegel",
+        "noches52",
+        "mensajes",
+        "cupones",
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    },
+    {
+      "id": "kegel",
+      "tipo": "programa",
+      "nombre": "Total Control",
+      "lema": "Kegel for men: 21 days to last longer",
+      "precio": "₹589",
+      "tachado": "₹2,599",
+      "link_pago": "https://buy.stripe.com/3cI6oG0HA1hI31D0Zmc7v3l",
+      "contenido": "content/kegel.json",
+      "mock": "assets/mock-kegel.jpg"
+    },
+    {
+      "id": "noches52",
+      "tipo": "calendario",
+      "nombre": "52 Secret Nights",
+      "lema": "A year that's yours",
+      "n_txt": "52 dates",
+      "precio": "₹1,189",
+      "tachado": "₹5,249",
+      "link_pago": "https://buy.stripe.com/9B600i8a28Ka0Tv8rOc7v3m",
+      "contenido": "content/noches52.json",
+      "mock": "assets/mock-noches52.jpg"
+    },
+    {
+      "id": "mensajes",
+      "tipo": "mensajes",
+      "nombre": "Spicy Messages",
+      "lema": "Desire starts in the daytime",
+      "n_txt": "26 messages",
+      "precio": "₹589",
+      "tachado": "₹2,599",
+      "link_pago": "https://buy.stripe.com/6oUfZgdumgcC9q1gYkc7v3n",
+      "contenido": "content/mensajes.json",
+      "mock": "assets/mock-mensajes.jpg"
+    },
+    {
+      "id": "cupones",
+      "tipo": "cupones",
+      "nombre": "Love Coupons",
+      "lema": "24 coupons to redeem as a couple",
+      "n_txt": "24 coupons",
+      "precio": "₹589",
+      "tachado": "₹2,599",
+      "link_pago": "https://buy.stripe.com/7sY6oG3TM2lM6dP9vSc7v3o",
+      "contenido": "content/cupones.json",
+      "mock": "assets/mock-cupones.jpg"
+    },
+    {
+      "id": "secretos",
+      "nombre": "10,000 Secrets",
+      "precio": "₹159",
+      "tachado": "₹199",
+      "off": 20,
+      "link_pago": "https://buy.stripe.com/14AcN43TM5xY6dPcI4c7u13",
+      "mock": "assets/mock-secretos.jpg"
+    },
+    {
+      "id": "sincensura",
+      "nombre": "Uncensored Mode",
+      "precio": "₹119",
+      "tachado": "₹149",
+      "off": 20,
+      "link_pago": "https://buy.stripe.com/4gMdR81LEe4u7hT23qc7u14",
+      "mock": "assets/mock-sincensura.jpg"
+    },
+    {
+      "id": "afterdark",
+      "nombre": "After Dark Deck",
+      "precio": "₹99",
+      "tachado": "₹129",
+      "off": 23,
+      "link_pago": "https://buy.stripe.com/5kQ3cu3TM0dEeKl37uc7u15",
+      "mock": "assets/mock-afterdark.jpg"
+    },
+    {
+      "id": "sinlimites",
+      "nombre": "No Limits Deck",
+      "precio": "₹79",
+      "tachado": "₹99",
+      "off": 20,
+      "link_pago": "https://buy.stripe.com/fZufZgdumgcC6dP37uc7u16",
+      "mock": "assets/mock-sinlimites.jpg"
+    },
+    {
+      "id": "todo",
+      "nombre": "All 4 decks together",
+      "precio": "₹389",
+      "tachado": "₹456",
+      "off": 15,
+      "link_pago": "https://buy.stripe.com/5kQ14m4XQaSifOp5fCc7u17",
+      "incluye": [
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    }
+  ],
+  "ui": {
+    "emailTitle": "Enter your email",
+    "emailSub": "Use the email from your purchase. Your sets unlock automatically.",
+    "emailLabel": "Email",
+    "continue": "Open my sets",
+    "privacy": "We only keep a check code on this device. Your email is never sent.",
+    "refresh": "Refresh purchases",
+    "change": "Use another email",
+    "offline": "You're offline. Sets you opened before are still here.",
+    "error": "We couldn't load your purchases. Please try again.",
+    "empty": "No purchases found yet. Just paid? Refresh your purchases in a few minutes.",
+    "pending": "Coming soon",
+    "buy": "Unlock",
+    "open": "Play",
+    "shelf": "Extra sets for you two",
+    "library": "Your library",
+    "install": "Add to home screen",
+    "ios": "Tap the share icon and choose ‘Add to Home Screen’.",
+    "installOther": "Open the browser menu and choose ‘Install app’ or ‘Add to Home screen’.",
+    "close": "Close",
+    "offer": "Just for you two",
+    "programa": "Guided program",
+    "incluye": "Includes"
   },
-  {
-   "id": "noches52",
-   "tipo": "calendario",
-   "nombre": "52 Secret Nights",
-   "lema": "A year that's yours",
-   "n_txt": "52 dates",
-   "precio": "₹1,189",
-   "tachado": "₹5,249",
-   "link_pago": "https://buy.stripe.com/9B600i8a28Ka0Tv8rOc7v3m",
-   "contenido": "content/noches52.json",
-   "mock": "assets/mock-noches52.jpg"
-  },
-  {
-   "id": "mensajes",
-   "tipo": "mensajes",
-   "nombre": "Spicy Messages",
-   "lema": "Desire starts in the daytime",
-   "n_txt": "26 messages",
-   "precio": "₹589",
-   "tachado": "₹2,599",
-   "link_pago": "https://buy.stripe.com/6oUfZgdumgcC9q1gYkc7v3n",
-   "contenido": "content/mensajes.json",
-   "mock": "assets/mock-mensajes.jpg"
-  },
-  {
-   "id": "cupones",
-   "tipo": "cupones",
-   "nombre": "Love Coupons",
-   "lema": "24 coupons to redeem as a couple",
-   "n_txt": "24 coupons",
-   "precio": "₹589",
-   "tachado": "₹2,599",
-   "link_pago": "https://buy.stripe.com/7sY6oG3TM2lM6dP9vSc7v3o",
-   "contenido": "content/cupones.json",
-   "mock": "assets/mock-cupones.jpg"
-  },
-  {
-   "id": "secretos",
-   "nombre": "10,000 Secrets",
-   "precio": "₹159",
-   "tachado": "₹199",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/14AcN43TM5xY6dPcI4c7u13",
-   "mock": "assets/mock-secretos.jpg"
-  },
-  {
-   "id": "sincensura",
-   "nombre": "Uncensored Mode",
-   "precio": "₹119",
-   "tachado": "₹149",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/4gMdR81LEe4u7hT23qc7u14",
-   "mock": "assets/mock-sincensura.jpg"
-  },
-  {
-   "id": "afterdark",
-   "nombre": "After Dark Deck",
-   "precio": "₹99",
-   "tachado": "₹129",
-   "off": 23,
-   "link_pago": "https://buy.stripe.com/5kQ3cu3TM0dEeKl37uc7u15",
-   "mock": "assets/mock-afterdark.jpg"
-  },
-  {
-   "id": "sinlimites",
-   "nombre": "No Limits Deck",
-   "precio": "₹79",
-   "tachado": "₹99",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/fZufZgdumgcC6dP37uc7u16",
-   "mock": "assets/mock-sinlimites.jpg"
-  },
-  {
-   "id": "todo",
-   "nombre": "All 4 decks together",
-   "precio": "₹389",
-   "tachado": "₹456",
-   "off": 15,
-   "link_pago": "https://buy.stripe.com/5kQ14m4XQaSifOp5fCc7u17",
-   "incluye": [
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "fans": {
+    "avisos": "🔔 Turn on notifications",
+    "avisosOk": "Notifications on. We'll let you know when new cards arrive.",
+    "avisosNo": "Notifications are blocked. You can allow them in your phone settings.",
+    "avisosIos": "On iPhone: first tap Share → Add to Home Screen, open the app from there and tap this button again.",
+    "opBtn": "⭐ Rate the app",
+    "opTit": "How are your nights going?",
+    "opSub": "Your opinion helps us make the next decks even better.",
+    "opPh": "What did you like? What would you improve?",
+    "opEnviar": "Send",
+    "opGracias": "Thank you! We read every message.",
+    "opElegi": "Choose from 1 to 5 stars.",
+    "opA1": "Design",
+    "opA2": "Ease of use",
+    "opA3": "The cards",
+    "opFalta": "Something I bought is missing or won't open",
+    "opLuego": "Not now"
   }
- ],
- "ui": {
-  "emailTitle": "Enter your email",
-  "emailSub": "Use the email from your purchase. Your sets unlock automatically.",
-  "emailLabel": "Email",
-  "continue": "Open my sets",
-  "privacy": "We only keep a check code on this device. Your email is never sent.",
-  "refresh": "Refresh purchases",
-  "change": "Use another email",
-  "offline": "You're offline. Sets you opened before are still here.",
-  "error": "We couldn't load your purchases. Please try again.",
-  "empty": "No purchases found yet. Just paid? Refresh your purchases in a few minutes.",
-  "pending": "Coming soon",
-  "buy": "Unlock",
-  "open": "Play",
-  "shelf": "Extra sets for you two",
-  "library": "Your library",
-  "install": "Add to home screen",
-  "ios": "Tap the share icon and choose ‘Add to Home Screen’.",
-  "installOther": "Open the browser menu and choose ‘Install app’ or ‘Add to Home screen’.",
-  "close": "Close",
-  "offer": "Just for you two",
-  "programa": "Guided program",
-  "incluye": "Includes"
- },
- "fans": {
-  "avisos": "🔔 Turn on notifications",
-  "avisosOk": "Notifications on. We'll let you know when new cards arrive.",
-  "avisosNo": "Notifications are blocked. You can allow them in your phone settings.",
-  "avisosIos": "On iPhone: first tap Share → Add to Home Screen, open the app from there and tap this button again.",
-  "opBtn": "⭐ Rate the app",
-  "opTit": "How are your nights going?",
-  "opSub": "Your opinion helps us make the next decks even better.",
-  "opPh": "What did you like? What would you improve?",
-  "opEnviar": "Send",
-  "opGracias": "Thank you! We read every message.",
-  "opElegi": "Choose from 1 to 5 stars."
- }
 }

@@ -1,169 +1,174 @@
 {
- "id": "pecado-no",
- "tienda": "hemmelige-netter-no",
- "marca": "Hemmelige Netter",
- "idioma": "no",
- "locale": "nb-NO",
- "sal": "pecado-no-pwa-v1-public-salt",
- "colores": {
-  "mesa": "#0f0a0c",
-  "mesa-2": "#1c1014",
-  "oro": "#d8b670"
- },
- "contenido": "content/no.json",
- "mazos": [
-  {
-   "id": "bf-dic",
-   "nombre": "Alt låst opp",
-   "precio": "229 kr",
-   "tachado": "979 kr",
-   "link_pago": "https://buy.stripe.com/eVqeVc4XQ9OedGh37uc7v3Y",
-   "incluye": [
-    "kegel",
-    "noches52",
-    "mensajes",
-    "cupones",
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "id": "pecado-no",
+  "tienda": "hemmelige-netter-no",
+  "marca": "Hemmelige Netter",
+  "idioma": "no",
+  "locale": "nb-NO",
+  "sal": "pecado-no-pwa-v1-public-salt",
+  "colores": {
+    "mesa": "#0f0a0c",
+    "mesa-2": "#1c1014",
+    "oro": "#d8b670"
   },
-  {
-   "id": "kegel",
-   "tipo": "programa",
-   "nombre": "Full Kontroll",
-   "lema": "Kegel for menn: 21 dager til å holde lenger",
-   "precio": "89 kr",
-   "tachado": "419 kr",
-   "link_pago": "https://buy.stripe.com/8x2eVc61Uf8y9q137uc7v3Z",
-   "contenido": "content/kegel.json",
-   "mock": "assets/mock-kegel.jpg"
+  "contenido": "content/no.json",
+  "mazos": [
+    {
+      "id": "bf-dic",
+      "nombre": "Alt låst opp",
+      "precio": "229 kr",
+      "tachado": "979 kr",
+      "link_pago": "https://buy.stripe.com/eVqeVc4XQ9OedGh37uc7v3Y",
+      "incluye": [
+        "kegel",
+        "noches52",
+        "mensajes",
+        "cupones",
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    },
+    {
+      "id": "kegel",
+      "tipo": "programa",
+      "nombre": "Full Kontroll",
+      "lema": "Kegel for menn: 21 dager til å holde lenger",
+      "precio": "89 kr",
+      "tachado": "419 kr",
+      "link_pago": "https://buy.stripe.com/8x2eVc61Uf8y9q137uc7v3Z",
+      "contenido": "content/kegel.json",
+      "mock": "assets/mock-kegel.jpg"
+    },
+    {
+      "id": "noches52",
+      "tipo": "calendario",
+      "nombre": "52 hemmelige netter",
+      "lema": "Et år som er deres",
+      "n_txt": "52 dater",
+      "precio": "219 kr",
+      "tachado": "979 kr",
+      "link_pago": "https://buy.stripe.com/aFa4gygGygcCfOp4byc7v40",
+      "contenido": "content/noches52.json",
+      "mock": "assets/mock-noches52.jpg"
+    },
+    {
+      "id": "mensajes",
+      "tipo": "mensajes",
+      "nombre": "Hete meldinger",
+      "lema": "Lengselen begynner allerede på dagen",
+      "n_txt": "26 meldinger",
+      "precio": "89 kr",
+      "tachado": "419 kr",
+      "link_pago": "https://buy.stripe.com/3cIbJ0cqigcC31D0Zmc7v41",
+      "contenido": "content/mensajes.json",
+      "mock": "assets/mock-mensajes.jpg"
+    },
+    {
+      "id": "cupones",
+      "tipo": "cupones",
+      "nombre": "Kjærlighetskuponger",
+      "lema": "24 kuponger dere kan løse inn sammen",
+      "n_txt": "24 kuponger",
+      "precio": "89 kr",
+      "tachado": "419 kr",
+      "link_pago": "https://buy.stripe.com/3cIaEW0HA7G68lX7nKc7v42",
+      "contenido": "content/cupones.json",
+      "mock": "assets/mock-cupones.jpg"
+    },
+    {
+      "id": "secretos",
+      "nombre": "10 000 Hemmeligheter",
+      "precio": "89 kr",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/00w3cugGy7G645HgYkc7w0P",
+      "mock": "assets/mock-secretos.jpg"
+    },
+    {
+      "id": "sincensura",
+      "nombre": "Usensurert – kortstokk",
+      "precio": "89 kr",
+      "tachado": "149 kr",
+      "off": 20,
+      "link_pago": "https://buy.stripe.com/bJe3cu2PI7G6cCdfUgc7v43",
+      "mock": "assets/mock-sincensura.jpg"
+    },
+    {
+      "id": "afterdark",
+      "nombre": "Kortstokken Lyset Av",
+      "precio": "89 kr",
+      "tachado": "",
+      "off": 0,
+      "link_pago": "https://buy.stripe.com/cNibJ0aia0dEby9fUgc7w0Q",
+      "mock": "assets/mock-afterdark.jpg"
+    },
+    {
+      "id": "sinlimites",
+      "nombre": "Kortstokken Uten Grenser",
+      "precio": "89 kr",
+      "tachado": "109 kr",
+      "off": 18,
+      "link_pago": "https://buy.stripe.com/00w9AS8a22lMfOpeQcc7u1v",
+      "mock": "assets/mock-sinlimites.jpg"
+    },
+    {
+      "id": "todo",
+      "nombre": "Alle 4 kortstokkene samlet",
+      "precio": "299 kr",
+      "tachado": "346 kr",
+      "off": 14,
+      "link_pago": "https://buy.stripe.com/fZu4gy4XQe4uau5dM8c7u1w",
+      "incluye": [
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-todo.jpg"
+    }
+  ],
+  "ui": {
+    "emailTitle": "Skriv inn e-posten din",
+    "emailSub": "Bruk e-posten fra kjøpet. Kjøpte sett åpnes av seg selv.",
+    "emailLabel": "E-post",
+    "continue": "Åpne settene mine",
+    "privacy": "Vi lagrer bare en kontrollkode på denne enheten. E-posten din sendes ingen steder.",
+    "refresh": "Oppdater kjøp",
+    "change": "Annen e-post",
+    "offline": "Du er frakoblet. Sett du har åpnet før, er fortsatt her.",
+    "error": "Vi fikk ikke hentet kjøpene dine. Prøv igjen.",
+    "empty": "Ingen kjøp funnet ennå. Har du nettopp betalt? Oppdater kjøpene om noen minutter.",
+    "pending": "Kommer snart",
+    "buy": "Lås opp",
+    "open": "Spill",
+    "shelf": "Ekstra sett for dere to",
+    "library": "Biblioteket deres",
+    "install": "Legg til på startskjermen",
+    "ios": "Trykk på del-ikonet og velg «Legg til på Hjem-skjerm».",
+    "installOther": "Åpne nettlesermenyen og velg «Installer app» eller «Legg til på startskjermen».",
+    "close": "Lukk",
+    "offer": "Bare for dere",
+    "programa": "Guidet program",
+    "incluye": "Inneholder"
   },
-  {
-   "id": "noches52",
-   "tipo": "calendario",
-   "nombre": "52 hemmelige netter",
-   "lema": "Et år som er deres",
-   "n_txt": "52 dater",
-   "precio": "219 kr",
-   "tachado": "979 kr",
-   "link_pago": "https://buy.stripe.com/aFa4gygGygcCfOp4byc7v40",
-   "contenido": "content/noches52.json",
-   "mock": "assets/mock-noches52.jpg"
-  },
-  {
-   "id": "mensajes",
-   "tipo": "mensajes",
-   "nombre": "Hete meldinger",
-   "lema": "Lengselen begynner allerede på dagen",
-   "n_txt": "26 meldinger",
-   "precio": "89 kr",
-   "tachado": "419 kr",
-   "link_pago": "https://buy.stripe.com/3cIbJ0cqigcC31D0Zmc7v41",
-   "contenido": "content/mensajes.json",
-   "mock": "assets/mock-mensajes.jpg"
-  },
-  {
-   "id": "cupones",
-   "tipo": "cupones",
-   "nombre": "Kjærlighetskuponger",
-   "lema": "24 kuponger dere kan løse inn sammen",
-   "n_txt": "24 kuponger",
-   "precio": "89 kr",
-   "tachado": "419 kr",
-   "link_pago": "https://buy.stripe.com/3cIaEW0HA7G68lX7nKc7v42",
-   "contenido": "content/cupones.json",
-   "mock": "assets/mock-cupones.jpg"
-  },
-  {
-   "id": "secretos",
-   "nombre": "10 000 Hemmeligheter",
-   "precio": "89 kr",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/00w3cugGy7G645HgYkc7w0P",
-   "mock": "assets/mock-secretos.jpg"
-  },
-  {
-   "id": "sincensura",
-   "nombre": "Usensurert – kortstokk",
-   "precio": "89 kr",
-   "tachado": "149 kr",
-   "off": 20,
-   "link_pago": "https://buy.stripe.com/bJe3cu2PI7G6cCdfUgc7v43",
-   "mock": "assets/mock-sincensura.jpg"
-  },
-  {
-   "id": "afterdark",
-   "nombre": "Kortstokken Lyset Av",
-   "precio": "89 kr",
-   "tachado": "",
-   "off": 0,
-   "link_pago": "https://buy.stripe.com/cNibJ0aia0dEby9fUgc7w0Q",
-   "mock": "assets/mock-afterdark.jpg"
-  },
-  {
-   "id": "sinlimites",
-   "nombre": "Kortstokken Uten Grenser",
-   "precio": "89 kr",
-   "tachado": "109 kr",
-   "off": 18,
-   "link_pago": "https://buy.stripe.com/00w9AS8a22lMfOpeQcc7u1v",
-   "mock": "assets/mock-sinlimites.jpg"
-  },
-  {
-   "id": "todo",
-   "nombre": "Alle 4 kortstokkene samlet",
-   "precio": "299 kr",
-   "tachado": "346 kr",
-   "off": 14,
-   "link_pago": "https://buy.stripe.com/fZu4gy4XQe4uau5dM8c7u1w",
-   "incluye": [
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-todo.jpg"
+  "fans": {
+    "avisos": "🔔 Slå på varsler",
+    "avisosOk": "Varsler er på. Vi sier fra når nye kort kommer.",
+    "avisosNo": "Varsler er blokkert. Du kan tillate dem i innstillingene på telefonen.",
+    "avisosIos": "På iPhone: trykk først Del → Legg til på Hjem-skjerm, åpne appen derfra og trykk på denne knappen igjen.",
+    "opBtn": "⭐ Vurder appen",
+    "opTit": "Hvordan går kveldene deres?",
+    "opSub": "Meningen deres hjelper oss å gjøre de neste kortstokkene enda bedre.",
+    "opPh": "Hva likte du? Hva ville du forbedret?",
+    "opEnviar": "Send",
+    "opGracias": "Takk! Vi leser hver melding.",
+    "opElegi": "Velg fra 1 til 5 stjerner.",
+    "opA1": "Design",
+    "opA2": "Brukervennlighet",
+    "opA3": "Kortene",
+    "opFalta": "Noe jeg har kjøpt mangler eller åpner seg ikke",
+    "opLuego": "Ikke nå"
   }
- ],
- "ui": {
-  "emailTitle": "Skriv inn e-posten din",
-  "emailSub": "Bruk e-posten fra kjøpet. Kjøpte sett åpnes av seg selv.",
-  "emailLabel": "E-post",
-  "continue": "Åpne settene mine",
-  "privacy": "Vi lagrer bare en kontrollkode på denne enheten. E-posten din sendes ingen steder.",
-  "refresh": "Oppdater kjøp",
-  "change": "Annen e-post",
-  "offline": "Du er frakoblet. Sett du har åpnet før, er fortsatt her.",
-  "error": "Vi fikk ikke hentet kjøpene dine. Prøv igjen.",
-  "empty": "Ingen kjøp funnet ennå. Har du nettopp betalt? Oppdater kjøpene om noen minutter.",
-  "pending": "Kommer snart",
-  "buy": "Lås opp",
-  "open": "Spill",
-  "shelf": "Ekstra sett for dere to",
-  "library": "Biblioteket deres",
-  "install": "Legg til på startskjermen",
-  "ios": "Trykk på del-ikonet og velg «Legg til på Hjem-skjerm».",
-  "installOther": "Åpne nettlesermenyen og velg «Installer app» eller «Legg til på startskjermen».",
-  "close": "Lukk",
-  "offer": "Bare for dere",
-  "programa": "Guidet program",
-  "incluye": "Inneholder"
- },
- "fans": {
-  "avisos": "🔔 Slå på varsler",
-  "avisosOk": "Varsler er på. Vi sier fra når nye kort kommer.",
-  "avisosNo": "Varsler er blokkert. Du kan tillate dem i innstillingene på telefonen.",
-  "avisosIos": "På iPhone: trykk først Del → Legg til på Hjem-skjerm, åpne appen derfra og trykk på denne knappen igjen.",
-  "opBtn": "⭐ Vurder appen",
-  "opTit": "Hvordan går kveldene deres?",
-  "opSub": "Meningen deres hjelper oss å gjøre de neste kortstokkene enda bedre.",
-  "opPh": "Hva likte du? Hva ville du forbedret?",
-  "opEnviar": "Send",
-  "opGracias": "Takk! Vi leser hver melding.",
-  "opElegi": "Velg fra 1 til 5 stjerner."
- }
 }

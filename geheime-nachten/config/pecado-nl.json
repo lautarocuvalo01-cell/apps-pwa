@@ -1,164 +1,169 @@
 {
- "id": "pecado-nl",
- "marca": "Geheime Nachten",
- "idioma": "nl",
- "locale": "nl-NL",
- "sal": "pecado-nl-pwa-v1-public-salt",
- "colores": {
-  "mesa": "#0f0a0c",
-  "mesa-2": "#1c1014",
-  "oro": "#d8b670"
- },
- "contenido": "content/nl.json",
- "mazos": [
-  {
-   "id": "bf-dic",
-   "nombre": "Alles ontgrendeld",
-   "precio": "€ 19,90",
-   "tachado": "€ 109,90",
-   "link_pago": "https://buy.stripe.com/9B628qeyqgcC8lX23qc7v2S",
-   "incluye": [
-    "kegel",
-    "noches52",
-    "mensajes",
-    "cupones",
-    "secretos",
-    "sincensura",
-    "afterdark",
-    "sinlimites",
-    "duo-zonder-grenzen"
-   ],
-   "mock": "assets/mock-kegel.jpg"
+  "id": "pecado-nl",
+  "marca": "Geheime Nachten",
+  "idioma": "nl",
+  "locale": "nl-NL",
+  "sal": "pecado-nl-pwa-v1-public-salt",
+  "colores": {
+    "mesa": "#0f0a0c",
+    "mesa-2": "#1c1014",
+    "oro": "#d8b670"
   },
-  {
-   "id": "kegel",
-   "tipo": "programa",
-   "nombre": "Totale Controle",
-   "lema": "Kegel voor mannen: in 21 dagen langer volhouden",
-   "precio": "€ 7,90",
-   "tachado": "€ 34,90",
-   "link_pago": "https://buy.stripe.com/3cIaEWgGyd0qdGh23qc7v2T",
-   "contenido": "content/kegel.json",
-   "mock": "assets/mock-kegel.jpg"
+  "contenido": "content/nl.json",
+  "mazos": [
+    {
+      "id": "bf-dic",
+      "nombre": "Alles ontgrendeld",
+      "precio": "€ 19,90",
+      "tachado": "€ 109,90",
+      "link_pago": "https://buy.stripe.com/9B628qeyqgcC8lX23qc7v2S",
+      "incluye": [
+        "kegel",
+        "noches52",
+        "mensajes",
+        "cupones",
+        "secretos",
+        "sincensura",
+        "afterdark",
+        "sinlimites",
+        "duo-zonder-grenzen"
+      ],
+      "mock": "assets/mock-kegel.jpg"
+    },
+    {
+      "id": "kegel",
+      "tipo": "programa",
+      "nombre": "Totale Controle",
+      "lema": "Kegel voor mannen: in 21 dagen langer volhouden",
+      "precio": "€ 7,90",
+      "tachado": "€ 34,90",
+      "link_pago": "https://buy.stripe.com/3cIaEWgGyd0qdGh23qc7v2T",
+      "contenido": "content/kegel.json",
+      "mock": "assets/mock-kegel.jpg"
+    },
+    {
+      "id": "noches52",
+      "tipo": "calendario",
+      "nombre": "52 geheime nachten",
+      "lema": "Een jaar van jullie samen",
+      "n_txt": "52 dates",
+      "precio": "€ 26,90",
+      "tachado": "€ 119,90",
+      "link_pago": "https://buy.stripe.com/9B6cN44XQ9OecCd6jGc7v2U",
+      "contenido": "content/noches52.json",
+      "mock": "assets/mock-noches52.jpg"
+    },
+    {
+      "id": "mensajes",
+      "tipo": "mensajes",
+      "nombre": "Pikante berichten",
+      "lema": "Verlangen begint al overdag",
+      "n_txt": "26 berichten",
+      "precio": "€ 7,90",
+      "tachado": "€ 34,90",
+      "link_pago": "https://buy.stripe.com/5kQ8wObme2lMau537uc7v2V",
+      "contenido": "content/mensajes.json",
+      "mock": "assets/mock-mensajes.jpg"
+    },
+    {
+      "id": "cupones",
+      "tipo": "cupones",
+      "nombre": "Liefdesbonnen",
+      "lema": "24 bonnen om samen in te wisselen",
+      "n_txt": "24 bonnen",
+      "precio": "€ 7,90",
+      "tachado": "€ 34,90",
+      "link_pago": "https://buy.stripe.com/dRmfZg2PI5xYeKlazWc7v2W",
+      "contenido": "content/cupones.json",
+      "mock": "assets/mock-cupones.jpg"
+    },
+    {
+      "id": "secretos",
+      "nombre": "10.000 Geheimen",
+      "precio": "€ 7,89",
+      "tachado": "",
+      "link_pago": "https://buy.stripe.com/3cIdR8dum0dEau50Zmc7w0w",
+      "mock": "assets/mock-secretos.jpg",
+      "off": 0
+    },
+    {
+      "id": "sincensura",
+      "nombre": "Ongecensureerde modus",
+      "precio": "€ 7,90",
+      "tachado": "€ 13,90",
+      "link_pago": "https://buy.stripe.com/aFadR8gGy2lMcCd9vSc7v2X",
+      "mock": "assets/mock-sincensura.jpg"
+    },
+    {
+      "id": "afterdark",
+      "nombre": "Set Lichten Uit",
+      "precio": "€ 7,89",
+      "tachado": "",
+      "link_pago": "https://buy.stripe.com/bJeeVc8a26C231DfUgc7w0x",
+      "mock": "assets/mock-afterdark.jpg",
+      "off": 0
+    },
+    {
+      "id": "sinlimites",
+      "nombre": "Set Zonder Grenzen",
+      "precio": "€ 7,90",
+      "tachado": "€ 9,90",
+      "link_pago": "https://buy.stripe.com/eVqfZg61U3pQ45HbE0c7u1l",
+      "mock": "assets/mock-sinlimites.jpg"
+    },
+    {
+      "id": "duo-zonder-grenzen",
+      "nombre": "Duo Zonder Grenzen",
+      "precio": "€ 14,90",
+      "tachado": "€ 18,80",
+      "link_pago": "https://buy.stripe.com/cNi3cu2PI2lMgSt7nKc7v0i",
+      "incluye": [
+        "sincensura",
+        "sinlimites"
+      ],
+      "mock": "assets/mock-duo-zonder-grenzen.jpg"
+    }
+  ],
+  "ui": {
+    "emailTitle": "Vul je e-mailadres in",
+    "emailSub": "Gebruik het e-mailadres van je aankoop. Je gekochte sets gaan vanzelf open.",
+    "emailLabel": "E-mailadres",
+    "continue": "Open mijn sets",
+    "privacy": "We bewaren alleen een controlecode op dit apparaat. Je e-mailadres wordt niet verstuurd.",
+    "refresh": "Aankopen vernieuwen",
+    "change": "Ander e-mailadres",
+    "offline": "Je bent offline. Eerder geopende sets blijven beschikbaar.",
+    "error": "Je aankopen konden niet worden opgehaald. Probeer het opnieuw.",
+    "empty": "Nog geen aankopen gevonden. Heb je net betaald? Vernieuw je aankopen over een paar minuten.",
+    "pending": "Binnenkort beschikbaar",
+    "buy": "Ontgrendelen",
+    "open": "Spelen",
+    "shelf": "Jullie extra sets",
+    "install": "Zet op je beginscherm",
+    "ios": "Tik op het deelicoon en kies ‘Zet op beginscherm’.",
+    "installOther": "Open het browsermenu en kies ‘App installeren’ of ‘Toevoegen aan startscherm’.",
+    "close": "Sluiten",
+    "offer": "Speciaal voor jullie",
+    "library": "Jullie bibliotheek",
+    "programa": "Begeleid programma",
+    "incluye": "Bevat"
   },
-  {
-   "id": "noches52",
-   "tipo": "calendario",
-   "nombre": "52 geheime nachten",
-   "lema": "Een jaar van jullie samen",
-   "n_txt": "52 dates",
-   "precio": "€ 26,90",
-   "tachado": "€ 119,90",
-   "link_pago": "https://buy.stripe.com/9B6cN44XQ9OecCd6jGc7v2U",
-   "contenido": "content/noches52.json",
-   "mock": "assets/mock-noches52.jpg"
-  },
-  {
-   "id": "mensajes",
-   "tipo": "mensajes",
-   "nombre": "Pikante berichten",
-   "lema": "Verlangen begint al overdag",
-   "n_txt": "26 berichten",
-   "precio": "€ 7,90",
-   "tachado": "€ 34,90",
-   "link_pago": "https://buy.stripe.com/5kQ8wObme2lMau537uc7v2V",
-   "contenido": "content/mensajes.json",
-   "mock": "assets/mock-mensajes.jpg"
-  },
-  {
-   "id": "cupones",
-   "tipo": "cupones",
-   "nombre": "Liefdesbonnen",
-   "lema": "24 bonnen om samen in te wisselen",
-   "n_txt": "24 bonnen",
-   "precio": "€ 7,90",
-   "tachado": "€ 34,90",
-   "link_pago": "https://buy.stripe.com/dRmfZg2PI5xYeKlazWc7v2W",
-   "contenido": "content/cupones.json",
-   "mock": "assets/mock-cupones.jpg"
-  },
-  {
-   "id": "secretos",
-   "nombre": "10.000 Geheimen",
-   "precio": "€ 7,89",
-   "tachado": "",
-   "link_pago": "https://buy.stripe.com/3cIdR8dum0dEau50Zmc7w0w",
-   "mock": "assets/mock-secretos.jpg",
-   "off": 0
-  },
-  {
-   "id": "sincensura",
-   "nombre": "Ongecensureerde modus",
-   "precio": "€ 7,90",
-   "tachado": "€ 13,90",
-   "link_pago": "https://buy.stripe.com/aFadR8gGy2lMcCd9vSc7v2X",
-   "mock": "assets/mock-sincensura.jpg"
-  },
-  {
-   "id": "afterdark",
-   "nombre": "Set Lichten Uit",
-   "precio": "€ 7,89",
-   "tachado": "",
-   "link_pago": "https://buy.stripe.com/bJeeVc8a26C231DfUgc7w0x",
-   "mock": "assets/mock-afterdark.jpg",
-   "off": 0
-  },
-  {
-   "id": "sinlimites",
-   "nombre": "Set Zonder Grenzen",
-   "precio": "€ 7,90",
-   "tachado": "€ 9,90",
-   "link_pago": "https://buy.stripe.com/eVqfZg61U3pQ45HbE0c7u1l",
-   "mock": "assets/mock-sinlimites.jpg"
-  },
-  {
-   "id": "duo-zonder-grenzen",
-   "nombre": "Duo Zonder Grenzen",
-   "precio": "€ 14,90",
-   "tachado": "€ 18,80",
-   "link_pago": "https://buy.stripe.com/cNi3cu2PI2lMgSt7nKc7v0i",
-   "incluye": [
-    "sincensura",
-    "sinlimites"
-   ],
-   "mock": "assets/mock-duo-zonder-grenzen.jpg"
+  "fans": {
+    "avisos": "🔔 Meldingen aanzetten",
+    "avisosOk": "Meldingen staan aan. We laten het je weten als er nieuwe kaarten zijn.",
+    "avisosNo": "Meldingen zijn geblokkeerd. Je kunt ze toestaan in de instellingen van je telefoon.",
+    "avisosIos": "Op iPhone: tik eerst op Deel → Zet op beginscherm, open de app daarvandaan en tik nog een keer op deze knop.",
+    "opBtn": "⭐ Beoordeel de app",
+    "opTit": "Hoe bevallen jullie avonden?",
+    "opSub": "Jullie mening helpt ons de volgende kaartsets nog beter te maken.",
+    "opPh": "Wat vond je leuk? Wat zou je verbeteren?",
+    "opEnviar": "Versturen",
+    "opGracias": "Bedankt! We lezen elk bericht.",
+    "opElegi": "Kies 1 tot 5 sterren.",
+    "opA1": "Vormgeving",
+    "opA2": "Gebruiksgemak",
+    "opA3": "De kaarten",
+    "opFalta": "Er ontbreekt iets dat ik heb gekocht of het opent niet",
+    "opLuego": "Niet nu"
   }
- ],
- "ui": {
-  "emailTitle": "Vul je e-mailadres in",
-  "emailSub": "Gebruik het e-mailadres van je aankoop. Je gekochte sets gaan vanzelf open.",
-  "emailLabel": "E-mailadres",
-  "continue": "Open mijn sets",
-  "privacy": "We bewaren alleen een controlecode op dit apparaat. Je e-mailadres wordt niet verstuurd.",
-  "refresh": "Aankopen vernieuwen",
-  "change": "Ander e-mailadres",
-  "offline": "Je bent offline. Eerder geopende sets blijven beschikbaar.",
-  "error": "Je aankopen konden niet worden opgehaald. Probeer het opnieuw.",
-  "empty": "Nog geen aankopen gevonden. Heb je net betaald? Vernieuw je aankopen over een paar minuten.",
-  "pending": "Binnenkort beschikbaar",
-  "buy": "Ontgrendelen",
-  "open": "Spelen",
-  "shelf": "Jullie extra sets",
-  "install": "Zet op je beginscherm",
-  "ios": "Tik op het deelicoon en kies ‘Zet op beginscherm’.",
-  "installOther": "Open het browsermenu en kies ‘App installeren’ of ‘Toevoegen aan startscherm’.",
-  "close": "Sluiten",
-  "offer": "Speciaal voor jullie",
-  "library": "Jullie bibliotheek",
-  "programa": "Begeleid programma",
-  "incluye": "Bevat"
- },
- "fans": {
-  "avisos": "🔔 Meldingen aanzetten",
-  "avisosOk": "Meldingen staan aan. We laten het je weten als er nieuwe kaarten zijn.",
-  "avisosNo": "Meldingen zijn geblokkeerd. Je kunt ze toestaan in de instellingen van je telefoon.",
-  "avisosIos": "Op iPhone: tik eerst op Deel → Zet op beginscherm, open de app daarvandaan en tik nog een keer op deze knop.",
-  "opBtn": "⭐ Beoordeel de app",
-  "opTit": "Hoe bevallen jullie avonden?",
-  "opSub": "Jullie mening helpt ons de volgende kaartsets nog beter te maken.",
-  "opPh": "Wat vond je leuk? Wat zou je verbeteren?",
-  "opEnviar": "Versturen",
-  "opGracias": "Bedankt! We lezen elk bericht.",
-  "opElegi": "Kies 1 tot 5 sterren."
- }
 }

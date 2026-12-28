@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-ee",
+ "locale": "et",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Ainult täna, {fecha}",
+  "tit": "Kõik, mis sul veel puudu: täna {precio}",
+  "tit_n": "{nombre}, kõik, mis sul veel puudu: täna {precio}",
+  "ver": "Vaata",
+  "lead": "Nägid lisasid, aga hind oli liiga kõrge? Seepärast on see täna palju madalam. Maksad ühe korra ja kõik avaneb kohe.",
+  "lead_x": "Vaatasid seda: {extra}. Kas hind oli liiga kõrge? Seepärast on see täna palju madalam. Maksad ühe korra ja kõik avaneb kohe.",
+  "lista": "Selle kõik saad",
+  "sep": "Eraldi ostes",
+  "hoy_c": "Täna, kõik koos",
+  "quiero": "Soovin kõike: {precio}",
+  "solo_t": "Soovid ainult üht?",
+  "solo": "Ainult see",
+  "seguro": "Turvaline makse Stripe’i kaudu. Kasuta sama e-posti, mis äpis.",
+  "volver": "Tagasi",
+  "nom_q": "Mis su nimi on?",
+  "nom_ok": "Salvesta"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP Arhiiv: 8 uut juhtumit + Meistrijuhtum",
+   "desc": "9 uut juhtumit",
+   "img": "promo/img/vip.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/14A00igGy0dEgSt37uc7v0p?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Vihjed samm-sammult – kõigi 4 juhtumi jaoks",
+   "desc": "Abi, kui jääte kinni",
+   "img": "promo/img/pistas.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/7sY8wObme0dEby94byc7v0q?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Detektiiviõhtu komplekt",
+   "desc": "Detektiiviõhtu komplekt",
+   "img": "promo/img/kit.jpg",
+   "precio": "9,90 €",
+   "valor": 9.9,
+   "link": "https://buy.stripe.com/cNieVc4XQ4tU6dPdM8c7v0r?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/dRmaEW2PI4tUcCd0Zmc7w1A"
+ }
+}

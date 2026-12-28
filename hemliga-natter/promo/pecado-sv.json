@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "sv-SE",
+ "formato": "{n} kr",
+ "dec": false,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Bara i dag, {fecha}",
+  "tit": "Allt du saknar: {precio} i dag",
+  "tit_n": "{nombre}, allt du saknar: {precio} i dag",
+  "ver": "Titta närmare",
+  "lead": "Såg du tilläggen men tyckte att priset var för högt? Därför är det mycket lägre i dag. Du betalar en gång och allt öppnas direkt.",
+  "lead_x": "Du tittade på {extra}. Var priset för högt? Därför är det mycket lägre i dag. Du betalar en gång och allt öppnas direkt.",
+  "lista": "Det här får du",
+  "sep": "Köpta var för sig",
+  "hoy_c": "I dag, allt tillsammans",
+  "quiero": "Jag vill ha allt för {precio}",
+  "solo_t": "Vill du bara ha ett?",
+  "solo": "Bara det här",
+  "seguro": "Säker betalning med Stripe. Använd samma e-postadress som i appen.",
+  "volver": "Tillbaka",
+  "nom_q": "Vad heter du?",
+  "nom_ok": "Spara"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Total Kontroll",
+   "desc": "Kegel för män: 21 dagar till att hålla längre",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "79 kr",
+   "valor": 79.0,
+   "link": "https://buy.stripe.com/dRm00i75Y3pQ6dPfUgc7v3T?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 hemliga nätter",
+   "desc": "Ett år som är ert",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "269 kr",
+   "valor": 269.0,
+   "link": "https://buy.stripe.com/00w7sKcqi1hI7hTeQcc7v3U?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Heta meddelanden",
+   "desc": "Längtan börjar redan på dagen",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "69 kr",
+   "valor": 69.0,
+   "link": "https://buy.stripe.com/dRm28qdumd0q9q1gYkc7v3V?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Kärlekskuponger",
+   "desc": "24 kuponger att lösa in tillsammans",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "69 kr",
+   "valor": 69.0,
+   "link": "https://buy.stripe.com/fZu6oGbme3pQ9q14byc7v3W?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 hemligheter",
+   "desc": "30 hemligheter. 30 utmaningar.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/4gM9AS8a24tUeKleQcc7w0N?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Ocensurerat läge",
+   "desc": "De 3 kortlekarna, hela vägen ut.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "79 kr",
+   "valor": 79.0,
+   "link": "https://buy.stripe.com/14A5kC61U0dE8lXcI4c7v3X?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Kortleken Släckt ljus",
+   "desc": "30 fantasier och scener för två.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/00weVc2PIaSidGh6jGc7w0O?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Kortleken Utan gränser",
+   "desc": "30 kort. Inget filter.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "79 kr",
+   "valor": 79.0,
+   "link": "https://buy.stripe.com/28E28q0HA8KafOpgYkc7u0K?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "165 kr",
+  "valor": 165,
+  "link": "https://buy.stripe.com/28EfZgbme9OegSt37uc7w1j"
+ }
+}

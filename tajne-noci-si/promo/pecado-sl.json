@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "sl-SI",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Samo danes, {fecha}",
+  "tit": "Vse, kar ti še manjka: danes {precio}",
+  "tit_n": "{nombre}, vse, kar ti še manjka: danes {precio}",
+  "ver": "Poglej",
+  "lead": "So ti dodatki všeč, a je bila cena previsoka? Zato so danes precej cenejši. Plačaš enkrat in vse se takoj odpre.",
+  "lead_x": "Zanimalo te je: {extra}. Je bila cena previsoka? Zato je danes precej nižja. Plačaš enkrat in vse se takoj odpre.",
+  "lista": "Kaj dobiš",
+  "sep": "Kupljeno posebej",
+  "hoy_c": "Danes, vse skupaj",
+  "quiero": "Želim vse za {precio}",
+  "solo_t": "Bi raje samo enega?",
+  "solo": "Samo ta",
+  "seguro": "Varno plačilo prek Stripa. Vpiši isti e-naslov kot v aplikaciji.",
+  "volver": "Nazaj",
+  "nom_q": "Kako ti je ime?",
+  "nom_ok": "Shrani"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Popoln Nadzor",
+   "desc": "Kegel za moške: 21 dni do daljše vzdržljivosti",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/4gM5kCdum4tUby97nKc7w0l?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 skrivnih noči",
+   "desc": "Leto, ki je vajino",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "18,90 €",
+   "valor": 18.9,
+   "link": "https://buy.stripe.com/dRmeVc3TM2lM8lX7nKc7w0m?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Vroča sporočila",
+   "desc": "Želja se začne že zjutraj",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/cNi7sKaia1hI0TvazWc7w0n?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Kuponi ljubezni",
+   "desc": "24 kuponov za unovčiti v dvoje",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/00w6oG2PI7G6by9gYkc7w0o?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 skrivnosti",
+   "desc": "30 skrivnosti. 30 nalog.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/28E00iaiaaSiby95fCc7w0Z?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Način brez cenzure",
+   "desc": "Vsi 3 kompleti do roba.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/14A14m3TMf8y6dPfUgc7w0p?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Komplet Ugasnjene luči",
+   "desc": "30 fantazij in prizorov v dvoje.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/fZufZg3TMbWmfOp5fCc7w10?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Komplet Brez meja",
+   "desc": "30 kart. Brez filtra.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/5kQeVcaiad0q6dP6jGc7u1U?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/7sY28qbme3pQ7hTgYkc7w1X"
+ }
+}

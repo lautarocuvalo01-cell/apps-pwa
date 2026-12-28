@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-ru",
+ "locale": "ru",
+ "formato": "US$ {n}",
+ "dec": true,
+ "coma": ".",
+ "miles": ",",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Только сегодня, {fecha}",
+  "tit": "Всё, чего вам не хватает: сегодня {precio}",
+  "tit_n": "{nombre}, всё, чего вам не хватает: сегодня {precio}",
+  "ver": "Посмотреть",
+  "lead": "Смотрели дополнения, но остановила цена? Поэтому сегодня они намного дешевле. Платите один раз, и всё открывается сразу.",
+  "lead_x": "Вы смотрели: {extra}. Остановила цена? Поэтому сегодня она намного ниже. Платите один раз, и всё открывается сразу.",
+  "lista": "Что вы получите",
+  "sep": "По отдельности",
+  "hoy_c": "Сегодня, всё вместе",
+  "quiero": "Хочу всё за {precio}",
+  "solo_t": "Хотите только одно?",
+  "solo": "Только это",
+  "seguro": "Безопасная оплата через Stripe. Укажите тот же e-mail, что и в приложении.",
+  "volver": "Назад",
+  "nom_q": "Как вас зовут?",
+  "nom_ok": "Сохранить"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP-архив: 8 новых дел + Главное дело",
+   "desc": "9 новых дел",
+   "img": "promo/img/vip.jpg",
+   "precio": "US$ 19.90",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/9B628q0HAaSiau55fCc7v0z?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Пошаговые подсказки — ко всем 4 делам",
+   "desc": "Помощь, если застряли",
+   "img": "promo/img/pistas.jpg",
+   "precio": "US$ 7.90",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/8x24gyfCuf8y6dP37uc7v0A?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 детективных загадок",
+   "desc": "Сборник загадок",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "US$ 9.90",
+   "valor": 9.9,
+   "link": "https://buy.stripe.com/aFa3cu9e6d0q31DeQcc7v0B?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "US$ 14.90",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/14A8wO3TM5xY31D5fCc7w1O"
+ }
+}

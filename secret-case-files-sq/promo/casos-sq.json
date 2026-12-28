@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-sq",
+ "locale": "sq",
+ "formato": "US$ {n}",
+ "dec": true,
+ "coma": ".",
+ "miles": ",",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Vetëm sot, {fecha}",
+  "tit": "Gjithçka që të mungon: sot {precio}",
+  "tit_n": "{nombre}, gjithçka që të mungon: sot {precio}",
+  "ver": "Shiko",
+  "lead": "I pe shtesat, por të ndali çmimi? Prandaj sot kushtojnë shumë më pak. Paguan vetëm një herë dhe gjithçka hapet menjëherë.",
+  "lead_x": "Pe këtë: {extra}. Të ndali çmimi? Prandaj sot kushton shumë më pak. Paguan vetëm një herë dhe gjithçka hapet menjëherë.",
+  "lista": "Çfarë merr",
+  "sep": "Të blera veç e veç",
+  "hoy_c": "Sot, të gjitha bashkë",
+  "quiero": "I dua të gjitha për {precio}",
+  "solo_t": "Do vetëm një?",
+  "solo": "Vetëm këtë",
+  "seguro": "Pagesë e sigurt me Stripe. Përdor të njëjtin email si në aplikacion.",
+  "volver": "Kthehu",
+  "nom_q": "Si të quajnë?",
+  "nom_ok": "Ruaj"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "Arkivi VIP: 8 raste të reja + Rasti Mjeshtër",
+   "desc": "9 çështje të reja",
+   "img": "promo/img/vip.jpg",
+   "precio": "US$ 16.90",
+   "valor": 16.9,
+   "link": "https://buy.stripe.com/7sY5kC1LEf8yfOp0Zmc7v1w?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Të dhëna hap pas hapi – për të 4 çështjet",
+   "desc": "Ndihmë kur ngecni",
+   "img": "promo/img/pistas.jpg",
+   "precio": "US$ 7.90",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/6oU14meyqf8y7hT5fCc7v0v?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kompleti i natës së detektivëve",
+   "desc": "Kompleti i natës së detektivëve",
+   "img": "promo/img/kit.jpg",
+   "precio": "US$ 9.90",
+   "valor": 9.9,
+   "link": "https://buy.stripe.com/4gM5kCdumf8y9q19vSc7v0w?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "US$ 14.90",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/28E6oGeyq4tU45H23qc7w1S"
+ }
+}

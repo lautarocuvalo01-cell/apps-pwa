@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-lietuva",
+ "locale": "lt",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Tik šiandien, {fecha}",
+  "tit": "Viskas, ko dar neturi: šiandien {precio}",
+  "tit_n": "{nombre}, viskas, ko dar neturi: šiandien {precio}",
+  "ver": "Žiūrėti",
+  "lead": "Matei priedus, bet kaina pasirodė per didelė? Todėl šiandien ji daug mažesnė. Sumoki vieną kartą, ir viskas iškart atsidaro.",
+  "lead_x": "Žiūrėjai: {extra}. Kaina pasirodė per didelė? Todėl šiandien ji daug mažesnė. Sumoki vieną kartą, ir viskas iškart atsidaro.",
+  "lista": "Ką gausi",
+  "sep": "Perkant atskirai",
+  "hoy_c": "Šiandien, viskas kartu",
+  "quiero": "Noriu visko už {precio}",
+  "solo_t": "Nori tik vieno?",
+  "solo": "Tik šį",
+  "seguro": "Saugus mokėjimas per „Stripe“. Naudok tą patį el. paštą kaip programėlėje.",
+  "volver": "Atgal",
+  "nom_q": "Koks tavo vardas?",
+  "nom_ok": "Išsaugoti"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP archyvas: 8 naujos bylos + Meistriškoji byla",
+   "desc": "9 naujos bylos",
+   "img": "promo/img/vip.jpg",
+   "precio": "16,90 €",
+   "valor": 16.9,
+   "link": "https://buy.stripe.com/3cI28q3TM8Ka45HazWc7v1u?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Užuominos žingsnis po žingsnio – visoms 4 byloms",
+   "desc": "Pagalba, kai įstrigote",
+   "img": "promo/img/pistas.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/8x214m75Y2lM45H0Zmc7v0l?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Detektyvų vakaro rinkinys",
+   "desc": "Detektyvų vakaras",
+   "img": "promo/img/kit.jpg",
+   "precio": "9,90 €",
+   "valor": 9.9,
+   "link": "https://buy.stripe.com/4gM8wO2PIe4uby99vSc7v0m?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/fZu6oG8a21hIeKldM8c7w1I"
+ }
+}

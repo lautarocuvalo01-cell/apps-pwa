@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-sk",
+ "locale": "sk",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Len dnes, {fecha}",
+  "tit": "Všetko, čo vám ešte chýba: dnes {precio}",
+  "tit_n": "{nombre}, všetko, čo vám ešte chýba: dnes {precio}",
+  "ver": "Pozrieť",
+  "lead": "Páčili sa vám doplnky, ale cena bola privysoká? Preto sú dnes oveľa lacnejšie. Zaplatíte raz a všetko sa hneď otvorí.",
+  "lead_x": "Pozerali ste si: {extra}. Bola cena privysoká? Preto je dnes oveľa nižšia. Zaplatíte raz a všetko sa hneď otvorí.",
+  "lista": "Čo dostanete",
+  "sep": "Každý zvlášť",
+  "hoy_c": "Dnes, všetko spolu",
+  "quiero": "Chcem všetko za {precio}",
+  "solo_t": "Chcete radšej len jeden?",
+  "solo": "Len tento",
+  "seguro": "Bezpečná platba cez Stripe. Použite rovnaký e-mail ako v aplikácii.",
+  "volver": "Späť",
+  "nom_q": "Ako sa voláte?",
+  "nom_ok": "Uložiť"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "Archív VIP: 8 nových prípadov + Majstrovský prípad",
+   "desc": "9 nových prípadov",
+   "img": "promo/img/vip.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/bJefZg2PIf8y59LcI4c7u38?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Postupné indície – pre všetky 4 prípady",
+   "desc": "Pomoc, keď sa zaseknete",
+   "img": "promo/img/pistas.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/8x23cu1LEgcC7hT23qc7u39?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Sada na detektívny večer",
+   "desc": "Súprava na detektívny večer",
+   "img": "promo/img/kit.jpg",
+   "precio": "13,90 €",
+   "valor": 13.9,
+   "link": "https://buy.stripe.com/dRmdR8gGyaSi6dP0Zmc7u3a?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 detektívnych hádaniek",
+   "desc": "Kniha hádaniek",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "13,90 €",
+   "valor": 13.9,
+   "link": "https://buy.stripe.com/6oU9AS2PI1hI1Xz6jGc7u3b?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/fZueVcdumgcCdGhdM8c7w1R"
+ }
+}

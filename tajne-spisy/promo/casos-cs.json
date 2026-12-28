@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "tajne-spisy",
+ "locale": "cs-CZ",
+ "formato": "{n} Kč",
+ "dec": false,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Jen dnes, {fecha}",
+  "tit": "Všechno, co vám ještě chybí: dnes {precio}",
+  "tit_n": "{nombre}, všechno, co vám ještě chybí: dnes {precio}",
+  "ver": "Podívat se",
+  "lead": "Líbily se vám doplňky, ale cena byla moc vysoká? Proto jsou dnes mnohem levnější. Zaplatíte jednou a všechno se hned otevře.",
+  "lead_x": "Dívali jste se na: {extra}. Byla cena moc vysoká? Proto je dnes mnohem nižší. Zaplatíte jednou a všechno se hned otevře.",
+  "lista": "Co dostanete",
+  "sep": "Každý zvlášť",
+  "hoy_c": "Dnes, všechno dohromady",
+  "quiero": "Chci všechno za {precio}",
+  "solo_t": "Chcete radši jen jeden?",
+  "solo": "Jen tenhle",
+  "seguro": "Bezpečná platba přes Stripe. Použijte stejný e-mail jako v aplikaci.",
+  "volver": "Zpět",
+  "nom_q": "Jak se jmenujete?",
+  "nom_ok": "Uložit"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP archiv: 8 nových případů + Mistrovský případ",
+   "desc": "9 nových případů",
+   "img": "promo/img/vip.jpg",
+   "precio": "759 Kč",
+   "valor": 759.0,
+   "link": "https://buy.stripe.com/dRm00ifCugcCeKl6jGc7u27?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Postupné nápovědy – ke všem 4 případům",
+   "desc": "Pomoc, když se zaseknete",
+   "img": "promo/img/pistas.jpg",
+   "precio": "199 Kč",
+   "valor": 199.0,
+   "link": "https://buy.stripe.com/8x27sK3TM1hIeKlazWc7v1a?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Sada pro detektivní večer",
+   "desc": "Detektivní večer",
+   "img": "promo/img/kit.jpg",
+   "precio": "199 Kč",
+   "valor": 199.0,
+   "link": "https://buy.stripe.com/00wcN4aiad0qfOpeQcc7v1b?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 detektivních hlavolamů",
+   "desc": "Kniha hádanek",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "199 Kč",
+   "valor": 199.0,
+   "link": "https://buy.stripe.com/bJe28q8a29Oe59LcI4c7u2a?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "399 Kč",
+  "valor": 399,
+  "link": "https://buy.stripe.com/aFaaEWgGy5xY7hT23qc7w20"
+ }
+}

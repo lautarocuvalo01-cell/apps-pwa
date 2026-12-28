@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-it",
+ "locale": "it",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Solo oggi, {fecha}",
+  "tit": "Tutto quello che ti manca: oggi {precio}",
+  "tit_n": "{nombre}, tutto quello che ti manca: oggi {precio}",
+  "ver": "Scopri",
+  "lead": "Hai visto gli extra, ma il prezzo ti ha fermato? Per questo oggi costano molto meno. Paghi una volta sola e si apre tutto subito.",
+  "lead_x": "Hai guardato {extra}. È stato il prezzo a fermarti? Per questo oggi costa molto meno. Paghi una volta sola e si apre tutto subito.",
+  "lista": "Ecco cosa ricevi",
+  "sep": "Comprati separatamente",
+  "hoy_c": "Oggi, tutto insieme",
+  "quiero": "Prendo tutto a {precio}",
+  "solo_t": "Ne preferisci solo uno?",
+  "solo": "Solo questo",
+  "seguro": "Pagamento sicuro con Stripe. Usa la stessa email dell’app.",
+  "volver": "Indietro",
+  "nom_q": "Come ti chiami?",
+  "nom_ok": "Salva"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "Archivio VIP: 8 nuovi casi + Caso Maestro",
+   "desc": "9 nuovi casi",
+   "img": "promo/img/vip.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/eVqbJ09e62lM9q1cI4c7u3X?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Indizi passo dopo passo – per tutti e 4 i casi",
+   "desc": "Un aiuto quando siete bloccati",
+   "img": "promo/img/pistas.jpg",
+   "precio": "9,90 €",
+   "valor": 9.9,
+   "link": "https://buy.stripe.com/28E00ifCu4tU0Tv37uc7u3Y?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit per la serata da detective",
+   "desc": "Kit per la serata da detective",
+   "img": "promo/img/kit.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/3cI5kCdum7G6fOp37uc7u3Z?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 enigmi gialli",
+   "desc": "Libro di enigmi",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/3cI00i61U2lM6dP4byc7u40?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/5kQdR875Y5xYdGh6jGc7w1G"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "pl-PL",
+ "formato": "{n} zł",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Tylko dziś, {fecha}",
+  "tit": "Wszystko, czego ci brakuje: dziś {precio}",
+  "tit_n": "{nombre}, wszystko, czego ci brakuje: dziś {precio}",
+  "ver": "Zobacz",
+  "lead": "Dodatki kuszą, ale cena była za wysoka? Dlatego dziś są dużo tańsze. Płacisz raz i wszystko otwiera się od razu.",
+  "lead_x": "Oglądany dodatek: {extra}. Cena była za wysoka? Dlatego dziś jest dużo niższa. Płacisz raz i wszystko otwiera się od razu.",
+  "lista": "Co dostajesz",
+  "sep": "Kupowane osobno",
+  "hoy_c": "Dziś, wszystko razem",
+  "quiero": "Biorę wszystko za {precio}",
+  "solo_t": "Wolisz tylko jeden dodatek?",
+  "solo": "Tylko ten",
+  "seguro": "Bezpieczna płatność przez Stripe. Podaj ten sam e-mail co w aplikacji.",
+  "volver": "Wróć",
+  "nom_q": "Jak masz na imię?",
+  "nom_ok": "Zapisz"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Pełna Kontrola",
+   "desc": "Kegel dla mężczyzn: 21 dni, by wytrzymać dłużej",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "33,90 zł",
+   "valor": 33.9,
+   "link": "https://buy.stripe.com/bJeeVc8a2aSigSt8rOc7v2Z?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 sekretne noce",
+   "desc": "Rok, który należy do was",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "74,90 zł",
+   "valor": 74.9,
+   "link": "https://buy.stripe.com/6oUbJ0cqie4udGh23qc7v30?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Pikantne wiadomości",
+   "desc": "Pożądanie zaczyna się już rano",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "33,90 zł",
+   "valor": 33.9,
+   "link": "https://buy.stripe.com/9B614mcqif8y6dPbE0c7v31?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Kupony miłości",
+   "desc": "24 kupony do wymiany we dwoje",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "33,90 zł",
+   "valor": 33.9,
+   "link": "https://buy.stripe.com/9B600i9e69Oe7hT9vSc7v32?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 Sekretów",
+   "desc": "30 sekretów. 30 wyzwań.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "33,89 zł",
+   "valor": 33.89,
+   "link": "https://buy.stripe.com/aFa4gy9e6gcC8lXbE0c7w0y?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Tryb Bez Cenzury",
+   "desc": "Twoje 3 talie, doprowadzone do granic.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "34,90 zł",
+   "valor": 34.9,
+   "link": "https://buy.stripe.com/eVq14m8a2d0q6dPgYkc7v33?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Talia Po Zmroku",
+   "desc": "30 fantazji i scenek dla dwojga.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "33,89 zł",
+   "valor": 33.89,
+   "link": "https://buy.stripe.com/4gM4gyaia4tUau5dM8c7w0z?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Talia Bez Granic",
+   "desc": "30 kart. Zero filtra.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "30,90 zł",
+   "valor": 30.9,
+   "link": "https://buy.stripe.com/6oUeVc1LE4tUeKl6jGc7u0U?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "62,90 zł",
+  "valor": 62.9,
+  "link": "https://buy.stripe.com/5kQ4gy2PId0qau5dM8c7w1W"
+ }
+}

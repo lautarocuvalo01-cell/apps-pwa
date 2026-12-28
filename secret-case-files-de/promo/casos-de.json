@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-de",
+ "locale": "de",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Nur heute, {fecha}",
+  "tit": "Alles, was dir noch fehlt: heute {precio}",
+  "tit_n": "{nombre}, alles, was dir noch fehlt: heute {precio}",
+  "ver": "Ansehen",
+  "lead": "Du hast dir die Extras angesehen, aber der Preis war zu hoch? Deshalb kosten sie heute deutlich weniger. Du zahlst einmal und alles ist sofort offen.",
+  "lead_x": "Du hast dir {extra} angesehen. War der Preis zu hoch? Deshalb kostet es heute deutlich weniger. Du zahlst einmal und alles ist sofort offen.",
+  "lista": "Das bekommst du",
+  "sep": "Einzeln gekauft",
+  "hoy_c": "Heute, alles zusammen",
+  "quiero": "Alles zusammen für {precio}",
+  "solo_t": "Lieber nur eins davon?",
+  "solo": "Nur das hier",
+  "seguro": "Sicher bezahlen mit Stripe. Nimm dieselbe E-Mail wie in der App.",
+  "volver": "Zurück",
+  "nom_q": "Wie heißt du?",
+  "nom_ok": "Speichern"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP-Archiv: 8 neue Fälle + Meisterfall",
+   "desc": "9 neue Fälle",
+   "img": "promo/img/vip.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/eVq5kC61U7G61XzdM8c7u3R?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Hinweise Schritt für Schritt – für alle 4 Fälle",
+   "desc": "Hilfe, wenn ihr feststeckt",
+   "img": "promo/img/pistas.jpg",
+   "precio": "9,90 €",
+   "valor": 9.9,
+   "link": "https://buy.stripe.com/28E00i8a2f8ydGh7nKc7u3S?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit für den Krimiabend",
+   "desc": "Kit für den Krimiabend",
+   "img": "promo/img/kit.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/4gM9AS8a2aSi31DeQcc7u3T?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 Krimirätsel",
+   "desc": "Rätselbuch",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/dRm7sK4XQ6C2fOp0Zmc7u3U?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/7sY14m9e68Ka59L23qc7w1z"
+ }
+}

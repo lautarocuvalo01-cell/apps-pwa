@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "el-GR",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Μόνο σήμερα, {fecha}",
+  "tit": "Όλα όσα σου λείπουν: σήμερα {precio}",
+  "tit_n": "{nombre}, όλα όσα σου λείπουν: σήμερα {precio}",
+  "ver": "Δες τα",
+  "lead": "Είδες τα έξτρα, αλλά σε σταμάτησε η τιμή; Γι’ αυτό σήμερα κοστίζουν πολύ λιγότερο. Πληρώνεις μία φορά και ανοίγουν όλα αμέσως.",
+  "lead_x": "Κοίταξες αυτό: {extra}. Σε σταμάτησε η τιμή; Γι’ αυτό σήμερα κοστίζει πολύ λιγότερο. Πληρώνεις μία φορά και ανοίγουν όλα αμέσως.",
+  "lista": "Τι παίρνεις",
+  "sep": "Αν τα πάρεις χωριστά",
+  "hoy_c": "Σήμερα, όλα μαζί",
+  "quiero": "Τα θέλω όλα με {precio}",
+  "solo_t": "Θέλεις μόνο ένα;",
+  "solo": "Μόνο αυτό",
+  "seguro": "Ασφαλής πληρωμή μέσω Stripe. Βάλε το ίδιο email που έχεις στην εφαρμογή.",
+  "volver": "Πίσω",
+  "nom_q": "Πώς σε λένε;",
+  "nom_ok": "Αποθήκευση"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Απόλυτος Έλεγχος",
+   "desc": "Kegel για άνδρες: 21 μέρες για να αντέχεις περισσότερο",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/bJecN42PI4tU0TvbE0c7w0f?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 μυστικές νύχτες",
+   "desc": "Ένας χρόνος μόνο δικός σας",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "26,90 €",
+   "valor": 26.9,
+   "link": "https://buy.stripe.com/5kQ5kCbmed0q45HfUgc7w0g?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Καυτά μηνύματα",
+   "desc": "Ο πόθος ξεκινά από το πρωί",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/eVq00idum8KadGh4byc7w0h?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Κουπόνια αγάπης",
+   "desc": "24 κουπόνια για να τα εξαργυρώσετε μαζί",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/eVq9AS1LEd0q9q1cI4c7w0i?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 μυστικά",
+   "desc": "30 μυστικά. 30 προκλήσεις.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/cNi14m8a25xY31D8rOc7w0X?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Χωρίς λογοκρισία",
+   "desc": "Οι 3 τράπουλες, μέχρι τέλους.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/3cI4gyfCud0qfOp0Zmc7w0j?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Τράπουλα Σβηστά φώτα",
+   "desc": "30 φαντασιώσεις και σκηνές για δύο.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/bJe28q9e61hIgSteQcc7w0Y?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Τράπουλα Χωρίς όρια",
+   "desc": "30 κάρτες. Κανένα φίλτρο.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/bJeaEWfCu5xY9q1gYkc7u1P?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/00w6oG61U6C28lXfUgc7w1n"
+ }
+}

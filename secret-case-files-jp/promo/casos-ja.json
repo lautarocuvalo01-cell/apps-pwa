@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-jp",
+ "locale": "ja",
+ "formato": "¥{n}",
+ "dec": false,
+ "coma": ",",
+ "miles": ",",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "本日限り、{fecha}",
+  "tit": "まだお持ちでない特典すべて：本日 {precio}",
+  "tit_n": "{nombre}さん、まだお持ちでない特典すべて：本日 {precio}",
+  "ver": "見てみる",
+  "lead": "追加コンテンツが気になったけれど、価格で迷いましたか？本日だけ、ぐっとお求めやすくしました。お支払いは一度だけ、すべてすぐに開けます。",
+  "lead_x": "「{extra}」をご覧になりましたね。価格で迷いましたか？本日だけ、ぐっとお求めやすくしました。お支払いは一度だけ、すべてすぐに開けます。",
+  "lista": "セット内容",
+  "sep": "個別に購入した場合",
+  "hoy_c": "本日、すべてセットで",
+  "quiero": "すべて {precio} で手に入れる",
+  "solo_t": "ひとつだけ欲しい方はこちら",
+  "solo": "これだけ購入",
+  "seguro": "Stripeによる安全なお支払いです。アプリと同じメールアドレスをご利用ください。",
+  "volver": "戻る",
+  "nom_q": "お名前は？",
+  "nom_ok": "保存"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIPアーカイブ：新事件8件＋マスター事件",
+   "desc": "新事件9件",
+   "img": "promo/img/vip.jpg",
+   "precio": "¥2,980",
+   "valor": 2980.0,
+   "link": "https://buy.stripe.com/00w5kC8a21hIeKlfUgc7v12?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "段階式ヒント集 – 4つの事件に対応",
+   "desc": "行き詰まったときの助け",
+   "img": "promo/img/pistas.jpg",
+   "precio": "¥2,180",
+   "valor": 2180.0,
+   "link": "https://buy.stripe.com/fZu7sKaiaaSiby9gYkc7v13?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "探偵ナイトキット",
+   "desc": "探偵ナイトキット",
+   "img": "promo/img/kit.jpg",
+   "precio": "¥2,080",
+   "valor": 2080.0,
+   "link": "https://buy.stripe.com/fZueVc9e6f8yfOpcI4c7v14?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "探偵謎解き100問",
+   "desc": "謎解きブック",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "¥2,980",
+   "valor": 2980.0,
+   "link": "https://buy.stripe.com/fZu9ASgGy7G67hT5fCc7v15?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "¥2,280",
+  "valor": 2280,
+  "link": "https://buy.stripe.com/5kQ6oGbme4tU9q19vSc7w1H"
+ }
+}

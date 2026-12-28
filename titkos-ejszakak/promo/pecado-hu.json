@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "hu-HU",
+ "formato": "{n} Ft",
+ "dec": false,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Csak ma, {fecha}",
+  "tit": "Minden, ami még hiányzik: ma {precio}",
+  "tit_n": "{nombre}, minden, ami még hiányzik: ma {precio}",
+  "ver": "Megnézem",
+  "lead": "Láttad az extrákat, de az ár visszatartott? Ezért ma sokkal kevesebbért adjuk őket. Egyszer fizetsz, és minden azonnal megnyílik.",
+  "lead_x": "Megnézted ezt: {extra}. Az ár tartott vissza? Ezért ma sokkal kevesebbért adjuk. Egyszer fizetsz, és minden azonnal megnyílik.",
+  "lista": "Ezt mind megkapod",
+  "sep": "Külön-külön",
+  "hoy_c": "Ma, minden együtt",
+  "quiero": "Kérem mindet: {precio}",
+  "solo_t": "Inkább csak egyet szeretnél?",
+  "solo": "Csak ezt",
+  "seguro": "Biztonságos fizetés a Stripe-on keresztül. Ugyanazt az e-mail-címet add meg, mint az appban.",
+  "volver": "Vissza",
+  "nom_q": "Hogy hívnak?",
+  "nom_ok": "Mentés"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Teljes Kontroll",
+   "desc": "Kegel férfiaknak: 21 nap a hosszabb kitartásért",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "3 090 Ft",
+   "valor": 3090.0,
+   "link": "https://buy.stripe.com/14AbJ0fCue4ugSt8rOc7v3f?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 titkos éjszaka",
+   "desc": "Egy év, ami a tiétek",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "9 890 Ft",
+   "valor": 9890.0,
+   "link": "https://buy.stripe.com/4gM8wO1LEaSieKlazWc7v3g?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Hét forró nap",
+   "desc": "A vágy az érintés előtt kezdődik",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "2 690 Ft",
+   "valor": 2690.0,
+   "link": "https://buy.stripe.com/7sY7sK1LEe4ufOpdM8c7v3h?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Szerelemkuponok",
+   "desc": "24 kupon, amit együtt válthattok be",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "2 690 Ft",
+   "valor": 2690.0,
+   "link": "https://buy.stripe.com/14AaEWfCugcC0TvbE0c7v3i?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 titok",
+   "desc": "30 titok. 30 feladat.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "3 090 Ft",
+   "valor": 3090.0,
+   "link": "https://buy.stripe.com/7sYbJ0eyq8Ka1Xz4byc7w0F?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Cenzúrázatlan mód",
+   "desc": "A 3 paklitok, egészen a határig.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "3 190 Ft",
+   "valor": 3190.0,
+   "link": "https://buy.stripe.com/5kQbJ00HA0dEgSteQcc7v3j?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Lámpaoltás pakli",
+   "desc": "30 fantázia és jelenet kettesben.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "3 090 Ft",
+   "valor": 3090.0,
+   "link": "https://buy.stripe.com/8x29AS1LE2lM1Xz0Zmc7w0G?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Határtalan pakli",
+   "desc": "30 kártya. Nulla szűrő.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "2 890 Ft",
+   "valor": 2890.0,
+   "link": "https://buy.stripe.com/bJe7sKaia0dEfOp23qc7u0P?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "5 990 Ft",
+  "valor": 5990,
+  "link": "https://buy.stripe.com/6oUdR875Y5xY7hTdM8c7w23"
+ }
+}

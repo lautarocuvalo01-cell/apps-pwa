@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "fi-FI",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Vain tänään, {fecha}",
+  "tit": "Kaikki, mitä sinulta vielä puuttuu: tänään {precio}",
+  "tit_n": "{nombre}, kaikki, mitä sinulta vielä puuttuu: tänään {precio}",
+  "ver": "Katso",
+  "lead": "Katsoitko lisäosia, mutta hinta oli liian korkea? Siksi se on tänään paljon matalampi. Maksat kerran, ja kaikki aukeaa heti.",
+  "lead_x": "Katsoit tätä: {extra}. Oliko hinta liian korkea? Siksi se on tänään paljon matalampi. Maksat kerran, ja kaikki aukeaa heti.",
+  "lista": "Tämän saat",
+  "sep": "Erikseen ostettuna",
+  "hoy_c": "Tänään, kaikki yhdessä",
+  "quiero": "Haluan kaiken: {precio}",
+  "solo_t": "Haluatko vain yhden?",
+  "solo": "Vain tämä",
+  "seguro": "Turvallinen maksu Stripen kautta. Käytä samaa sähköpostia kuin sovelluksessa.",
+  "volver": "Takaisin",
+  "nom_q": "Mikä sinun nimesi on?",
+  "nom_ok": "Tallenna"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Täysi Hallinta",
+   "desc": "Kegel-harjoitukset miehille: kestä pidempään 21 päivässä",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/8x2dR8eyqd0q31DdM8c7w03?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 salaista yötä",
+   "desc": "Vuosi, joka on teidän",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "26,90 €",
+   "valor": 26.9,
+   "link": "https://buy.stripe.com/bJe14mgGy4tU7hTdM8c7w04?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Kuumat viestit",
+   "desc": "Halu alkaa jo aamulla",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/8x2aEWgGy2lM45HeQcc7w05?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Rakkauskupongit",
+   "desc": "24 kuponkia lunastettavaksi yhdessä",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/bJe7sKaiaaSi45HcI4c7w06?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 salaisuutta",
+   "desc": "30 salaisuutta. 30 haastetta.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/8x24gy1LEd0q9q1cI4c7w0T?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Sensuroimaton tila",
+   "desc": "3 pakkaa, loppuun asti.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/14AdR8bme2lMau56jGc7w07?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Valot pois -pakka",
+   "desc": "30 fantasiaa ja kohtausta kahdelle.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/6oU00i3TM8KagStbE0c7w0U?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Ei rajoja -pakka",
+   "desc": "30 korttia. Ei filtteriä.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/8x214mbmebWm8lXeQcc7u1F?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/bJedR84XQgcCby97nKc7w1x"
+ }
+}

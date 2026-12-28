@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "dosare-secrete",
+ "locale": "ro-RO",
+ "formato": "{n} lei",
+ "dec": false,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Doar azi, {fecha}",
+  "tit": "Tot ce îți lipsește: azi {precio}",
+  "tit_n": "{nombre}, tot ce îți lipsește: azi {precio}",
+  "ver": "Vezi",
+  "lead": "Ai văzut extra-urile, dar te-a oprit prețul? De aceea azi costă mult mai puțin. Plătești o singură dată și se deschide totul pe loc.",
+  "lead_x": "Te-ai uitat la {extra}. Te-a oprit prețul? De aceea azi costă mult mai puțin. Plătești o singură dată și se deschide totul pe loc.",
+  "lista": "Ce primești",
+  "sep": "Cumpărate separat",
+  "hoy_c": "Azi, toate la un loc",
+  "quiero": "Vreau tot cu {precio}",
+  "solo_t": "Vrei doar unul?",
+  "solo": "Doar acesta",
+  "seguro": "Plată sigură prin Stripe. Folosește același e-mail ca în aplicație.",
+  "volver": "Înapoi",
+  "nom_q": "Cum te cheamă?",
+  "nom_ok": "Salvează"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "Arhiva VIP: 8 cazuri noi + Cazul maestru",
+   "desc": "9 dosare noi",
+   "img": "promo/img/vip.jpg",
+   "precio": "149 lei",
+   "valor": 149.0,
+   "link": "https://buy.stripe.com/3cIaEWaia4tUfOp23qc7u2n?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Indicii pas cu pas – pentru toate cele 4 dosare",
+   "desc": "Ajutor când vă blocați",
+   "img": "promo/img/pistas.jpg",
+   "precio": "39 lei",
+   "valor": 39.0,
+   "link": "https://buy.stripe.com/5kQ4gygGyf8y31D8rOc7v1c?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit pentru seara detectivilor",
+   "desc": "Seară de detectivi",
+   "img": "promo/img/kit.jpg",
+   "precio": "39 lei",
+   "valor": 39.0,
+   "link": "https://buy.stripe.com/9B66oGcqi5xYgSteQcc7v1d?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 de enigme polițiste",
+   "desc": "Carte de enigme",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "39 lei",
+   "valor": 39.0,
+   "link": "https://buy.stripe.com/dRm5kC9e68Ka1Xz9vSc7u2q?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "79 lei",
+  "valor": 79,
+  "link": "https://buy.stripe.com/9B6aEWbme2lM9q1azWc7w1h"
+ }
+}

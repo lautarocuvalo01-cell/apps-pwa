@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-rs",
+ "locale": "sr-Latn-RS",
+ "formato": "{n} din",
+ "dec": false,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Samo danas, {fecha}",
+  "tit": "Sve što ti još nedostaje: danas {precio}",
+  "tit_n": "{nombre}, sve što ti još nedostaje: danas {precio}",
+  "ver": "Pogledaj",
+  "lead": "Dopadaju ti se dodaci, ali cena je bila previsoka? Zato su danas mnogo jeftiniji. Plaćaš jednom i sve se odmah otvara.",
+  "lead_x": "Zanimalo te je: {extra}. Cena je bila previsoka? Zato je danas mnogo niža. Plaćaš jednom i sve se odmah otvara.",
+  "lista": "Šta dobijaš",
+  "sep": "Kupljeno pojedinačno",
+  "hoy_c": "Danas, sve zajedno",
+  "quiero": "Želim sve za {precio}",
+  "solo_t": "Želiš samo jedan dodatak?",
+  "solo": "Samo ovaj",
+  "seguro": "Sigurno plaćanje preko Stripe-a. Upiši isti imejl kao u aplikaciji.",
+  "volver": "Nazad",
+  "nom_q": "Kako se zoveš?",
+  "nom_ok": "Sačuvaj"
+ },
+ "items": [
+  {
+   "id": "pistas",
+   "nombre": "Tragovi korak po korak – za sva 4 slučaja",
+   "desc": "Pomoć kad zapnete",
+   "img": "promo/img/pistas.jpg",
+   "precio": "799 din",
+   "valor": 799.0,
+   "link": "https://buy.stripe.com/8x29ASgGy5xY9q1dM8c7v1p?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Komplet za detektivsko veče",
+   "desc": "Detektivsko veče",
+   "img": "promo/img/kit.jpg",
+   "precio": "790 din",
+   "valor": 790.0,
+   "link": "https://buy.stripe.com/8x29ASbme5xYau5eQcc7v1q?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 detektivskih zagonetki",
+   "desc": "Knjiga zagonetki",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "790 din",
+   "valor": 790.0,
+   "link": "https://buy.stripe.com/eVqcN4gGyaSidGhgYkc7u2z?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "1.790 din",
+  "valor": 1790,
+  "link": "https://buy.stripe.com/5kQ9AS3TMf8y59LcI4c7w1N"
+ }
+}

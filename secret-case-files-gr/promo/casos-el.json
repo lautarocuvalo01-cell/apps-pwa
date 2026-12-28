@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-gr",
+ "locale": "el-GR",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Μόνο σήμερα, {fecha}",
+  "tit": "Όλα όσα σου λείπουν: σήμερα {precio}",
+  "tit_n": "{nombre}, όλα όσα σου λείπουν: σήμερα {precio}",
+  "ver": "Δες τα",
+  "lead": "Είδες τα έξτρα, αλλά σε σταμάτησε η τιμή; Γι’ αυτό σήμερα κοστίζουν πολύ λιγότερο. Πληρώνεις μία φορά και ανοίγουν όλα αμέσως.",
+  "lead_x": "Κοίταξες αυτό: {extra}. Σε σταμάτησε η τιμή; Γι’ αυτό σήμερα κοστίζει πολύ λιγότερο. Πληρώνεις μία φορά και ανοίγουν όλα αμέσως.",
+  "lista": "Τι παίρνεις",
+  "sep": "Αν τα πάρεις χωριστά",
+  "hoy_c": "Σήμερα, όλα μαζί",
+  "quiero": "Τα θέλω όλα με {precio}",
+  "solo_t": "Θέλεις μόνο ένα;",
+  "solo": "Μόνο αυτό",
+  "seguro": "Ασφαλής πληρωμή μέσω Stripe. Βάλε το ίδιο email που έχεις στην εφαρμογή.",
+  "volver": "Πίσω",
+  "nom_q": "Πώς σε λένε;",
+  "nom_ok": "Αποθήκευση"
+ },
+ "items": [
+  {
+   "id": "pistas",
+   "nombre": "Υποδείξεις βήμα βήμα – για τις 4 υποθέσεις",
+   "desc": "Βοήθεια αν κολλήσετε",
+   "img": "promo/img/pistas.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/6oUaEWbmee4u0TveQcc7v1h?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Σετ για βραδιά ντετέκτιβ",
+   "desc": "Βραδιά ντετέκτιβ",
+   "img": "promo/img/kit.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/aFa7sKaia5xY1XzazWc7v1i?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 αστυνομικοί γρίφοι",
+   "desc": "Βιβλίο γρίφων",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/00w28q61U5xY8lXgYkc7u2u?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/3cI00ibme4tU45H4byc7w1D"
+ }
+}

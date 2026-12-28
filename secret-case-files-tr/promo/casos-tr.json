@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-tr",
+ "locale": "tr",
+ "formato": "₺{n}",
+ "dec": false,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Yalnızca bugün, {fecha}",
+  "tit": "Sende eksik olan her şey: bugün {precio}",
+  "tit_n": "{nombre}, sende eksik olan her şey: bugün {precio}",
+  "ver": "İncele",
+  "lead": "Ek paketleri gördün ama fiyatı mı yüksek geldi? Bu yüzden bugün çok daha uygun. Bir kez öde, hepsi hemen açılsın.",
+  "lead_x": "{extra} ilgini çekti. Fiyatı mı yüksek geldi? Bu yüzden bugün çok daha uygun. Bir kez öde, hepsi hemen açılsın.",
+  "lista": "Neler alıyorsun",
+  "sep": "Ayrı ayrı alınca",
+  "hoy_c": "Bugün, hepsi birlikte",
+  "quiero": "Hepsini istiyorum: {precio}",
+  "solo_t": "Sadece birini mi istiyorsun?",
+  "solo": "Sadece bunu",
+  "seguro": "Stripe ile güvenli ödeme. Uygulamadaki e-postanın aynısını kullan.",
+  "volver": "Geri",
+  "nom_q": "Adın ne?",
+  "nom_ok": "Kaydet"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP Arşivi: 8 yeni vaka + Usta Dosyası",
+   "desc": "9 yeni olay",
+   "img": "promo/img/vip.jpg",
+   "precio": "₺999",
+   "valor": 999.0,
+   "link": "https://buy.stripe.com/4gM00i3TM1hIfOp4byc7v0E?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Adım adım ipuçları – 4 dosyanın tamamı için",
+   "desc": "Takıldığınızda yardım",
+   "img": "promo/img/pistas.jpg",
+   "precio": "₺499",
+   "valor": 499.0,
+   "link": "https://buy.stripe.com/cNi28q1LE2lMby98rOc7v0F?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Dedektif Gecesi Kiti",
+   "desc": "Dedektif gecesi",
+   "img": "promo/img/kit.jpg",
+   "precio": "₺399",
+   "valor": 399.0,
+   "link": "https://buy.stripe.com/5kQ4gycqi0dEgSt23qc7v0G?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 Dedektif Bulmacası",
+   "desc": "Dedektif bulmacaları",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "₺999",
+   "valor": 999.0,
+   "link": "https://buy.stripe.com/9B6aEWdumbWm9q1cI4c7v0H?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "₺699",
+  "valor": 699,
+  "link": "https://buy.stripe.com/14A00i3TM1hIdGh4byc7w1T"
+ }
+}

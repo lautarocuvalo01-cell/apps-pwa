@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "sk-SK",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Len dnes, {fecha}",
+  "tit": "Všetko, čo vám ešte chýba: dnes {precio}",
+  "tit_n": "{nombre}, všetko, čo vám ešte chýba: dnes {precio}",
+  "ver": "Pozrieť",
+  "lead": "Páčili sa vám doplnky, ale cena bola privysoká? Preto sú dnes oveľa lacnejšie. Zaplatíte raz a všetko sa hneď otvorí.",
+  "lead_x": "Pozerali ste si: {extra}. Bola cena privysoká? Preto je dnes oveľa nižšia. Zaplatíte raz a všetko sa hneď otvorí.",
+  "lista": "Čo dostanete",
+  "sep": "Každý zvlášť",
+  "hoy_c": "Dnes, všetko spolu",
+  "quiero": "Chcem všetko za {precio}",
+  "solo_t": "Chcete radšej len jeden?",
+  "solo": "Len tento",
+  "seguro": "Bezpečná platba cez Stripe. Použite rovnaký e-mail ako v aplikácii.",
+  "volver": "Späť",
+  "nom_q": "Ako sa voláte?",
+  "nom_ok": "Uložiť"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Plná Kontrola",
+   "desc": "Kegelove cviky pre mužov: 21 dní k dlhšej výdrži",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/bJeaEW61Ud0q0TvgYkc7v45?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 tajných nocí",
+   "desc": "Rok, ktorý patrí vám",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "18,90 €",
+   "valor": 18.9,
+   "link": "https://buy.stripe.com/7sY28qdum7G6cCd23qc7v46?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Pikantné správy",
+   "desc": "Túžba sa začína už ráno",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/6oUaEW8a2aSiby923qc7v47?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Kupóny lásky",
+   "desc": "24 kupónov na uplatnenie vo dvojici",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/bJe3cu75Ye4uau5eQcc7w00?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 tajomstiev",
+   "desc": "30 tajomstiev. 30 úloh.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/00w9AS9e63pQfOpazWc7w0R?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Necenzurovaný režim",
+   "desc": "Všetky 3 balíčky až na hranu.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/28EeVc61U7G60TvdM8c7w01?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Balíček Potme",
+   "desc": "30 fantázií a scén vo dvojici.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "7,89 €",
+   "valor": 7.89,
+   "link": "https://buy.stripe.com/3cI3cucqi7G6fOpeQcc7w0S?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Balíček Bez hraníc",
+   "desc": "30 kariet. Žiadny filter.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/7sY4gy0HA8Ka6dPfUgc7u1A?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/6oU14m8a22lM31D8rOc7w21"
+ }
+}

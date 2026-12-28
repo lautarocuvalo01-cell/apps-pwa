@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-no",
+ "locale": "nb-NO",
+ "formato": "{n} kr",
+ "dec": false,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Bare i dag, {fecha}",
+  "tit": "Alt du mangler: {precio} i dag",
+  "tit_n": "{nombre}, alt du mangler: {precio} i dag",
+  "ver": "Se mer",
+  "lead": "Så du tilleggene, men syntes prisen var for høy? Derfor er den mye lavere i dag. Du betaler én gang, og alt åpnes med en gang.",
+  "lead_x": "Du så på {extra}. Var prisen for høy? Derfor er den mye lavere i dag. Du betaler én gang, og alt åpnes med en gang.",
+  "lista": "Dette får du",
+  "sep": "Kjøpt hver for seg",
+  "hoy_c": "I dag, alt samlet",
+  "quiero": "Jeg vil ha alt for {precio}",
+  "solo_t": "Vil du bare ha ett?",
+  "solo": "Bare denne",
+  "seguro": "Trygg betaling med Stripe. Bruk samme e-postadresse som i appen.",
+  "volver": "Tilbake",
+  "nom_q": "Hva heter du?",
+  "nom_ok": "Lagre"
+ },
+ "items": [
+  {
+   "id": "pistas",
+   "nombre": "Hint steg for steg – til alle de 4 sakene",
+   "desc": "Hjelp når dere står fast",
+   "img": "promo/img/pistas.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/fZu00ieyq6C2au5fUgc7v1n?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Rekvisittpakke for detektivkvelden",
+   "desc": "Detektivkveld",
+   "img": "promo/img/kit.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/bJeaEW75YaSi9q137uc7v1o?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 detektivgåter",
+   "desc": "Gåtebok",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/fZu8wOaia0dE1XzazWc7u2x?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "179 kr",
+  "valor": 179,
+  "link": "https://buy.stripe.com/cNicN4eyq3pQby90Zmc7w1L"
+ }
+}

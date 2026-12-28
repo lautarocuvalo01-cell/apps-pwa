@@ -1157,6 +1157,7 @@ async function init(){
   if(!valid){if(store.get('identity',null)||store.get('link-access',false))pintar();else login();}
   await refresh();
 }
+window.__app={tengo:()=>desbloqueados()};
 init().catch(()=>{status.textContent=ui.error});
 
 }

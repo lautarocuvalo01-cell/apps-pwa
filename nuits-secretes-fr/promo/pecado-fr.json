@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "fr-FR",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Aujourd’hui seulement, {fecha}",
+  "tit": "Tout ce qu’il te manque : {precio} aujourd’hui",
+  "tit_n": "{nombre}, tout ce qu’il te manque : {precio} aujourd’hui",
+  "ver": "Voir",
+  "lead": "Tu as vu les extras, mais le prix t’a freiné ? Aujourd’hui, on l’a vraiment baissé. Tu paies une seule fois et tout s’ouvre aussitôt.",
+  "lead_x": "Tu as regardé {extra}. C’est le prix qui t’a freiné ? Aujourd’hui, on l’a vraiment baissé. Tu paies une seule fois et tout s’ouvre aussitôt.",
+  "lista": "Ce que tu reçois",
+  "sep": "Séparément",
+  "hoy_c": "Aujourd’hui, le tout",
+  "quiero": "Je prends tout pour {precio}",
+  "solo_t": "Tu préfères un seul extra ?",
+  "solo": "Seulement celui-ci",
+  "seguro": "Paiement sécurisé avec Stripe. Utilise le même e-mail que dans l’appli.",
+  "volver": "Retour",
+  "nom_q": "Comment tu t’appelles ?",
+  "nom_ok": "Enregistrer"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Contrôle Total",
+   "desc": "Kegel pour hommes : 21 jours pour durer plus longtemps",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "10,90 €",
+   "valor": 10.9,
+   "link": "https://buy.stripe.com/00wcN4eyqbWm6dP9vSc7v3B?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 Nuits Secrètes",
+   "desc": "Une année rien qu'à vous",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "18,90 €",
+   "valor": 18.9,
+   "link": "https://buy.stripe.com/eVq3cu75Y2lMby9fUgc7v3C?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Messages épicés",
+   "desc": "Le désir commence dans la journée",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "10,90 €",
+   "valor": 10.9,
+   "link": "https://buy.stripe.com/cNibJ09e60dE8lX37uc7v3D?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Bons d'amour",
+   "desc": "24 bons à échanger à deux",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "10,90 €",
+   "valor": 10.9,
+   "link": "https://buy.stripe.com/28EeVc2PIbWm59L7nKc7v3E?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 secrets",
+   "desc": "30 secrets. 30 défis.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "18,90 €",
+   "valor": 18.9,
+   "link": "https://buy.stripe.com/cNi00iaia1hI0TvdM8c7u21?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Mode non censuré",
+   "desc": "Vos 3 paquets, poussés à l’extrême.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "11,90 €",
+   "valor": 11.9,
+   "link": "https://buy.stripe.com/3cI8wO9e6f8y0Tv7nKc7v3F?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "After Dark",
+   "desc": "30 fantasmes et jeux de rôle à deux.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "14,90 €",
+   "valor": 14.9,
+   "link": "https://buy.stripe.com/cNi3cugGybWm1XzfUgc7u23?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Deck sans limites",
+   "desc": "30 cartes. Zéro filtre.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "12,90 €",
+   "valor": 12.9,
+   "link": "https://buy.stripe.com/3cI14maiaf8y0TvbE0c7u24?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/fZu3cu9e6bWm7hT8rOc7w1w"
+ }
+}

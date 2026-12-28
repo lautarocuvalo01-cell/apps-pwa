@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "ejfeli-klub",
+ "locale": "hu-HU",
+ "formato": "{n} Ft",
+ "dec": false,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Csak ma, {fecha}",
+  "tit": "Minden, ami még hiányzik: ma {precio}",
+  "tit_n": "{nombre}, minden, ami még hiányzik: ma {precio}",
+  "ver": "Megnézem",
+  "lead": "Láttad az extrákat, de az ár visszatartott? Ezért ma sokkal kevesebbért adjuk őket. Egyszer fizetsz, és minden azonnal megnyílik.",
+  "lead_x": "Megnézted ezt: {extra}. Az ár tartott vissza? Ezért ma sokkal kevesebbért adjuk. Egyszer fizetsz, és minden azonnal megnyílik.",
+  "lista": "Ezt mind megkapod",
+  "sep": "Külön-külön",
+  "hoy_c": "Ma, minden együtt",
+  "quiero": "Kérem mindet: {precio}",
+  "solo_t": "Inkább csak egyet szeretnél?",
+  "solo": "Csak ezt",
+  "seguro": "Biztonságos fizetés a Stripe-on keresztül. Ugyanazt az e-mail-címet add meg, mint az appban.",
+  "volver": "Vissza",
+  "nom_q": "Hogy hívnak?",
+  "nom_ok": "Mentés"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP-archívum: 8 új bűnügy + a Mesterügy",
+   "desc": "9 új ügy",
+   "img": "promo/img/vip.jpg",
+   "precio": "11 190 Ft",
+   "valor": 11190.0,
+   "link": "https://buy.stripe.com/dRm4gycqi4tUfOpazWc7u0w?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Fokozatos nyomok – mind a 4 ügyhöz",
+   "desc": "Segítség, ha elakadtatok",
+   "img": "promo/img/pistas.jpg",
+   "precio": "2 890 Ft",
+   "valor": 2890.0,
+   "link": "https://buy.stripe.com/cNicN4fCu6C2cCd37uc7v17?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Nyomozós est kellékcsomag",
+   "desc": "Nyomozós est",
+   "img": "promo/img/kit.jpg",
+   "precio": "2 990 Ft",
+   "valor": 2990.0,
+   "link": "https://buy.stripe.com/7sYfZg75Y0dEdGh37uc7v18?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 detektívrejtvény",
+   "desc": "Rejtvénykönyv",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "2 990 Ft",
+   "valor": 2990.0,
+   "link": "https://buy.stripe.com/00wbJ0cqigcCeKlgYkc7v19?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "6 990 Ft",
+  "valor": 6990,
+  "link": "https://buy.stripe.com/9B69AS61U5xY9q14byc7w1e"
+ }
+}

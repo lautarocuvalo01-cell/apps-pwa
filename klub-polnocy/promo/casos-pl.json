@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "klub-polnocy",
+ "locale": "pl-PL",
+ "formato": "{n} zł",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Tylko dziś, {fecha}",
+  "tit": "Wszystko, czego ci brakuje: dziś {precio}",
+  "tit_n": "{nombre}, wszystko, czego ci brakuje: dziś {precio}",
+  "ver": "Zobacz",
+  "lead": "Dodatki kuszą, ale cena była za wysoka? Dlatego dziś są dużo tańsze. Płacisz raz i wszystko otwiera się od razu.",
+  "lead_x": "Oglądany dodatek: {extra}. Cena była za wysoka? Dlatego dziś jest dużo niższa. Płacisz raz i wszystko otwiera się od razu.",
+  "lista": "Co dostajesz",
+  "sep": "Kupowane osobno",
+  "hoy_c": "Dziś, wszystko razem",
+  "quiero": "Biorę wszystko za {precio}",
+  "solo_t": "Wolisz tylko jeden dodatek?",
+  "solo": "Tylko ten",
+  "seguro": "Bezpieczna płatność przez Stripe. Podaj ten sam e-mail co w aplikacji.",
+  "volver": "Wróć",
+  "nom_q": "Jak masz na imię?",
+  "nom_ok": "Zapisz"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "Archiwum VIP: 8 nowych spraw + Sprawa Mistrzowska",
+   "desc": "9 nowych spraw",
+   "img": "promo/img/vip.jpg",
+   "precio": "74,90 zł",
+   "valor": 74.9,
+   "link": "https://buy.stripe.com/aFa3cu3TM7G6by96jGc7v0K?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Wskazówki krok po kroku – do wszystkich 4 spraw",
+   "desc": "Pomoc, gdy utkniecie",
+   "img": "promo/img/pistas.jpg",
+   "precio": "53,90 zł",
+   "valor": 53.9,
+   "link": "https://buy.stripe.com/cNiaEWbme3pQ6dP8rOc7v0L?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Zestaw na wieczór detektywów",
+   "desc": "Wieczór detektywów",
+   "img": "promo/img/kit.jpg",
+   "precio": "51,90 zł",
+   "valor": 51.9,
+   "link": "https://buy.stripe.com/dRmbJ0eyqgcC1Xz4byc7v0M?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 zagadek detektywistycznych",
+   "desc": "Zagadki detektywistyczne",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "74,90 zł",
+   "valor": 74.9,
+   "link": "https://buy.stripe.com/8x2fZgfCubWm31D7nKc7v0N?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "59,90 zł",
+  "valor": 59.9,
+  "link": "https://buy.stripe.com/14A7sK2PIf8ygStgYkc7w1m"
+ }
+}

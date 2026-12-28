@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-sa",
+ "locale": "ar-SA-u-nu-latn-ca-gregory",
+ "formato": "{n} ر.س",
+ "dec": true,
+ "coma": ".",
+ "miles": ",",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "اليوم فقط، {fecha}",
+  "tit": "كل ما ينقصك: اليوم بـ {precio}",
+  "tit_n": "{nombre}، كل ما ينقصك: اليوم بـ {precio}",
+  "ver": "شاهد العرض",
+  "lead": "أعجبتك الإضافات لكن السعر أوقفك؟ لهذا خفّضناه كثيرًا اليوم. تدفع مرة واحدة ويُفتح كل شيء فورًا.",
+  "lead_x": "شاهدت: {extra}. هل أوقفك السعر؟ لهذا خفّضناه كثيرًا اليوم. تدفع مرة واحدة ويُفتح كل شيء فورًا.",
+  "lista": "ما ستحصل عليه",
+  "sep": "عند الشراء منفصلًا",
+  "hoy_c": "اليوم، الكل معًا",
+  "quiero": "أريد الكل بـ {precio}",
+  "solo_t": "تفضّل إضافة واحدة فقط؟",
+  "solo": "هذه فقط",
+  "seguro": "دفع آمن عبر Stripe. استخدم البريد نفسه المستخدم في التطبيق.",
+  "volver": "رجوع",
+  "nom_q": "ما اسمك؟",
+  "nom_ok": "حفظ"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "أرشيف VIP: 8 قضايا جديدة + القضية الكبرى",
+   "desc": "9 قضايا جديدة",
+   "img": "promo/img/vip.jpg",
+   "precio": "74.90 ر.س",
+   "valor": 74.9,
+   "link": "https://buy.stripe.com/8x2bJ0fCu6C2eKl37uc7v0Q?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "تلميحات خطوة بخطوة – للقضايا الأربع",
+   "desc": "مساعدة عندما تتعثرون",
+   "img": "promo/img/pistas.jpg",
+   "precio": "29.90 ر.س",
+   "valor": 29.9,
+   "link": "https://buy.stripe.com/28E28qcqif8y0Tv5fCc7v0R?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "عُدّة سهرة المحققين",
+   "desc": "عُدّة سهرة المحققين",
+   "img": "promo/img/kit.jpg",
+   "precio": "53.90 ر.س",
+   "valor": 53.9,
+   "link": "https://buy.stripe.com/7sYeVc2PId0q45HcI4c7v0S?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 لغز بوليسي",
+   "desc": "كتاب الألغاز",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "51.90 ر.س",
+   "valor": 51.9,
+   "link": "https://buy.stripe.com/fZu6oG61U8KadGh23qc7v0T?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "56.90 ر.س",
+  "valor": 56.9,
+  "link": "https://buy.stripe.com/8x2dR83TMd0qcCdcI4c7w1P"
+ }
+}

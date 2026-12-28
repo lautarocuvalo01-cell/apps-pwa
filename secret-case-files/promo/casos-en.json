@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files",
+ "locale": "en-IN",
+ "formato": "₹{n}",
+ "dec": false,
+ "coma": ",",
+ "miles": ",",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Today only: {fecha}",
+  "tit": "Everything you're missing: {precio} today",
+  "tit_n": "{nombre}, everything you're missing: {precio} today",
+  "ver": "Take a look",
+  "lead": "Saw the extras, but the price held you back? We've cut it right down, just for today. Pay once and everything opens straight away.",
+  "lead_x": "You were looking at {extra}. Did the price hold you back? We've cut it right down, just for today. Pay once and everything opens straight away.",
+  "lista": "What you get",
+  "sep": "Bought separately",
+  "hoy_c": "Today, all together",
+  "quiero": "Get everything for {precio}",
+  "solo_t": "Just want one of them?",
+  "solo": "Just this one",
+  "seguro": "Secure payment with Stripe. Use the same email as in the app.",
+  "volver": "Back",
+  "nom_q": "What's your name?",
+  "nom_ok": "Save"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP Archive: 8 new cases + the Master Case",
+   "desc": "9 new cases",
+   "img": "promo/img/vip.jpg",
+   "precio": "₹1,549",
+   "valor": 1549.0,
+   "link": "https://buy.stripe.com/00w6oG0HA0dEdGh37uc7u2d?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Step-by-step clues – for all 4 cases",
+   "desc": "Help when you're stuck",
+   "img": "promo/img/pistas.jpg",
+   "precio": "₹699",
+   "valor": 699.0,
+   "link": "https://buy.stripe.com/bJefZg3TMf8y7hTcI4c7v1e?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Detective Night Kit",
+   "desc": "Detective night kit",
+   "img": "promo/img/kit.jpg",
+   "precio": "₹699",
+   "valor": 699.0,
+   "link": "https://buy.stripe.com/9B6fZgaiae4udGhgYkc7v1f?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 Detective Puzzles",
+   "desc": "Puzzle book",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "₹699",
+   "valor": 699.0,
+   "link": "https://buy.stripe.com/8x2fZg2PI8Ka8lXdM8c7v1g?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "₹899",
+  "valor": 899,
+  "link": "https://buy.stripe.com/28EcN4dum0dE59LcI4c7w1U"
+ }
+}

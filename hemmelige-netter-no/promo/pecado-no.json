@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "nb-NO",
+ "formato": "{n} kr",
+ "dec": false,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Bare i dag, {fecha}",
+  "tit": "Alt du mangler: {precio} i dag",
+  "tit_n": "{nombre}, alt du mangler: {precio} i dag",
+  "ver": "Se mer",
+  "lead": "Så du tilleggene, men syntes prisen var for høy? Derfor er den mye lavere i dag. Du betaler én gang, og alt åpnes med en gang.",
+  "lead_x": "Du så på {extra}. Var prisen for høy? Derfor er den mye lavere i dag. Du betaler én gang, og alt åpnes med en gang.",
+  "lista": "Dette får du",
+  "sep": "Kjøpt hver for seg",
+  "hoy_c": "I dag, alt samlet",
+  "quiero": "Jeg vil ha alt for {precio}",
+  "solo_t": "Vil du bare ha ett?",
+  "solo": "Bare denne",
+  "seguro": "Trygg betaling med Stripe. Bruk samme e-postadresse som i appen.",
+  "volver": "Tilbake",
+  "nom_q": "Hva heter du?",
+  "nom_ok": "Lagre"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Full Kontroll",
+   "desc": "Kegel for menn: 21 dager til å holde lenger",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/8x2eVc61Uf8y9q137uc7v3Z?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 hemmelige netter",
+   "desc": "Et år som er deres",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "219 kr",
+   "valor": 219.0,
+   "link": "https://buy.stripe.com/aFa4gygGygcCfOp4byc7v40?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Hete meldinger",
+   "desc": "Lengselen begynner allerede på dagen",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/3cIbJ0cqigcC31D0Zmc7v41?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Kjærlighetskuponger",
+   "desc": "24 kuponger dere kan løse inn sammen",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/3cIaEW0HA7G68lX7nKc7v42?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10 000 Hemmeligheter",
+   "desc": "30 hemmeligheter. 30 oppdrag.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/00w3cugGy7G645HgYkc7w0P?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Usensurert – kortstokk",
+   "desc": "Tre av settene – helt ut på kanten.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/bJe3cu2PI7G6cCdfUgc7v43?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Kortstokken Lyset Av",
+   "desc": "30 fantasier og scener for to.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/cNibJ0aia0dEby9fUgc7w0Q?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Kortstokken Uten Grenser",
+   "desc": "30 kort. Ingen filter.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "89 kr",
+   "valor": 89.0,
+   "link": "https://buy.stripe.com/00w9AS8a22lMfOpeQcc7u1v?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "169 kr",
+  "valor": 169,
+  "link": "https://buy.stripe.com/14A3cu9e62lM8lXcI4c7w1l"
+ }
+}

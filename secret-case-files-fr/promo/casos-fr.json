@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-fr",
+ "locale": "fr-FR",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Aujourd’hui seulement, {fecha}",
+  "tit": "Tout ce qu’il te manque : {precio} aujourd’hui",
+  "tit_n": "{nombre}, tout ce qu’il te manque : {precio} aujourd’hui",
+  "ver": "Voir",
+  "lead": "Tu as vu les extras, mais le prix t’a freiné ? Aujourd’hui, on l’a vraiment baissé. Tu paies une seule fois et tout s’ouvre aussitôt.",
+  "lead_x": "Tu as regardé {extra}. C’est le prix qui t’a freiné ? Aujourd’hui, on l’a vraiment baissé. Tu paies une seule fois et tout s’ouvre aussitôt.",
+  "lista": "Ce que tu reçois",
+  "sep": "Séparément",
+  "hoy_c": "Aujourd’hui, le tout",
+  "quiero": "Je prends tout pour {precio}",
+  "solo_t": "Tu préfères un seul extra ?",
+  "solo": "Seulement celui-ci",
+  "seguro": "Paiement sécurisé avec Stripe. Utilise le même e-mail que dans l’appli.",
+  "volver": "Retour",
+  "nom_q": "Comment tu t’appelles ?",
+  "nom_ok": "Enregistrer"
+ },
+ "items": [
+  {
+   "id": "pistas",
+   "nombre": "Indices progressifs – pour les 4 affaires",
+   "desc": "De l'aide si vous bloquez",
+   "img": "promo/img/pistas.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/7sY14mfCue4uby90Zmc7v1j?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit soirée détectives",
+   "desc": "Soirée détectives",
+   "img": "promo/img/kit.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/dRm7sKdum4tU6dP4byc7v1k?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 énigmes policières",
+   "desc": "Livre d'énigmes",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/8x2eVc0HAaSidGh37uc7u2E?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/4gMeVcgGy7G6cCd4byc7w1C"
+ }
+}

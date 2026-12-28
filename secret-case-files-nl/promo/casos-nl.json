@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-nl",
+ "locale": "nl-NL",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Alleen vandaag, {fecha}",
+  "tit": "Alles wat je nog mist: vandaag {precio}",
+  "tit_n": "{nombre}, alles wat je nog mist: vandaag {precio}",
+  "ver": "Bekijk",
+  "lead": "Heb je de extra's gezien, maar hield de prijs je tegen? Daarom is die vandaag een stuk lager. Je betaalt één keer en alles gaat meteen open.",
+  "lead_x": "Je keek naar {extra}. Hield de prijs je tegen? Daarom is die vandaag een stuk lager. Je betaalt één keer en alles gaat meteen open.",
+  "lista": "Dit krijg je erbij",
+  "sep": "Los gekocht",
+  "hoy_c": "Vandaag, alles samen",
+  "quiero": "Ik wil alles voor {precio}",
+  "solo_t": "Liever maar één extra?",
+  "solo": "Alleen deze",
+  "seguro": "Veilig betalen via Stripe. Gebruik hetzelfde e-mailadres als in de app.",
+  "volver": "Terug",
+  "nom_q": "Hoe heet je?",
+  "nom_ok": "Opslaan"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "Archief VIP: 8 nieuwe zaken + Meesterzaak",
+   "desc": "9 nieuwe zaken",
+   "img": "promo/img/vip.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/4gM3cu1LEbWm59LgYkc7u3L?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Aanwijzingen stap voor stap – voor alle 4 de zaken",
+   "desc": "Hulp als je vastzit",
+   "img": "promo/img/pistas.jpg",
+   "precio": "9,90 €",
+   "valor": 9.9,
+   "link": "https://buy.stripe.com/aFa14m8a28Ka45H4byc7u3M?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit voor de detectiveavond",
+   "desc": "Kit voor de detectiveavond",
+   "img": "promo/img/kit.jpg",
+   "precio": "13,90 €",
+   "valor": 13.9,
+   "link": "https://buy.stripe.com/eVq9AScqi8Ka31DazWc7u3N?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 detectiveraadsels",
+   "desc": "Puzzelboek",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "12,90 €",
+   "valor": 12.9,
+   "link": "https://buy.stripe.com/3cIbJ09e61hIby923qc7u3O?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/cNi3cufCuaSi8lXdM8c7w1K"
+ }
+}

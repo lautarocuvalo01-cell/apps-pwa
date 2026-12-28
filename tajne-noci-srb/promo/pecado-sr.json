@@ -1,0 +1,108 @@
+{
+ "familia": "pecado",
+ "locale": "sr-Latn-RS",
+ "formato": "{n} RSD",
+ "dec": false,
+ "coma": ",",
+ "miles": ".",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "noches52",
+ "txt": {
+  "hoy": "Samo danas, {fecha}",
+  "tit": "Sve što ti još nedostaje: danas {precio}",
+  "tit_n": "{nombre}, sve što ti još nedostaje: danas {precio}",
+  "ver": "Pogledaj",
+  "lead": "Dopadaju ti se dodaci, ali cena je bila previsoka? Zato su danas mnogo jeftiniji. Plaćaš jednom i sve se odmah otvara.",
+  "lead_x": "Zanimalo te je: {extra}. Cena je bila previsoka? Zato je danas mnogo niža. Plaćaš jednom i sve se odmah otvara.",
+  "lista": "Šta dobijaš",
+  "sep": "Kupljeno pojedinačno",
+  "hoy_c": "Danas, sve zajedno",
+  "quiero": "Želim sve za {precio}",
+  "solo_t": "Želiš samo jedan dodatak?",
+  "solo": "Samo ovaj",
+  "seguro": "Sigurno plaćanje preko Stripe-a. Upiši isti imejl kao u aplikaciji.",
+  "volver": "Nazad",
+  "nom_q": "Kako se zoveš?",
+  "nom_ok": "Sačuvaj"
+ },
+ "items": [
+  {
+   "id": "kegel",
+   "nombre": "Potpuna Kontrola",
+   "desc": "Kegel za muškarce: 21 dan da izdržiš duže",
+   "img": "assets/mock-kegel.jpg",
+   "precio": "890 RSD",
+   "valor": 890.0,
+   "link": "https://buy.stripe.com/00weVcdum2lMby98rOc7w09?utm_source=app"
+  },
+  {
+   "id": "noches52",
+   "nombre": "52 tajne noći",
+   "desc": "Godina samo vaša",
+   "img": "assets/mock-noches52.jpg",
+   "precio": "1.890 RSD",
+   "valor": 1890.0,
+   "link": "https://buy.stripe.com/9B63cubme6C2eKlazWc7w0a?utm_source=app"
+  },
+  {
+   "id": "mensajes",
+   "nombre": "Vruće poruke",
+   "desc": "Želja počinje već ujutru",
+   "img": "assets/mock-mensajes.jpg",
+   "precio": "890 RSD",
+   "valor": 890.0,
+   "link": "https://buy.stripe.com/aFa3cueyq6C245HcI4c7w0b?utm_source=app"
+  },
+  {
+   "id": "cupones",
+   "nombre": "Kuponi ljubavi",
+   "desc": "24 kupona za iskoristiti u dvoje",
+   "img": "assets/mock-cupones.jpg",
+   "precio": "890 RSD",
+   "valor": 890.0,
+   "link": "https://buy.stripe.com/fZu3cu4XQ2lM0TvbE0c7w0c?utm_source=app"
+  },
+  {
+   "id": "secretos",
+   "nombre": "10.000 tajni",
+   "desc": "30 tajni. 30 izazova.",
+   "img": "assets/mock-secretos.jpg",
+   "precio": "890 RSD",
+   "valor": 890.0,
+   "link": "https://buy.stripe.com/9B628qbme4tUby94byc7w0V?utm_source=app"
+  },
+  {
+   "id": "sincensura",
+   "nombre": "Režim bez cenzure",
+   "desc": "3 špila, do kraja.",
+   "img": "assets/mock-sincensura.jpg",
+   "precio": "790 RSD",
+   "valor": 790.0,
+   "link": "https://buy.stripe.com/28EbJ0bme9Oe1Xz37uc7w0d?utm_source=app"
+  },
+  {
+   "id": "afterdark",
+   "nombre": "Špil Ugašeno svetlo",
+   "desc": "30 maštanja i scena za dvoje.",
+   "img": "assets/mock-afterdark.jpg",
+   "precio": "890 RSD",
+   "valor": 890.0,
+   "link": "https://buy.stripe.com/dRm28q0HAf8y59LfUgc7w0W?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Špil Bez granica",
+   "desc": "30 karata. Bez filtera.",
+   "img": "assets/mock-sinlimites.jpg",
+   "precio": "790 RSD",
+   "valor": 790.0,
+   "link": "https://buy.stripe.com/5kQaEWaia3pQ6dPazWc7u1K?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "1.790 RSD",
+  "valor": 1790,
+  "link": "https://buy.stripe.com/9B6cN4aiaf8y8lX6jGc7w1Y"
+ }
+}

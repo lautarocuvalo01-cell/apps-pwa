@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-il",
+ "locale": "he",
+ "formato": "{n} ₪",
+ "dec": true,
+ "coma": ".",
+ "miles": ",",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "רק היום, {fecha}",
+  "tit": "כל מה שעוד חסר לכם: היום {precio}",
+  "tit_n": "{nombre}, כל מה שעוד חסר לכם: היום {precio}",
+  "ver": "לצפייה",
+  "lead": "ראיתם את התוספות, אבל המחיר עצר אתכם? לכן היום הן זולות בהרבה. משלמים פעם אחת והכול נפתח מיד.",
+  "lead_x": "הסתכלתם על {extra}. המחיר עצר אתכם? לכן היום הוא נמוך בהרבה. משלמים פעם אחת והכול נפתח מיד.",
+  "lista": "מה תקבלו",
+  "sep": "בקנייה בנפרד",
+  "hoy_c": "היום, הכול ביחד",
+  "quiero": "רוצים הכול ב-{precio}",
+  "solo_t": "מעדיפים רק תוספת אחת?",
+  "solo": "רק את זה",
+  "seguro": "תשלום מאובטח דרך Stripe. השתמשו באותו מייל כמו באפליקציה.",
+  "volver": "חזרה",
+  "nom_q": "איך קוראים לכם?",
+  "nom_ok": "שמירה"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "ארכיון VIP: 8 תיקים חדשים + התיק הגדול",
+   "desc": "9 תיקים חדשים",
+   "img": "promo/img/vip.jpg",
+   "precio": "64.90 ₪",
+   "valor": 64.9,
+   "link": "https://buy.stripe.com/9B63cu0HAbWm45HgYkc7v0W?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "רמזים שלב אחר שלב – לכל 4 התיקים",
+   "desc": "עזרה כשנתקעים",
+   "img": "promo/img/pistas.jpg",
+   "precio": "29.90 ₪",
+   "valor": 29.9,
+   "link": "https://buy.stripe.com/3cI7sKeyqaSi45H7nKc7v0X?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "ערכת ערב הבלשים",
+   "desc": "ערכת ערב הבלשים",
+   "img": "promo/img/kit.jpg",
+   "precio": "47.90 ₪",
+   "valor": 47.9,
+   "link": "https://buy.stripe.com/fZueVccqi8KadGh23qc7v0Y?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 חידות בלשים",
+   "desc": "ספר חידות",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "33.90 ₪",
+   "valor": 33.9,
+   "link": "https://buy.stripe.com/14A28qaiabWmby9gYkc7v0Z?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "49.90 ₪",
+  "valor": 49.9,
+  "link": "https://buy.stripe.com/7sYaEW1LE7G60Tv37uc7w1F"
+ }
+}

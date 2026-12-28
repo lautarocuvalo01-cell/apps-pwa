@@ -35,9 +35,9 @@
       "tipo": "programa",
       "nombre": "Controllo Totale",
       "lema": "Kegel per uomini: 21 giorni per durare di più",
-      "precio": "9,90 US$",
+      "precio": "9,90 €",
       "tachado": "34,90 US$",
-      "link_pago": "https://buy.stripe.com/28E9AS75Yf8yau5gYkc7v1C",
+      "link_pago": "https://buy.stripe.com/cNidR8fCu8KadGhazWc7w1q",
       "contenido": "content/kegel.json",
       "mock": "assets/mock-kegel.jpg"
     },
@@ -80,37 +80,37 @@
     {
       "id": "secretos",
       "nombre": "10.000 Segreti",
-      "precio": "7,90 US$",
+      "precio": "7,90 €",
       "tachado": "",
       "off": 0,
-      "link_pago": "https://buy.stripe.com/aFa00i0HA6C20Tv37uc7u0b",
+      "link_pago": "https://buy.stripe.com/aFadR83TM6C20Tv9vSc7w1r",
       "mock": "assets/mock-secretos.jpg"
     },
     {
       "id": "sincensura",
       "nombre": "Modalità senza censure",
-      "precio": "7,89 US$",
+      "precio": "7,90 €",
       "tachado": "",
       "off": 0,
-      "link_pago": "https://buy.stripe.com/14AeVcbmef8y7hT7nKc7w0C",
+      "link_pago": "https://buy.stripe.com/9B69AS1LEbWmeKl0Zmc7w1s",
       "mock": "assets/mock-sincensura.jpg"
     },
     {
       "id": "afterdark",
       "nombre": "After Dark",
-      "precio": "7,89 US$",
+      "precio": "7,90 €",
       "tachado": "",
       "off": 0,
-      "link_pago": "https://buy.stripe.com/fZu00i0HA4tU8lXazWc7w0D",
+      "link_pago": "https://buy.stripe.com/00w7sKdum7G60Tv6jGc7w1t",
       "mock": "assets/mock-afterdark.jpg"
     },
     {
       "id": "sinlimites",
       "nombre": "Deck senza limiti",
-      "precio": "7,89 US$",
+      "precio": "7,90 €",
       "tachado": "",
       "off": 0,
-      "link_pago": "https://buy.stripe.com/eVq7sK61Uf8y6dPdM8c7w0E",
+      "link_pago": "https://buy.stripe.com/8x2cN48a26C2fOp8rOc7w1u",
       "mock": "assets/mock-sinlimites.jpg"
     }
   ],

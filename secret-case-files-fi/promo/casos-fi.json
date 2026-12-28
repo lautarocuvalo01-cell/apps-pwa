@@ -1,0 +1,73 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-fi",
+ "locale": "fi",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Vain tänään, {fecha}",
+  "tit": "Kaikki, mitä sinulta vielä puuttuu: tänään {precio}",
+  "tit_n": "{nombre}, kaikki, mitä sinulta vielä puuttuu: tänään {precio}",
+  "ver": "Katso",
+  "lead": "Katsoitko lisäosia, mutta hinta oli liian korkea? Siksi se on tänään paljon matalampi. Maksat kerran, ja kaikki aukeaa heti.",
+  "lead_x": "Katsoit tätä: {extra}. Oliko hinta liian korkea? Siksi se on tänään paljon matalampi. Maksat kerran, ja kaikki aukeaa heti.",
+  "lista": "Tämän saat",
+  "sep": "Erikseen ostettuna",
+  "hoy_c": "Tänään, kaikki yhdessä",
+  "quiero": "Haluan kaiken: {precio}",
+  "solo_t": "Haluatko vain yhden?",
+  "solo": "Vain tämä",
+  "seguro": "Turvallinen maksu Stripen kautta. Käytä samaa sähköpostia kuin sovelluksessa.",
+  "volver": "Takaisin",
+  "nom_q": "Mikä sinun nimesi on?",
+  "nom_ok": "Tallenna"
+ },
+ "items": [
+  {
+   "id": "vip",
+   "nombre": "VIP-arkisto: 8 uutta tapausta + Mestaritapaus",
+   "desc": "9 uutta tapausta",
+   "img": "promo/img/vip.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/8x200i9e6bWm7hT4byc7v07?utm_source=app"
+  },
+  {
+   "id": "pistas",
+   "nombre": "Vihjeet askel askeleelta – kaikkiin 4 tapaukseen",
+   "desc": "Apua, kun olette jumissa",
+   "img": "promo/img/pistas.jpg",
+   "precio": "13,90 €",
+   "valor": 13.9,
+   "link": "https://buy.stripe.com/14AaEW61Uf8y0TvazWc7v08?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Etsiväillan paketti",
+   "desc": "Etsiväilta",
+   "img": "promo/img/kit.jpg",
+   "precio": "12,90 €",
+   "valor": 12.9,
+   "link": "https://buy.stripe.com/cNi00icqi2lM1Xz5fCc7v09?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 etsiväpulmaa",
+   "desc": "Pulmakirja",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "19,90 €",
+   "valor": 19.9,
+   "link": "https://buy.stripe.com/bJe5kCdumbWm0TvfUgc7v0a?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/dRm4gy0HA6C245H0Zmc7w1B"
+ }
+}

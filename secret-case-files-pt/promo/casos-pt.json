@@ -1,0 +1,64 @@
+{
+ "familia": "casos",
+ "slug": "secret-case-files-pt",
+ "locale": "pt-PT",
+ "formato": "{n} €",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "70% 50%",
+ "estrella": "vip",
+ "txt": {
+  "hoy": "Só hoje, {fecha}",
+  "tit": "Tudo o que te falta: hoje {precio}",
+  "tit_n": "{nombre}, tudo o que te falta: hoje {precio}",
+  "ver": "Ver",
+  "lead": "Viste os extras, mas o preço travou-te? Por isso, hoje ficam muito mais baratos. Pagas uma só vez e abre tudo na hora.",
+  "lead_x": "Estiveste a ver {extra}. Foi o preço que te travou? Por isso, hoje fica muito mais barato. Pagas uma só vez e abre tudo na hora.",
+  "lista": "É isto que recebes",
+  "sep": "Comprado em separado",
+  "hoy_c": "Hoje, tudo junto",
+  "quiero": "Quero tudo por {precio}",
+  "solo_t": "Preferes só um?",
+  "solo": "Só este",
+  "seguro": "Pagamento seguro com Stripe. Usa o mesmo e-mail que na app.",
+  "volver": "Voltar",
+  "nom_q": "Como te chamas?",
+  "nom_ok": "Guardar"
+ },
+ "items": [
+  {
+   "id": "pistas",
+   "nombre": "Pistas progressivas – para os 4 casos",
+   "desc": "Ajuda se encalharem",
+   "img": "promo/img/pistas.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/28E5kCeyqbWm9q137uc7v1l?utm_source=app"
+  },
+  {
+   "id": "kit",
+   "nombre": "Kit noite de detetives",
+   "desc": "Noite de detetives",
+   "img": "promo/img/kit.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/aFa3cu3TM3pQ8lXdM8c7v1m?utm_source=app"
+  },
+  {
+   "id": "acertijos",
+   "nombre": "100 Enigmas de Detetive",
+   "desc": "Livro de enigmas",
+   "img": "promo/img/acertijos.jpg",
+   "precio": "7,90 €",
+   "valor": 7.9,
+   "link": "https://buy.stripe.com/aFaaEW1LEbWm45HfUgc7u2k?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 €",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/aFa7sKdum2lM7hT8rOc7w1M"
+ }
+}

@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Ainult täna, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Turvaline makse Stripe’i kaudu. Kasuta sama e-posti, mis äpis.",
   "volver": "Tagasi",
   "nom_q": "Mis su nimi on?",
-  "nom_ok": "Salvesta"
+  "nom_ok": "Salvesta",
+  "reg": "Meil on sulle kingitus",
+  "reg_n": "{nombre}, meil on sulle kingitus",
+  "ver_r": "Vaata minu kingitust",
+  "jugar": "Alusta mängu"
  },
  "items": [
   {

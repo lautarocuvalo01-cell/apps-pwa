@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": ".",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Alleen vandaag, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Veilig betalen via Stripe. Gebruik hetzelfde e-mailadres als in de app.",
   "volver": "Terug",
   "nom_q": "Hoe heet je?",
-  "nom_ok": "Opslaan"
+  "nom_ok": "Opslaan",
+  "reg": "We hebben een cadeau voor je",
+  "reg_n": "{nombre}, we hebben een cadeau voor je",
+  "ver_r": "Open mijn cadeau",
+  "jugar": "Beginnen met spelen"
  },
  "items": [
   {

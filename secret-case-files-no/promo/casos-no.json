@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Bare i dag, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Trygg betaling med Stripe. Bruk samme e-postadresse som i appen.",
   "volver": "Tilbake",
   "nom_q": "Hva heter du?",
-  "nom_ok": "Lagre"
+  "nom_ok": "Lagre",
+  "reg": "Vi har en gave til deg",
+  "reg_n": "{nombre}, vi har en gave til deg",
+  "ver_r": "Se gaven min",
+  "jugar": "Begynn å spille"
  },
  "items": [
   {

@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Jen dnes, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Bezpečná platba přes Stripe. Použijte stejný e-mail jako v aplikaci.",
   "volver": "Zpět",
   "nom_q": "Jak se jmenujete?",
-  "nom_ok": "Uložit"
+  "nom_ok": "Uložit",
+  "reg": "Máme pro vás dárek",
+  "reg_n": "{nombre}, máme pro vás dárek",
+  "ver_r": "Podívat se na dárek",
+  "jugar": "Začít hrát"
  },
  "items": [
   {

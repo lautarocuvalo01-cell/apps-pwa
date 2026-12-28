@@ -5,8 +5,8 @@
  "dec": false,
  "coma": ",",
  "miles": ".",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "50% 62%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "noches52",
  "txt": {
   "hoy": "Yalnızca bugün, {fecha}",
@@ -24,14 +24,18 @@
   "seguro": "Stripe ile güvenli ödeme. Uygulamadaki e-postanın aynısını kullan.",
   "volver": "Geri",
   "nom_q": "Adın ne?",
-  "nom_ok": "Kaydet"
+  "nom_ok": "Kaydet",
+  "reg": "Sana bir hediyemiz var",
+  "reg_n": "{nombre}, sana bir hediyemiz var",
+  "ver_r": "Hediyemi gör",
+  "jugar": "Oynamaya başla"
  },
  "items": [
   {
    "id": "kegel",
    "nombre": "Tam Kontrol",
    "desc": "Erkekler için Kegel: daha uzun dayanmak için 21 gün",
-   "img": "assets/mock-kegel.jpg",
+   "img": "promo/img/kegel.jpg",
    "precio": "399 TL",
    "valor": 399.0,
    "link": "https://buy.stripe.com/7sYaEW61U8Ka0TvgYkc7v1E?utm_source=app"
@@ -40,7 +44,7 @@
    "id": "noches52",
    "nombre": "52 Gizli Gece",
    "desc": "Size ait bir yıl",
-   "img": "assets/mock-noches52.jpg",
+   "img": "promo/img/noches52.jpg",
    "precio": "999 TL",
    "valor": 999.0,
    "link": "https://buy.stripe.com/aFadR8bme3pQ6dP5fCc7v29?utm_source=app"
@@ -49,7 +53,7 @@
    "id": "mensajes",
    "nombre": "Ateşli mesajlar",
    "desc": "Arzu gündüzden başlar",
-   "img": "assets/mock-mensajes.jpg",
+   "img": "promo/img/mensajes.jpg",
    "precio": "399 TL",
    "valor": 399.0,
    "link": "https://buy.stripe.com/5kQeVc4XQe4u59L9vSc7v2a?utm_source=app"
@@ -58,7 +62,7 @@
    "id": "cupones",
    "nombre": "Aşk kuponları",
    "desc": "Birlikte kullanılacak 24 kupon",
-   "img": "assets/mock-cupones.jpg",
+   "img": "promo/img/cupones.jpg",
    "precio": "399 TL",
    "valor": 399.0,
    "link": "https://buy.stripe.com/7sY00iaia2lM7hTgYkc7v2b?utm_source=app"
@@ -67,7 +71,7 @@
    "id": "sincensura",
    "nombre": "Sansürsüz Mod",
    "desc": "3 desteniz, sınırlarına kadar.",
-   "img": "assets/mock-sincensura.jpg",
+   "img": "promo/img/sincensura.jpg",
    "precio": "349 TL",
    "valor": 349.0,
    "link": "https://buy.stripe.com/9B66oG2PI2lMeKleQcc7u0h?utm_source=app"
@@ -76,7 +80,7 @@
    "id": "sinlimites",
    "nombre": "Sınırsız Deste",
    "desc": "30 kart. Sıfır filtre.",
-   "img": "assets/mock-sinlimites.jpg",
+   "img": "promo/img/sinlimites.jpg",
    "precio": "249 TL",
    "valor": 249.0,
    "link": "https://buy.stripe.com/8x25kC4XQ7G68lXgYkc7u0i?utm_source=app"

@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Vain tänään, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Turvallinen maksu Stripen kautta. Käytä samaa sähköpostia kuin sovelluksessa.",
   "volver": "Takaisin",
   "nom_q": "Mikä sinun nimesi on?",
-  "nom_ok": "Tallenna"
+  "nom_ok": "Tallenna",
+  "reg": "Meillä on sinulle lahja",
+  "reg_n": "{nombre}, meillä on sinulle lahja",
+  "ver_r": "Katso lahjani",
+  "jugar": "Aloita peli"
  },
  "items": [
   {

@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": ",",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Today only: {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Secure payment with Stripe. Use the same email as in the app.",
   "volver": "Back",
   "nom_q": "What's your name?",
-  "nom_ok": "Save"
+  "nom_ok": "Save",
+  "reg": "We have a gift for you",
+  "reg_n": "{nombre}, we have a gift for you",
+  "ver_r": "Open my gift",
+  "jugar": "Start playing"
  },
  "items": [
   {

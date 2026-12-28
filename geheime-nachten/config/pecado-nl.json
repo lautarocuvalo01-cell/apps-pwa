@@ -28,7 +28,7 @@
         "sinlimites",
         "duo-zonder-grenzen"
       ],
-      "mock": "assets/mock-kegel.jpg"
+      "mock": "assets/mock-todo.jpg"
     },
     {
       "id": "kegel",
@@ -121,7 +121,7 @@
         "sincensura",
         "sinlimites"
       ],
-      "mock": "assets/mock-duo-zonder-grenzen.jpg"
+      "mock": "assets/mock-todo.jpg"
     }
   ],
   "ui": {

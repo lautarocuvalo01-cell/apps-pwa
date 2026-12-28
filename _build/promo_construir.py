@@ -59,6 +59,16 @@ def foto(src, dest, w, q=78):
     im = Image.open(src).convert('RGB'); im.thumbnail((w, w * 2)); im.save(dest, 'JPEG', quality=q, optimize=True, progressive=True)
 
 
+def portada(d, fam):
+    foto(B / f'fotos/regalo-{fam}.jpg', d / 'promo/img/regalo.jpg', 860, 80)
+
+
+def tapa(d, i, si_no):   # foto sin texto por producto: sirve en todos los idiomas
+    o = B / f'fotos/pecado/{i}.jpg'
+    if not o.exists(): print('SIN FOTO', d.name, i); return si_no
+    foto(o, d / f'promo/img/{i}.jpg', 440, 80); return f'promo/img/{i}.jpg'
+
+
 def guardar(d, aid, datos):
     p = d / f'promo/{aid}.json'; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + '\n')
     for f in ('promo.js', 'promo.css'): (d / f).write_text((B / 'motor' / f).read_text())
@@ -85,13 +95,21 @@ def pecado(c):
             if m.get('link_pago') and 'US$' in m['precio']:
                 v0 = max(7.9, round(num(m['precio']) + .001, 2)); u = link(f"{aid}:{m['id']}", m['nombre'], v0, cur, st, m['id'], f"https://app.datenightdeck.shop/{c}/?gekocht={m['id']}")
                 if u: m['link_pago'] = u; m['precio'] = plata(v0, fm, dec, coma, miles); Path(f).write_text(json.dumps(C, ensure_ascii=False, indent=2) + '\n')
+    if cur == 'eur':   # tachado en la misma moneda que el precio
+        for m in C['mazos']:
+            if 'US$' in str(m.get('tachado') or '') and 'US$' not in m['precio']: m['tachado'] = plata(num(m['tachado']), fm, dec, coma, miles)
     items = []
     for m in C['mazos']:
         if m.get('incluye') or not m.get('link_pago') or not num(m['precio']): continue
-        items.append({'id': m['id'], 'nombre': m['nombre'], 'desc': m.get('lema') or lema(base, m['id']), 'img': m['mock'], 'precio': m['precio'], 'valor': num(m['precio']), 'link': m['link_pago'] + '?utm_source=app'})
+        items.append({'id': m['id'], 'nombre': m['nombre'], 'desc': m.get('lema') or lema(base, m['id']), 'img': tapa(d, m['id'], m['mock']), 'precio': m['precio'], 'valor': num(m['precio']), 'link': m['link_pago'] + '?utm_source=app'})
     v = DIA['pecado'][cur]; pre = plata(v, fm, dec, coma, miles)
-    foto(H / 'cerebro-staging/heros-pecado-encara-0712/clean.png', d / 'promo/img/banner.jpg', 900)
-    guardar(d, aid, {'familia': 'pecado', 'locale': C['locale'], 'formato': fm, 'dec': dec, 'coma': coma, 'miles': miles, 'foto': 'promo/img/banner.jpg', 'fotoPos': '50% 62%', 'estrella': 'noches52', 'txt': TX[C['idioma']], 'items': items,
+    portada(d, 'pecado')
+    for m in C['mazos']:   # las mismas fotos en el estante de la app (dueno 28/12: tapas oscuras y titulos cortados)
+        k = 'regalo' if m.get('incluye') or m['id'] == 'bf-dic' else m['id']; o = B / (f'fotos/pecado/{k}.jpg' if k != 'regalo' else 'fotos/regalo-pecado.jpg')
+        if o.exists() and k == 'regalo' and 'todo' not in m['mock']: m['mock'] = 'assets/mock-todo.jpg'
+        if o.exists(): foto(o, d / m['mock'], 600, 80)
+    Path(f).write_text(json.dumps(C, ensure_ascii=False, indent=2) + '\n')
+    guardar(d, aid, {'familia': 'pecado', 'locale': C['locale'], 'formato': fm, 'dec': dec, 'coma': coma, 'miles': miles, 'foto': 'promo/img/regalo.jpg', 'fotoPos': '50% 70%', 'estrella': 'noches52', 'txt': TX[C['idioma']], 'items': items,
         'pack': {'precio': pre, 'valor': v, 'link': link(f'{aid}:dia', next((m['nombre'] for m in C['mazos'] if m['id'] == 'bf-dic'), C['marca']), v, cur, st, 'bf-dic', f'https://app.datenightdeck.shop/{c}/?gekocht=bf-dic')}})
     e = d / 'engine.js'; s = e.read_text(); g = 'window.__app={tengo:()=>desbloqueados()};'
     if g not in s: i = s.rindex('init().catch('); e.write_text(s[:i] + g + '\n' + s[i:])
@@ -123,8 +141,8 @@ def casos(slug):
         items.append({'id': i, 'nombre': x['tit'], 'desc': x['tipo'], 'img': f'promo/img/{i}.jpg', 'precio': x['precio'], 'valor': num(x['precio']), 'link': x['pago'] + '?utm_source=app'})
     q = 'combo' if 'combo' in t['llaves'] and (D['extras'].get('combo') or {}).get('enc') else 'pistas'
     fm, dec, coma = formato(items[0]['precio']); cur = t['moneda']; v = DIA['casos'][cur]; miles = t.get('miles', ' ')
-    foto(B / 'fotos/casos.jpg', d / 'promo/img/banner.jpg', 900)
-    guardar(d, aid, {'familia': 'casos', 'slug': D['slug'], 'locale': LOC.get(t['lang'], t['lang']), 'formato': fm, 'dec': dec, 'coma': coma, 'miles': miles, 'foto': 'promo/img/banner.jpg', 'fotoPos': '70% 50%', 'estrella': 'vip', 'txt': TX[t['lang']], 'items': items,
+    portada(d, 'casos')
+    guardar(d, aid, {'familia': 'casos', 'slug': D['slug'], 'locale': LOC.get(t['lang'], t['lang']), 'formato': fm, 'dec': dec, 'coma': coma, 'miles': miles, 'foto': 'promo/img/regalo.jpg', 'fotoPos': '50% 70%', 'estrella': 'vip', 'txt': TX[t['lang']], 'items': items,
         'pack': {'precio': plata(v, fm, dec, coma, miles), 'valor': v, 'link': link(f'{aid}:dia', (D['extras'].get('combo') or {}).get('tit') or t.get('titulo') or 'Extras', v, cur, apps_st(aid), 'combo', f"https://casefilesapp.shop/{slug}/?abrir={q}&k={t['llaves'][q]}")}})
     enganchar(d, aid)
 
@@ -134,9 +152,9 @@ def pecado_viejo(c):   # RU y UA: app anterior, un solo index.html con TIENDA y 
     def lee(n): i = re.search(r'const ' + n + r'\s*=\s*', h).end(); return json.JSONDecoder().raw_decode(h[i:])[0]
     T, X = lee('TIENDA'), lee('EXTRAS'); cur = 'usd' if '$' in T['combo']['precio'] else 'eur'; fm = '{n} $' if cur == 'usd' else '{n} €'; items = []
     for m in ('sincensura', 'sinlimites'):
-        t = T['mazos'][m]; foto(B / f'fotos/{l}-{m}.png', d / f'promo/img/{m}.jpg', 360)
+        t = T['mazos'][m]; tapa(d, m, '')
         items.append({'id': m, 'nombre': X[m]['tit'], 'desc': X[m]['lema'], 'img': f'promo/img/{m}.jpg', 'precio': t['precio'], 'valor': num(t['precio']), 'link': t['pago'] + '?utm_source=app'})
-    v = DIA['pecado'][cur]; foto(H / 'cerebro-staging/heros-pecado-encara-0712/clean.png', d / 'promo/img/banner.jpg', 900)
+    v = DIA['pecado'][cur]; portada(d, 'pecado')
     i = json.loads(LF.read_text()).get('_vuelta', {}).get(c) or ''
     if not i:
         import subprocess; u = 'payment_links?limit=100&active=true'
@@ -146,7 +164,7 @@ def pecado_viejo(c):   # RU y UA: app anterior, un solo index.html con TIENDA y 
             i = next((y['after_completion']['redirect']['url'] for y in z['data'] if y['url'] == T['combo']['pago']), ''); a = '&starting_after=' + z['data'][-1]['id']
             if not z['has_more']: break
     assert i and 'abrir=' in i, 'sin vuelta del combo'
-    guardar(d, aid, {'familia': 'pecado', 'locale': loc, 'formato': fm, 'dec': True, 'coma': ',', 'miles': ' ', 'foto': 'promo/img/banner.jpg', 'fotoPos': '50% 62%', 'estrella': 'sinlimites', 'txt': TX[tx], 'items': items,
+    guardar(d, aid, {'familia': 'pecado', 'locale': loc, 'formato': fm, 'dec': True, 'coma': ',', 'miles': ' ', 'foto': 'promo/img/regalo.jpg', 'fotoPos': '50% 70%', 'estrella': 'sinlimites', 'txt': TX[tx], 'items': items,
         'pack': {'precio': plata(v, fm, True, ',', ' '), 'valor': v, 'link': link(f'{aid}:dia', X['sincensura']['tit'] + ' + ' + X['sinlimites']['tit'], v, cur, c, 'combo', i)}})
     g = 'window.__app={tengo:()=>desbloqueados()};'; k = 'window.desbloquearLista = desbloquearLista;'; assert k in h
     if g not in h: h = h.replace(k, k + g, 1)

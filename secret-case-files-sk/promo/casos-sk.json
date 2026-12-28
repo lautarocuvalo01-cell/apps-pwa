@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Len dnes, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Bezpečná platba cez Stripe. Použite rovnaký e-mail ako v aplikácii.",
   "volver": "Späť",
   "nom_q": "Ako sa voláte?",
-  "nom_ok": "Uložiť"
+  "nom_ok": "Uložiť",
+  "reg": "Máme pre vás darček",
+  "reg_n": "{nombre}, máme pre vás darček",
+  "ver_r": "Pozrieť si darček",
+  "jugar": "Začať hrať"
  },
  "items": [
   {

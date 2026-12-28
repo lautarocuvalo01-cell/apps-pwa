@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ".",
  "miles": ",",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "اليوم فقط، {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "دفع آمن عبر Stripe. استخدم البريد نفسه المستخدم في التطبيق.",
   "volver": "رجوع",
   "nom_q": "ما اسمك؟",
-  "nom_ok": "حفظ"
+  "nom_ok": "حفظ",
+  "reg": "لدينا هدية لك",
+  "reg_n": "{nombre}، لدينا هدية لك",
+  "ver_r": "شاهد هديتي",
+  "jugar": "ابدأ اللعب"
  },
  "items": [
   {

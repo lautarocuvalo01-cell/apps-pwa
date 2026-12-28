@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ".",
  "miles": ",",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Только сегодня, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Безопасная оплата через Stripe. Укажите тот же e-mail, что и в приложении.",
   "volver": "Назад",
   "nom_q": "Как вас зовут?",
-  "nom_ok": "Сохранить"
+  "nom_ok": "Сохранить",
+  "reg": "У нас для вас подарок",
+  "reg_n": "{nombre}, у нас для вас подарок",
+  "ver_r": "Посмотреть подарок",
+  "jugar": "Начать играть"
  },
  "items": [
   {

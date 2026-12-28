@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Tikai šodien, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Drošs maksājums ar Stripe. Izmanto to pašu e-pastu, ko lietotnē.",
   "volver": "Atpakaļ",
   "nom_q": "Kā tevi sauc?",
-  "nom_ok": "Saglabāt"
+  "nom_ok": "Saglabāt",
+  "reg": "Mums tev ir dāvana",
+  "reg_n": "{nombre}, mums tev ir dāvana",
+  "ver_r": "Apskatīt manu dāvanu",
+  "jugar": "Sākt spēli"
  },
  "items": [
   {

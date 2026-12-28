@@ -5,8 +5,8 @@
  "dec": false,
  "coma": ",",
  "miles": ",",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "50% 62%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "noches52",
  "txt": {
   "hoy": "Today only: {fecha}",
@@ -24,14 +24,18 @@
   "seguro": "Secure payment with Stripe. Use the same email as in the app.",
   "volver": "Back",
   "nom_q": "What's your name?",
-  "nom_ok": "Save"
+  "nom_ok": "Save",
+  "reg": "We have a gift for you",
+  "reg_n": "{nombre}, we have a gift for you",
+  "ver_r": "Open my gift",
+  "jugar": "Start playing"
  },
  "items": [
   {
    "id": "kegel",
    "nombre": "Total Control",
    "desc": "Kegel for men: 21 days to last longer",
-   "img": "assets/mock-kegel.jpg",
+   "img": "promo/img/kegel.jpg",
    "precio": "₹589",
    "valor": 589.0,
    "link": "https://buy.stripe.com/3cI6oG0HA1hI31D0Zmc7v3l?utm_source=app"
@@ -40,7 +44,7 @@
    "id": "noches52",
    "nombre": "52 Secret Nights",
    "desc": "A year that's yours",
-   "img": "assets/mock-noches52.jpg",
+   "img": "promo/img/noches52.jpg",
    "precio": "₹1,189",
    "valor": 1189.0,
    "link": "https://buy.stripe.com/9B600i8a28Ka0Tv8rOc7v3m?utm_source=app"
@@ -49,7 +53,7 @@
    "id": "mensajes",
    "nombre": "Spicy Messages",
    "desc": "Desire starts in the daytime",
-   "img": "assets/mock-mensajes.jpg",
+   "img": "promo/img/mensajes.jpg",
    "precio": "₹589",
    "valor": 589.0,
    "link": "https://buy.stripe.com/6oUfZgdumgcC9q1gYkc7v3n?utm_source=app"
@@ -58,7 +62,7 @@
    "id": "cupones",
    "nombre": "Love Coupons",
    "desc": "24 coupons to redeem as a couple",
-   "img": "assets/mock-cupones.jpg",
+   "img": "promo/img/cupones.jpg",
    "precio": "₹589",
    "valor": 589.0,
    "link": "https://buy.stripe.com/7sY6oG3TM2lM6dP9vSc7v3o?utm_source=app"
@@ -67,7 +71,7 @@
    "id": "secretos",
    "nombre": "10,000 Secrets",
    "desc": "30 secrets. 30 dares.",
-   "img": "assets/mock-secretos.jpg",
+   "img": "promo/img/secretos.jpg",
    "precio": "₹159",
    "valor": 159.0,
    "link": "https://buy.stripe.com/14AcN43TM5xY6dPcI4c7u13?utm_source=app"
@@ -76,7 +80,7 @@
    "id": "sincensura",
    "nombre": "Uncensored Mode",
    "desc": "Your 3 decks, taken to the extreme.",
-   "img": "assets/mock-sincensura.jpg",
+   "img": "promo/img/sincensura.jpg",
    "precio": "₹119",
    "valor": 119.0,
    "link": "https://buy.stripe.com/4gMdR81LEe4u7hT23qc7u14?utm_source=app"
@@ -85,7 +89,7 @@
    "id": "afterdark",
    "nombre": "After Dark Deck",
    "desc": "30 fantasies & roleplays for two.",
-   "img": "assets/mock-afterdark.jpg",
+   "img": "promo/img/afterdark.jpg",
    "precio": "₹99",
    "valor": 99.0,
    "link": "https://buy.stripe.com/5kQ3cu3TM0dEeKl37uc7u15?utm_source=app"
@@ -94,7 +98,7 @@
    "id": "sinlimites",
    "nombre": "No Limits Deck",
    "desc": "30 cards. Zero filter.",
-   "img": "assets/mock-sinlimites.jpg",
+   "img": "promo/img/sinlimites.jpg",
    "precio": "₹79",
    "valor": 79.0,
    "link": "https://buy.stripe.com/fZufZgdumgcC6dP37uc7u16?utm_source=app"

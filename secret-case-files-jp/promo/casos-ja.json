@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": ",",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "本日限り、{fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Stripeによる安全なお支払いです。アプリと同じメールアドレスをご利用ください。",
   "volver": "戻る",
   "nom_q": "お名前は？",
-  "nom_ok": "保存"
+  "nom_ok": "保存",
+  "reg": "あなたへのプレゼントがあります",
+  "reg_n": "{nombre}さんへのプレゼントがあります",
+  "ver_r": "プレゼントを見る",
+  "jugar": "ゲームを始める"
  },
  "items": [
   {

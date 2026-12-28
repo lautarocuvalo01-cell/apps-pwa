@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": ".",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Solo oggi, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Pagamento sicuro con Stripe. Usa la stessa email dell’app.",
   "volver": "Indietro",
   "nom_q": "Come ti chiami?",
-  "nom_ok": "Salva"
+  "nom_ok": "Salva",
+  "reg": "Abbiamo un regalo per te",
+  "reg_n": "{nombre}, abbiamo un regalo per te",
+  "ver_r": "Apri il mio regalo",
+  "jugar": "Inizia a giocare"
  },
  "items": [
   {

@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": ".",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Yalnızca bugün, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Stripe ile güvenli ödeme. Uygulamadaki e-postanın aynısını kullan.",
   "volver": "Geri",
   "nom_q": "Adın ne?",
-  "nom_ok": "Kaydet"
+  "nom_ok": "Kaydet",
+  "reg": "Sana bir hediyemiz var",
+  "reg_n": "{nombre}, sana bir hediyemiz var",
+  "ver_r": "Hediyemi gör",
+  "jugar": "Oynamaya başla"
  },
  "items": [
   {

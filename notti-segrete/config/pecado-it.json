@@ -28,7 +28,7 @@
         "afterdark",
         "sinlimites"
       ],
-      "mock": "assets/mock-kegel.jpg"
+      "mock": "assets/mock-todo.jpg"
     },
     {
       "id": "kegel",
@@ -36,7 +36,7 @@
       "nombre": "Controllo Totale",
       "lema": "Kegel per uomini: 21 giorni per durare di più",
       "precio": "9,90 €",
-      "tachado": "34,90 US$",
+      "tachado": "34,90 €",
       "link_pago": "https://buy.stripe.com/cNidR8fCu8KadGhazWc7w1q",
       "contenido": "content/kegel.json",
       "mock": "assets/mock-kegel.jpg"

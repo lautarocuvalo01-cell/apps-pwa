@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": ".",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Doar azi, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Plată sigură prin Stripe. Folosește același e-mail ca în aplicație.",
   "volver": "Înapoi",
   "nom_q": "Cum te cheamă?",
-  "nom_ok": "Salvează"
+  "nom_ok": "Salvează",
+  "reg": "Avem un cadou pentru tine",
+  "reg_n": "{nombre}, avem un cadou pentru tine",
+  "ver_r": "Vezi cadoul meu",
+  "jugar": "Începe să joci"
  },
  "items": [
   {

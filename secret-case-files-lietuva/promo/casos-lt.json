@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Tik šiandien, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Saugus mokėjimas per „Stripe“. Naudok tą patį el. paštą kaip programėlėje.",
   "volver": "Atgal",
   "nom_q": "Koks tavo vardas?",
-  "nom_ok": "Išsaugoti"
+  "nom_ok": "Išsaugoti",
+  "reg": "Turime tau dovaną",
+  "reg_n": "{nombre}, turime tau dovaną",
+  "ver_r": "Žiūrėti mano dovaną",
+  "jugar": "Pradėti žaidimą"
  },
  "items": [
   {

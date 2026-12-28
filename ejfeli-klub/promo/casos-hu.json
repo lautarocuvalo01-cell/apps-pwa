@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": " ",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Csak ma, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Biztonságos fizetés a Stripe-on keresztül. Ugyanazt az e-mail-címet add meg, mint az appban.",
   "volver": "Vissza",
   "nom_q": "Hogy hívnak?",
-  "nom_ok": "Mentés"
+  "nom_ok": "Mentés",
+  "reg": "Van egy ajándékunk számodra",
+  "reg_n": "{nombre}, van egy ajándékunk számodra",
+  "ver_r": "Megnézem az ajándékom",
+  "jugar": "Játék indítása"
  },
  "items": [
   {

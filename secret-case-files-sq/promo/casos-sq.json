@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ".",
  "miles": ",",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Vetëm sot, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Pagesë e sigurt me Stripe. Përdor të njëjtin email si në aplikacion.",
   "volver": "Kthehu",
   "nom_q": "Si të quajnë?",
-  "nom_ok": "Ruaj"
+  "nom_ok": "Ruaj",
+  "reg": "Kemi një dhuratë për ty",
+  "reg_n": "{nombre}, kemi një dhuratë për ty",
+  "ver_r": "Shiko dhuratën time",
+  "jugar": "Fillo lojën"
  },
  "items": [
   {

@@ -15,7 +15,11 @@
   "seguro": "Veilig betalen via Stripe. Gebruik hetzelfde e-mailadres als in de app.",
   "volver": "Terug",
   "nom_q": "Hoe heet je?",
-  "nom_ok": "Opslaan"
+  "nom_ok": "Opslaan",
+  "reg": "We hebben een cadeau voor je",
+  "reg_n": "{nombre}, we hebben een cadeau voor je",
+  "ver_r": "Open mijn cadeau",
+  "jugar": "Beginnen met spelen"
  },
  "hu": {
   "hoy": "Csak ma, {fecha}",
@@ -33,7 +37,11 @@
   "seguro": "Biztonságos fizetés a Stripe-on keresztül. Ugyanazt az e-mail-címet add meg, mint az appban.",
   "volver": "Vissza",
   "nom_q": "Hogy hívnak?",
-  "nom_ok": "Mentés"
+  "nom_ok": "Mentés",
+  "reg": "Van egy ajándékunk számodra",
+  "reg_n": "{nombre}, van egy ajándékunk számodra",
+  "ver_r": "Megnézem az ajándékom",
+  "jugar": "Játék indítása"
  },
  "en": {
   "hoy": "Today only: {fecha}",
@@ -51,7 +59,11 @@
   "seguro": "Secure payment with Stripe. Use the same email as in the app.",
   "volver": "Back",
   "nom_q": "What's your name?",
-  "nom_ok": "Save"
+  "nom_ok": "Save",
+  "reg": "We have a gift for you",
+  "reg_n": "{nombre}, we have a gift for you",
+  "ver_r": "Open my gift",
+  "jugar": "Start playing"
  },
  "es": {
   "hoy": "Solo por hoy, {fecha}",
@@ -69,7 +81,11 @@
   "seguro": "Pago seguro con Stripe. Usa el mismo correo que en la app.",
   "volver": "Volver",
   "nom_q": "¿Cómo te llamas?",
-  "nom_ok": "Guardar"
+  "nom_ok": "Guardar",
+  "reg": "Tenemos un regalo para ti",
+  "reg_n": "{nombre}, tenemos un regalo para ti",
+  "ver_r": "Ver mi regalo",
+  "jugar": "Empezar a jugar"
  },
  "fr": {
   "hoy": "Aujourd’hui seulement, {fecha}",
@@ -87,7 +103,11 @@
   "seguro": "Paiement sécurisé avec Stripe. Utilise le même e-mail que dans l’appli.",
   "volver": "Retour",
   "nom_q": "Comment tu t’appelles ?",
-  "nom_ok": "Enregistrer"
+  "nom_ok": "Enregistrer",
+  "reg": "On a un cadeau pour toi",
+  "reg_n": "{nombre}, on a un cadeau pour toi",
+  "ver_r": "Voir mon cadeau",
+  "jugar": "Commencer à jouer"
  },
  "it": {
   "hoy": "Solo oggi, {fecha}",
@@ -105,7 +125,11 @@
   "seguro": "Pagamento sicuro con Stripe. Usa la stessa email dell’app.",
   "volver": "Indietro",
   "nom_q": "Come ti chiami?",
-  "nom_ok": "Salva"
+  "nom_ok": "Salva",
+  "reg": "Abbiamo un regalo per te",
+  "reg_n": "{nombre}, abbiamo un regalo per te",
+  "ver_r": "Apri il mio regalo",
+  "jugar": "Inizia a giocare"
  },
  "de": {
   "hoy": "Nur heute, {fecha}",
@@ -123,7 +147,11 @@
   "seguro": "Sicher bezahlen mit Stripe. Nimm dieselbe E-Mail wie in der App.",
   "volver": "Zurück",
   "nom_q": "Wie heißt du?",
-  "nom_ok": "Speichern"
+  "nom_ok": "Speichern",
+  "reg": "Wir haben ein Geschenk für dich",
+  "reg_n": "{nombre}, wir haben ein Geschenk für dich",
+  "ver_r": "Mein Geschenk ansehen",
+  "jugar": "Losspielen"
  },
  "pt": {
   "hoy": "Só hoje, {fecha}",
@@ -141,7 +169,11 @@
   "seguro": "Pagamento seguro com Stripe. Usa o mesmo e-mail que na app.",
   "volver": "Voltar",
   "nom_q": "Como te chamas?",
-  "nom_ok": "Guardar"
+  "nom_ok": "Guardar",
+  "reg": "Temos um presente para ti",
+  "reg_n": "{nombre}, temos um presente para ti",
+  "ver_r": "Ver o meu presente",
+  "jugar": "Começar a jogar"
  },
  "ro": {
   "hoy": "Doar azi, {fecha}",
@@ -159,7 +191,11 @@
   "seguro": "Plată sigură prin Stripe. Folosește același e-mail ca în aplicație.",
   "volver": "Înapoi",
   "nom_q": "Cum te cheamă?",
-  "nom_ok": "Salvează"
+  "nom_ok": "Salvează",
+  "reg": "Avem un cadou pentru tine",
+  "reg_n": "{nombre}, avem un cadou pentru tine",
+  "ver_r": "Vezi cadoul meu",
+  "jugar": "Începe să joci"
  },
  "pl": {
   "hoy": "Tylko dziś, {fecha}",
@@ -177,7 +213,11 @@
   "seguro": "Bezpieczna płatność przez Stripe. Podaj ten sam e-mail co w aplikacji.",
   "volver": "Wróć",
   "nom_q": "Jak masz na imię?",
-  "nom_ok": "Zapisz"
+  "nom_ok": "Zapisz",
+  "reg": "Mamy dla ciebie prezent",
+  "reg_n": "{nombre}, mamy dla ciebie prezent",
+  "ver_r": "Zobacz mój prezent",
+  "jugar": "Zacznij grać"
  },
  "cs": {
   "hoy": "Jen dnes, {fecha}",
@@ -195,7 +235,11 @@
   "seguro": "Bezpečná platba přes Stripe. Použijte stejný e-mail jako v aplikaci.",
   "volver": "Zpět",
   "nom_q": "Jak se jmenujete?",
-  "nom_ok": "Uložit"
+  "nom_ok": "Uložit",
+  "reg": "Máme pro vás dárek",
+  "reg_n": "{nombre}, máme pro vás dárek",
+  "ver_r": "Podívat se na dárek",
+  "jugar": "Začít hrát"
  },
  "sk": {
   "hoy": "Len dnes, {fecha}",
@@ -213,7 +257,11 @@
   "seguro": "Bezpečná platba cez Stripe. Použite rovnaký e-mail ako v aplikácii.",
   "volver": "Späť",
   "nom_q": "Ako sa voláte?",
-  "nom_ok": "Uložiť"
+  "nom_ok": "Uložiť",
+  "reg": "Máme pre vás darček",
+  "reg_n": "{nombre}, máme pre vás darček",
+  "ver_r": "Pozrieť si darček",
+  "jugar": "Začať hrať"
  },
  "hr": {
   "hoy": "Samo danas, {fecha}",
@@ -231,7 +279,11 @@
   "seguro": "Sigurno plaćanje putem Stripea. Upiši isti e-mail kao u aplikaciji.",
   "volver": "Natrag",
   "nom_q": "Kako se zoveš?",
-  "nom_ok": "Spremi"
+  "nom_ok": "Spremi",
+  "reg": "Imamo poklon za tebe",
+  "reg_n": "{nombre}, imamo poklon za tebe",
+  "ver_r": "Pogledaj moj poklon",
+  "jugar": "Počni igrati"
  },
  "sr": {
   "hoy": "Samo danas, {fecha}",
@@ -249,7 +301,11 @@
   "seguro": "Sigurno plaćanje preko Stripe-a. Upiši isti imejl kao u aplikaciji.",
   "volver": "Nazad",
   "nom_q": "Kako se zoveš?",
-  "nom_ok": "Sačuvaj"
+  "nom_ok": "Sačuvaj",
+  "reg": "Imamo poklon za tebe",
+  "reg_n": "{nombre}, imamo poklon za tebe",
+  "ver_r": "Pogledaj moj poklon",
+  "jugar": "Počni da igraš"
  },
  "sl": {
   "hoy": "Samo danes, {fecha}",
@@ -267,7 +323,11 @@
   "seguro": "Varno plačilo prek Stripa. Vpiši isti e-naslov kot v aplikaciji.",
   "volver": "Nazaj",
   "nom_q": "Kako ti je ime?",
-  "nom_ok": "Shrani"
+  "nom_ok": "Shrani",
+  "reg": "Zate imamo darilo",
+  "reg_n": "{nombre}, zate imamo darilo",
+  "ver_r": "Poglej moje darilo",
+  "jugar": "Začni igrati"
  },
  "bg": {
   "hoy": "Само днес, {fecha}",
@@ -285,7 +345,11 @@
   "seguro": "Сигурно плащане през Stripe. Използвай същия имейл като в приложението.",
   "volver": "Назад",
   "nom_q": "Как се казваш?",
-  "nom_ok": "Запази"
+  "nom_ok": "Запази",
+  "reg": "Имаме подарък за теб",
+  "reg_n": "{nombre}, имаме подарък за теб",
+  "ver_r": "Виж подаръка ми",
+  "jugar": "Започни играта"
  },
  "mk": {
   "hoy": "Само денес, {fecha}",
@@ -303,7 +367,11 @@
   "seguro": "Безбедно плаќање преку Stripe. Внеси ја истата е-пошта како во апликацијата.",
   "volver": "Назад",
   "nom_q": "Како се викаш?",
-  "nom_ok": "Зачувај"
+  "nom_ok": "Зачувај",
+  "reg": "Имаме подарок за тебе",
+  "reg_n": "{nombre}, имаме подарок за тебе",
+  "ver_r": "Погледни го подарокот",
+  "jugar": "Започни со играта"
  },
  "el": {
   "hoy": "Μόνο σήμερα, {fecha}",
@@ -321,7 +389,11 @@
   "seguro": "Ασφαλής πληρωμή μέσω Stripe. Βάλε το ίδιο email που έχεις στην εφαρμογή.",
   "volver": "Πίσω",
   "nom_q": "Πώς σε λένε;",
-  "nom_ok": "Αποθήκευση"
+  "nom_ok": "Αποθήκευση",
+  "reg": "Έχουμε ένα δώρο για σένα",
+  "reg_n": "{nombre}, έχουμε ένα δώρο για σένα",
+  "ver_r": "Δες το δώρο μου",
+  "jugar": "Ξεκίνα το παιχνίδι"
  },
  "tr": {
   "hoy": "Yalnızca bugün, {fecha}",
@@ -339,7 +411,11 @@
   "seguro": "Stripe ile güvenli ödeme. Uygulamadaki e-postanın aynısını kullan.",
   "volver": "Geri",
   "nom_q": "Adın ne?",
-  "nom_ok": "Kaydet"
+  "nom_ok": "Kaydet",
+  "reg": "Sana bir hediyemiz var",
+  "reg_n": "{nombre}, sana bir hediyemiz var",
+  "ver_r": "Hediyemi gör",
+  "jugar": "Oynamaya başla"
  },
  "sv": {
   "hoy": "Bara i dag, {fecha}",
@@ -357,7 +433,11 @@
   "seguro": "Säker betalning med Stripe. Använd samma e-postadress som i appen.",
   "volver": "Tillbaka",
   "nom_q": "Vad heter du?",
-  "nom_ok": "Spara"
+  "nom_ok": "Spara",
+  "reg": "Vi har en present till dig",
+  "reg_n": "{nombre}, vi har en present till dig",
+  "ver_r": "Se min present",
+  "jugar": "Börja spela"
  },
  "da": {
   "hoy": "Kun i dag, {fecha}",
@@ -375,7 +455,11 @@
   "seguro": "Sikker betaling med Stripe. Brug samme e-mail som i appen.",
   "volver": "Tilbage",
   "nom_q": "Hvad hedder du?",
-  "nom_ok": "Gem"
+  "nom_ok": "Gem",
+  "reg": "Vi har en gave til dig",
+  "reg_n": "{nombre}, vi har en gave til dig",
+  "ver_r": "Se min gave",
+  "jugar": "Begynd at spille"
  },
  "no": {
   "hoy": "Bare i dag, {fecha}",
@@ -393,7 +477,11 @@
   "seguro": "Trygg betaling med Stripe. Bruk samme e-postadresse som i appen.",
   "volver": "Tilbake",
   "nom_q": "Hva heter du?",
-  "nom_ok": "Lagre"
+  "nom_ok": "Lagre",
+  "reg": "Vi har en gave til deg",
+  "reg_n": "{nombre}, vi har en gave til deg",
+  "ver_r": "Se gaven min",
+  "jugar": "Begynn å spille"
  },
  "fi": {
   "hoy": "Vain tänään, {fecha}",
@@ -411,7 +499,11 @@
   "seguro": "Turvallinen maksu Stripen kautta. Käytä samaa sähköpostia kuin sovelluksessa.",
   "volver": "Takaisin",
   "nom_q": "Mikä sinun nimesi on?",
-  "nom_ok": "Tallenna"
+  "nom_ok": "Tallenna",
+  "reg": "Meillä on sinulle lahja",
+  "reg_n": "{nombre}, meillä on sinulle lahja",
+  "ver_r": "Katso lahjani",
+  "jugar": "Aloita peli"
  },
  "et": {
   "hoy": "Ainult täna, {fecha}",
@@ -429,7 +521,11 @@
   "seguro": "Turvaline makse Stripe’i kaudu. Kasuta sama e-posti, mis äpis.",
   "volver": "Tagasi",
   "nom_q": "Mis su nimi on?",
-  "nom_ok": "Salvesta"
+  "nom_ok": "Salvesta",
+  "reg": "Meil on sulle kingitus",
+  "reg_n": "{nombre}, meil on sulle kingitus",
+  "ver_r": "Vaata minu kingitust",
+  "jugar": "Alusta mängu"
  },
  "lv": {
   "hoy": "Tikai šodien, {fecha}",
@@ -447,7 +543,11 @@
   "seguro": "Drošs maksājums ar Stripe. Izmanto to pašu e-pastu, ko lietotnē.",
   "volver": "Atpakaļ",
   "nom_q": "Kā tevi sauc?",
-  "nom_ok": "Saglabāt"
+  "nom_ok": "Saglabāt",
+  "reg": "Mums tev ir dāvana",
+  "reg_n": "{nombre}, mums tev ir dāvana",
+  "ver_r": "Apskatīt manu dāvanu",
+  "jugar": "Sākt spēli"
  },
  "lt": {
   "hoy": "Tik šiandien, {fecha}",
@@ -465,7 +565,11 @@
   "seguro": "Saugus mokėjimas per „Stripe“. Naudok tą patį el. paštą kaip programėlėje.",
   "volver": "Atgal",
   "nom_q": "Koks tavo vardas?",
-  "nom_ok": "Išsaugoti"
+  "nom_ok": "Išsaugoti",
+  "reg": "Turime tau dovaną",
+  "reg_n": "{nombre}, turime tau dovaną",
+  "ver_r": "Žiūrėti mano dovaną",
+  "jugar": "Pradėti žaidimą"
  },
  "sq": {
   "hoy": "Vetëm sot, {fecha}",
@@ -483,7 +587,11 @@
   "seguro": "Pagesë e sigurt me Stripe. Përdor të njëjtin email si në aplikacion.",
   "volver": "Kthehu",
   "nom_q": "Si të quajnë?",
-  "nom_ok": "Ruaj"
+  "nom_ok": "Ruaj",
+  "reg": "Kemi një dhuratë për ty",
+  "reg_n": "{nombre}, kemi një dhuratë për ty",
+  "ver_r": "Shiko dhuratën time",
+  "jugar": "Fillo lojën"
  },
  "ru": {
   "hoy": "Только сегодня, {fecha}",
@@ -501,7 +609,11 @@
   "seguro": "Безопасная оплата через Stripe. Укажите тот же e-mail, что и в приложении.",
   "volver": "Назад",
   "nom_q": "Как вас зовут?",
-  "nom_ok": "Сохранить"
+  "nom_ok": "Сохранить",
+  "reg": "У нас для вас подарок",
+  "reg_n": "{nombre}, у нас для вас подарок",
+  "ver_r": "Посмотреть подарок",
+  "jugar": "Начать играть"
  },
  "uk": {
   "hoy": "Лише сьогодні, {fecha}",
@@ -519,7 +631,11 @@
   "seguro": "Безпечна оплата через Stripe. Вкажіть ту саму пошту, що й у застосунку.",
   "volver": "Назад",
   "nom_q": "Як вас звати?",
-  "nom_ok": "Зберегти"
+  "nom_ok": "Зберегти",
+  "reg": "У нас для вас подарунок",
+  "reg_n": "{nombre}, у нас для вас подарунок",
+  "ver_r": "Переглянути подарунок",
+  "jugar": "Почати гру"
  },
  "ar": {
   "hoy": "اليوم فقط، {fecha}",
@@ -537,7 +653,11 @@
   "seguro": "دفع آمن عبر Stripe. استخدم البريد نفسه المستخدم في التطبيق.",
   "volver": "رجوع",
   "nom_q": "ما اسمك؟",
-  "nom_ok": "حفظ"
+  "nom_ok": "حفظ",
+  "reg": "لدينا هدية لك",
+  "reg_n": "{nombre}، لدينا هدية لك",
+  "ver_r": "شاهد هديتي",
+  "jugar": "ابدأ اللعب"
  },
  "he": {
   "hoy": "רק היום, {fecha}",
@@ -555,7 +675,11 @@
   "seguro": "תשלום מאובטח דרך Stripe. השתמשו באותו מייל כמו באפליקציה.",
   "volver": "חזרה",
   "nom_q": "איך קוראים לכם?",
-  "nom_ok": "שמירה"
+  "nom_ok": "שמירה",
+  "reg": "יש לנו מתנה בשבילכם",
+  "reg_n": "{nombre}, יש לנו מתנה בשבילכם",
+  "ver_r": "לצפייה במתנה",
+  "jugar": "להתחיל לשחק"
  },
  "ja": {
   "hoy": "本日限り、{fecha}",
@@ -573,7 +697,11 @@
   "seguro": "Stripeによる安全なお支払いです。アプリと同じメールアドレスをご利用ください。",
   "volver": "戻る",
   "nom_q": "お名前は？",
-  "nom_ok": "保存"
+  "nom_ok": "保存",
+  "reg": "あなたへのプレゼントがあります",
+  "reg_n": "{nombre}さんへのプレゼントがあります",
+  "ver_r": "プレゼントを見る",
+  "jugar": "ゲームを始める"
  },
  "pt-pt": {
   "hoy": "Só hoje, {fecha}",
@@ -591,7 +719,11 @@
   "seguro": "Pagamento seguro com Stripe. Usa o mesmo e-mail que na app.",
   "volver": "Voltar",
   "nom_q": "Como te chamas?",
-  "nom_ok": "Guardar"
+  "nom_ok": "Guardar",
+  "reg": "Temos um presente para ti",
+  "reg_n": "{nombre}, temos um presente para ti",
+  "ver_r": "Ver o meu presente",
+  "jugar": "Começar a jogar"
  },
  "cz": {
   "hoy": "Jen dnes, {fecha}",
@@ -609,6 +741,10 @@
   "seguro": "Bezpečná platba přes Stripe. Použijte stejný e-mail jako v aplikaci.",
   "volver": "Zpět",
   "nom_q": "Jak se jmenujete?",
-  "nom_ok": "Uložit"
+  "nom_ok": "Uložit",
+  "reg": "Máme pro vás dárek",
+  "reg_n": "{nombre}, máme pro vás dárek",
+  "ver_r": "Podívat se na dárek",
+  "jugar": "Začít hrát"
  }
 }

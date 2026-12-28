@@ -6,8 +6,8 @@
  "dec": false,
  "coma": ",",
  "miles": ".",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Samo danas, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Sigurno plaćanje preko Stripe-a. Upiši isti imejl kao u aplikaciji.",
   "volver": "Nazad",
   "nom_q": "Kako se zoveš?",
-  "nom_ok": "Sačuvaj"
+  "nom_ok": "Sačuvaj",
+  "reg": "Imamo poklon za tebe",
+  "reg_n": "{nombre}, imamo poklon za tebe",
+  "ver_r": "Pogledaj moj poklon",
+  "jugar": "Počni da igraš"
  },
  "items": [
   {

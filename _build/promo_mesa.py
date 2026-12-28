@@ -8,6 +8,7 @@ M = {'eur': (1, lambda v: v, '{n} €', True, ',', ' '), 'usd': (1, lambda v: v,
      'huf': (325, lambda v: round((v + 10) / 100) * 100 - 10, '{n} Ft', False, ',', ' '), 'czk': (21, lambda v: round((v + 1) / 10) * 10 - 1, '{n} Kč', False, ',', ' '), 'dkk': (6.4, lambda v: round((v + 1) / 10) * 10 - 1, '{n} kr.', False, ',', '.'), 'sek': (9.4, lambda v: round((v + 1) / 10) * 10 - 1, '{n} kr', False, ',', ' ')}
 MON = {'pl': 'pln', 'ro': 'ron', 'hu': 'huf', 'cs': 'czk', 'da': 'dkk', 'sv': 'sek', 'es': 'usd', 'mk': 'eur', 'sq': 'eur'}
 LOC = {'pt': 'pt-PT', 'es': 'es-419', 'el': 'el-GR', 'cs': 'cs-CZ', 'da': 'da-DK', 'sv': 'sv-SE', 'sl': 'sl-SI', 'et': 'et-EE'}
+SIN_FOTO = set('bg cs el et fi hr hu lt lv mk sk sl sq sv'.split())   # la tienda solo tiene la caja roja repetida: van las fotos sin texto de PT (dueno 28/12)
 PACK = {'ninos': 'ninos', 'adolescentes': 'adolescentes', 'abuelos': 'abuelos', 'pareja': 'pareja', 'cowolisz': 'cowolisz', 'libro': 'libro'}
 
 
@@ -21,7 +22,7 @@ def mini(u):
 
 
 def armar(l, B):
-    t = json.loads((O / 'tiendas.json').read_text())[l]; est = json.loads((A / 'app/estructura.json').read_text())
+    TI = json.loads((O / 'tiendas.json').read_text()); t = TI[l]; est = json.loads((A / 'app/estructura.json').read_text())
     cod = {m['id']: m.get('codigo') for m in est['mazos']}; pk = {k: v for k, v in est['packs'].items() if isinstance(v, dict)}
     cod.update({k: v.get('codigo') for k, v in pk.items()}); cod = {k: (v[0] if isinstance(v, list) else v) for k, v in cod.items()}
     subprocess.run([sys.executable, '-I', str(A / 'app/armar_app.py'), l, '--salida', str(O / 'base')], check=True, stdout=subprocess.DEVNULL)
@@ -37,7 +38,7 @@ def armar(l, B):
         p = t['prod'].get(mz)
         if not p or (mz != 'libro' and mz not in ya): continue
         v = val(p['precio']); u = lk(mz, p['nombre'], v)
-        items.append({'id': mz, 'nombre': p['nombre'], 'desc': T['libro_casa_sub'] if mz == 'libro' else MZ[mz]['subtitulo'], 'img': mini(p['img']), 'precio': txt(v), 'valor': v, 'link': u + '?utm_source=app' if u else ''})
+        items.append({'id': mz, 'nombre': p['nombre'], 'desc': T['libro_casa_sub'] if mz == 'libro' else MZ[mz]['subtitulo'], 'img': mini((TI['pt'] if l in SIN_FOTO or (l, mz) == ('it', 'cowolisz') else t)['prod'][mz]['img']), 'precio': txt(v), 'valor': v, 'link': u + '?utm_source=app' if u else ''})
     I = {i['id']: i for i in items}
     for m in EST['mazos']:
         if m['id'] in I: m['compra'], m['precio'] = I[m['id']]['link'].split('?')[0], I[m['id']]['precio']
@@ -48,8 +49,8 @@ def armar(l, B):
     i = re.search(r'const EST\s*=\s*', h).end(); fin = json.JSONDecoder().raw_decode(h[i:])[1]
     h = h[:i] + json.dumps(EST, ensure_ascii=False, separators=(',', ':')) + h[i + fin:]
     v = B.DIA['mesa'].get(cur) or red(17.9 * k); tx = dict(B.TX[l]); tx['seguro'] = re.split(r'(?<=[.])\s', tx['seguro'])[0]
-    foto = 'data:image/jpeg;base64,' + base64.b64encode((O / 'banner.jpg').read_bytes()).decode()
-    P = {'id': aid, 'familia': 'mesa', 'locale': LOC.get(l, l), 'formato': fm, 'dec': dec, 'coma': coma, 'miles': miles, 'foto': foto, 'fotoPos': '50% 50%', 'estrella': 'abuelos', 'txt': tx, 'items': items,
+    foto = 'data:image/jpeg;base64,' + base64.b64encode((O / 'regalo.jpg').read_bytes()).decode()
+    P = {'id': aid, 'familia': 'mesa', 'locale': LOC.get(l, l), 'formato': fm, 'dec': dec, 'coma': coma, 'miles': miles, 'foto': foto, 'fotoPos': '50% 70%', 'estrella': 'abuelos', 'txt': tx, 'items': items,
          'pack': {'precio': txt(v), 'valor': v, 'link': lk('kolekcja', t['prod']['kolekcja']['nombre'], v, 'dia')}}
     js = (B.B / 'motor/promo.js').read_text().replace("if(!/^https?:$/.test(x.protocol))return '';", "if(!/^(https?|data):$/.test(x.protocol))return '';")
     add = '<style>' + (B.B / 'motor/promo.css').read_text() + '</style>\n<script>window.__promoDatos=' + json.dumps(P, ensure_ascii=False).replace('</', '<\\/') + ';\n' + js + '</script>\n'

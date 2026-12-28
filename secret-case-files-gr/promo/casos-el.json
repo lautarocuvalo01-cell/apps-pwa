@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ",",
  "miles": ".",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "Μόνο σήμερα, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "Ασφαλής πληρωμή μέσω Stripe. Βάλε το ίδιο email που έχεις στην εφαρμογή.",
   "volver": "Πίσω",
   "nom_q": "Πώς σε λένε;",
-  "nom_ok": "Αποθήκευση"
+  "nom_ok": "Αποθήκευση",
+  "reg": "Έχουμε ένα δώρο για σένα",
+  "reg_n": "{nombre}, έχουμε ένα δώρο για σένα",
+  "ver_r": "Δες το δώρο μου",
+  "jugar": "Ξεκίνα το παιχνίδι"
  },
  "items": [
   {

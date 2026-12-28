@@ -6,8 +6,8 @@
  "dec": true,
  "coma": ".",
  "miles": ",",
- "foto": "promo/img/banner.jpg",
- "fotoPos": "70% 50%",
+ "foto": "promo/img/regalo.jpg",
+ "fotoPos": "50% 70%",
  "estrella": "vip",
  "txt": {
   "hoy": "רק היום, {fecha}",
@@ -25,7 +25,11 @@
   "seguro": "תשלום מאובטח דרך Stripe. השתמשו באותו מייל כמו באפליקציה.",
   "volver": "חזרה",
   "nom_q": "איך קוראים לכם?",
-  "nom_ok": "שמירה"
+  "nom_ok": "שמירה",
+  "reg": "יש לנו מתנה בשבילכם",
+  "reg_n": "{nombre}, יש לנו מתנה בשבילכם",
+  "ver_r": "לצפייה במתנה",
+  "jugar": "להתחיל לשחק"
  },
  "items": [
   {

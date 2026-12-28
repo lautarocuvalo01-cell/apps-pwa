@@ -1,9 +1,9 @@
 // 28/12 (dueno): banner de inicio tipo Mercado Libre + pagina interna con los extras que la persona NO compro, a precio de un dia.
 // Uno solo para Pecado, Casos y Mesa. Datos: promo/<app>.json. La oferta es real: vale el dia que se muestra y no vuelve por DIAS_PAUSA dias.
 (async()=>{
-  const yo=document.currentScript,id=yo?.dataset.app||document.documentElement.dataset.app;if(!id)return;
+  const yo=document.currentScript,DP=window.__promoDatos,id=DP?.id||yo?.dataset.app||document.documentElement.dataset.app;if(!id)return;
   const base=yo?.dataset.base||'./';
-  let P;try{const r=await fetch(base+'promo/'+id+'.json',{cache:'no-cache'});if(!r.ok)return;P=await r.json()}catch(e){return}
+  let P=DP;if(!P)try{const r=await fetch(base+'promo/'+id+'.json',{cache:'no-cache'});if(!r.ok)return;P=await r.json()}catch(e){return}
   const RTL=/^(ar|he)/.test(P.locale),T=P.txt,DIAS_PAUSA=21,LS='promo-'+id+'-';
   const get=(k,d)=>{try{const v=localStorage.getItem(LS+k);return v?JSON.parse(v):d}catch(e){return d}},set=(k,v)=>{try{localStorage.setItem(LS+k,JSON.stringify(v))}catch(e){}};
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

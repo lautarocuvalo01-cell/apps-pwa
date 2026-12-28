@@ -1,0 +1,54 @@
+{
+ "familia": "pecado",
+ "locale": "ru-RU",
+ "formato": "{n} $",
+ "dec": true,
+ "coma": ",",
+ "miles": " ",
+ "foto": "promo/img/banner.jpg",
+ "fotoPos": "50% 62%",
+ "estrella": "sinlimites",
+ "txt": {
+  "hoy": "Только сегодня, {fecha}",
+  "tit": "Всё, чего вам не хватает: сегодня {precio}",
+  "tit_n": "{nombre}, всё, чего вам не хватает: сегодня {precio}",
+  "ver": "Посмотреть",
+  "lead": "Смотрели дополнения, но остановила цена? Поэтому сегодня они намного дешевле. Платите один раз, и всё открывается сразу.",
+  "lead_x": "Вы смотрели: {extra}. Остановила цена? Поэтому сегодня она намного ниже. Платите один раз, и всё открывается сразу.",
+  "lista": "Что вы получите",
+  "sep": "По отдельности",
+  "hoy_c": "Сегодня, всё вместе",
+  "quiero": "Хочу всё за {precio}",
+  "solo_t": "Хотите только одно?",
+  "solo": "Только это",
+  "seguro": "Безопасная оплата через Stripe. Укажите тот же e-mail, что и в приложении.",
+  "volver": "Назад",
+  "nom_q": "Как вас зовут?",
+  "nom_ok": "Сохранить"
+ },
+ "items": [
+  {
+   "id": "sincensura",
+   "nombre": "Режим без цензуры",
+   "desc": "Те же ночи, без фильтра.",
+   "img": "promo/img/sincensura.jpg",
+   "precio": "14,90 $",
+   "valor": 14.9,
+   "link": "https://buy.stripe.com/eVq5kC1LEbWm8lXazWc7u3d?utm_source=app"
+  },
+  {
+   "id": "sinlimites",
+   "nombre": "Колода «Без границ»",
+   "desc": "Для пар, которые уже всё попробовали.",
+   "img": "promo/img/sinlimites.jpg",
+   "precio": "13,90 $",
+   "valor": 13.9,
+   "link": "https://buy.stripe.com/cNi5kC3TM0dEgSt0Zmc7u3e?utm_source=app"
+  }
+ ],
+ "pack": {
+  "precio": "14,90 $",
+  "valor": 14.9,
+  "link": "https://buy.stripe.com/bJecN48a24tU31DeQcc7x11"
+ }
+}

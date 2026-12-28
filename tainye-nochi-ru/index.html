@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0f0a0c">
 <meta name="apple-mobile-web-app-title" content="Тайные ночи">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}[hidden]{display:none!important}img{max-width:100%}</style>
-</head><body>
+<link rel="stylesheet" href="promo.css?v=f2ee1810"></head><body>
 <title>Тайные ночи</title><script>document.title="Тайные ночи"</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1247,7 +1247,7 @@ function desbloquearLista(ids, abrir=true){
   if(abrir){ const id=nuevos[0]; libre={extra:id,cola:mezclar(EXTRAS[id].cartas.map((_,i)=>"x:"+id+":"+i)),i:0,vuelta:false}; ir("libre"); }
   toast(U().desbloqueado_toast); return true;
 }
-window.desbloquearLista = desbloquearLista;
+window.desbloquearLista = desbloquearLista;window.__app={tengo:()=>desbloqueados()};
 if(EXTRAS.sincensura) EXTRAS.sincensura.lema="30 отдельных карт, смелее и откровеннее основной игры.";
 /* 27/12: abre los extras comprados con el mail de la compra (lista de hashes que publica el portero cada 5 min) */
 const MC=["Уже купили дополнение?", "Введите e-mail, который указали при покупке, и колоды откроются.", "E-mail покупки", "Открыть мои колоды", "Проверяем…", "Готово! Ваши колоды открыты.", "По этому e-mail дополнений не нашли. Основная игра уже открыта. Проверьте адрес или подождите 10 минут, если купили только что.", "Нет связи. Попробуйте ещё раз.", "Проверьте e-mail."];
@@ -1520,4 +1520,4 @@ b.onclick=()=>{let tema=T[2][0];
 })();
 </script>
 
-</body></html>
+<script src="promo.js?v=f2ee1810" data-app="pecado-ru" defer></script></body></html>

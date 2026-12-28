@@ -12,7 +12,7 @@ CREAR = '--links' in sys.argv
 DIA = {  # precio de un dia del pack completo, por familia y moneda (nunca bajo 7 USD)
  'pecado': {'eur': 14.9, 'usd': 14.9, 'huf': 5990, 'pln': 62.9, 'ron': 74.9, 'czk': 369, 'dkk': 109, 'sek': 165, 'nok': 169, 'rsd': 1790, 'inr': 749, 'try': 649},
  'casos': {'eur': 14.9, 'usd': 14.9, 'huf': 6990, 'pln': 59.9, 'ron': 79, 'czk': 399, 'nok': 179, 'rsd': 1790, 'inr': 899, 'try': 699, 'sar': 56.9, 'ils': 49.9, 'jpy': 2280},
- 'mesa': {'eur': 17.9, 'usd': 17.9, 'pln': 74.9, 'ron': 89.9}}
+ 'mesa': {'eur': 17.9, 'usd': 17.9, 'pln': 64.9, 'ron': 77.9}}
 CEROS = {'jpy'}
 
 
@@ -31,7 +31,10 @@ def link(clave, nombre, valor, cur, tienda, mazo, vuelta):
     pr = stripe('prices', {'product': pd['id'], 'currency': cur, 'unit_amount': round(valor * (1 if cur in CEROS else 100))})
     nl = stripe('payment_links', {'line_items[0][price]': pr['id'], 'line_items[0][quantity]': 1, 'after_completion[type]': 'redirect',
         'after_completion[redirect][url]': vuelta, 'metadata[tienda]': tienda, 'metadata[mazo]': mazo, 'metadata[origen]': 'banner-dia'})
-    LINKS[clave] = {'url': nl['url'], 'link': nl['id'], 'valor': valor, 'moneda': cur}; LF.write_text(json.dumps(LINKS, indent=1)); return nl['url']
+    import fcntl
+    with open(str(LF) + '.lock', 'w') as c:   # varios idiomas a la vez: se relee antes de escribir
+        fcntl.flock(c, fcntl.LOCK_EX); LINKS.update(json.loads(LF.read_text())); LINKS[clave] = {'url': nl['url'], 'link': nl['id'], 'valor': valor, 'moneda': cur}; LF.write_text(json.dumps(LINKS, indent=1))
+    return nl['url']
 
 
 def num(s):
@@ -126,6 +129,31 @@ def casos(slug):
     enganchar(d, aid)
 
 
+def pecado_viejo(c):   # RU y UA: app anterior, un solo index.html con TIENDA y EXTRAS adentro
+    d = R / c; f = d / 'index.html'; h = f.read_text(); l, loc, tx = {'tainye-nochi-ru': ('ru', 'ru-RU', 'ru'), 'taiemni-nochi-ua': ('uk', 'uk-UA', 'uk')}[c]; aid = 'pecado-' + ('ru' if l == 'ru' else 'ua')
+    def lee(n): i = re.search(r'const ' + n + r'\s*=\s*', h).end(); return json.JSONDecoder().raw_decode(h[i:])[0]
+    T, X = lee('TIENDA'), lee('EXTRAS'); cur = 'usd' if '$' in T['combo']['precio'] else 'eur'; fm = '{n} $' if cur == 'usd' else '{n} €'; items = []
+    for m in ('sincensura', 'sinlimites'):
+        t = T['mazos'][m]; foto(B / f'fotos/{l}-{m}.png', d / f'promo/img/{m}.jpg', 360)
+        items.append({'id': m, 'nombre': X[m]['tit'], 'desc': X[m]['lema'], 'img': f'promo/img/{m}.jpg', 'precio': t['precio'], 'valor': num(t['precio']), 'link': t['pago'] + '?utm_source=app'})
+    v = DIA['pecado'][cur]; foto(H / 'cerebro-staging/heros-pecado-encara-0712/clean.png', d / 'promo/img/banner.jpg', 900)
+    i = json.loads(LF.read_text()).get('_vuelta', {}).get(c) or ''
+    if not i:
+        import subprocess; u = 'payment_links?limit=100&active=true'
+        sys.path.insert(0, str(H / 'herramientas')); import reporte_profit as rp; a = ''
+        while not i:
+            z = json.load(urllib.request.urlopen(urllib.request.Request('https://api.stripe.com/v1/' + u + a, headers={'Authorization': 'Bearer ' + rp._secreto('stripe-links')}), timeout=40))
+            i = next((y['after_completion']['redirect']['url'] for y in z['data'] if y['url'] == T['combo']['pago']), ''); a = '&starting_after=' + z['data'][-1]['id']
+            if not z['has_more']: break
+    assert i and 'abrir=' in i, 'sin vuelta del combo'
+    guardar(d, aid, {'familia': 'pecado', 'locale': loc, 'formato': fm, 'dec': True, 'coma': ',', 'miles': ' ', 'foto': 'promo/img/banner.jpg', 'fotoPos': '50% 62%', 'estrella': 'sinlimites', 'txt': TX[tx], 'items': items,
+        'pack': {'precio': plata(v, fm, True, ',', ' '), 'valor': v, 'link': link(f'{aid}:dia', X['sincensura']['tit'] + ' + ' + X['sinlimites']['tit'], v, cur, c, 'combo', i)}})
+    g = 'window.__app={tengo:()=>desbloqueados()};'; k = 'window.desbloquearLista = desbloquearLista;'; assert k in h
+    if g not in h: h = h.replace(k, k + g, 1)
+    h = re.sub(r'<link rel="stylesheet" href="promo\.css[^>]*>|<script[^>]*src="promo\.js[^>]*></script>', '', h); v = hashlib.sha256((B / 'motor/promo.js').read_bytes() + (B / 'motor/promo.css').read_bytes()).hexdigest()[:8]
+    j = h.index('</head>'); h = h[:j] + f'<link rel="stylesheet" href="promo.css?v={v}">' + h[j:]; j = h.rindex('</body>'); f.write_text(h[:j] + f'<script src="promo.js?v={v}" data-app="{aid}" defer></script>' + h[j:])
+
+
 LOC = {'pt': 'pt-PT', 'no': 'nb-NO', 'sr': 'sr-Latn-RS', 'en': 'en-IN', 'fr': 'fr-FR', 'pl': 'pl-PL', 'ar': 'ar-SA-u-nu-latn-ca-gregory', 'hu': 'hu-HU', 'nl': 'nl-NL', 'cs': 'cs-CZ', 'ro': 'ro-RO', 'el': 'el-GR'}
 def apps_st(aid): return json.loads((H / 'herramientas/portero-pwa/apps.json').read_text())[aid]['stripe_tienda']
 
@@ -134,4 +162,4 @@ if __name__ == '__main__':
     a = [x for x in sys.argv[1:] if not x.startswith('--')]
     if a[0] == 'mesa':
         import promo_mesa; promo_mesa.armar(a[1], sys.modules[__name__])
-    else: {'pecado': pecado, 'casos': casos}[a[0]](a[1])
+    else: {'pecado': pecado_viejo if a[1] in ('tainye-nochi-ru', 'taiemni-nochi-ua') else pecado, 'casos': casos}[a[0]](a[1])

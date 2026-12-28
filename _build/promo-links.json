@@ -310,5 +310,1163 @@
   "link": "plink_1UrWrFBkaeCbDAgeIV6jYcKf",
   "valor": 5990,
   "moneda": "huf"
+ },
+ "mesa-pt:abuelos": {
+  "url": "https://buy.stripe.com/aFaaEW75Y2lM0TvbE0c7w24",
+  "link": "plink_1UrX2RBkaeCbDAgeEDj8DUDT",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-pt:ninos": {
+  "url": "https://buy.stripe.com/8x25kC75Y3pQgSt6jGc7w25",
+  "link": "plink_1UrX2SBkaeCbDAgefJ66d4g0",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-pt:adolescentes": {
+  "url": "https://buy.stripe.com/bJe6oG75Y0dEfOpdM8c7w26",
+  "link": "plink_1UrX2TBkaeCbDAge4QMN4Ve1",
+  "valor": 8.9,
+  "moneda": "eur"
+ },
+ "mesa-pt:pareja": {
+  "url": "https://buy.stripe.com/dRm8wO75Y4tU8lX0Zmc7w27",
+  "link": "plink_1UrX2UBkaeCbDAgelWY0uuh7",
+  "valor": 10.9,
+  "moneda": "eur"
+ },
+ "mesa-pt:cowolisz": {
+  "url": "https://buy.stripe.com/28E28qbme7G60Tv6jGc7w28",
+  "link": "plink_1UrX2VBkaeCbDAge2YNzarmG",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-pt:libro": {
+  "url": "https://buy.stripe.com/4gMcN41LEe4u7hT6jGc7w29",
+  "link": "plink_1UrX2WBkaeCbDAgeeRC2oM0i",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-pt:premium": {
+  "url": "https://buy.stripe.com/9B67sK8a2f8y9q123qc7w2a",
+  "link": "plink_1UrX2XBkaeCbDAgeiQRwNXL0",
+  "valor": 25.0,
+  "moneda": "eur"
+ },
+ "mesa-pt:kolekcja": {
+  "url": "https://buy.stripe.com/28EdR89e6e4uau5fUgc7w2b",
+  "link": "plink_1UrX2YBkaeCbDAgeIX05uQIi",
+  "valor": 32.9,
+  "moneda": "eur"
+ },
+ "mesa-pt:dia": {
+  "url": "https://buy.stripe.com/cNiaEW75Y4tU6dP9vSc7w2c",
+  "link": "plink_1UrX2ZBkaeCbDAgeJ9Ltv0hX",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-pl:abuelos": {
+  "url": "https://buy.stripe.com/14A00i2PI3pQ7hT5fCc7w2d",
+  "link": "plink_1UrX7yBkaeCbDAgeZ7LWSaLY",
+  "valor": 64.9,
+  "moneda": "pln"
+ },
+ "mesa-el:abuelos": {
+  "url": "https://buy.stripe.com/bJe3cu0HA6C20TvdM8c7w2e",
+  "link": "plink_1UrX7yBkaeCbDAgeCSuxu8tE",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-fr:abuelos": {
+  "url": "https://buy.stripe.com/4gM3cu8a21hI1XzcI4c7w2f",
+  "link": "plink_1UrX7yBkaeCbDAgeKLy2OcMx",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-nl:abuelos": {
+  "url": "https://buy.stripe.com/bJe7sK75Y3pQfOp9vSc7w2g",
+  "link": "plink_1UrX7yBkaeCbDAgeXEMRyADK",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-ro:abuelos": {
+  "url": "https://buy.stripe.com/7sY6oG61Ue4uau523qc7w2h",
+  "link": "plink_1UrX7yBkaeCbDAgeaYsjNTcN",
+  "valor": 77.9,
+  "moneda": "ron"
+ },
+ "mesa-es:abuelos": {
+  "url": "https://buy.stripe.com/eVqeVc0HAf8ydGh0Zmc7w2i",
+  "link": "plink_1UrX7yBkaeCbDAgegKPKn2ZQ",
+  "valor": 17.9,
+  "moneda": "usd"
+ },
+ "mesa-pl:ninos": {
+  "url": "https://buy.stripe.com/dRm5kC4XQ6C2dGh7nKc7w2j",
+  "link": "plink_1UrX7zBkaeCbDAgeZfZhrL2s",
+  "valor": 28.9,
+  "moneda": "pln"
+ },
+ "mesa-fr:ninos": {
+  "url": "https://buy.stripe.com/bJefZg61U8Ka45HcI4c7w2k",
+  "link": "plink_1UrX7zBkaeCbDAgekMuaCrnR",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-el:ninos": {
+  "url": "https://buy.stripe.com/4gMcN40HA1hIcCdbE0c7w2l",
+  "link": "plink_1UrX7zBkaeCbDAge6Jqfw1pv",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-nl:ninos": {
+  "url": "https://buy.stripe.com/6oUaEWfCubWmcCd5fCc7w2m",
+  "link": "plink_1UrX7zBkaeCbDAgeawVaC4RI",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-es:ninos": {
+  "url": "https://buy.stripe.com/bJeeVc1LE5xYau5cI4c7w2n",
+  "link": "plink_1UrX7zBkaeCbDAgeJxVqWpCm",
+  "valor": 7.9,
+  "moneda": "usd"
+ },
+ "mesa-ro:ninos": {
+  "url": "https://buy.stripe.com/8x2eVc4XQd0q9q16jGc7w2o",
+  "link": "plink_1UrX7zBkaeCbDAgeSsKEoTJG",
+  "valor": 34.9,
+  "moneda": "ron"
+ },
+ "mesa-pl:adolescentes": {
+  "url": "https://buy.stripe.com/6oU6oG9e6gcC45H4byc7w2p",
+  "link": "plink_1UrX80BkaeCbDAgel3C1Kxfk",
+  "valor": 35.9,
+  "moneda": "pln"
+ },
+ "mesa-el:adolescentes": {
+  "url": "https://buy.stripe.com/fZuaEWaia9Oeau5dM8c7w2q",
+  "link": "plink_1UrX80BkaeCbDAge4zTrHBUG",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-nl:adolescentes": {
+  "url": "https://buy.stripe.com/28EbJ03TM4tU9q1gYkc7w2r",
+  "link": "plink_1UrX80BkaeCbDAgemQc0iyS0",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-fr:adolescentes": {
+  "url": "https://buy.stripe.com/7sY7sKaiaaSi1Xz23qc7w2s",
+  "link": "plink_1UrX80BkaeCbDAgeCSBr844O",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-es:adolescentes": {
+  "url": "https://buy.stripe.com/28EbJ0cqi3pQgSt8rOc7w2t",
+  "link": "plink_1UrX80BkaeCbDAge77Lxizd7",
+  "valor": 11.9,
+  "moneda": "usd"
+ },
+ "mesa-ro:adolescentes": {
+  "url": "https://buy.stripe.com/5kQ14m75YgcC8lXfUgc7w2u",
+  "link": "plink_1UrX80BkaeCbDAgeNlPvfoPE",
+  "valor": 51.9,
+  "moneda": "ron"
+ },
+ "mesa-pl:pareja": {
+  "url": "https://buy.stripe.com/14A8wO75Ye4ugStdM8c7w2v",
+  "link": "plink_1UrX81BkaeCbDAge4Cqr5rSq",
+  "valor": 46.9,
+  "moneda": "pln"
+ },
+ "mesa-el:pareja": {
+  "url": "https://buy.stripe.com/28E5kCcqi8Ka1XzgYkc7w2w",
+  "link": "plink_1UrX81BkaeCbDAge9VeKVH6t",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-nl:pareja": {
+  "url": "https://buy.stripe.com/7sYfZg0HA3pQby98rOc7w2x",
+  "link": "plink_1UrX81BkaeCbDAgeDgNHali8",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-fr:pareja": {
+  "url": "https://buy.stripe.com/00waEW4XQ4tUgSt6jGc7w2y",
+  "link": "plink_1UrX81BkaeCbDAgelWPCBg28",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-es:pareja": {
+  "url": "https://buy.stripe.com/6oU3cu8a25xY59L5fCc7w2z",
+  "link": "plink_1UrX81BkaeCbDAgergyA5USk",
+  "valor": 12.9,
+  "moneda": "usd"
+ },
+ "mesa-ro:pareja": {
+  "url": "https://buy.stripe.com/cNi14mdum1hI59LeQcc7w2A",
+  "link": "plink_1UrX81BkaeCbDAgel9YMq3yS",
+  "valor": 56.9,
+  "moneda": "ron"
+ },
+ "mesa-pl:cowolisz": {
+  "url": "https://buy.stripe.com/dRmfZg1LE4tU31D9vSc7w2B",
+  "link": "plink_1UrX82BkaeCbDAgehob5WnG3",
+  "valor": 42.9,
+  "moneda": "pln"
+ },
+ "mesa-el:cowolisz": {
+  "url": "https://buy.stripe.com/3cIcN4fCu0dE1Xz37uc7w2C",
+  "link": "plink_1UrX82BkaeCbDAge8wSa6SNF",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-nl:cowolisz": {
+  "url": "https://buy.stripe.com/3cI00igGy7G659LgYkc7w2D",
+  "link": "plink_1UrX82BkaeCbDAge2Gvel4Xs",
+  "valor": 14.9,
+  "moneda": "eur"
+ },
+ "mesa-fr:cowolisz": {
+  "url": "https://buy.stripe.com/fZu8wO3TM3pQ6dPeQcc7w2E",
+  "link": "plink_1UrX82BkaeCbDAgeRWsxF8h7",
+  "valor": 14.9,
+  "moneda": "eur"
+ },
+ "mesa-ro:cowolisz": {
+  "url": "https://buy.stripe.com/00w7sKfCu1hI1Xz9vSc7w2F",
+  "link": "plink_1UrX82BkaeCbDAge7hz5fkEu",
+  "valor": 64.9,
+  "moneda": "ron"
+ },
+ "mesa-es:cowolisz": {
+  "url": "https://buy.stripe.com/fZu14maiagcC7hT6jGc7w2G",
+  "link": "plink_1UrX82BkaeCbDAgeovTu9RyB",
+  "valor": 14.9,
+  "moneda": "usd"
+ },
+ "mesa-pl:libro": {
+  "url": "https://buy.stripe.com/cNi6oG9e61hIau5azWc7w2H",
+  "link": "plink_1UrX83BkaeCbDAgerUYCpa6a",
+  "valor": 53.9,
+  "moneda": "pln"
+ },
+ "mesa-el:libro": {
+  "url": "https://buy.stripe.com/6oU6oG75Ye4udGhgYkc7w2I",
+  "link": "plink_1UrX83BkaeCbDAgeeS5jatOy",
+  "valor": 16.9,
+  "moneda": "eur"
+ },
+ "mesa-nl:libro": {
+  "url": "https://buy.stripe.com/14A4gygGyf8y8lXfUgc7w2J",
+  "link": "plink_1UrX83BkaeCbDAgeKJQuE6Go",
+  "valor": 15.9,
+  "moneda": "eur"
+ },
+ "mesa-fr:libro": {
+  "url": "https://buy.stripe.com/eVqfZg75Ye4ueKl7nKc7w2K",
+  "link": "plink_1UrX83BkaeCbDAgeDv5jSbNm",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-ro:libro": {
+  "url": "https://buy.stripe.com/7sYeVcfCu3pQau5eQcc7w2L",
+  "link": "plink_1UrX83BkaeCbDAge4ohz9Prf",
+  "valor": 43.9,
+  "moneda": "ron"
+ },
+ "mesa-es:libro": {
+  "url": "https://buy.stripe.com/3cI5kCdum4tU45H5fCc7w2M",
+  "link": "plink_1UrX83BkaeCbDAgefKiUttqS",
+  "valor": 15.9,
+  "moneda": "usd"
+ },
+ "mesa-pl:premium": {
+  "url": "https://buy.stripe.com/eVq14mfCu2lMgSteQcc7w2N",
+  "link": "plink_1UrX84BkaeCbDAge6zEGCGjQ",
+  "valor": 89.9,
+  "moneda": "pln"
+ },
+ "mesa-el:premium": {
+  "url": "https://buy.stripe.com/00wcN44XQ7G61Xz7nKc7w2O",
+  "link": "plink_1UrX84BkaeCbDAgean9lN368",
+  "valor": 27.0,
+  "moneda": "eur"
+ },
+ "mesa-nl:premium": {
+  "url": "https://buy.stripe.com/6oU8wO2PI6C29q10Zmc7w2P",
+  "link": "plink_1UrX84BkaeCbDAgeYk1GrYNU",
+  "valor": 25.0,
+  "moneda": "eur"
+ },
+ "mesa-fr:premium": {
+  "url": "https://buy.stripe.com/00wcN461UaSi59LcI4c7w2Q",
+  "link": "plink_1UrX84BkaeCbDAgeh1Iri78q",
+  "valor": 25.0,
+  "moneda": "eur"
+ },
+ "mesa-ro:premium": {
+  "url": "https://buy.stripe.com/28E6oGbme3pQgSt6jGc7w2R",
+  "link": "plink_1UrX84BkaeCbDAgengtEtB0R",
+  "valor": 108.9,
+  "moneda": "ron"
+ },
+ "mesa-es:premium": {
+  "url": "https://buy.stripe.com/aFafZg0HA6C2gStdM8c7w2S",
+  "link": "plink_1UrX84BkaeCbDAgeNSJj10iY",
+  "valor": 24.9,
+  "moneda": "usd"
+ },
+ "mesa-pl:kolekcja": {
+  "url": "https://buy.stripe.com/fZucN4cqigcCgSteQcc7w2T",
+  "link": "plink_1UrX85BkaeCbDAge5tDxBn3M",
+  "valor": 136.9,
+  "moneda": "pln"
+ },
+ "mesa-nl:kolekcja": {
+  "url": "https://buy.stripe.com/7sYfZgfCubWmgSt7nKc7w2U",
+  "link": "plink_1UrX85BkaeCbDAge2BUIXowt",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-el:kolekcja": {
+  "url": "https://buy.stripe.com/9B65kCfCu2lMby98rOc7w2V",
+  "link": "plink_1UrX85BkaeCbDAge6b3J7iDX",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-fr:kolekcja": {
+  "url": "https://buy.stripe.com/bJebJ061U1hIeKl0Zmc7w2W",
+  "link": "plink_1UrX85BkaeCbDAgeAgiRvzUi",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-ro:kolekcja": {
+  "url": "https://buy.stripe.com/9B66oGeyqbWm6dPcI4c7w2X",
+  "link": "plink_1UrX85BkaeCbDAgeEIj4WLll",
+  "valor": 173.9,
+  "moneda": "ron"
+ },
+ "mesa-es:kolekcja": {
+  "url": "https://buy.stripe.com/5kQcN4bme9Oe8lX9vSc7w2Y",
+  "link": "plink_1UrX85BkaeCbDAgeytnVxCcV",
+  "valor": 37.9,
+  "moneda": "usd"
+ },
+ "mesa-pl:dia": {
+  "url": "https://buy.stripe.com/aFa6oG4XQ3pQ45HbE0c7w2Z",
+  "link": "plink_1UrX86BkaeCbDAge4mM45Kkq",
+  "valor": 64.9,
+  "moneda": "pln"
+ },
+ "mesa-el:dia": {
+  "url": "https://buy.stripe.com/8x26oG8a24tU31D5fCc7w30",
+  "link": "plink_1UrX86BkaeCbDAgeUjBUYulH",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-nl:dia": {
+  "url": "https://buy.stripe.com/9B69AS9e64tU59L7nKc7w31",
+  "link": "plink_1UrX86BkaeCbDAgetxAUezHz",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-fr:dia": {
+  "url": "https://buy.stripe.com/aFafZg0HAf8yau55fCc7w32",
+  "link": "plink_1UrX86BkaeCbDAge8264vhkg",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-ro:dia": {
+  "url": "https://buy.stripe.com/9B6aEWcqi9Oe0Tv6jGc7w33",
+  "link": "plink_1UrX86BkaeCbDAgeyqyaMsb9",
+  "valor": 77.9,
+  "moneda": "ron"
+ },
+ "mesa-es:dia": {
+  "url": "https://buy.stripe.com/4gM8wO9e6d0qcCd7nKc7w34",
+  "link": "plink_1UrX86BkaeCbDAge474dg8j0",
+  "valor": 17.9,
+  "moneda": "usd"
+ },
+ "mesa-hu:abuelos": {
+  "url": "https://buy.stripe.com/7sYbJ075Ye4u1XzdM8c7w35",
+  "link": "plink_1UrX87BkaeCbDAgeJfDxi37x",
+  "valor": 4190,
+  "moneda": "huf"
+ },
+ "mesa-cs:abuelos": {
+  "url": "https://buy.stripe.com/3cIaEW4XQ9Oe0Tv37uc7w36",
+  "link": "plink_1UrX87BkaeCbDAgeP3BdyoRB",
+  "valor": 399,
+  "moneda": "czk"
+ },
+ "mesa-da:abuelos": {
+  "url": "https://buy.stripe.com/aFa6oG75Y1hI6dP37uc7w37",
+  "link": "plink_1UrX87BkaeCbDAge46S5d8DF",
+  "valor": 119,
+  "moneda": "dkk"
+ },
+ "mesa-bg:abuelos": {
+  "url": "https://buy.stripe.com/00w00i4XQbWmby95fCc7w38",
+  "link": "plink_1UrX87BkaeCbDAgeaLKh7tK2",
+  "valor": 18.99,
+  "moneda": "eur"
+ },
+ "mesa-sv:abuelos": {
+  "url": "https://buy.stripe.com/00w7sK8a29OecCd6jGc7w39",
+  "link": "plink_1UrX87BkaeCbDAges2e5kLAm",
+  "valor": 179,
+  "moneda": "sek"
+ },
+ "mesa-fi:abuelos": {
+  "url": "https://buy.stripe.com/eVq28q1LEgcC9q1eQcc7w3a",
+  "link": "plink_1UrX87BkaeCbDAge2K9JCMc0",
+  "valor": 18.99,
+  "moneda": "eur"
+ },
+ "mesa-hu:ninos": {
+  "url": "https://buy.stripe.com/cNi14m1LE5xY9q14byc7w3b",
+  "link": "plink_1UrX88BkaeCbDAgeU4cyHH8s",
+  "valor": 2590,
+  "moneda": "huf"
+ },
+ "mesa-cs:ninos": {
+  "url": "https://buy.stripe.com/8x200ifCu7G67hT7nKc7w3c",
+  "link": "plink_1UrX88BkaeCbDAgevf6wqEyV",
+  "valor": 189,
+  "moneda": "czk"
+ },
+ "mesa-da:ninos": {
+  "url": "https://buy.stripe.com/fZu5kC3TM5xYau5eQcc7w3d",
+  "link": "plink_1UrX88BkaeCbDAgeRXM3LgaL",
+  "valor": 59,
+  "moneda": "dkk"
+ },
+ "mesa-sv:ninos": {
+  "url": "https://buy.stripe.com/bJe8wOcqi5xYby95fCc7w3e",
+  "link": "plink_1UrX88BkaeCbDAgefXP4aXTd",
+  "valor": 89,
+  "moneda": "sek"
+ },
+ "mesa-bg:ninos": {
+  "url": "https://buy.stripe.com/5kQ5kCbme6C20Tv9vSc7w3f",
+  "link": "plink_1UrX88BkaeCbDAgeQtpVcTe1",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-fi:ninos": {
+  "url": "https://buy.stripe.com/9B600ifCu8Ka59L4byc7w3g",
+  "link": "plink_1UrX88BkaeCbDAgeWbrqUgug",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-hu:adolescentes": {
+  "url": "https://buy.stripe.com/28E9ASbme2lMeKl37uc7w3h",
+  "link": "plink_1UrX89BkaeCbDAgeaPFsKxRL",
+  "valor": 3890,
+  "moneda": "huf"
+ },
+ "mesa-cs:adolescentes": {
+  "url": "https://buy.stripe.com/6oU7sKaiae4u1Xz6jGc7w3i",
+  "link": "plink_1UrX89BkaeCbDAgeLNuJgB14",
+  "valor": 189,
+  "moneda": "czk"
+ },
+ "mesa-da:adolescentes": {
+  "url": "https://buy.stripe.com/bJe7sKeyq4tU6dP0Zmc7w3j",
+  "link": "plink_1UrX89BkaeCbDAge2iHCyScW",
+  "valor": 59,
+  "moneda": "dkk"
+ },
+ "mesa-sv:adolescentes": {
+  "url": "https://buy.stripe.com/14A9ASeyqe4ueKl4byc7w3k",
+  "link": "plink_1UrX89BkaeCbDAgeJfZ2YSDG",
+  "valor": 89,
+  "moneda": "sek"
+ },
+ "mesa-bg:adolescentes": {
+  "url": "https://buy.stripe.com/6oUcN461U5xYcCdazWc7w3l",
+  "link": "plink_1UrX89BkaeCbDAgebtUhHTJE",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-fi:adolescentes": {
+  "url": "https://buy.stripe.com/9B68wOdum1hI45H6jGc7w3m",
+  "link": "plink_1UrX89BkaeCbDAgedFtFhLcB",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-hu:pareja": {
+  "url": "https://buy.stripe.com/28E3cu9e6gcC8lX37uc7w3n",
+  "link": "plink_1UrX8ABkaeCbDAgeIWTXJdkg",
+  "valor": 3190,
+  "moneda": "huf"
+ },
+ "mesa-cs:pareja": {
+  "url": "https://buy.stripe.com/7sY4gy61U8Ka7hT8rOc7w3o",
+  "link": "plink_1UrX8ABkaeCbDAgeKruR2wgm",
+  "valor": 289,
+  "moneda": "czk"
+ },
+ "mesa-da:pareja": {
+  "url": "https://buy.stripe.com/6oUaEW9e6e4ugSt7nKc7w3p",
+  "link": "plink_1UrX8ABkaeCbDAgektgdt9zN",
+  "valor": 89,
+  "moneda": "dkk"
+ },
+ "mesa-sv:pareja": {
+  "url": "https://buy.stripe.com/dRm9ASbmed0qcCd5fCc7w3q",
+  "link": "plink_1UrX8ABkaeCbDAge5XHY0jIj",
+  "valor": 129,
+  "moneda": "sek"
+ },
+ "mesa-fi:pareja": {
+  "url": "https://buy.stripe.com/14AdR8gGy6C2fOpbE0c7w3r",
+  "link": "plink_1UrX8ABkaeCbDAge1ffcVawv",
+  "valor": 13.99,
+  "moneda": "eur"
+ },
+ "mesa-bg:pareja": {
+  "url": "https://buy.stripe.com/eVq14m61UaSi7hTfUgc7w3s",
+  "link": "plink_1UrX8ABkaeCbDAgeoDrMGd3w",
+  "valor": 13.99,
+  "moneda": "eur"
+ },
+ "mesa-hu:cowolisz": {
+  "url": "https://buy.stripe.com/28EdR80HAaSieKl6jGc7w3t",
+  "link": "plink_1UrX8BBkaeCbDAge88pxKy6n",
+  "valor": 3890,
+  "moneda": "huf"
+ },
+ "mesa-cs:cowolisz": {
+  "url": "https://buy.stripe.com/cNi5kCfCubWm8lXdM8c7w3u",
+  "link": "plink_1UrX8BBkaeCbDAgeU2dlj0Up",
+  "valor": 189,
+  "moneda": "czk"
+ },
+ "mesa-da:cowolisz": {
+  "url": "https://buy.stripe.com/dRmaEWbme4tUau5eQcc7w3v",
+  "link": "plink_1UrX8BBkaeCbDAgefmAVWGyx",
+  "valor": 59,
+  "moneda": "dkk"
+ },
+ "mesa-sv:cowolisz": {
+  "url": "https://buy.stripe.com/9B68wO2PI3pQ59LazWc7w3w",
+  "link": "plink_1UrX8BBkaeCbDAgeNR7EY2zm",
+  "valor": 89,
+  "moneda": "sek"
+ },
+ "mesa-fi:cowolisz": {
+  "url": "https://buy.stripe.com/28E4gy1LEbWmdGh6jGc7w3x",
+  "link": "plink_1UrX8BBkaeCbDAgeLRXInPa6",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-bg:cowolisz": {
+  "url": "https://buy.stripe.com/6oUdR8aia4tU31DcI4c7w3y",
+  "link": "plink_1UrX8BBkaeCbDAgebJFDd5AM",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-hu:libro": {
+  "url": "https://buy.stripe.com/5kQ28q1LE5xY0Tv7nKc7w3z",
+  "link": "plink_1UrX8BBkaeCbDAge6jqhhmiK",
+  "valor": 5490,
+  "moneda": "huf"
+ },
+ "mesa-cs:libro": {
+  "url": "https://buy.stripe.com/28E14m61Ud0qfOp23qc7w3A",
+  "link": "plink_1UrX8CBkaeCbDAgefDbR3QFM",
+  "valor": 189,
+  "moneda": "czk"
+ },
+ "mesa-da:libro": {
+  "url": "https://buy.stripe.com/dRm28q0HA5xY7hT6jGc7w3B",
+  "link": "plink_1UrX8CBkaeCbDAgeGqSl7Ray",
+  "valor": 59,
+  "moneda": "dkk"
+ },
+ "mesa-sv:libro": {
+  "url": "https://buy.stripe.com/bJe8wO3TM9OegStdM8c7w3C",
+  "link": "plink_1UrX8CBkaeCbDAgeFSWR53hI",
+  "valor": 89,
+  "moneda": "sek"
+ },
+ "mesa-fi:libro": {
+  "url": "https://buy.stripe.com/28E00i4XQbWm45H0Zmc7w3D",
+  "link": "plink_1UrX8CBkaeCbDAgeDfwgADAp",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-bg:libro": {
+  "url": "https://buy.stripe.com/28E14mdum8Kaby9bE0c7w3E",
+  "link": "plink_1UrX8CBkaeCbDAgewfRrMmXW",
+  "valor": 8.99,
+  "moneda": "eur"
+ },
+ "mesa-hu:premium": {
+  "url": "https://buy.stripe.com/9B65kCgGy6C20TvdM8c7w3F",
+  "link": "plink_1UrX8CBkaeCbDAgeiouunWeK",
+  "valor": 8790,
+  "moneda": "huf"
+ },
+ "mesa-cs:premium": {
+  "url": "https://buy.stripe.com/bJedR8gGyf8y6dPgYkc7w3G",
+  "link": "plink_1UrX8DBkaeCbDAgeKyBK8hxm",
+  "valor": 569,
+  "moneda": "czk"
+ },
+ "mesa-da:premium": {
+  "url": "https://buy.stripe.com/dRmbJ00HA3pQ59LeQcc7w3H",
+  "link": "plink_1UrX8DBkaeCbDAgezwtnqe1D",
+  "valor": 169,
+  "moneda": "dkk"
+ },
+ "mesa-sv:premium": {
+  "url": "https://buy.stripe.com/3cI7sKcqi5xYau5cI4c7w3I",
+  "link": "plink_1UrX8DBkaeCbDAgeTtRyHso3",
+  "valor": 249,
+  "moneda": "sek"
+ },
+ "mesa-fi:premium": {
+  "url": "https://buy.stripe.com/fZu5kCeyqe4u7hT7nKc7w3J",
+  "link": "plink_1UrX8DBkaeCbDAgeLKYQCin3",
+  "valor": 27.0,
+  "moneda": "eur"
+ },
+ "mesa-bg:premium": {
+  "url": "https://buy.stripe.com/bJe00i0HAaSiby9dM8c7w3K",
+  "link": "plink_1UrX8DBkaeCbDAgeeRyK5Tq6",
+  "valor": 27.0,
+  "moneda": "eur"
+ },
+ "mesa-hu:kolekcja": {
+  "url": "https://buy.stripe.com/5kQ4gyaia7G61Xz9vSc7w3L",
+  "link": "plink_1UrX8DBkaeCbDAge0aem5wxB",
+  "valor": 12290,
+  "moneda": "huf"
+ },
+ "mesa-cs:kolekcja": {
+  "url": "https://buy.stripe.com/aFa5kC0HA8KacCd4byc7w3M",
+  "link": "plink_1UrX8EBkaeCbDAgeNfdXd5VF",
+  "valor": 799,
+  "moneda": "czk"
+ },
+ "mesa-da:kolekcja": {
+  "url": "https://buy.stripe.com/28E6oGbme2lM0Tv5fCc7w3N",
+  "link": "plink_1UrX8EBkaeCbDAge3xhDdtMY",
+  "valor": 239,
+  "moneda": "dkk"
+ },
+ "mesa-sv:kolekcja": {
+  "url": "https://buy.stripe.com/4gMbJ04XQ5xY9q14byc7w3O",
+  "link": "plink_1UrX8EBkaeCbDAge4woJ3qZK",
+  "valor": 359,
+  "moneda": "sek"
+ },
+ "mesa-fi:kolekcja": {
+  "url": "https://buy.stripe.com/cNi9AS2PI9OecCddM8c7w3P",
+  "link": "plink_1UrX8EBkaeCbDAge388jGUc2",
+  "valor": 38.0,
+  "moneda": "eur"
+ },
+ "mesa-bg:kolekcja": {
+  "url": "https://buy.stripe.com/fZuaEWaia9Oe31DdM8c7w3Q",
+  "link": "plink_1UrX8EBkaeCbDAgeTpSH819h",
+  "valor": 38.0,
+  "moneda": "eur"
+ },
+ "mesa-hu:dia": {
+  "url": "https://buy.stripe.com/bJe5kC2PId0qdGh8rOc7w3R",
+  "link": "plink_1UrX8EBkaeCbDAgeMMRC24k6",
+  "valor": 5790,
+  "moneda": "huf"
+ },
+ "mesa-cs:dia": {
+  "url": "https://buy.stripe.com/dRm6oG1LEd0q31D37uc7w3S",
+  "link": "plink_1UrX8FBkaeCbDAgeAhfvDRLo",
+  "valor": 379,
+  "moneda": "czk"
+ },
+ "mesa-da:dia": {
+  "url": "https://buy.stripe.com/bJe3cudum4tUcCdgYkc7w3T",
+  "link": "plink_1UrX8FBkaeCbDAge6Xk03dfN",
+  "valor": 119,
+  "moneda": "dkk"
+ },
+ "mesa-sv:dia": {
+  "url": "https://buy.stripe.com/28E5kCcqif8y0TveQcc7w3U",
+  "link": "plink_1UrX8FBkaeCbDAge4jVRsozR",
+  "valor": 169,
+  "moneda": "sek"
+ },
+ "mesa-fi:dia": {
+  "url": "https://buy.stripe.com/dRm4gydumaSi1XzeQcc7w3V",
+  "link": "plink_1UrX8FBkaeCbDAgeg7P06kfE",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-bg:dia": {
+  "url": "https://buy.stripe.com/3cI3cudumaSi0Tv37uc7w3W",
+  "link": "plink_1UrX8FBkaeCbDAge3Ku4wpYj",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-et:abuelos": {
+  "url": "https://buy.stripe.com/3cI7sKcqi4tU9q1cI4c7w3X",
+  "link": "plink_1UrX8FBkaeCbDAgeIOQ9XygJ",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:abuelos": {
+  "url": "https://buy.stripe.com/aFacN43TMf8yau523qc7w3Y",
+  "link": "plink_1UrX8GBkaeCbDAgeC7oCimJg",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-it:abuelos": {
+  "url": "https://buy.stripe.com/dRmaEW61U1hIau5cI4c7w3Z",
+  "link": "plink_1UrX8GBkaeCbDAgeIcueUGMG",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:abuelos": {
+  "url": "https://buy.stripe.com/bJe9AS8a2gcCgSt4byc7w40",
+  "link": "plink_1UrX8GBkaeCbDAgeLPV6C3sz",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:abuelos": {
+  "url": "https://buy.stripe.com/8x2cN43TM8KadGh7nKc7w41",
+  "link": "plink_1UrX8GBkaeCbDAgeHAn1stEt",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:abuelos": {
+  "url": "https://buy.stripe.com/14A5kCdum9Oe7hTazWc7w42",
+  "link": "plink_1UrX8GBkaeCbDAgeYAVWWUQf",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-et:ninos": {
+  "url": "https://buy.stripe.com/28EdR89e62lMfOp37uc7w43",
+  "link": "plink_1UrX8GBkaeCbDAgeizmZwF6F",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:ninos": {
+  "url": "https://buy.stripe.com/28E28q3TMgcC0TvdM8c7w44",
+  "link": "plink_1UrX8HBkaeCbDAgeKTLAqn3a",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-it:ninos": {
+  "url": "https://buy.stripe.com/7sY6oG61U3pQeKl5fCc7w45",
+  "link": "plink_1UrX8HBkaeCbDAgesZQO5Hhd",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:ninos": {
+  "url": "https://buy.stripe.com/7sY9AS2PId0q31DgYkc7w46",
+  "link": "plink_1UrX8HBkaeCbDAgeYnO5vagZ",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:ninos": {
+  "url": "https://buy.stripe.com/eVqdR8fCu7G6by96jGc7w47",
+  "link": "plink_1UrX8HBkaeCbDAgeKo6NUlpn",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:ninos": {
+  "url": "https://buy.stripe.com/4gMbJ0bme2lM9q1bE0c7x00",
+  "link": "plink_1UrX8HBkaeCbDAgeQhnyND9v",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-et:adolescentes": {
+  "url": "https://buy.stripe.com/3cIbJ0cqi4tUdGh37uc7x01",
+  "link": "plink_1UrX8HBkaeCbDAgeHHHvEdh5",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:adolescentes": {
+  "url": "https://buy.stripe.com/cNi3cucqif8y6dPgYkc7x02",
+  "link": "plink_1UrX8IBkaeCbDAgeGYt73PM4",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-it:adolescentes": {
+  "url": "https://buy.stripe.com/dRm8wO9e65xYdGhazWc7x03",
+  "link": "plink_1UrX8IBkaeCbDAgefUHqSYG6",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:adolescentes": {
+  "url": "https://buy.stripe.com/cNi3cu9e6aSi8lX4byc7x04",
+  "link": "plink_1UrX8IBkaeCbDAgeHdlOTfc0",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:adolescentes": {
+  "url": "https://buy.stripe.com/6oUeVc61U3pQ9q123qc7x05",
+  "link": "plink_1UrX8IBkaeCbDAgeLafWcXS1",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:adolescentes": {
+  "url": "https://buy.stripe.com/6oUcN4eyq8KagStfUgc7x06",
+  "link": "plink_1UrX8IBkaeCbDAgeMYQs5MSU",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-et:pareja": {
+  "url": "https://buy.stripe.com/eVq6oGcqi6C259L5fCc7x07",
+  "link": "plink_1UrX8IBkaeCbDAgemvzwjJ7Q",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:pareja": {
+  "url": "https://buy.stripe.com/00w5kC0HAe4ufOp6jGc7x08",
+  "link": "plink_1UrX8JBkaeCbDAgekIgTr0SJ",
+  "valor": 14.9,
+  "moneda": "eur"
+ },
+ "mesa-it:pareja": {
+  "url": "https://buy.stripe.com/28EbJ09e6d0qgStcI4c7x09",
+  "link": "plink_1UrX8JBkaeCbDAgeeOlD0Iza",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:pareja": {
+  "url": "https://buy.stripe.com/28EeVcaia7G6au55fCc7x0b",
+  "link": "plink_1UrX8JBkaeCbDAgeZ5TM07t5",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:pareja": {
+  "url": "https://buy.stripe.com/bJeeVc9e6f8y31D0Zmc7x0a",
+  "link": "plink_1UrX8JBkaeCbDAgetS2l0jFd",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:pareja": {
+  "url": "https://buy.stripe.com/9B66oG1LE9OedGh0Zmc7x0c",
+  "link": "plink_1UrX8JBkaeCbDAgeNumVtoL7",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-et:cowolisz": {
+  "url": "https://buy.stripe.com/4gMdR8fCugcCby97nKc7x0d",
+  "link": "plink_1UrX8JBkaeCbDAgecuxujnc1",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:cowolisz": {
+  "url": "https://buy.stripe.com/8x2eVc4XQ3pQ7hT0Zmc7x0e",
+  "link": "plink_1UrX8KBkaeCbDAgeoM36D78Y",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-it:cowolisz": {
+  "url": "https://buy.stripe.com/3cIfZg8a24tU8lXfUgc7x0f",
+  "link": "plink_1UrX8KBkaeCbDAgeEPIn7nxe",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:cowolisz": {
+  "url": "https://buy.stripe.com/6oU28qbme9OedGh23qc7x0g",
+  "link": "plink_1UrX8KBkaeCbDAgegHPMGT3B",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:cowolisz": {
+  "url": "https://buy.stripe.com/6oU5kC4XQ4tUdGheQcc7x0h",
+  "link": "plink_1UrX8KBkaeCbDAge7sISblRG",
+  "valor": 14.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:cowolisz": {
+  "url": "https://buy.stripe.com/9B68wO0HA5xY6dPgYkc7x0i",
+  "link": "plink_1UrX8KBkaeCbDAgeRhloOuMc",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-et:libro": {
+  "url": "https://buy.stripe.com/fZu6oG75Y8Ka7hT0Zmc7x0j",
+  "link": "plink_1UrX8KBkaeCbDAge7dduhI2J",
+  "valor": 16.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:libro": {
+  "url": "https://buy.stripe.com/8x28wO1LE9Oe45HazWc7x0k",
+  "link": "plink_1UrX8LBkaeCbDAgewOMNWFl4",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-it:libro": {
+  "url": "https://buy.stripe.com/cNi4gy75Ye4uau5dM8c7x0l",
+  "link": "plink_1UrX8LBkaeCbDAgekEr8JKwV",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:libro": {
+  "url": "https://buy.stripe.com/00w8wOeyqgcCby99vSc7x0m",
+  "link": "plink_1UrX8LBkaeCbDAgeJ58X4Lw3",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:libro": {
+  "url": "https://buy.stripe.com/00w9ASfCue4ucCd5fCc7x0n",
+  "link": "plink_1UrX8LBkaeCbDAgeAod3suHP",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:libro": {
+  "url": "https://buy.stripe.com/00weVcbme9Oe45HazWc7x0o",
+  "link": "plink_1UrX8LBkaeCbDAgei8yzaVOC",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-et:premium": {
+  "url": "https://buy.stripe.com/6oU28qgGy5xY7hT0Zmc7x0p",
+  "link": "plink_1UrX8LBkaeCbDAgezHVVfrLF",
+  "valor": 27.0,
+  "moneda": "eur"
+ },
+ "mesa-mk:premium": {
+  "url": "https://buy.stripe.com/5kQ9AS0HAaSieKlcI4c7x0q",
+  "link": "plink_1UrX8LBkaeCbDAgeZhZtMuRA",
+  "valor": 27.0,
+  "moneda": "eur"
+ },
+ "mesa-it:kolekcja": {
+  "url": "https://buy.stripe.com/28EeVc9e6e4uau5gYkc7x0r",
+  "link": "plink_1UrX8MBkaeCbDAgeiVQTChJm",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:kolekcja": {
+  "url": "https://buy.stripe.com/4gMeVc2PI1hIby97nKc7x0s",
+  "link": "plink_1UrX8MBkaeCbDAgekGHG7pRw",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:kolekcja": {
+  "url": "https://buy.stripe.com/8x25kC2PI7G6fOp37uc7x0t",
+  "link": "plink_1UrX8MBkaeCbDAgexv1oKBW4",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:kolekcja": {
+  "url": "https://buy.stripe.com/eVqcN461U5xY6dPcI4c7x0u",
+  "link": "plink_1UrX8MBkaeCbDAgec3bLWEKb",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-et:kolekcja": {
+  "url": "https://buy.stripe.com/fZufZg2PI4tUfOp7nKc7x0v",
+  "link": "plink_1UrX8MBkaeCbDAgeQx4CVqJj",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:kolekcja": {
+  "url": "https://buy.stripe.com/14AcN4gGygcCby923qc7x0w",
+  "link": "plink_1UrX8MBkaeCbDAgeldhxlxQd",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-it:dia": {
+  "url": "https://buy.stripe.com/28E3cu0HA6C20Tv37uc7x0x",
+  "link": "plink_1UrX8NBkaeCbDAgeOAfhhHch",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-sl:dia": {
+  "url": "https://buy.stripe.com/14A5kC75YgcCdGh37uc7x0y",
+  "link": "plink_1UrX8NBkaeCbDAge6wDCKnUl",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-hr:dia": {
+  "url": "https://buy.stripe.com/dRm28q3TM5xYcCddM8c7x0z",
+  "link": "plink_1UrX8NBkaeCbDAgedPtNkxhs",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-sk:dia": {
+  "url": "https://buy.stripe.com/8x228q9e6gcCcCdgYkc7x0A",
+  "link": "plink_1UrX8NBkaeCbDAgeksyNu7no",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-et:dia": {
+  "url": "https://buy.stripe.com/cNi3cu9e6e4udGh7nKc7x0B",
+  "link": "plink_1UrX8NBkaeCbDAgePzuD1j5k",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-mk:dia": {
+  "url": "https://buy.stripe.com/7sY6oGcqi8Ka31D0Zmc7x0C",
+  "link": "plink_1UrX8NBkaeCbDAgew0kZW9u4",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:abuelos": {
+  "url": "https://buy.stripe.com/dRmcN4aia3pQgSt9vSc7x0D",
+  "link": "plink_1UrX8OBkaeCbDAgeA8aKrUIg",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:abuelos": {
+  "url": "https://buy.stripe.com/28E5kCfCud0qeKl6jGc7x0E",
+  "link": "plink_1UrX8OBkaeCbDAgevA7hjp1W",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:abuelos": {
+  "url": "https://buy.stripe.com/aFa14mgGy7G6eKl9vSc7x0F",
+  "link": "plink_1UrX8OBkaeCbDAgeMhp21Z9X",
+  "valor": 11.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:ninos": {
+  "url": "https://buy.stripe.com/5kQfZg75Y6C2dGh8rOc7x0G",
+  "link": "plink_1UrX8PBkaeCbDAgeNqZ8IU34",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:ninos": {
+  "url": "https://buy.stripe.com/7sY28qeyq7G6dGhcI4c7x0H",
+  "link": "plink_1UrX8PBkaeCbDAgecq6NnLvp",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:ninos": {
+  "url": "https://buy.stripe.com/3cI4gygGye4ugStbE0c7x0I",
+  "link": "plink_1UrX8PBkaeCbDAgeJuakzEy8",
+  "valor": 16.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:adolescentes": {
+  "url": "https://buy.stripe.com/dRmdR8gGy8Ka1Xz37uc7x0J",
+  "link": "plink_1UrX8QBkaeCbDAgefP79aA5O",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:adolescentes": {
+  "url": "https://buy.stripe.com/aFa7sKbme3pQ7hT4byc7x0K",
+  "link": "plink_1UrX8QBkaeCbDAgeOx1C1bBZ",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:adolescentes": {
+  "url": "https://buy.stripe.com/fZu9ASgGybWm6dPbE0c7x0L",
+  "link": "plink_1UrX8QBkaeCbDAgenOyBLPrK",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:pareja": {
+  "url": "https://buy.stripe.com/aFa3cugGye4u59LeQcc7x0M",
+  "link": "plink_1UrX8RBkaeCbDAgelzayhehY",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:pareja": {
+  "url": "https://buy.stripe.com/4gMdR875Y1hI31DdM8c7x0N",
+  "link": "plink_1UrX8RBkaeCbDAgeiPapRcR9",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:pareja": {
+  "url": "https://buy.stripe.com/fZu28qdum4tU8lX8rOc7x0O",
+  "link": "plink_1UrX8RBkaeCbDAgePCZY5hUz",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:cowolisz": {
+  "url": "https://buy.stripe.com/fZuaEW4XQ4tU1XzcI4c7x0P",
+  "link": "plink_1UrX8SBkaeCbDAgeqW64yHEE",
+  "valor": 7.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:cowolisz": {
+  "url": "https://buy.stripe.com/28E00i9e6bWm8lXazWc7x0Q",
+  "link": "plink_1UrX8SBkaeCbDAgehrvpGdQ7",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:cowolisz": {
+  "url": "https://buy.stripe.com/6oU7sK4XQgcCdGh6jGc7x0R",
+  "link": "plink_1UrX8SBkaeCbDAge6qgTiita",
+  "valor": 9.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:libro": {
+  "url": "https://buy.stripe.com/6oU6oGbmegcCgSt23qc7x0S",
+  "link": "plink_1UrX8TBkaeCbDAge56NwMGtS",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:libro": {
+  "url": "https://buy.stripe.com/14AeVceyq1hIfOp8rOc7x0T",
+  "link": "plink_1UrX8TBkaeCbDAgej1y0dZfw",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:libro": {
+  "url": "https://buy.stripe.com/3cI5kC1LE8Ka8lXcI4c7x0U",
+  "link": "plink_1UrX8TBkaeCbDAgecDw4dLzV",
+  "valor": 12.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:kolekcja": {
+  "url": "https://buy.stripe.com/dRm14mbme8KacCd6jGc7x0V",
+  "link": "plink_1UrX8UBkaeCbDAgezvetS0Ef",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:kolekcja": {
+  "url": "https://buy.stripe.com/9B6fZg9e68Ka31DfUgc7x0W",
+  "link": "plink_1UrX8UBkaeCbDAgerDPC81Ui",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:kolekcja": {
+  "url": "https://buy.stripe.com/4gM9AS4XQ1hI8lX4byc7x0X",
+  "link": "plink_1UrX8UBkaeCbDAgeNEqmW681",
+  "valor": 37.9,
+  "moneda": "eur"
+ },
+ "mesa-lt:dia": {
+  "url": "https://buy.stripe.com/9B6dR8aiabWmby9cI4c7x0Y",
+  "link": "plink_1UrX8VBkaeCbDAgetMELRGoJ",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-lv:dia": {
+  "url": "https://buy.stripe.com/3cIeVceyqbWmdGh4byc7x0Z",
+  "link": "plink_1UrX8VBkaeCbDAgeLjiUhWau",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "mesa-sq:dia": {
+  "url": "https://buy.stripe.com/bJedR81LE1hI0TvgYkc7x10",
+  "link": "plink_1UrX8VBkaeCbDAgepVrTbKR8",
+  "valor": 17.9,
+  "moneda": "eur"
+ },
+ "pecado-ru:dia": {
+  "url": "https://buy.stripe.com/bJecN48a24tU31DeQcc7x11",
+  "link": "plink_1UrXDkBkaeCbDAgefxYOuQxR",
+  "valor": 14.9,
+  "moneda": "usd"
+ },
+ "pecado-ua:dia": {
+  "url": "https://buy.stripe.com/7sYcN49e6gcCfOp0Zmc7x12",
+  "link": "plink_1UrXDrBkaeCbDAge3h1mpqVe",
+  "valor": 14.9,
+  "moneda": "eur"
  }
 }

@@ -7,8 +7,12 @@
   const u=C.ui;
   const st=document.createElement('p');st.id='pwa-status';st.setAttribute('role','status');document.body.prepend(st);
   async function sha(v){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+  // 27/12: el VPS sabe al instante lo recien pagado; el archivo publicado queda de respaldo.
+  const esperas=[4000,8000,20000,40000];
+  async function vivas(h){try{const r=await fetch('https://2-25-162-96.sslip.io/ns/compras?app='+id+'&h='+h,{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!r.ok)return null;const j=await r.json();return Array.isArray(j.ids)?j.ids:null}catch(e){return null}}
   async function compras(){const h=get('identity',null);if(!h)return;
-    try{const r=await fetch('compras/'+id+'.json',{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();const ids=Array.isArray(d[h])?d[h].filter(x=>typeof x==='string'):[];
+    try{const [v,d]=await Promise.all([vivas(h),fetch('compras/'+id+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);if(!v&&!d)throw 0;const ids=[...new Set([...(v||[]),...(d&&Array.isArray(d[h])?d[h]:[])])].filter(x=>typeof x==='string');
+      if(!ids.length&&esperas.length)setTimeout(()=>{if(!document.hidden)compras()},esperas.shift());
       st.textContent=ids.length?'':u.empty;if(ids.length&&window.desbloquearLista)await window.desbloquearLista(ids,C.llaves||{});}
     catch(e){st.textContent=navigator.onLine?u.error:u.offline}}
   function gate(){const g=document.createElement('div');g.id='pwa-gate';

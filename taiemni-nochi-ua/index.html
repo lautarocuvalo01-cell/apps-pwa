@@ -1260,8 +1260,8 @@ document.addEventListener("submit",async e=>{
   try{
     const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(m+"pecado-uk-pwa-v1-public-salt"));
     const h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
-    const r=await fetch("https://app.datenightdeck.shop/taiemni-nochi-ua/compras/pecado-uk.json?t="+Math.floor(Date.now()/6e4)); if(!r.ok) throw 0;
-    const ids=((await r.json())[h]||[]).filter(id=>EXTRAS[id]&&!GRATIS.includes(id));
+    const [v,d]=await Promise.all([fetch("https://2-25-162-96.sslip.io/ns/compras?app=pecado-uk&h="+h,{cache:"no-store",signal:AbortSignal.timeout(4000)}).then(r=>r.ok?r.json():null).catch(()=>null),fetch("https://app.datenightdeck.shop/taiemni-nochi-ua/compras/pecado-uk.json?t="+Math.floor(Date.now()/6e4)).then(r=>r.ok?r.json():null).catch(()=>null)]); if(!v&&!d) throw 0;
+    const ids=[...new Set([...((v&&v.ids)||[]),...((d&&d[h])||[])])].filter(id=>EXTRAS[id]&&!GRATIS.includes(id));
     if(!ids.length){o.textContent=MC[6];return}
     desbloquearLista(ids,false); o.textContent=MC[5]; setTimeout(()=>{if(hojaAbierta)location.reload();else pintar()},1200);
   }catch(x){o.textContent=MC[7]}

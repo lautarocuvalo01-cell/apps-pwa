@@ -1095,14 +1095,17 @@ desbloquearLista=function(ids,open=true){const expanded=grants(ids);applyGrants(
   if(cartas.length)return oldUnlock(cartas,open);const p=expanded.find(esProg);if(open&&p)abrirPrograma(p);else pintar()};
 window.desbloquearLista=desbloquearLista;
 const status=document.getElementById('access-status');
+async function comprasVivas(h){try{const r=await fetch(`https://2-25-162-96.sslip.io/ns/compras?app=${CONFIG.id}&h=${h}`,{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!r.ok)return null;const d=await r.json();return Array.isArray(d.ids)?d.ids.filter(x=>typeof x==='string'):null}catch{return null}}
+let esperasCompra=[4000,8000,20000,40000];
+function reintentarCompras(hay){if(hay||!esperasCompra.length)return;setTimeout(()=>{if(!document.hidden)purchases()},esperasCompra.shift());}
 async function purchases(){
   const hash=store.get('identity',null); if(!hash)return;
   try{
-    const response=await fetch(`compras/${CONFIG.id}.json`,{cache:'no-store'});
-    if(!response.ok)throw new Error('purchases unavailable');
-    const data=await response.json();
-    if(!data||typeof data!=='object'||Array.isArray(data))throw new Error('invalid purchases');
-    const ids=data[hash]||[];
+    // 27/12: primero el VPS (compra recien pagada, al instante); el archivo publicado queda de respaldo.
+    const [vivo,data]=await Promise.all([comprasVivas(hash),fetch(`compras/${CONFIG.id}.json`,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);
+    if(!vivo&&(!data||typeof data!=='object'||Array.isArray(data)))throw new Error('purchases unavailable');
+    const ids=[...new Set([...(vivo||[]),...((data&&data[hash])||[])])];
+    reintentarCompras(ids.length);
     if(!Array.isArray(ids)||ids.some(x=>typeof x!=='string'))throw new Error('invalid grants');
     applyGrants(ids); status.textContent=ids.length?'':ui.empty;
     if(!document.getElementById('email-gate')&&!(prog&&prog.pant==='sesion'))pintar();

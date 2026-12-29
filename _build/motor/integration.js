@@ -172,10 +172,14 @@ desbloquearLista=function(ids,open=true){const expanded=grants(ids);applyGrants(
 window.desbloquearLista=desbloquearLista;
 const status=document.getElementById('access-status');
 async function comprasVivas(h){try{const r=await fetch(`https://2-25-162-96.sslip.io/ns/compras?app=${CONFIG.id}&h=${h}`,{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!r.ok)return null;const d=await r.json();return Array.isArray(d.ids)?d.ids.filter(x=>typeof x==='string'):null}catch{return null}}
+const refDev=()=>{try{return localStorage.getItem('ns-dev')||''}catch(e){return ''}};
+  async function porPago(){const r=refDev();if(!r)return null;try{const x=await fetch('https://2-25-162-96.sslip.io/ns/compras?app='+CONFIG.id+'&ref='+encodeURIComponent(r),{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!x.ok)return null;const d=await x.json();return d&&d.h?d:null}catch(e){return null}}
 let esperasCompra=[4000,8000,20000,40000];
 function reintentarCompras(hay){if(hay||!esperasCompra.length)return;setTimeout(()=>{if(!document.hidden)purchases()},esperasCompra.shift());}
 async function purchases(){
-  const hash=store.get('identity',null); if(!hash)return;
+  const pp=await porPago();
+  if(pp){if(!store.get('identity',null)){store.set('identity',pp.h);applyGrants(pp.ids);if(!(prog&&prog.pant==='sesion'))pintar()}else applyGrants(pp.ids);}
+  const hash=store.get('identity',null); if(!hash){if(Date.now()-(+localStorage.getItem('ns-pago')||0)<36e5)reintentarCompras(0);return}
   try{
     // 27/12: primero el VPS (compra recien pagada, al instante); el archivo publicado queda de respaldo.
     const [vivo,data]=await Promise.all([comprasVivas(hash),fetch(`compras/${CONFIG.id}.json`,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);

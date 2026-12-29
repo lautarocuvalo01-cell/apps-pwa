@@ -8,9 +8,11 @@
   const st=document.createElement('p');st.id='pwa-status';st.setAttribute('role','status');document.body.prepend(st);
   async function sha(v){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
   // 27/12: el VPS sabe al instante lo recien pagado; el archivo publicado queda de respaldo.
+  const refDev=()=>{try{return localStorage.getItem('ns-dev')||''}catch(e){return ''}};
+  async function porPago(){const r=refDev();if(!r)return null;try{const x=await fetch('https://2-25-162-96.sslip.io/ns/compras?app='+id+'&ref='+encodeURIComponent(r),{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!x.ok)return null;const d=await x.json();return d&&d.h?d:null}catch(e){return null}}
   const esperas=[4000,8000,20000,40000];
   async function vivas(h){try{const r=await fetch('https://2-25-162-96.sslip.io/ns/compras?app='+id+'&h='+h,{cache:'no-store',signal:AbortSignal.timeout(4000)});if(!r.ok)return null;const j=await r.json();return Array.isArray(j.ids)?j.ids:null}catch(e){return null}}
-  async function compras(){const h=get('identity',null);if(!h)return;
+  async function compras(){const pp=await porPago();if(pp){if(!get('identity',null)){set('identity',pp.h);document.getElementById('pwa-gate')?.remove()}if(pp.ids.length&&window.desbloquearLista)await window.desbloquearLista(pp.ids,C.llaves||{})}const h=get('identity',null);if(!h){if(esperas.length&&Date.now()-(+localStorage.getItem('ns-pago')||0)<36e5)setTimeout(()=>{if(!document.hidden)compras()},esperas.shift());return}
     try{const [v,d]=await Promise.all([vivas(h),fetch('compras/'+id+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);if(!v&&!d)throw 0;const ids=[...new Set([...(v||[]),...(d&&Array.isArray(d[h])?d[h]:[])])].filter(x=>typeof x==='string');
       if(!ids.length&&esperas.length)setTimeout(()=>{if(!document.hidden)compras()},esperas.shift());
       st.textContent=ids.length?'':u.empty;if(ids.length&&window.desbloquearLista)await window.desbloquearLista(ids,C.llaves||{});}
@@ -34,21 +36,20 @@
   const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),solo=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
   // 27/12 (dueno): opinion por partes (diseno, facilidad, casos/cartas) + "me falta algo" + aviso UNA vez y nunca en medio del juego
   const op=document.createElement('section');op.id='pwa-op';
-  const armarOp=(op,fin)=>{let est=0,envio=false;const asp={};
-    op.innerHTML=`<h2>${esc(u.opTit)}</h2><p>${esc(u.opSub)}</p><div class="pwa-est">${[1,2,3,4,5].map(n=>`<button type="button" data-e="${n}" aria-label="${n}">★</button>`).join('')}</div>${u.opA1?[['diseno',u.opA1],['facilidad',u.opA2],['contenido',u.opA3]].map(([k,t])=>`<div class="pwa-asp"><span>${esc(t)}</span><i>${['😞','😐','😍'].map((c,n)=>`<button type="button" data-a="${k}" data-v="${n+1}" aria-label="${esc(t)} ${n+1}/3">${c}</button>`).join('')}</i></div>`).join('')+`<label class="pwa-falta"><input type="checkbox"> <span>${esc(u.opFalta)}</span></label>`:''}<textarea maxlength="2000" rows="3" placeholder="${esc(u.opPh)}"></textarea><button type="button" class="pwa-op-env">${esc(u.opEnviar)}</button><p class="pwa-op-msg" role="status"></p>`;
+  const armarOp=(op,fin)=>{let envio=false;const asp={};
+    op.innerHTML=`<h2>${esc(u.opTit)}</h2><p>${esc(u.opSub)}</p><textarea maxlength="2000" rows="4" aria-label="${esc(u.opPh)}" placeholder="${esc(u.opPh)}"></textarea>${u.opA1?[['diseno',u.opA1],['facilidad',u.opA2],['contenido',u.opA3]].map(([k,t])=>`<div class="pwa-asp"><span>${esc(t)}</span><i>${['😞','😐','😍'].map((c,n)=>`<button type="button" data-a="${k}" data-v="${n+1}" aria-label="${esc(t)} ${n+1}/3">${c}</button>`).join('')}</i></div>`).join('')+`<label class="pwa-falta"><input type="checkbox"> <span>${esc(u.opFalta)}</span></label>`:''}<button type="button" class="pwa-op-env">${esc(u.opEnviar)}</button><p class="pwa-op-msg" role="status"></p>`;
     const msg=op.querySelector('.pwa-op-msg'),falta=op.querySelector('.pwa-falta input');
-    op.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{est=+b.dataset.e;op.querySelectorAll('[data-e]').forEach(x=>x.classList.toggle('on',+x.dataset.e<=est))});
     op.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{asp[b.dataset.a]=+b.dataset.v;op.querySelectorAll(`[data-a="${b.dataset.a}"]`).forEach(x=>x.classList.toggle('on',x===b))});
-    op.querySelector('.pwa-op-env').onclick=async()=>{const f=!!(falta&&falta.checked);if(!est&&!f){msg.textContent=u.opElegi;return}if(envio)return;envio=true;const ta=op.querySelector('textarea');
-      const ok=await mandar('/resena',{tienda:C.tienda,app:id,familia:'casos',idioma:C.idioma,estrellas:est||null,aspectos:asp,falta:f,texto:ta.value.trim(),comprador:!!get('identity',null),compra:f?(get('identity',null)||''):'',dev:localStorage.getItem('ns-dev')||'',donde:fin?'aviso':'pagina',ts:Date.now(),url:location.host+location.pathname});
+    op.querySelector('.pwa-op-env').onclick=async()=>{const f=!!(falta&&falta.checked);const ta=op.querySelector('textarea');if(!ta.value.trim()&&!f){msg.textContent=u.opPh;ta.focus();return}if(envio)return;envio=true;
+      const ok=await mandar('/resena',{tienda:C.tienda,app:id,familia:'casos',idioma:C.idioma,estrellas:null,aspectos:asp,falta:f,texto:ta.value.trim(),comprador:!!get('identity',null),compra:f?(get('identity',null)||''):'',dev:localStorage.getItem('ns-dev')||'',donde:fin?'aviso':'pagina',ts:Date.now(),url:location.host+location.pathname});
       envio=false;if(!ok){msg.textContent=u.error||'⚠️';return}
-      set('opino',Date.now());ta.value='';msg.textContent=u.opGracias;if(fin)setTimeout(fin,1600)}};
+      set('opino',Date.now());ta.value='';msg.textContent=u.opGracias;if(fin)setTimeout(fin,1600);if(f&&!get('identity',null))setTimeout(gate,1700)}};
   armarOp(op,null);document.body.append(op);
   const pedirOp=()=>{if(!u.opLuego||get('opino',0)||Date.now()-get('opPidio',0)<21*864e5||document.getElementById('pwa-gate')||document.getElementById('pwa-pop'))return;set('opPidio',Date.now());
     const p=document.createElement('div');p.id='pwa-pop';const s=document.createElement('section');s.className='pwa-op';p.append(s);const cerrar=()=>p.remove();armarOp(s,cerrar);
     const n=document.createElement('button');n.type='button';n.className='pwa-luego';n.textContent=u.opLuego;n.onclick=cerrar;s.append(n);p.onclick=e=>{if(e.target===p)cerrar()};document.body.append(p)};
   document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#resuelto'))setTimeout(pedirOp,2500)},true);
-  const bo=document.createElement('button');bo.textContent=u.opBtn;bo.onclick=()=>op.scrollIntoView({behavior:'smooth'});tb.prepend(bo);
+  const bo=document.createElement('button');bo.textContent=String(u.opBtn).replace('⭐','💬');bo.onclick=()=>op.scrollIntoView({behavior:'smooth'});tb.prepend(bo);
   const bn=document.createElement('button');bn.id='pwa-av';
   const b64=s=>{const p='='.repeat((4-s.length%4)%4),r=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))};
   const kb=k=>btoa(String.fromCharCode(...new Uint8Array(k))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
@@ -64,6 +65,6 @@
   addEventListener('online',compras);addEventListener('offline',()=>st.textContent=u.offline);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)compras()});
   const linkAbre=new URLSearchParams(location.search).get('abrir');
-  if(!get('identity',null)&&!get('skip',0)&&!linkAbre)gate();else await compras();
+  if(!get('identity',null)&&!get('skip',0)&&!linkAbre)gate();await compras();
   if('serviceWorker' in navigator){try{await navigator.serviceWorker.register('./sw.js',{scope:'./'})}catch(e){}}
 })();

@@ -576,7 +576,6 @@ function panelHTML(){
 function resenasHTML(){
   const c=C(), r=store.get("resena_borrador",{e:0,t:""}), hecha=store.get("resenas",[]).length>0;
   return `<section class="seccion resenas" id="resenas"><div><h2 class="h2" style="font-size:1.4rem">${esc(c.resenas_tit)}</h2><p class="lead">${esc(c.resenas_sub)}</p></div>
-    <div class="estrellas" role="radiogroup" aria-label="${esc(c.estrellas)}">${[1,2,3,4,5].map(k=>`<button role="radio" aria-checked="${r.e===k}" aria-label="${k}/5" data-estrella="${k}" class="${k<=r.e?"on":""}">★</button>`).join("")}</div>
     <textarea id="resena-txt" rows="4" maxlength="2000" placeholder="${esc(c.resena_ph)}">${esc(r.t)}</textarea>
     <button class="btn btn-oro" id="resena-enviar">${esc(c.enviar)}</button>
     <p class="lead resena-ok" id="resena-ok"${hecha?"":" hidden"}>${esc(c.gracias)}</p>
@@ -585,20 +584,18 @@ function resenasHTML(){
 function engancharResenas(){
   const c=C(); if(!c||!document.getElementById("resena-enviar")) return;
   const borr=()=>store.get("resena_borrador",{e:0,t:""});
-  document.querySelectorAll("[data-estrella]").forEach(b=>b.onclick=()=>{const r=borr();r.e=+b.dataset.estrella;store.set("resena_borrador",r);
-    document.querySelectorAll("[data-estrella]").forEach(x=>{const k=+x.dataset.estrella;x.classList.toggle("on",k<=r.e);x.setAttribute("aria-checked",k===r.e)})});
   const ta=document.getElementById("resena-txt"); ta.oninput=()=>{const r=borr();r.t=ta.value;store.set("resena_borrador",r)};
   document.getElementById("resena-enviar").onclick=()=>{
-    const r=borr(); if(!r.e){toast(c.falta_estrellas);return}
-    const ev={t:Date.now(),tipo:"resena",estrellas:r.e,texto:(r.t||"").trim(),tienda:IDIOMA_TIENDA,marca:D().marca,noches:noches(),abiertos:desbloqueados()};
+    const r=borr(); if(!(r.t||"").trim()){toast(c.resena_ph);return}
+    const ev={t:Date.now(),tipo:"resena",estrellas:null,texto:(r.t||"").trim(),tienda:IDIOMA_TIENDA,marca:D().marca,noches:noches(),abiertos:desbloqueados()};
     const l=store.get("resenas",[]); l.push(ev); store.set("resenas",l.slice(-20));
-    nsEnviar("/resena",{tienda:(TIENDA&&TIENDA.slug)||IDIOMA_TIENDA,idioma:IDIOMA_TIENDA,estrellas:r.e,texto:ev.texto,noches:ev.noches,abiertos:ev.abiertos,ts:ev.t});
-    medir("resena",String(r.e),vista);
+    nsEnviar("/resena",{tienda:(TIENDA&&TIENDA.slug)||IDIOMA_TIENDA,idioma:IDIOMA_TIENDA,estrellas:null,texto:ev.texto,noches:ev.noches,abiertos:ev.abiertos,ts:ev.t});
+    medir("resena","texto",vista);
     document.getElementById("resena-ok").hidden=false; toast(c.gracias);
   };
   const m=document.getElementById("resena-mail");
   if(m) m.onclick=e=>{ /* alternativa mientras no exista el receptor central: abre el mail con el texto */
-    const r=borr(), cuerpo=`${"★".repeat(r.e||0)}${"☆".repeat(5-(r.e||0))}\n\n${r.t||""}\n\n— ${D().marca} (${IDIOMA_TIENDA})`;
+    const r=borr(), cuerpo=`${r.t||""}\n\n— ${D().marca} (${IDIOMA_TIENDA})`;
     m.href=`mailto:${TIENDA.soporte}?subject=${encodeURIComponent(fmt(c.mail_asunto,{marca:D().marca}).replace(/&amp;/g,"&"))}&body=${encodeURIComponent(cuerpo)}`;
   };
 }

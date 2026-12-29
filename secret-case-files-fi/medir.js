@@ -15,5 +15,6 @@
   S.setItem(k,Date.now());
   addEventListener('appinstalled',()=>m('instalada'));
   document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    if(/^https:\/\/buy\.stripe\.com\//.test(a.href)){try{const x=new URL(a.href);x.searchParams.set('client_reference_id',dev);a.href=x.href;L.setItem('ns-pago',Date.now())}catch(_){}}
     const h=a.href;if(/checkout|impultienda|stripe|whop|\/pay|buy\.|shop/i.test(h)&&!h.startsWith(location.origin))m('clic_compra',{dest:h.slice(0,120)})},true);
 }catch(e){}})();
